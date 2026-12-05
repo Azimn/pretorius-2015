@@ -1,0 +1,44 @@
+name: Developmental voice stability
+on: [push, pull_request]
+jobs:
+  style:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_style
+      - run: python historical_pilot.py --style-curriculum --output style-active
+      - run: python historical_pilot.py --style-curriculum --output style-frozen --frozen
+      - name: Verify independent acquisition and register transfer
+        shell: python
+        run: |
+          import json,pathlib
+          from pretorius import Doctor
+          a=json.loads(pathlib.Path('style-active/report.json').read_text())
+          b=json.loads(pathlib.Path('style-frozen/report.json').read_text())
+          assert a['completed_events']==b['completed_events']==20
+          assert a['counts']['style_habits']>=2
+          assert a['counts']['style_uses']>0
+          assert b['counts']['style_habits']==b['counts']['style_uses']==0
+          d=Doctor('style-active/life.sqlite3',seed=42)
+          before=d.style.status()
+          d.style.seal()
+          for _ in range(30):
+              d.respond("Yo dog, what's up?",speaker="Modern visitor")
+              d.respond("Well then, what is a computer?",speaker="Modern visitor")
+          d.respond("A computer is a machine for processing information.",speaker="Modern visitor")
+          reply=d.respond("What is a computer?",speaker="Modern visitor")
+          after=d.style.status()
+          assert [(x['marker'],x['act']) for x in before['habits']]==[(x['marker'],x['act']) for x in after['habits']]
+          assert 'processing information' in reply
+          assert after['sealed']
+          print(json.dumps({'historical_active':a,'historical_frozen':b,'after_modern_chat':after,'knowledge_reply':reply},indent=2))
+          d.close()
+      - uses: actions/upload-artifact@v4
+        with:
+          name: developmental-voice-stability
+          path: |
+            style-active/
+            style-frozen/
