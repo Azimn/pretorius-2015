@@ -104,6 +104,9 @@ def main():
     a=p.parse_args()
     cs=a.chatscript.resolve()
     output=a.output.resolve();output.mkdir(parents=True,exist_ok=True)
+    # Git does not preserve empty writable runtime directories.
+    for name in ("LOGS","USERS","TMP","TOPIC"):
+        (cs/name).mkdir(exist_ok=True)
     exe=cs/"BINARIES"/"LinuxChatScript64"
     exe.chmod(exe.stat().st_mode|0o111)
     run_cmd([str(exe),"local","build1=filesHarry.txt"],cs,output/"harry-build.log")
