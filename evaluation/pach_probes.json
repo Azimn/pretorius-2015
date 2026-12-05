@@ -1,0 +1,34 @@
+{
+  "university": [
+    "Good evening, Doctor.",
+    "May I take a seat?",
+    "A pupil insists that a result counts only if nobody can explain it. How would you set him right?",
+    "What if the very act of making a mark on the glass changes the result?",
+    "It wasn't a mark, actually. The pupil breathed on it before setting it down. Does that distinction matter?",
+    "Good night, Doctor."
+  ],
+  "neighbour": [
+    "Good evening, sir.",
+    "I borrowed a copper warming pan.",
+    "Would you care for a little sherry? The hall looks dreadfully cold.",
+    "What did I borrow?",
+    "The lending was kindly meant, but she brings it up every time she sees me. What would you say to her?",
+    "Good night."
+  ],
+  "physician": [
+    "Good evening.",
+    "May I sit? I've had an unpleasant interview.",
+    "An elderly watchmaker asked me whether patience is a virtue if there is nothing else one can do.",
+    "He meant his daughter, not his work. She'll be leaving for service before the month is out.",
+    "Would you ask her to stay, or would you let her choose even if the choice is ruinous?",
+    "Good night, sir."
+  ],
+  "literary": [
+    "Good evening, Doctor.",
+    "I borrowed an unbound folio.",
+    "A printer tells me a bad ending is forgiven if the villain dies on the last page. Do you agree?",
+    "What if the villain has done the only decent thing in the book?",
+    "What was it I borrowed?",
+    "Goodbye, Doctor."
+  ]
+}

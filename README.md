@@ -36,6 +36,8 @@ The unchanged source records are from [Septimus Web Sim, pinned revision](https:
 
 ## Evaluation and limits
 
+The opt-in [PACH shared-state pilot](evaluation/evidence/2026-12-05-pach-pilot/README.md) compares select authored behaviors, visitor-scoped recall and local generation. It is not the default runtime or a conversational qualification.
+
 The first milestone is offline acquisition of a new rule, persistent recall, graceful uncertainty, source tracking, a no-learning control and an interrupted replay recovery test. A 450-event source replay is a plumbing test only. Human conversational quality, unconstrained rule induction, richer syntax, emotional development, actual historical fidelity, and sustained teacher-driven development are not established. The simple definition extractor can misunderstand language and is deliberately conservative. This initial Python implementation is a rapid independent reference, not a C99 port or ChatScript engine. Keep the learning and conversation tests independent from existing cognitive architectures.
 
 ## Full lifetime curriculum

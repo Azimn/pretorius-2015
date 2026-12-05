@@ -1,0 +1,52 @@
+"""Run the PACH pilot interactively or replay identical cases across comparison arms."""
+import argparse
+import json
+from pathlib import Path
+import sys
+from uuid import uuid4
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from native_bridge import volley
+from pach import Individual, MODES, Ollama, Visit
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--mode", choices=MODES, required=True)
+    parser.add_argument("--model", default="gemma2:2b")
+    parser.add_argument("--model-port", type=int, default=11434)
+    parser.add_argument("--native-port", type=int, default=1025)
+    parser.add_argument("--cases", type=Path, help="JSON object mapping case IDs to visitor-turn lists")
+    parser.add_argument("--visitor", default="visitor")
+    parser.add_argument("--output", required=True, type=Path, help="New raw JSONL file (contains conversation text)")
+    args = parser.parse_args()
+    generator = Ollama(args.model, args.model_port) if args.mode in ("model", "retrieval", "hybrid") else None
+    cases = json.loads(args.cases.read_text()) if args.cases else {args.visitor: iter(lambda: input("Visitor: "), "/quit")}
+    with args.output.open("x", encoding="utf-8") as out:
+        for visitor, turns in cases.items():
+            user = "pach" + uuid4().hex
+            native = None
+            if args.mode == "native":
+                opening = volley(args.native_port, user, "pretoriusref", "")
+                if not args.cases:
+                    print("Pretorius:", opening, flush=True)
+                def native(q):
+                    return volley(args.native_port, user, "pretoriusref", q)
+            visit = Visit(Individual(), visitor, args.mode, generator, native)
+            try:
+                for q in turns:
+                    if not q.strip():
+                        continue
+                    reply, trace = visit.turn(q)
+                    row = {"visitor": visitor, "mode": args.mode, "turn": len(visit.history),
+                           "input": q, "reply": reply, "trace": trace}
+                    out.write(json.dumps(row, ensure_ascii=False) + "\n")
+                    out.flush()
+                    if not args.cases:
+                        print("Pretorius:", reply, flush=True)
+            except (EOFError, KeyboardInterrupt):
+                break
+
+
+if __name__ == "__main__":
+    main()
