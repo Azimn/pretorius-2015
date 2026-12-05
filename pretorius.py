@@ -55,12 +55,13 @@ def definition(text):
     return subject, value
 
 class Doctor:
-    def __init__(self, path="pretorius.sqlite3", seed=None, learn=True):
+    def __init__(self, path="pretorius.sqlite3", seed=None, learn=True, native=None):
         self.db = sqlite3.connect(path)
         self.db.row_factory = sqlite3.Row
         self.db.execute("PRAGMA foreign_keys=ON")
         self.rng = random.Random(seed)
         self.learn = learn
+        self.native = native
         self.db.executescript("""
         CREATE TABLE IF NOT EXISTS turns(id INTEGER PRIMARY KEY, speaker TEXT NOT NULL, utterance TEXT NOT NULL,
           reply TEXT NOT NULL, event_id TEXT, origin TEXT NOT NULL, rule_id TEXT NOT NULL, learned INTEGER NOT NULL DEFAULT 0);
@@ -158,7 +159,14 @@ class Doctor:
         row=self.db.execute("SELECT id,rule_id FROM turns WHERE id>? ORDER BY id",(before,)).fetchall()
         if len(row)!=1: raise RuntimeError("Expected exactly one conversational turn")
         with self.db:
-            reply=self.style.finish(row[0]["id"],row[0]["rule_id"],text,core,marker,reply,speaker,event_id,origin)
+            rid=row[0]["rule_id"]
+            if self.native is not None:
+                chosen=self.native.choose(rid,core,reply,speaker,event_id)
+                if chosen:
+                    reply=chosen
+                    rid="native:"+rid
+                    self.db.execute("UPDATE turns SET rule_id=? WHERE id=?",(rid,row[0]["id"]))
+            reply=self.style.finish(row[0]["id"],rid,text,core,marker,reply,speaker,event_id,origin)
         return reply
     def _respond(self,utterance,speaker="Visitor",event_id=None,origin="human"):
         text=" ".join(utterance.strip().split())
@@ -249,8 +257,10 @@ def main():
     p.add_argument("--frozen",action="store_true",help="Disable new facts/rules; use a fresh database for the control.")
     p.add_argument("--seal-style",action="store_true",help="Permanently seal acquired stylistic habits in this database; knowledge learning remains enabled.")
     p.add_argument("--jsonl",action="store_true",help="Read JSON objects from stdin and write one JSON result per line.")
+    p.add_argument("--native-port",type=int,help="Optional local ChatScript Pretorius server port.")
     a=p.parse_args()
-    d=Doctor(a.db,a.seed,not a.frozen)
+    from native_bridge import NativeDialogue
+    d=Doctor(a.db,a.seed,not a.frozen,NativeDialogue(a.native_port) if a.native_port else None)
     try:
         if a.seal_style:
             d.style.seal()

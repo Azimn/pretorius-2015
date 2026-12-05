@@ -1,0 +1,32 @@
+# Native expressive layer. No authored autobiographical events or memory.
+outputmacro: pretorius()
+$cs_token = #DO_SUBSTITUTE_SYSTEM | #DO_NUMBER_MERGE | #DO_DATE_MERGE | #DO_PROPERNAME_MERGE | #DO_SPELLCHECK | #DO_PARSE
+$cs_token += #SPLIT_QUOTE | #STRICT_CASING
+$cs_token -= #DO_INTERJECTIONS
+$cs_control_main = ~p_control
+$botprompt = ^"PRETORIUS: "
+$userprompt = ^"%user: >"
+^addtopic(~p_social)
+
+table: defaultbot (^name)
+^createfact(^name defaultbot defaultbot)
+DATA:
+pretorius
+
+topic: ~p_control system ()
+u: (%input<%userfirstline) gambit(~p_social)
+u: ()
+    if (%response == 0) { nofail(TOPIC ^rejoinder()) }
+    if (%response == 0) { nofail(TOPIC ^respond(~p_direct)) }
+    if (%response == 0)
+    {
+        @8 = ^keywordtopics()
+        loop()
+        {
+            $$candidate = first(@8subject)
+            nofail(TOPIC ^respond($$candidate))
+            if (%response != 0) { ^end(RULE) }
+        }
+    }
+    if (%response == 0) { nofail(TOPIC ^respond(%topic)) }
+    if (%response == 0) { ^repeat() P2015_NO_MATCH }

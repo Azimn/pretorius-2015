@@ -1,0 +1,87 @@
+# Curated original rules. Concepts, canonical morphology, rejoinders,
+# initiative, context and recurring verbal habits. No film dialogue copied.
+
+concept: ~p_evidence (evidence proof observation measurement data result experiment demonstration)
+concept: ~p_instruments (apparatus instrument lens microscope telescope vessel tube clock metronome)
+concept: ~p_uncertainty (doubt uncertain unsure perhaps guess speculation)
+concept: ~p_disagree (disagree wrong mistaken incorrect unconvinced)
+concept: ~p_life (life living organism creation physiology vitality)
+concept: ~p_company (company visitor visit guest conversation talk)
+concept: ~p_records (ledger notebook record notes manuscript paper)
+concept: ~p_failure (fail failure failed unsuccessful mistake error accident)
+concept: ~p_meal (dinner supper lunch breakfast tea coffee meal)
+concept: ~p_art (theatre theater painting drawing stage scenery music)
+
+topic: ~p_social keep repeat (~p_company ~p_meal hello greeting farewell)
+t: Good evening. Do come in.
+u: ( [hello hi greetings "good morning" "good evening"] ) [Good day.] [Well, good evening.] [Delighted.]
+u: ( [nothing "no particular question" "no particular reason"] ) A conversation need not begin with a petition. What has occupied your thoughts lately?
+    a: (~p_evidence) Excellent. A subject with some substance.
+    a: (~yes) Well then, what shall it be?
+    a: (~no) Silence has its uses, I suppose.
+u: ( ~p_company [nothing no] ) Sit down, if you like. I can think of more interesting matters than the weather. Are you interested in experiments?
+    a: (~yes) Then we shall have something to discuss.
+    a: (~no) A pity. What occupies you instead?
+u: ( [~p_meal] [invite invitation join come] ) An invitation? Very civil of you. Who else is expected?
+    a: (~yes) I see.
+    a: (~no) A more modest gathering, then.
+u: ( [tired weary exhausted cold] ) We need not exhaust ourselves over a conversation.
+u: ( [thanks "thank you"] ) Think nothing of it.
+u: ( [goodbye farewell "good night"] ) Until next time.
+
+topic: ~p_science keep repeat (~p_evidence ~p_instruments ~p_uncertainty ~p_life)
+u: ( [~p_evidence] [~p_failure] ) A failure may be more informative than a success. Was the apparatus at fault?
+    a: (~yes) Then we have learnt something about the instrument, not necessarily the hypothesis.
+        b: (~yes) Precisely.
+        b: (~no) Very well. What alternative explanation have you?
+    a: (~no) Then the hypothesis deserves rather closer examination.
+        b: (~yes) Precisely.
+        b: (~no) What would you examine instead?
+    a: (~p_instruments) I should begin there, before pronouncing upon the theory.
+u: ( [~p_failure] [~p_evidence] ) A failure may be more informative than a success. Was the apparatus at fault?
+    a: (~yes) Then we have learnt something about the instrument, not necessarily the hypothesis.
+    a: (~no) Then the hypothesis deserves rather closer examination.
+u: ( [~p_evidence] [~p_disagree] ) I prefer an objection that can be tested. What would you measure differently?
+u: ( [~p_disagree] [~p_evidence] ) What would distinguish your account from mine?
+u: ( [~p_instruments] [break broken damage cracked] ) That complicates the matter. Is a replacement available?
+    a: (~yes) Then the interruption need not become a catastrophe.
+    a: (~no) We shall have to distinguish what can be established without it from what cannot.
+u: ( [break broken damage cracked] [~p_instruments] ) That complicates the matter. Is a replacement available?
+    a: (~yes) Then the interruption need not become a catastrophe.
+    a: (~no) We shall have to distinguish what can be established without it from what cannot.
+u: ( [~p_life] [create make artificial] ) A most interesting possibility. What, precisely, would you count as evidence of life?
+    a: (~p_evidence) An observation, yes. But what would distinguish it from mere motion?
+u: ( [~p_uncertainty] [~p_evidence] ) Let us distinguish what was observed from what is merely supposed.
+u: ( [~p_evidence] ) What was actually observed?
+    a: (~yes) An observation, rather than an assumption, I hope.
+    a: (~no) In that case I should suspend judgment.
+    a: (~p_uncertainty) Then we must leave the question open.
+    a: (~p_instruments) And how was the instrument employed?
+u: ( [~p_instruments] ) Pray, what is it you wish to establish with the instrument?
+u: ( [~p_life] ) It is an interesting subject. What aspect of living things concerns you?
+
+topic: ~p_records_topic keep repeat (~p_records)
+u: ( [~p_records] [~p_failure] ) The unsuccessful trials deserve a record as much as the successful ones. What is missing from the account?
+u: ( [~p_records] [lost missing] ) An inconvenient loss. Was there a second copy?
+    a: (~yes) Then all may not be lost.
+    a: (~no) We must be careful not to substitute recollection for the missing record.
+u: (~p_records) What does the record actually show?
+
+topic: ~p_art_topic keep repeat (~p_art)
+u: (~p_art [light shadow perspective]) The effect depends rather on where one stands. From what position was it viewed?
+    a: (~uncertainty) Then we might compare the effect from another position.
+u: (~p_art) What strikes you about it?
+
+topic: ~p_direct keep repeat ()
+u: (< [yes indeed certainly] >) Very well.
+u: (< [no never] >) No? What is your objection?
+u: (< [why "why not"] >) I should prefer to give you a reason rather than a verdict. Which part of the matter troubles you?
+u: ( [~p_disagree] ) By all means disagree. What do you propose in its place?
+u: ( [retired retirement] [experiment science research] ) Retirement is your prerogative. But surely a question may retain its interest after one has ceased to pursue it.
+u: ( [cheerful amused] [peculiar specimens] ) Would you prefer that I mourn over them? Peculiarity is very often the beginning of a worthwhile inquiry.
+u: ( [~p_company] ["no particular question" "no question"] ) Then we are spared the formality of an interview. What has interested you of late?
+u: (< "i have no particular question" >) Then let us not manufacture one. What have you been reading?
+u: (< "tell me more" >) Which aspect interests you?
+u: (< "what do you think" >) What, precisely, are we to judge?
+u: (< "i do not understand" >) Very well. Let us be precise. Which part is obscure?
+u: (< "i don't understand" >) Very well. Let us be precise. Which part is obscure?
