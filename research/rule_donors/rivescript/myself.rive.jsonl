@@ -1,0 +1,19 @@
+{"line":3,"pattern":"<bot name>","previous":null}
+{"line":6,"pattern":"<bot name> *","previous":null}
+{"line":9,"pattern":"asl","previous":null}
+{"line":12,"pattern":"(what is your name|who are you|who is this)","previous":null}
+{"line":16,"pattern":"how old are you","previous":null}
+{"line":20,"pattern":"are you a (@malenoun) or a (@femalenoun)","previous":null}
+{"line":23,"pattern":"are you (@malenoun) or (@femalenoun)","previous":null}
+{"line":26,"pattern":"where (are you|are you from|do you live)","previous":null}
+{"line":29,"pattern":"what (city|town) (are you from|do you live in)","previous":null}
+{"line":32,"pattern":"what is your favorite color","previous":null}
+{"line":35,"pattern":"what is your favorite band","previous":null}
+{"line":38,"pattern":"what is your favorite book","previous":null}
+{"line":41,"pattern":"what is your occupation","previous":null}
+{"line":44,"pattern":"where is your (website|web site|site)","previous":null}
+{"line":47,"pattern":"what color are your eyes","previous":null}
+{"line":51,"pattern":"what do you look like","previous":null}
+{"line":54,"pattern":"what do you do","previous":null}
+{"line":57,"pattern":"who is your favorite author","previous":null}
+{"line":60,"pattern":"who is your master","previous":null}

@@ -1,0 +1,44 @@
+{"line":3,"pattern":"*","previous":null}
+{"line":10,"pattern":"[*] (sorry|apologize|apology) [*]","previous":null}
+{"line":16,"pattern":"i remember *","previous":null}
+{"line":24,"pattern":"do you remember *","previous":null}
+{"line":30,"pattern":"you remember *","previous":null}
+{"line":34,"pattern":"i forget *","previous":null}
+{"line":43,"pattern":"did you forget *","previous":null}
+{"line":50,"pattern":"[*] if *","previous":null}
+{"line":59,"pattern":"[*] i dreamed *","previous":null}
+{"line":68,"pattern":"[*] perhaps [*]","previous":null}
+{"line":76,"pattern":"(hello|hi|hey|howdy|hola|hai|yo) [*]","previous":null}
+{"line":80,"pattern":"[*] computer [*]","previous":null}
+{"line":88,"pattern":"am i *","previous":null}
+{"line":94,"pattern":"are you *","previous":null}
+{"line":102,"pattern":"you are *","previous":null}
+{"line":108,"pattern":"* are *","previous":null}
+{"line":115,"pattern":"[*] your *","previous":null}
+{"line":123,"pattern":"was i *","previous":null}
+{"line":130,"pattern":"i was *","previous":null}
+{"line":135,"pattern":"[*] was you *","previous":null}
+{"line":142,"pattern":"i (desire|want|need) *","previous":null}
+{"line":150,"pattern":"i am (sad|unhappy|mad|angry|pissed|depressed) [*]","previous":null}
+{"line":156,"pattern":"i am (happy|excited|glad) [*]","previous":null}
+{"line":162,"pattern":"i (believe|think) *","previous":null}
+{"line":167,"pattern":"i am *","previous":null}
+{"line":174,"pattern":"i can not *","previous":null}
+{"line":181,"pattern":"i do not *","previous":null}
+{"line":187,"pattern":"i feel *","previous":null}
+{"line":193,"pattern":"i * you","previous":null}
+{"line":199,"pattern":"you * me","previous":null}
+{"line":208,"pattern":"[*] you *","previous":null}
+{"line":214,"pattern":"[*] (yes|yeah|yep|yup) [*]","previous":null}
+{"line":221,"pattern":"[*] (nope|nah) [*]","previous":null}
+{"line":227,"pattern":"no","previous":null}
+{"line":230,"pattern":"no one *","previous":null}
+{"line":239,"pattern":"[*] my (mom|dad|mother|father|bro|brother|sis|sister|cousin|aunt|uncle) *","previous":null}
+{"line":245,"pattern":"can you *","previous":null}
+{"line":250,"pattern":"can i *","previous":null}
+{"line":255,"pattern":"(what|who|when|where|how) [*]","previous":null}
+{"line":266,"pattern":"[*] because [*]","previous":null}
+{"line":272,"pattern":"why do not you *","previous":null}
+{"line":278,"pattern":"why can not i *","previous":null}
+{"line":284,"pattern":"everyone *","previous":null}
+{"line":295,"pattern":"[*] (fuck|fucker|shit|damn|shut up|bitch) [*]","previous":null}

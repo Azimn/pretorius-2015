@@ -93,7 +93,7 @@
     {
       "repo": "pandorabots/Free-AIML",
       "ref": "d03bc8c54f217187b7b373a6f87819afe620cee0",
-      "license": "MIT",
+      "license": "MIT root; inspected happy.aiml, shutup.aiml and seasons.aiml explicitly contain GPL headers. Do not copy without per-file review.",
       "script_files": 37,
       "script_bytes": 1790790,
       "status": "inspect relevant functions, not full Mitsuku personality"
@@ -109,6 +109,105 @@
     {
       "url": "https://sourceforge.net/projects/angiebot/files/",
       "status": "study only; package not downloaded or license verified"
+    },
+    {
+      "repo": "aichaos/rivescript-python",
+      "ref": "a28deb389d88c2a3f988dd93e15a04c0e536704e",
+      "license": "MIT root; retained license; example script input patterns only",
+      "scope": "four standard brain example files",
+      "trigger_count": 85,
+      "files": [
+        {
+          "path": "eg/brain/eliza.rive",
+          "count": 44
+        },
+        {
+          "path": "eg/brain/clients.rive",
+          "count": 21
+        },
+        {
+          "path": "eg/brain/myself.rive",
+          "count": 19
+        },
+        {
+          "path": "eg/brain/begin.rive",
+          "count": 1
+        }
+      ],
+      "status": "reference inventory only; overlaps Quibble and ELIZA; no additional runtime"
+    },
+    {
+      "repo": "pandorabots/rosie",
+      "ref": "d3a63bdcd30851453936774f45f64b244306a38c",
+      "license": "GPL-3.0 root, LGPL notices in inspected script headers; license review required for redistribution",
+      "script_files": 22,
+      "script_bytes": 1606084,
+      "selected_inventory": [
+        {
+          "path": "lib/aiml/default.aiml",
+          "categories": 4901,
+          "context_elements": 5,
+          "reductions": 21
+        },
+        {
+          "path": "lib/aiml/personality.aiml",
+          "categories": 1043,
+          "context_elements": 5,
+          "reductions": 41
+        },
+        {
+          "path": "lib/aiml/reductions1.aiml",
+          "categories": 1795,
+          "context_elements": 4,
+          "reductions": 1821
+        },
+        {
+          "path": "lib/aiml/reductions2.aiml",
+          "categories": 1488,
+          "context_elements": 2,
+          "reductions": 1506
+        },
+        {
+          "path": "lib/aiml/reductions_update.aiml",
+          "categories": 957,
+          "context_elements": 0,
+          "reductions": 975
+        },
+        {
+          "path": "lib/aiml/that.aiml",
+          "categories": 48,
+          "context_elements": 47,
+          "reductions": 22
+        },
+        {
+          "path": "lib/aiml/dialog.aiml",
+          "categories": 6,
+          "context_elements": 0,
+          "reductions": 31
+        },
+        {
+          "path": "lib/aiml/client_profile.aiml",
+          "categories": 152,
+          "context_elements": 7,
+          "reductions": 30
+        }
+      ],
+      "status": "reference counts and methods only, no text copied; ALICE2 derivative, not Rose"
+    },
+    {
+      "repo": "aichaos/aiden",
+      "ref": "6921d4786fe5fc484da319e46496c4608ebe9952",
+      "license": "CC BY-SA 4.0 per README",
+      "script_files": 15,
+      "script_bytes": 102926,
+      "status": "study greetings, previous-turn conditions, repetition detection; no copied script material"
+    },
+    {
+      "repo": "gunthercox/chatterbot-corpus",
+      "ref": "eec45b284424c9784a5baab78368b1a9ff3b656f",
+      "license": "BSD-3-Clause root; some dialogue excerpts derived from entertainment media, avoid copying",
+      "script_files": 21,
+      "status": "dialogue corpus, not award-winning rule bot; inspected conversation and emotion files; derive general conversational acts only"
     }
   ]
 }

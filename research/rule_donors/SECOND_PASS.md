@@ -1,0 +1,9 @@
+# Second donor survey
+
+Rosie: https://github.com/pandorabots/rosie/tree/d3a63bdcd30851453936774f45f64b244306a38c. Actual selected file category counts in manifest, with contextual THAT and SRAI redirect tag counts; not unique utterances or rules ready to run. Rosie is an ALICE 2.0 derivative, not Wilcox's Rose. Use the technique of context-specific short answer handling and semantic reduction, not its persona. License metadata GPL-3.0 and LGPL notices in individual files require review before copying.
+
+Aiden: https://github.com/aichaos/aiden/tree/6921d4786fe5fc484da319e46496c4608ebe9952. README CC BY-SA 4.0. Greeting families, prior-output-conditioned rejoinders, varied responses and repeated-input detection inspected. Do not reproduce its modern slang or punitive refusal loop. Standard MIT RiveScript example brain: 85 indexed trigger declarations across four files, license retained. Not a new full personality or novel coverage count. This bank includes generic ELIZA patterns; do not turn Pretorius into a therapist or use unrestricted reflection patterns.
+
+ChatterBot corpus: https://github.com/gunthercox/chatterbot-corpus/tree/eec45b284424c9784a5baab78368b1a9ff3b656f. Conversation sequences reveal topic changes, simple acknowledgment and ordinary social routines, but some excerpts are from third-party media. No dialogue copied. Its emotion material is substantially about bot self-description and is a poor voice target. Free-AIML root MIT does not resolve individual GPL headers found in happy, shutup, seasons. Corrected manifest; no files copied from them.
+
+The source-derived goal is to preserve useful linguistic coverage and context transitions, then author original Pretorius speech. Continue from the prior Quibble adaptations; do not count source metadata as executable rules.

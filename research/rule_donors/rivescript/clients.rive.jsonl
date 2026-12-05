@@ -1,0 +1,21 @@
+{"line":3,"pattern":"my name is *","previous":null}
+{"line":7,"pattern":"my name is <bot master>","previous":null}
+{"line":10,"pattern":"my name is <bot name>","previous":null}
+{"line":14,"pattern":"call me *","previous":null}
+{"line":17,"pattern":"i am * years old","previous":null}
+{"line":21,"pattern":"i am a (@malenoun)","previous":null}
+{"line":24,"pattern":"i am a (@femalenoun)","previous":null}
+{"line":27,"pattern":"i (am from|live in) *","previous":null}
+{"line":30,"pattern":"my favorite * is *","previous":null}
+{"line":33,"pattern":"i am single","previous":null}
+{"line":36,"pattern":"i have a girlfriend","previous":null}
+{"line":39,"pattern":"i have a boyfriend","previous":null}
+{"line":42,"pattern":"*","previous":"what is her name"}
+{"line":46,"pattern":"*","previous":"what is his name"}
+{"line":50,"pattern":"my (girlfriend|boyfriend)* name is *","previous":null}
+{"line":53,"pattern":"(what is my name|who am i|do you know my name|do you know who i am){weight=10}","previous":null}
+{"line":58,"pattern":"(how old am i|do you know how old i am|do you know my age){weight=10}","previous":null}
+{"line":62,"pattern":"am i a (@malenoun) or a (@femalenoun){weight=10}","previous":null}
+{"line":65,"pattern":"am i (@malenoun) or (@femalenoun){weight=10}","previous":null}
+{"line":68,"pattern":"what is my favorite *{weight=10}","previous":null}
+{"line":71,"pattern":"who is my (boyfriend|girlfriend|spouse){weight=10}","previous":null}
