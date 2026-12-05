@@ -25,7 +25,7 @@ are original fictional extensions for this conversational candidate. They are
 not asserted as facts from the 1935 film or the historical biography. Existing
 scene anecdotes retain their existing provenance. No film lines were copied.
 
-`evaluation/practical_cases.json` contains 52 development turns, including known
+`evaluation/practical_cases.json` contains 55 development turns, including known
 failures and contrast cases. It was visible during authoring and is not a
 held-out evaluation. Assertions test a limited set of observable distinctions;
 they do not establish naturalness or fidelity. Read the complete transcripts.

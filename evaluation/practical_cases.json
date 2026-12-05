@@ -215,6 +215,11 @@
           "turn": 2,
           "require": "follow|here",
           "forbid": "missed"
+        },
+        {
+          "turn": 3,
+          "require": "owner",
+          "forbid": "missed"
         }
       ]
     },
@@ -338,6 +343,25 @@
         {
           "turn": 5,
           "forbid": "good night|detain|mind the step"
+        }
+      ]
+    },
+    {
+      "id": "new-object-invalidates-loan",
+      "turns": [
+        "May I borrow a ladder?",
+        "The lamp broke.",
+        "I will bring it back tomorrow."
+      ],
+      "checks": [
+        {
+          "turn": 2,
+          "require": "lamp"
+        },
+        {
+          "turn": 3,
+          "require": "what|return",
+          "forbid": "tomorrow will do"
         }
       ]
     }

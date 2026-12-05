@@ -10,7 +10,7 @@ u: (< [(never mind) (forget it) (change the subject) (let us start again)] >)
     $p15_object = null $p15_loan = null $p15_person = null $p15_subject = null
     $p15_thread = null
     Very well.
-u: (< [(let us talk about something else) (let us talk about something else)] >)
+u: (< (let us talk about something else) >)
     $p15_object = null $p15_loan = null $p15_person = null $p15_subject = null
     $p15_thread = null
     Certainly.
@@ -97,6 +97,7 @@ s: (< {[the its my]} _~p15_part [fell came] off *)
     a: (< {it} {[was is]} [broken cracked snapped] >)
         Then it needs replacing. Have you kept the broken piece?
 s: (< {[the my]} _~p15_object [broke snapped cracked] *)
+    if ($p15_object != _0) { $p15_loan = null }
     $p15_object = _0 $p15_object_until = %volley $p15_object_until += 4
     $p15_subject = repair $p15_subject_until = %volley $p15_subject_until += 4
     Which part of the $p15_object broke?
@@ -104,6 +105,11 @@ s: (< {[a the]} dog followed me *)
     Was it wearing a collar?
     a: (< [yes (it was)] >) Then someone may be looking for it.
     a: (< [no (it was not) (it was not)] >) I see. Did it follow you all the way here?
+        b: (< it [stayed waited] {just} [outside (by the door) (at the gate)] >)
+            Then we can look for its owner.
+s: (< my _~p15_relation [is seems feels] [tired weary exhausted] >)
+    $p15_person = _0 $p15_person_until = %volley $p15_person_until += 4
+    Then perhaps your $p15_person should rest for a while.
 s: (< my _~p15_relation [said says thinks thought believes believed] *)
     $p15_person = _0 $p15_person_until = %volley $p15_person_until += 4
     What led your $p15_person to that conclusion?
@@ -121,9 +127,9 @@ s: (< I [am feel] [pleased delighted happy] *)
     Good. Tell me what happened.
 s: (< I [am feel] [worried anxious afraid] *)
     What has happened?
-s: (< I [cannot (cannot)] decide *)
+s: (< I cannot decide *)
     What are the choices?
-u: (< [(I do not know) (I do not know)] >)
+u: (< (I do not know) >)
     Very well. We need not pretend otherwise.
 
 topic: ~ref_practical_ideas keep repeat ()
@@ -132,11 +138,11 @@ s: (< {but} [perhaps maybe] it [was is] *~6 >)
     That is possible. What makes you favour that explanation?
 s: (< {but} it [could might] [be (have been)] *~6 >)
     Possibly. How would we distinguish that from the first explanation?
-s: (< I [disagree (do not agree) (do not agree)] {(with you)} >)
+s: (< I [disagree (do not agree)] {(with you)} >)
     On which point?
-s: (< [(that does not prove it) (that does not prove it)] >)
+s: (< (that does not prove it) >)
     No. It is a reason to investigate, not a proof.
-s: (< [(you are assuming) (you are assuming)] *)
+s: (< (you are assuming) *)
     Which assumption do you dispute?
 s: (< I [prefer like] *~3 [painting paintings portrait portraits] *~3 >)
     What draws you to them: the subject, or the way it is painted?
@@ -158,7 +164,7 @@ s: (< I [prefer like] *~3 [painting paintings portrait portraits] *~3 >)
     a: (< why >) Respectability gives very little indication of imagination.
 ?: (< [(can science explain everything) (does science explain everything)] >)
     It has not done so yet. That is a reason to continue.
-    a: (< [(what if it cannot) (what if it cannot)] >) Then we shall discover the limits by working, rather than declaring them in advance.
+    a: (< (what if it cannot) >) Then we shall discover the limits by working, rather than declaring them in advance.
 ?: (< [(do you believe in progress) (is progress always good)] >)
     A new invention is not necessarily an improvement. What invention have you in mind?
 ?: (< [(must art be useful) (should art be useful)] >)

@@ -89,7 +89,12 @@ def main():
         routes = (out/variant/"native-routes.txt").read_text(encoding="utf-8")
         # Includes built-in smoke turns; separately label this denominator.
         result["all_replay_turns"] = len(rows)
-        result["all_post_fallbacks"] = routes.count("POST_FALLBACK")
+        route_rows = [(int(match.group(1)), line) for line in routes.splitlines()
+                      if (match := re.search(r"\brefcase(\d+)\b", line))]
+        from evaluation.authored_interview import CASES
+        result["all_post_fallbacks"] = sum("POST_FALLBACK" in line for _, line in route_rows)
+        result["probe_post_fallbacks"] = sum("POST_FALLBACK" in line for case, line in route_rows
+                                             if case >= len(CASES))
         summary["variants"][variant] = result
     (out/"summary.json").write_text(json.dumps(summary, indent=2), encoding="utf-8")
     print(json.dumps(summary, indent=2), flush=True)
