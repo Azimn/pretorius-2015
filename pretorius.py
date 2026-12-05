@@ -8,6 +8,7 @@ from pathlib import Path
 from dialogue import Language
 from discourse import Discourse
 from style import Style
+from temperament import Temperament
 
 SEED = [
     (r"(?:hello|hi|good morning|good evening|greetings)[.!]?", ("Good day. What brings you here?", "Good day. Have you something in mind?", "Hello. Do come in.")),
@@ -77,9 +78,10 @@ class Doctor:
         self.language=Language(self)
         self.discourse=Discourse(self)
         self.style=Style(self)
+        self.temperament=Temperament(self)
     def close(self): self.db.close()
     def counts(self):
-        return {t:self.db.execute("SELECT count(*) FROM "+t).fetchone()[0] for t in ("turns","facts","rules","experience_rules","lexical_aliases","constructions","construction_examples","partner_preferences","discourse_reports","discourse_patterns","style_exposures","style_habits","style_uses","replay")}
+        return {t:self.db.execute("SELECT count(*) FROM "+t).fetchone()[0] for t in ("turns","facts","rules","experience_rules","lexical_aliases","constructions","construction_examples","partner_preferences","discourse_reports","discourse_patterns","style_exposures","style_habits","style_uses","revision_reports","revision_events","stance_evidence","stance_changes","replay")}
     def pick(self, choices, speaker):
         recent={r[0] for r in self.db.execute("SELECT reply FROM turns WHERE speaker=? ORDER BY id DESC LIMIT 5",(speaker,))}
         return self.rng.choice([s for s in choices if s not in recent] or list(choices))
@@ -162,6 +164,8 @@ class Doctor:
         text=" ".join(utterance.strip().split())
         if not text or len(text)>2000: raise ValueError("Enter 1 to 2000 characters.")
         if not speaker.strip() or len(speaker)>120: raise ValueError("Invalid speaker.")
+        temper=self.temperament.handle(text,speaker,event_id,origin)
+        if temper is not None: return temper
         linguistic=self.language.handle(text,speaker,event_id,origin)
         if linguistic is not None: return linguistic
         extended=self.experience(text,speaker,event_id,origin)
@@ -176,13 +180,13 @@ class Doctor:
                 m=re.fullmatch(r"(?:it is|it's|that is|that's) (.+?)[.]?",text,re.I)
                 if m: d=definition(topic+" is "+m[1])
             acquired=None
+            revision=None
             rid="fallback"
             if d:
                 subject,value=d
                 prior=self.known(subject)
                 if prior and prior["value"].casefold()!=value.casefold():
-                    reply=f"I previously understood {prior['label']} to be {prior['value']}. What accounts for the difference?"
-                    rid="contradiction"
+                    reply,rid,revision=self.temperament.challenge(prior,value,speaker)
                 elif prior:
                     reply=self.pick(("Yes, I remember that.", "Quite. We have discussed it before.", "That accords with what I was told."),speaker)
                     rid="known-definition"
@@ -226,6 +230,9 @@ class Doctor:
                         self.set_context(speaker,None)
             c=self.db.execute("INSERT INTO turns(speaker,utterance,reply,event_id,origin,rule_id) VALUES(?,?,?,?,?,?)",
                               (speaker,text,reply,event_id,origin,rid))
+            if revision is not None and self.learn:
+                if self.temperament.record_challenge(revision,speaker,event_id,c.lastrowid):
+                    self.db.execute("UPDATE turns SET learned=1 WHERE id=?",(c.lastrowid,))
             if acquired and self.learn_fact(*acquired,speaker,event_id,c.lastrowid):
                 self.db.execute("UPDATE turns SET learned=1 WHERE id=?",(c.lastrowid,))
             return reply

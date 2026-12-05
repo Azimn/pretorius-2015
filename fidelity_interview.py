@@ -20,6 +20,7 @@ def interview(path=None, seed=2015):
                 d.language.__init__(d)
                 d.discourse.__init__(d)
                 d.style.__init__(d)
+                d.temperament.__init__(d)
             d.style.seal()
             reply=d.respond(case["prompt"],speaker="Fidelity interviewer",origin="evaluation")
             yield {"id":case["id"],"prompt":case["prompt"],"reply":reply}
