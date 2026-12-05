@@ -1,0 +1,34 @@
+name: Historical predecessor interview
+on:
+  push:
+    paths:
+      - 'evaluation/predecessor_interview.py'
+      - '.github/workflows/predecessor.yml'
+  workflow_dispatch:
+jobs:
+  parry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/checkout@v4
+        with:
+          repository: Jaasssoooonnnnn/Parry-the-Paranoid
+          ref: c2fdf40ec98ceee72d056867582c29cab791a6df
+          path: upstream-parry
+          persist-credentials: false
+      - name: Replay original historical interview
+        run: |
+          mkdir -p predecessor-results
+          python upstream-parry/rfc439_replay.py | tee predecessor-results/rfc439.txt
+      - name: Build existing developmental control
+        run: python historical_pilot.py --extended --limit 35 --output predecessor-state > predecessor-results/development.log
+      - name: Run ordinary conversation comparisons
+        run: python evaluation/predecessor_interview.py --parry upstream-parry --db predecessor-state/life.sqlite3 --output predecessor-results/interviews.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: predecessor-interviews
+          path: predecessor-results/
