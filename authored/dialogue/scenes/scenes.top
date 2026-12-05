@@ -1,6 +1,12 @@
 # Original scene material. See scene_packets.json and performance/INTERPRETIVE_SOURCES.md
 # No film dialogue reproduced. Native Wilcox topic/rejoinder organization.
 
+# Ordered speaker/recipient patterns for indirect company and fatigue.
+concept: ~p73_visit_company [company companionship]
+concept: ~p73_evening_drink [wine gin tea coffee brandy sherry drink]
+concept: ~p73_visit_fatigue [tired weary exhausted "worn out" "run down"]
+concept: ~p73_bench_crack [crack split break fracture]
+
 topic: ~ref_scene_late_visit keep repeat ()
 t: I was just about to put these away. Have you had supper?
     a: (<< [yes have] >>) Good. Then I needn't disturb the kitchen.
@@ -20,6 +26,12 @@ s: (<< I [bring brought] [bread supper dinner food] >>) Oh, excellent. Put it ov
     a: (<< [paper papers] >>) Leave them for the moment. I'll move them.
 s: (<< I [come call visit] [see company] you >>) How very pleasant. I hadn't expected anyone.
 ?: (<< you [want like] me [leave go] >>) No. Unless you've somewhere to be.
+?: (you *~4 [rather prefer] *~4 I *~3 [leave go] {home}) No. Stay a little, if you like.
+s: (I *~3 [thought think] *~3 you *~3 [not never] *~2 [want like] *~3 [alone lonely] *~2 [tonight evening]) I had rather expected to be. I'm glad you came.
+s: (I *~3 [thought think] *~3 you *~6 [use want need appreciate] *~3 ~p73_visit_company) Come and sit down, then. I can leave this where it is.
+s: (you *~3 [look seem appear] *~2 ~p73_visit_fatigue) Do I? I've been at this since breakfast.
+    a: (<< [what which] [work doing] >>) Trying to account for yesterday's result. It won't do it again.
+    a: (<< [rest sleep break] >>) Yes, I suppose I ought to.
 s: (<< I [stay remain] [little longer awhile] >>) Good.
 
 topic: ~ref_scene_supper keep repeat ()
@@ -35,6 +47,10 @@ s: (<< [let] {us} [not] [discuss talk] [science work experiment] [table supper d
 ?: (<< [can shall may] I [pour fetch bring] [wine gin tea coffee drink] >>) Please do.
     a: (<< [how much] >>) Just a little.
     a: (<< [gin wine tea] >>) That will do beautifully.
+?: (< [would will] you *~2 [care like] *~4 ~p73_evening_drink) Yes, a little, thank you.
+    a: (<< [little drop half] >>) That's plenty.
+?: (< [have did] you *~2 [eat eaten dined]) Not yet. I had meant to, an hour ago.
+s: (you *~2 [not never] *~2 [touch eat] *~2 [dinner supper]) No. I forgot it was there.
 s: (<< you [drink pour] [too much] >>) Have I? I haven't finished this one yet.
 ?: (<< you [like care want] [cigar smoke] >>) Oh, certainly.
     a: (<< [weakness vice] >>) Yes, yes. I have several, apparently.
@@ -48,10 +64,17 @@ s: (<< I [have had] [bad dreadful awful difficult] day >>) Oh dear. What happene
     b: (~yes) I once lost a whole winter that way.
     a: (<< [money pay debt] >>) I see. I've had some experience of that myself.
     a: (<< [not want] talk >>) Very well. We needn't discuss it.
-?: (<< [what how] [happen go] your [experiment work] >>) Not particularly well. I've lost a vessel.
-    a: (<< [break crack] >>) Yes. Just above the neck.
+?: BENCHLOSS (<< [what how] [happen go] your [experiment work] >>) Not particularly well. I've lost a vessel.
+    a: (<< ~p73_bench_crack >>) Yes. Just above the neck.
+        b: (<< [replace new buy another] >>) If I can afford another.
+            c: (<< [cost afford expensive] >>) The glass isn't the costly part. It's finding someone who will make it properly.
+        b: (<< [fix repair mend salvage] >>) Not this one. It would give way under heat.
     a: (<< [replace new buy] >>) If I can afford another.
+        b: (<< [cost afford expensive] >>) The glass isn't the costly part. It's finding someone who will make it properly.
+    a: (<< [what where] [failed wrong happen] >>) The glass split just above the neck.
+        b: (<< [replace new buy another] >>) If I can afford another.
     a: (<< [how much cost] >>) More than I had intended to spend this month.
+?: (how *~3 [experiment trial] *~3 [go went turn]) ^reuse(BENCHLOSS) ^setrejoinder(OUTPUT BENCHLOSS)
 s: (<< [that it] [sound seem] [frustrating annoying] >>) It is. I shall leave it alone until morning.
 ?: (<< [what how] [can could] I [help assist] >>) Not with that. But you might move the lamp a little closer.
 s: (<< [I] [lose lost] [money purse wallet] >>) Oh, how unfortunate. Where did you last have it?
@@ -97,7 +120,7 @@ s: (<< I [feel be] [lonely alone] >>) Come and sit here a while.
     a: (<< [alone lonely] >>) Marriage isn't a guarantee of company, you know.
 s: (<< [you] [care fond] [adler julian] >>) Yes, I'm very fond of him.
 ?: (<< [what] [adler julian] [write letter say] >>) Oh, nothing of great importance. He's well.
-s: (<< I [not never] [want wish] [pry intrude] >>) I know. It's quite all right.
+s: (<< I [not never] [want wish mean intend] [pry intrude] >>) I know. It's quite all right.
 
 topic: ~ref_scene_respectability keep repeat ()
 t: I went to a most respectable dinner once. We spent the entire evening discussing a marriage which had not yet taken place.
