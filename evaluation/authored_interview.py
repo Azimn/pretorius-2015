@@ -29,24 +29,29 @@ def main():
     out=a.output.resolve();out.mkdir(parents=True,exist_ok=True)
     for name in ("LOGS","USERS","TMP","TOPIC","VERIFY"): (cs/name).mkdir(exist_ok=True)
     shutil.copytree(ROOT/"authored"/"RAWDATA",cs/"RAWDATA",dirs_exist_ok=True)
-    # The pinned executable has successfully built the stock filesHarry.txt.
-    # Reuse that known entry-point name in this disposable checkout, not the
-    # live learner or upstream repo. Keep an explicit root-level copy as well.
+    # Use the documented interactive compiler rather than the failing build1
+    # argument path. The filename is copied explicitly to the upstream root.
     filelist="RAWDATA/PRETORIUSREF/control.top\nRAWDATA/PRETORIUSREF/topics.top\n"
-    (cs/"RAWDATA"/"filesHarry.txt").write_text(filelist,encoding="utf-8")
-    (cs/"filesHarry.txt").write_text(filelist,encoding="utf-8")
-    for rel in filelist.splitlines(): assert (cs/rel).is_file(),rel
-    print("Build root:",cs,"file list:",(cs/"filesHarry.txt").read_text(),flush=True)
-    exe=cs/"BINARIES"/"LinuxChatScript64";exe.chmod(exe.stat().st_mode|0o111)
+    for base in (cs,cs/"RAWDATA"):
+        (base/"filesPretoriusRef.txt").write_text(filelist,encoding="utf-8")
+    exe=cs/"BINARIES"/"LinuxChatScript64"
+    exe.chmod(exe.stat().st_mode|0o111)
+    buildmap=cs/"TOPIC"/"BUILD1"/"map1.txt"
+    if buildmap.exists(): buildmap.unlink()
     with (out/"build.log").open("w") as log:
-        result=subprocess.run([str(exe),"local","build1=filesHarry.txt"],cwd=cs,stdin=subprocess.DEVNULL,stdout=log,stderr=subprocess.STDOUT,timeout=180)
-    print((out/"build.log").read_text(errors="replace"),flush=True)
-    if result.returncode:
-        # Preserve compiler diagnostics, normally written in LOGS rather than stdout.
-        for f in list((cs/"LOGS").glob("*.txt"))+list((cs/"USERS").glob("*build*log*.txt")):
-            shutil.copy2(f,out/("compiler-"+f.name))
-            print(f.name,f.read_text(errors="replace")[-16000:],flush=True)
-        raise RuntimeError("Authored ChatScript build returned "+str(result.returncode))
+        result=subprocess.run([str(exe),"local","userlogging=file"],cwd=cs,
+            input="builder\n:build PretoriusRef nospell\n:quit\n",
+            text=True,stdout=log,stderr=subprocess.STDOUT,timeout=90)
+    print((out/"build.log").read_text(errors="replace")[-24000:],flush=True)
+    for f in list((cs/"LOGS").glob("*.txt"))+list((cs/"USERS").glob("*build*log*.txt")):
+        shutil.copy2(f,out/("compiler-"+f.name))
+        if "build" in f.name or "exit" in f.name:
+            print(f.name,f.read_text(errors="replace")[-24000:],flush=True)
+    # A successful quit does not establish successful compilation. Require
+    # a newly generated map containing our custom topics.
+    if not buildmap.exists() or "~ref_occupation" not in buildmap.read_text(errors="replace").lower():
+        raise RuntimeError("Interactive compiler did not generate the reference topic map")
+    shutil.copy2(buildmap,out/"compiled-map.txt")
     with (out/"server.log").open("w") as log:
         proc=subprocess.Popen([str(exe),"port=1025"],cwd=cs,stdin=subprocess.DEVNULL,stdout=log,stderr=subprocess.STDOUT)
         try:
