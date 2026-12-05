@@ -25,15 +25,18 @@ def main():
     p.add_argument("--chatscript",type=Path,required=True)
     p.add_argument("--output",type=Path,required=True)
     p.add_argument("--expanded",action="store_true")
+    p.add_argument("--semantic",action="store_true")
+    p.add_argument("--probe-file",type=Path)
     p.add_argument("--engine",type=Path,help="Explicit engine executable, e.g. source-built ChatScript")
     a=p.parse_args()
     cs=a.chatscript.resolve()
     out=a.output.resolve();out.mkdir(parents=True,exist_ok=True)
     for name in ("LOGS","USERS","TMP","TOPIC","VERIFY"): (cs/name).mkdir(exist_ok=True)
-    shutil.copytree(ROOT/"authored"/("expanded/RAWDATA" if a.expanded else "RAWDATA"),cs/"RAWDATA",dirs_exist_ok=True)
+    shutil.copytree(ROOT/"authored"/("semantic/RAWDATA" if a.semantic else "expanded/RAWDATA" if a.expanded else "RAWDATA"),cs/"RAWDATA",dirs_exist_ok=True)
     # Exercise the source-built engine rather than assuming that the bundled
     # Linux executable exactly corresponds to the pinned source.
     filelist="RAWDATA/PRETORIUSREF/control.top\nRAWDATA/PRETORIUSREF/topics.top\n"
+    if a.semantic: filelist="RAWDATA/PRETORIUSREF/semantic.top\n"+filelist
     for base in (cs,cs/"RAWDATA"):
         (base/"filesPretoriusRef.txt").write_text(filelist,encoding="utf-8")
     exe=a.engine.resolve() if a.engine else cs/"BINARIES"/"LinuxChatScript64"
@@ -68,7 +71,10 @@ def main():
         try:
             wait_server(proc,1025,"pretoriusref")
             rows=[]
-            for i,case in enumerate(CASES):
+            cases=CASES
+            if a.probe_file:
+                cases=cases+[x["turns"] for x in json.loads(a.probe_file.read_text(encoding="utf-8"))["cases"]]
+            for i,case in enumerate(cases):
                 user="refcase"+str(i)
                 greeting=volley(1025,user,"pretoriusref","")
                 d=Doctor(":memory:",seed=2015,learn=False)
