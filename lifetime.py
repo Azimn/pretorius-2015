@@ -109,7 +109,7 @@ def export(d,output,profile):
         for r in d.db.execute("SELECT * FROM turns ORDER BY id"):
             f.write(json.dumps(dict(r),ensure_ascii=False)+"\n")
     with (output/"learned-rules.jsonl").open("w",encoding="utf-8") as f:
-        for table in ("rules","experience_rules","lexical_aliases","constructions","construction_examples","partner_preferences"):
+        for table in ("rules","experience_rules","lexical_aliases","constructions","construction_examples","partner_preferences","discourse_reports","discourse_patterns"):
             for r in d.db.execute("SELECT * FROM "+table):
                 f.write(json.dumps({"type":table,**dict(r)},ensure_ascii=False)+"\n")
     counts=d.counts()
@@ -117,7 +117,7 @@ def export(d,output,profile):
     hits=d.db.execute("SELECT coalesce(sum(hits),0) FROM experience_rules").fetchone()[0]
     distribution={r[0]:r[1] for r in d.db.execute("SELECT CASE WHEN rule_id LIKE 'experience:%' THEN 'experience-recall' WHEN rule_id LIKE 'learned:%' THEN 'learned-fact' WHEN rule_id LIKE 'seed:%' THEN 'seed' ELSE rule_id END,count(*) FROM turns GROUP BY 1")}
     report={"profile":profile,"completed_events":completed,"counts":counts,"experience_rule_hits":hits,"reply_types":distribution,
-            "seed_rule_families":len(SEED),"limitations":"Archive mode is scripted exposure, not natural dialogue. Learning includes bounded capability constructions, aliases, partner preferences, definitions and cue-linked reports; not unrestricted grammar induction."}
+            "seed_rule_families":len(SEED),"limitations":"Archive mode is scripted exposure, not natural dialogue. Learning includes bounded capability constructions, aliases, partner preferences, definitions, cue-linked reports, action frames and speech acts; not unrestricted grammar induction."}
     (output/"report.json").write_text(json.dumps(report,indent=2),encoding="utf-8")
     return report
 

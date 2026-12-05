@@ -64,6 +64,7 @@ class Language:
     def example(self,text,speaker,event,origin,subject,label,verb,obj):
         # Only positive, bounded simple clauses are admitted; retain who supplied them.
         if not personless(label) or not safe_clause(obj): return None
+        if label.lower().startswith(('a ','an ','the ')): label=label[0].lower()+label[1:]
         prior=list(self.db.execute("SELECT object FROM construction_examples WHERE subject=? AND verb=?",(subject,verb)))
         if prior and all(norm(r[0])!=norm(obj) for r in prior):
             reply=f"I was also told that {label} can {verb} {prior[0][0]}. Does it do both?"

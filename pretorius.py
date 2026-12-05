@@ -6,6 +6,7 @@ import re
 import sqlite3
 from pathlib import Path
 from dialogue import Language
+from discourse import Discourse
 
 SEED = [
     (r"(?:hello|hi|good morning|good evening|greetings)[.!]?", ("Good day. What brings you here?", "Good day. Have you something in mind?", "Hello. Do come in.")),
@@ -73,9 +74,10 @@ class Doctor:
           PRIMARY KEY(cue,source_turn));
         """)
         self.language=Language(self)
+        self.discourse=Discourse(self)
     def close(self): self.db.close()
     def counts(self):
-        return {t:self.db.execute("SELECT count(*) FROM "+t).fetchone()[0] for t in ("turns","facts","rules","experience_rules","lexical_aliases","constructions","construction_examples","partner_preferences","replay")}
+        return {t:self.db.execute("SELECT count(*) FROM "+t).fetchone()[0] for t in ("turns","facts","rules","experience_rules","lexical_aliases","constructions","construction_examples","partner_preferences","discourse_reports","discourse_patterns","replay")}
     def pick(self, choices, speaker):
         recent={r[0] for r in self.db.execute("SELECT reply FROM turns WHERE speaker=? ORDER BY id DESC LIMIT 5",(speaker,))}
         return self.rng.choice([s for s in choices if s not in recent] or list(choices))
@@ -88,8 +90,10 @@ class Doctor:
         return self.db.execute("SELECT * FROM facts WHERE subject=?",(key(subject),)).fetchone()
     def fact_reply(self,f,speaker):
         source="you" if f["speaker"]==speaker else f["speaker"]
-        return self.pick((f"As I recall, {source} told me that {f['label']} is {f['value']}.",
-                          f"{f['label']}? I understand it to be {f['value']}.",f"I was told that {f['label']} is {f['value']}. Is that correct?"),speaker)
+        label=f["label"]
+        if label.lower().startswith(("a ","an ","the ")): label=label[0].lower()+label[1:]
+        return self.pick((f"As I recall, {source} told me that {label} is {f['value']}.",
+                          f"I understand {label} to be {f['value']}.",f"I was told that {label} is {f['value']}. Is that correct?"),speaker)
     def learn_fact(self,subject,value,speaker,event,turn):
         existing=self.known(subject)
         if existing and existing["value"].casefold()!=value.casefold():
@@ -149,6 +153,8 @@ class Doctor:
         if linguistic is not None: return linguistic
         extended=self.experience(text,speaker,event_id,origin)
         if extended is not None: return extended
+        speech=self.discourse.handle(text,speaker,event_id,origin)
+        if speech is not None: return speech
         with self.db:
             topic,pending=self.context(speaker)
             d=definition(text) if not text.endswith("?") else None
