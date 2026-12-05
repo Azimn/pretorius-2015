@@ -297,6 +297,23 @@
         "Have you ever had enough money for your experiments?",
         "Would you mind if I asked a question?"
       ]
+    },
+    {
+      "id": "donor_fresh_polarity",
+      "turns": [
+        "I do not enjoy music.",
+        "I never liked cats.",
+        "I do not dislike gin.",
+        "I really enjoy poetry.",
+        "My sister likes tea.",
+        "Do you hate gin?",
+        "Tell me about your dismissal.",
+        "Go on.",
+        "Please do not abandon the topic.",
+        "Go on.",
+        "Change the subject.",
+        "Go on."
+      ]
     }
   ]
 }
