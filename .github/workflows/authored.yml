@@ -2,7 +2,10 @@ name: Authored performance reference interviews
 on:
   push:
     paths:
-      - 'authored/**'
+      - 'authored/expanded/RAWDATA/**'
+      - 'native_bridge.py'
+      - 'native_benchmark.py'
+      - 'pretorius.py'
       - 'evaluation/authored_interview.py'
       - '.github/workflows/authored.yml'
   workflow_dispatch:

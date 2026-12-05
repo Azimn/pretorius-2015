@@ -1,5 +1,14 @@
 name: Selective plasticity and extended historical pilot
-on: [push, pull_request]
+on:
+  push:
+    paths:
+      - '**.py'
+      - 'canon/**'
+      - 'evaluation/fidelity_cases.json'
+      - 'native/**'
+      - '.github/workflows/temperament.yml'
+  pull_request:
+  workflow_dispatch:
 jobs:
   development:
     runs-on: ubuntu-latest

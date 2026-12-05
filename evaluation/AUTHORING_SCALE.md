@@ -1,0 +1,13 @@
+# Scale the Wilcox writing process
+
+The user identifies slowing development. Change the unit of work from individual failed sentences to substantial coherent topic batches, without abandoning the tests that exposed earlier failures.
+
+Primary working candidate: authored/dialogue (native ChatScript, verified on 13.4). Preserve older ChatScript, RiveScript, PARRY comparison and developmental controls; do not develop the same new material independently across every engine. Retain 14.1 compatibility checks at milestones. No new cognitive runtime.
+
+Use the already documented Wilcox authoring method. Write a complete subject packet with original gambits, replies, why rejoinders, reactions to visitor disclosures, disagreement, exits and plausible reciprocal questions. Use existing concept and preference-table patterns across related subjects. Draw on the 450-event fictional archive and compatible new adult biography; use the film as sole mature performance target. Keep difficult emotions, short replies, theatrical range and contradictions. Never reconstruct childhood or stage directed abuse.
+
+Next substantial milestone: approximately 1,000 distinct original usable utterances across the native repertoire, with meaningful contexts and alternative phrasings. This is an authoring planning target, not a quality threshold, not a promise of a given completion date. Count distinct spoken utterances separately from trigger rules, reused outputs and contextual entries. Then expand by coherent topic batches, not arbitrary number inflation. Prioritize visitor reactions, everyday life, personal history, relationships, science, moral conflict, poetry, ambition, grief and social satire.
+
+At batch boundaries, run the frozen regression suite and a separately documented fresh challenge. Inspect all changed replies and new failures; include false matches, polarity, multi-sentence input, narrative resumption and topic closure. Use upstream :prepare/:testpattern/:verify for recurrent failure families rather than rebuild after every line. Keep actual transcripts and audit. Add human free-form evaluation before claiming mature fidelity. Do not equate fewer generic replies or more authored lines with conversational believability.
+
+CI efficiency: scope four developmental workflow push triggers to code and relevant historical inputs rather than every markdown or authored-script commit. Pull requests still run them unconditionally and manual dispatch remains. Scope source-built expanded 14.1 workflow to the expanded reference and shared harness, not every new native candidate. Keep primary dialogue comparison triggered by its scripts, probe data, baseline and shared harness. No test assertions removed. These path filters need ordinary CI verification.

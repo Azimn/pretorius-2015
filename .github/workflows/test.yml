@@ -1,5 +1,14 @@
 name: Developmental chatbot tests
-on: [push, pull_request]
+on:
+  push:
+    paths:
+      - '**.py'
+      - 'canon/**'
+      - 'evaluation/fidelity_cases.json'
+      - 'native/**'
+      - '.github/workflows/test.yml'
+  pull_request:
+  workflow_dispatch:
 jobs:
   test:
     strategy:

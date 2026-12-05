@@ -3,6 +3,11 @@ on:
   push:
     paths:
       - 'authored/dialogue/**'
+      - 'authored/semantic/**'
+      - 'evaluation/dialogue_cases.json'
+      - 'evaluation/authored_interview.py'
+      - 'native_bridge.py'
+      - 'native_benchmark.py'
       - 'evaluation/native_diagnostics.py'
       - '.github/workflows/native-diagnostics.yml'
   workflow_dispatch:
