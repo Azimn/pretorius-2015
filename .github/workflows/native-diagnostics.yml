@@ -7,7 +7,11 @@ on:
       - '.github/workflows/native-diagnostics.yml'
   workflow_dispatch:
 jobs:
-  baseline:
+  comparison:
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: [semantic, dialogue-repair]
     runs-on: ubuntu-latest
     timeout-minutes: 6
     steps:
@@ -21,9 +25,9 @@ jobs:
           ref: 8ff9006b5ddee13a067a39285ba50744f6ba7089
           path: upstream-chatscript
           persist-credentials: false
-      - run: python evaluation/authored_interview.py --chatscript upstream-chatscript --output diagnostic-results --semantic --diagnostics --probe-file evaluation/semantic_cases.json
+      - run: python evaluation/authored_interview.py --chatscript upstream-chatscript --output diagnostic-results --${{ matrix.variant }} --diagnostics --probe-file evaluation/dialogue_cases.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: native-diagnostic-results
+          name: native-diagnostic-${{ matrix.variant }}
           path: diagnostic-results/

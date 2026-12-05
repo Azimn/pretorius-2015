@@ -1,0 +1,3 @@
+# Wilcox-style preference tables
+
+Separate candidate. Original preference bank with 18 subjects, including distinct personal favorites, dislikes, and why responses. The JSON table is the authoring source and its .top translation is committed for native execution; the current translation is generated at authoring time, not by an additional runtime. The question patterns distinguish least favorite from favorite and use concept sets to recognize subject terms. The bank includes unused candidate reciprocal questions for later authoring; do not ask them automatically. See evaluation/WILCOX_SOURCE_METHOD.md for primary source references. No claim of successful matching, polarity, or quality until actual test results. Keep previous semantic control.

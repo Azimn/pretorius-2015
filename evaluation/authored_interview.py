@@ -39,6 +39,7 @@ def main():
     # Linux executable exactly corresponds to the pinned source.
     filelist="RAWDATA/PRETORIUSREF/control.top\nRAWDATA/PRETORIUSREF/topics.top\n"
     if a.semantic or a.dialogue_repair: filelist="RAWDATA/PRETORIUSREF/semantic.top\n"+filelist
+    if a.dialogue_repair: filelist="RAWDATA/PRETORIUSREF/preferences.top\n"+filelist
     for base in (cs,cs/"RAWDATA"):
         (base/"filesPretoriusRef.txt").write_text(filelist,encoding="utf-8")
     exe=a.engine.resolve() if a.engine else cs/"BINARIES"/"LinuxChatScript64"
