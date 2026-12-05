@@ -1,0 +1,21 @@
+{
+  "source": "recovery compiled topic control 9ec38c82ae01a62ededddd5ea01682095b19f1f9",
+  "engine": "9f5eec4736ba22bd992a6498c1e0052e2a795125",
+  "rows": [
+    {
+      "input": "What do you suggest?",
+      "recovery_wrapper_native_return": "P2015 NO MATCH",
+      "candidate_wrapper_native_return": null
+    },
+    {
+      "input": "What do you think?",
+      "recovery_wrapper_native_return": "P2015 NO MATCH",
+      "candidate_wrapper_native_return": null
+    },
+    {
+      "input": "My experiment failed.",
+      "recovery_wrapper_native_return": "A failure may be more informative than a success. Was the apparatus at fault?",
+      "candidate_wrapper_native_return": "A failure may be more informative than a success. Was the apparatus at fault?"
+    }
+  ]
+}

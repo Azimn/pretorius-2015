@@ -11,6 +11,7 @@ import uuid
 
 PIN="9f5eec4736ba22bd992a6498c1e0052e2a795125"
 NO_MATCH="P2015_NO_MATCH"
+_NO_MATCH_MARKER=re.compile(r"(?<!\w)p2015[ _]+no[ _]+match(?!\w)", re.I)
 ELIGIBLE={"fallback","seed:5","seed:6","seed:7","seed:10","seed:11",
           "discourse:opinion","discourse:proposal","discourse:event-report",
           "discourse:desire","discourse:invitation","discourse:difficulty",
@@ -57,7 +58,7 @@ class NativeDialogue:
             else:
                 user=active[1]
             candidate=volley(self.port,user,"pretorius",text)
-            if not candidate or NO_MATCH.casefold() in candidate.casefold() or "i don't know what to say" in candidate.casefold():
+            if not candidate or _NO_MATCH_MARKER.search(candidate) or "i don't know what to say" in candidate.casefold():
                 self.clear(speaker)
                 return None
             return candidate

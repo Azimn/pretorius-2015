@@ -4,6 +4,7 @@ import json
 import shutil
 import subprocess
 import sys
+from uuid import uuid4
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
 sys.path.insert(0,str(ROOT))
@@ -32,6 +33,8 @@ def main():
     p.add_argument("--donor-batch",action="store_true")
     p.add_argument("--scene-batch",action="store_true")
     p.add_argument("--interactive",action="store_true")
+    p.add_argument("--pending-answers", action="store_true",
+                   help="Opt-in native visit experiment: answer a question the doctor just asked")
     p.add_argument("--proposition-visit", action="store_true",
                    help="Opt-in proposition and initiative layer; preserves other controls")
     p.add_argument("--visitor-role", choices=("visitor", "collaborator"), default="visitor")
@@ -39,6 +42,8 @@ def main():
     p.add_argument("--port", type=int, default=1025)
     p.add_argument("--engine",type=Path,help="Explicit engine executable, e.g. source-built ChatScript")
     a=p.parse_args()
+    if a.pending_answers and (not a.scene_batch or not a.interactive or a.proposition_visit):
+        p.error("--pending-answers requires --scene-batch --interactive without --proposition-visit")
     if a.proposition_visit and not (a.scene_batch and a.interactive):
         p.error("--proposition-visit requires --scene-batch --interactive")
     if a.idle_seconds < 0:
@@ -101,12 +106,11 @@ def main():
     with (out/"server.log").open("w") as log:
         proc=subprocess.Popen(server_args,cwd=cs,stdin=subprocess.DEVNULL,stdout=log,stderr=subprocess.STDOUT)
         try:
-            wait_server(proc,a.port,"pretoriusref")
+            wait_server(proc,a.port,"pretoriusref",probe_user=("health"+uuid4().hex if a.pending_answers else None))
             if a.diagnostics:
                 from evaluation.native_diagnostics import diagnose
                 diagnose(a.port,out)
             if a.proposition_visit:
-                from uuid import uuid4
                 from proposition_visit import interactive_foreground
                 user = "prop" + uuid4().hex
                 def foreground_native(q, reset):
@@ -120,7 +124,10 @@ def main():
                 interactive_foreground(foreground_native, out, a.visitor_role, a.idle_seconds)
                 return
             if a.interactive:
-                user="interactive_visitor"
+                from pending_answers import PendingAnswers
+                follow=PendingAnswers() if a.pending_answers else None
+                user="pending"+uuid4().hex if follow else "interactive_visitor"
+                reset=False
                 print("Pretorius: "+volley(a.port,user,"pretoriusref",""),flush=True)
                 with (out/"interactive.jsonl").open("a",encoding="utf-8") as transcript:
                     while True:
@@ -128,9 +135,24 @@ def main():
                         except (EOFError,KeyboardInterrupt): break
                         if q.casefold()=="/quit": break
                         if not q: continue
-                        reply=volley(a.port,user,"pretoriusref",q)
+                        event=follow.answer(q) if follow else None
+                        if event:
+                            reply, trace = event
+                            reset=True
+                        else:
+                            if reset:
+                                # The engine never emitted the foreground's speech.
+                                # Don't re-enter a rejoinder the visitor did not hear.
+                                user="pending"+uuid4().hex
+                                volley(a.port,user,"pretoriusref","")
+                                reset=False
+                            reply=volley(a.port,user,"pretoriusref",q)
+                            trace={"kind":"native"}
+                            if follow: follow.observe(reply)
                         print("Pretorius: "+reply,flush=True)
-                        transcript.write(json.dumps({"input":q,"reply":reply},ensure_ascii=False)+"\n");transcript.flush()
+                        row={"input":q,"reply":reply}
+                        if follow:row["trace"]=trace
+                        transcript.write(json.dumps(row,ensure_ascii=False)+"\n");transcript.flush()
                 return
             rows=[]
             cases=CASES
