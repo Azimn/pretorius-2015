@@ -1,0 +1,29 @@
+name: Historical dialogue pilot
+on: [push, pull_request]
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python historical_pilot.py --output pilot-active
+      - run: python historical_pilot.py --output pilot-frozen --frozen
+      - name: Check productive learning and report the observed outputs
+        shell: python
+        run: |
+          import json, pathlib
+          a=json.loads(pathlib.Path('pilot-active/report.json').read_text())
+          b=json.loads(pathlib.Path('pilot-frozen/report.json').read_text())
+          assert a['completed_events']==b['completed_events']==5
+          assert a['counts']['constructions']>=2
+          assert b['counts']['constructions']==0
+          assert a['counts']['lexical_aliases']>=1
+          print(json.dumps({'active':a,'frozen':b},indent=2))
+      - uses: actions/upload-artifact@v4
+        with:
+          name: historical-dialogue-pilot
+          path: |
+            pilot-active/
+            pilot-frozen/

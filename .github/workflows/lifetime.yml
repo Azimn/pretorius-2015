@@ -3,6 +3,8 @@ on:
   push:
     paths:
       - 'pretorius.py'
+      - 'dialogue.py'
+      - 'development_policy.py'
       - 'lifetime.py'
       - 'replay.py'
       - 'test_lifetime.py'

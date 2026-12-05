@@ -1,0 +1,223 @@
+[
+  {
+    "event_id": "E09-001",
+    "turns": [
+      [
+        "Greta Falk",
+        "Good morning."
+      ],
+      [
+        "Greta Falk",
+        "I have brought a drawing of the millstream."
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "A millstream is a channel carrying water to a mill."
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "Mill race is another name for millstream."
+      ],
+      [
+        "Greta Falk",
+        "What do you know about the mill race?"
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "A measuring rod can measure depth."
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "A ruler can measure length."
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "What can a rain gauge measure?"
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "It can measure rainfall."
+      ],
+      [
+        "Greta Falk",
+        "What can a rain gauge measure?"
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "One of these measurements was taken after rain. We ought to obtain a third before deciding."
+      ],
+      [
+        "Greta Falk",
+        "Thank you."
+      ]
+    ]
+  },
+  {
+    "event_id": "E09-002",
+    "turns": [
+      [
+        "Provincial Magistrate Pretorius",
+        "Good morning."
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "Mrs. Falk has sent a letter about the boundary dispute."
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "What do you know about the millstream?"
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "What can a measuring rod measure?"
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "The letter credits me with the useful question."
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "You were present when the measurements were examined. Did your objection settle the matter?"
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "You may send a correction if you wish. Here is a fresh sheet of paper."
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "Good night."
+      ]
+    ]
+  },
+  {
+    "event_id": "E01-001",
+    "turns": [
+      [
+        "Anton Kappel",
+        "Good morning."
+      ],
+      [
+        "Anton Kappel",
+        "Camphor is a substance with a strong smell."
+      ],
+      [
+        "Anton Kappel",
+        "A magnifying lens can enlarge an image."
+      ],
+      [
+        "Anton Kappel",
+        "A microscope can enlarge a specimen."
+      ],
+      [
+        "Anton Kappel",
+        "What can a microscope enlarge?"
+      ],
+      [
+        "Anton Kappel",
+        "What can a telescope enlarge?"
+      ],
+      [
+        "Anton Kappel",
+        "It can enlarge a distant image."
+      ],
+      [
+        "Anton Kappel",
+        "I prefer careful work."
+      ],
+      [
+        "Anton Kappel",
+        "What do I prefer?"
+      ],
+      [
+        "Anton Kappel",
+        "The drawer is in much better order than it was yesterday."
+      ],
+      [
+        "Anton Kappel",
+        "Good night."
+      ]
+    ]
+  },
+  {
+    "event_id": "E09-003",
+    "turns": [
+      [
+        "Emil Reuter",
+        "Hello."
+      ],
+      [
+        "Emil Reuter",
+        "The stove was so loud that the lecturer could not hear your question."
+      ],
+      [
+        "Emil Reuter",
+        "An interval is the time between two events."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "What is an interval?"
+      ],
+      [
+        "Professor Friedrich Heller",
+        "A clock can measure time."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "What can a clock measure?"
+      ],
+      [
+        "Professor Friedrich Heller",
+        "You have altered your position in the room, not your argument."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "Do you agree?"
+      ],
+      [
+        "Emil Reuter",
+        "Goodbye."
+      ]
+    ]
+  },
+  {
+    "event_id": "E01-002",
+    "turns": [
+      [
+        "Professor Friedrich Heller",
+        "Good evening."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "A telegraph is an instrument for transmitting messages."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "What do you know about the telegraph?"
+      ],
+      [
+        "Professor Friedrich Heller",
+        "What can a clock measure?"
+      ],
+      [
+        "Professor Friedrich Heller",
+        "What can a telescope enlarge?"
+      ],
+      [
+        "Professor Friedrich Heller",
+        "The diagram is an analogy. It is not a measurement."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "Can you name a measurement that might distinguish the two accounts?"
+      ],
+      [
+        "Professor Friedrich Heller",
+        "There is no need to settle the matter tonight. Bring your notes next time."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "Good night."
+      ]
+    ]
+  }
+]

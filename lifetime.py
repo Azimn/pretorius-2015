@@ -96,7 +96,9 @@ def checkpoint(d,output,event,index,profile):
     name=f"checkpoint-{index:03d}"
     path=output/(name+".sqlite3")
     tmp=output/(name+".tmp.sqlite3")
-    with sqlite3.connect(tmp) as target: d.db.backup(target)
+    target=sqlite3.connect(tmp)
+    try: d.db.backup(target)
+    finally: target.close()
     tmp.replace(path)
     summary={"event":event["event_id"],"date":event["approximate_date"],"index":index,"profile":profile,"counts":d.counts()}
     (output/(name+".json")).write_text(json.dumps(summary,indent=2),encoding="utf-8")
