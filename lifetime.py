@@ -8,6 +8,7 @@ import sqlite3
 import time
 from pathlib import Path
 from pretorius import Doctor, SEED
+from development_policy import POLICY_PROMPT, check_teacher_line, DevelopmentBoundaryError
 from replay import ARCHIVE, load_events, OllamaTeacher, run_event
 
 def cues(event):
@@ -70,6 +71,7 @@ class AdaptiveTeacher:
                 "Do not repeat the same utterance or force agreement. The doctor learns only from the text you speak. "
                 "If no other person is present, the Scene narrator may report a perceptible event, but must not claim a human conversation. "
                 "Return JSON with speaker and text, or end:true only after the minimum exchange count.")
+        system+=" "+POLICY_PROMPT
         prompt={"scene":scene,"actual_dialogue":history,"minimum_remaining":max(0,self.minimum-len(history)),"maximum_remaining":self.maximum-len(history)}
         messages=[{"role":"system","content":system},{"role":"user","content":json.dumps(prompt,ensure_ascii=False)}]
         for attempt in range(3):
@@ -77,11 +79,14 @@ class AdaptiveTeacher:
             req=urllib.request.Request(self.base.url,data=json.dumps(body).encode(),headers={"Content-Type":"application/json"})
             try:
                 with urllib.request.urlopen(req,timeout=180) as r: x=json.loads(json.loads(r.read())["message"]["content"])
+                if x.get("pause") is True: raise DevelopmentBoundaryError("Teacher requested ethical review.")
                 if x.get("end") is True and len(history)>=self.minimum: return None
                 if x.get("speaker") in people and isinstance(x.get("text"),str) and 0<len(x["text"].strip())<=2000:
                     if x["text"].strip().casefold() not in {h["utterance"].strip().casefold() for h in history}:
-                        return x["speaker"],x["text"]
+                        return x["speaker"],check_teacher_line(x["text"])
                 raise ValueError("Invalid or repeated teacher turn")
+            except DevelopmentBoundaryError:
+                raise
             except (ValueError,KeyError,TypeError) as e:
                 messages.append({"role":"user","content":"Return a valid new speaker/text JSON object. Do not end before the minimum."})
                 if attempt==2: raise
@@ -102,7 +107,7 @@ def export(d,output,profile):
         for r in d.db.execute("SELECT * FROM turns ORDER BY id"):
             f.write(json.dumps(dict(r),ensure_ascii=False)+"\n")
     with (output/"learned-rules.jsonl").open("w",encoding="utf-8") as f:
-        for table in ("rules","experience_rules"):
+        for table in ("rules","experience_rules","lexical_aliases","constructions","construction_examples","partner_preferences"):
             for r in d.db.execute("SELECT * FROM "+table):
                 f.write(json.dumps({"type":table,**dict(r)},ensure_ascii=False)+"\n")
     counts=d.counts()
@@ -110,7 +115,7 @@ def export(d,output,profile):
     hits=d.db.execute("SELECT coalesce(sum(hits),0) FROM experience_rules").fetchone()[0]
     distribution={r[0]:r[1] for r in d.db.execute("SELECT CASE WHEN rule_id LIKE 'experience:%' THEN 'experience-recall' WHEN rule_id LIKE 'learned:%' THEN 'learned-fact' WHEN rule_id LIKE 'seed:%' THEN 'seed' ELSE rule_id END,count(*) FROM turns GROUP BY 1")}
     report={"profile":profile,"completed_events":completed,"counts":counts,"experience_rule_hits":hits,"reply_types":distribution,
-            "seed_rule_families":len(SEED),"limitations":"Archive mode is scripted exposure, not natural dialogue. Learning is limited to definitions and cue-linked reports."}
+            "seed_rule_families":len(SEED),"limitations":"Archive mode is scripted exposure, not natural dialogue. Learning includes bounded capability constructions, aliases, partner preferences, definitions and cue-linked reports; not unrestricted grammar induction."}
     (output/"report.json").write_text(json.dumps(report,indent=2),encoding="utf-8")
     return report
 

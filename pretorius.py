@@ -5,6 +5,7 @@ import random
 import re
 import sqlite3
 from pathlib import Path
+from dialogue import Language
 
 SEED = [
     (r"(?:hello|hi|good morning|good evening|greetings)[.!]?", ("Good day. What brings you here?", "Good day. Have you something in mind?", "Hello. Do come in.")),
@@ -71,9 +72,10 @@ class Doctor:
           source_turn INTEGER NOT NULL REFERENCES turns(id), hits INTEGER NOT NULL DEFAULT 0,
           PRIMARY KEY(cue,source_turn));
         """)
+        self.language=Language(self)
     def close(self): self.db.close()
     def counts(self):
-        return {t:self.db.execute("SELECT count(*) FROM "+t).fetchone()[0] for t in ("turns","facts","rules","experience_rules","replay")}
+        return {t:self.db.execute("SELECT count(*) FROM "+t).fetchone()[0] for t in ("turns","facts","rules","experience_rules","lexical_aliases","constructions","construction_examples","partner_preferences","replay")}
     def pick(self, choices, speaker):
         recent={r[0] for r in self.db.execute("SELECT reply FROM turns WHERE speaker=? ORDER BY id DESC LIMIT 5",(speaker,))}
         return self.rng.choice([s for s in choices if s not in recent] or list(choices))
@@ -143,6 +145,8 @@ class Doctor:
         text=" ".join(utterance.strip().split())
         if not text or len(text)>2000: raise ValueError("Enter 1 to 2000 characters.")
         if not speaker.strip() or len(speaker)>120: raise ValueError("Invalid speaker.")
+        linguistic=self.language.handle(text,speaker,event_id,origin)
+        if linguistic is not None: return linguistic
         extended=self.experience(text,speaker,event_id,origin)
         if extended is not None: return extended
         with self.db:
@@ -193,7 +197,7 @@ class Doctor:
                         for i,(pattern,responses) in enumerate(SEED):
                             hit=re.fullmatch(pattern,text,re.I)
                             if hit:
-                                choices=[s.replace("{speaker}",speaker).replace("{1}",hit[1] if hit.lastindex else "") for s in responses]
+                                choices=[s.replace("{speaker}",speaker).replace("{1}",self.language.reflect(hit[1]) if hit.lastindex else "") for s in responses]
                                 reply=self.pick(choices,speaker)
                                 rid=f"seed:{i}"
                                 break
