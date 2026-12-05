@@ -9,7 +9,7 @@ on:
 jobs:
   authored:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -21,7 +21,14 @@ jobs:
           ref: 9f5eec4736ba22bd992a6498c1e0052e2a795125
           path: upstream-chatscript
           persist-credentials: false
-      - run: python evaluation/authored_interview.py --chatscript upstream-chatscript --output authored-results
+      - name: Build pinned ChatScript source
+        run: |
+          mkdir -p authored-results
+          make -C upstream-chatscript/SRC clean
+          rm -f upstream-chatscript/BINARIES/ChatScript
+          make -C upstream-chatscript/SRC -j2 server > authored-results/engine-build.log 2>&1 || { tail -100 authored-results/engine-build.log; exit 1; }
+          test -x upstream-chatscript/BINARIES/ChatScript
+      - run: python evaluation/authored_interview.py --chatscript upstream-chatscript --engine upstream-chatscript/BINARIES/ChatScript --output authored-results
       - uses: actions/upload-artifact@v4
         if: always()
         with:

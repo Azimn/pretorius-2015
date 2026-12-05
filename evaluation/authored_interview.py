@@ -24,33 +24,43 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--chatscript",type=Path,required=True)
     p.add_argument("--output",type=Path,required=True)
+    p.add_argument("--engine",type=Path,help="Explicit engine executable, e.g. source-built ChatScript")
     a=p.parse_args()
     cs=a.chatscript.resolve()
     out=a.output.resolve();out.mkdir(parents=True,exist_ok=True)
     for name in ("LOGS","USERS","TMP","TOPIC","VERIFY"): (cs/name).mkdir(exist_ok=True)
     shutil.copytree(ROOT/"authored"/"RAWDATA",cs/"RAWDATA",dirs_exist_ok=True)
-    # Use the documented interactive compiler rather than the failing build1
-    # argument path. The filename is copied explicitly to the upstream root.
+    # Exercise the source-built engine rather than assuming that the bundled
+    # Linux executable exactly corresponds to the pinned source.
     filelist="RAWDATA/PRETORIUSREF/control.top\nRAWDATA/PRETORIUSREF/topics.top\n"
     for base in (cs,cs/"RAWDATA"):
         (base/"filesPretoriusRef.txt").write_text(filelist,encoding="utf-8")
-    exe=cs/"BINARIES"/"LinuxChatScript64"
+    exe=a.engine.resolve() if a.engine else cs/"BINARIES"/"LinuxChatScript64"
     exe.chmod(exe.stat().st_mode|0o111)
     buildmap=cs/"TOPIC"/"BUILD1"/"map1.txt"
     if buildmap.exists(): buildmap.unlink()
-    with (out/"build.log").open("w") as log:
-        result=subprocess.run([str(exe),"local","userlogging=file"],cwd=cs,
-            input="builder\n:build PretoriusRef nospell\n:quit\n",
-            text=True,stdout=log,stderr=subprocess.STDOUT,timeout=90)
-    print((out/"build.log").read_text(errors="replace")[-24000:],flush=True)
-    for f in list((cs/"LOGS").glob("*.txt"))+list((cs/"USERS").glob("*build*log*.txt")):
-        shutil.copy2(f,out/("compiler-"+f.name))
-        if "build" in f.name or "exit" in f.name:
-            print(f.name,f.read_text(errors="replace")[-24000:],flush=True)
-    # A successful quit does not establish successful compilation. Require
-    # a newly generated map containing our custom topics.
+    command=[str(exe),"root="+str(cs),"local","userlogging=file",
+        "buildfiles="+str(cs/"RAWDATA"),"build1=filesPretoriusRef.txt"]
+    if shutil.which("strace"):
+        command=["strace","-f","-e","trace=openat","-o",str(out/"file-access.log")]+command
+    result=None
+    try:
+        with (out/"build.log").open("w") as log:
+            result=subprocess.run(command,cwd=cs,stdin=subprocess.DEVNULL,
+                stdout=log,stderr=subprocess.STDOUT,timeout=90)
+    finally:
+        print((out/"build.log").read_text(errors="replace")[-24000:],flush=True)
+        for f in list((cs/"LOGS").glob("*.txt"))+list((cs/"USERS").glob("*build*log*.txt")):
+            shutil.copy2(f,out/("compiler-"+f.name))
+            if "build" in f.name or "exit" in f.name:
+                print(f.name,f.read_text(errors="replace")[-24000:],flush=True)
+        if (out/"file-access.log").exists():
+            print("\n".join(x for x in (out/"file-access.log").read_text(errors="replace").splitlines()
+                if "filesPretoriusRef" in x or "PRETORIUSREF/" in x)[-12000:],flush=True)
+    if result.returncode:
+        raise RuntimeError("Source-engine compiler returned "+str(result.returncode))
     if not buildmap.exists() or "~ref_occupation" not in buildmap.read_text(errors="replace").lower():
-        raise RuntimeError("Interactive compiler did not generate the reference topic map")
+        raise RuntimeError("Compiler did not generate the reference topic map")
     shutil.copy2(buildmap,out/"compiled-map.txt")
     with (out/"server.log").open("w") as log:
         proc=subprocess.Popen([str(exe),"port=1025"],cwd=cs,stdin=subprocess.DEVNULL,stdout=log,stderr=subprocess.STDOUT)
