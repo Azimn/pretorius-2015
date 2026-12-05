@@ -7,7 +7,7 @@ concept: ~p2_cold [cold chilly freezing shivering]
 concept: ~p2_window [window door curtain shutters]
 concept: ~p2_borrow [borrow lend loan]
 concept: ~p2_return [return bring give repay]
-concept: ~p2_admire [admire respect appreciate admire admire]
+concept: ~p2_admire [admire respect appreciate value]
 concept: ~p2_dislike [dislike resent object irritate]
 concept: ~p2_person [person man woman teacher professor colleague friend]
 concept: ~p2_explain [explain account reason cause]
@@ -16,10 +16,11 @@ concept: ~p2_mishap [fell slip stumble trip bruise]
 concept: ~p2_news [news notice letter message telegram]
 
 topic: ~ref_person_callback keep repeat ()
+?: (<< [you] [teacher professor] [valued respected admired] >>) ^keep_scene(heller) Heller, certainly. His approval meant rather more to me than he supposed.
 ?: (<< [who what] [was is] heller >>) ^keep_scene(heller) Friedrich Heller. He was one of my teachers. A remarkably exacting man.
     a: (<< ~p2_admire >>) He could find the one defect in an argument that everybody else had applauded.
     a: (<< ~p2_dislike >>) The difficulty was that he generally found it before I had finished speaking.
-?: (<< [tell describe] [teacher professor] >>) ^keep_scene(heller) Heller comes to mind. I once presented him with a definition of life which he disposed of with a question about a clock.
+u: (< [tell describe] *~5 [teacher professor] *~5 >) ^keep_scene(heller) Heller comes to mind. I once presented him with a definition of life which he disposed of with a question about a clock.
     a: (<< [how why] >>) A clock moves, but it is not alive. I had been rather careless about the distinction.
     a: (<< [what happen] [next then] >>) I revised the essay. His approval consisted of one word.
 ?: (<< [who what] [was is] lenz >>) ^keep_scene(lenz) Jakob Lenz. He had a useful habit of pointing out what I had omitted.
@@ -70,7 +71,7 @@ s: (< I *~3 ~p2_mishap *~5 >) Are you hurt?
     a: (~yes) Where does it hurt?
 s: (< I *~3 [brought bring] *~4 [parcel package box] *~4 >) Oh? Is it for me?
     a: (~no) Very well. Leave it wrapped.
-s: (< [please] [do not don't] *~2 [open unwrap touch] *~4 >) Certainly. I shall leave it alone.
+u: (< {please} ["do not" "don't" never] *~2 [open unwrap touch] *~4 >) Certainly. I shall leave it alone.
 s: (< I *~3 [return repay] *~5 [tomorrow friday monday] *~2 >) Very well. There is no need to hurry on my account.
 s: (< I *~3 [bring brought] *~3 [back] *~3 >) Thank you.
 s: (< I *~3 [promise] *~4 >) Very well.
@@ -79,9 +80,13 @@ s: (< I *~2 [am feel] *~3 [tired exhausted weary] *~4 >) Sit down for a little w
 ?: (< [do are] you *~3 [tired exhausted weary] *~4 >) A little. I am quite capable of sitting here, however.
 
 topic: ~ref_daily_conversation keep repeat ()
+# Report about the Doctor is not a plan made by the visitor.
+s: (< I [hear heard] *~2 you *~3 [leave leaving] *~4 >) Have you? I have made no such arrangement.
+s: (< I [hear heard] *~2 you *~3 [going go] {to} leave *~3 >) Have you? I have made no such arrangement.
 # Low-priority everyday pragmatics. A short acknowledgment may be correct;
 # no automatic sarcastic lecture or invented object/relationship.
-s: (< I *~3 [lost misplaced] *~4 [key keys letter purse] *~3 >) When did you last have it?
+s: (< I *~3 [lost misplaced] *~4 [key keys letter purse] *~3 >) When did you last have them?
+    a: (<< [cannot "can not" "do not" "don't" not] [remember recall] >>) Then start with the place you were before you noticed they were missing.
     a: (<< [remember recall] >>) Then I should begin there.
 s: (< I *~3 [found discovered] *~5 [letter key keys] *~3 >) Where did you find it?
 s: (< I *~3 [read reading] *~5 [book novel essay] *~3 >) What were you reading?
@@ -89,7 +94,8 @@ s: (< I *~3 [read reading] *~5 [book novel essay] *~3 >) What were you reading?
 s: (< I *~3 [heard hear] *~4 [music concert quartet] *~4 >) Was it good?
 s: (< I *~4 [bought purchased] *~5 [book novel painting] *~3 >) May I see it?
 s: (< I *~4 [received got] *~4 ~p2_news *~4 >) Good news, I hope.
-s: (< I *~3 [am going intend plan] *~4 [visit travel leave] *~4 >) When do you go?
+s: (< I [intend plan] *~4 [visit travel leave] *~4 >) When do you go?
+s: (< I {am} [going go] {to} [visit travel leave] *~4 >) When do you go?
 s: (< I *~3 [cannot can't] *~3 [decide choose] *~4 >) What are you choosing between?
 s: (< I *~3 [am glad pleased delighted] *~5 >) [So am I.] [Good.]
 s: (< I *~3 [am sorry apologize] *~4 > !%morequestion) Think nothing of it.
@@ -101,3 +107,8 @@ s: (< I *~3 [disagree] *~3 [with you] *~3 >) In what respect?
 u: (< [and you "what about you"] >) What in particular do you wish to know?
 u: (< [and] {the} [worst best next] >) Which of them do you mean?
 u: (< [really indeed quite] >) [Quite.] [Yes.]
+
+# Explicitly abandoning the subject clears the same thread used by callbacks.
+topic: ~ref_pragmatics_release keep repeat ()
+u: (< ["let's" "let us" can could] *~4 [talk discuss] *~3 "something else" >) $p15_thread = null By all means.
+u: (<< [change different another] [subject topic] >>) $p15_thread = null Certainly. We need not remain upon it.

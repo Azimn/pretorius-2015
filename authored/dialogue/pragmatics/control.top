@@ -61,6 +61,7 @@ u: ()
     $currenttopic = %topic
     $_response = %response
     if ($p15_thread AND %volley > $p15_thread_until) { $p15_thread = null }
+    if (%response == $_response AND $p15_thread) { nofail(TOPIC ^respond(~ref_pragmatics_release)) }
     if (%response == $_response AND $p15_thread) { nofail(TOPIC ^respond(~ref_scene_release_thread)) }
     if (%response == $_response) { nofail(TOPIC ^respond(~ref_donor_guards)) }
     if (%response == $_response) { nofail(TOPIC ^respond(~ref_scene_leave_taking)) }

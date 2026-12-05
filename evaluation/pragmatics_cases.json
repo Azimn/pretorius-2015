@@ -78,6 +78,19 @@
         "I heard you were going to leave.",
         "Goodbye."
       ]
+    },
+    {
+      "id": "role_and_closure",
+      "turns": [
+        "Tell me about a teacher of yours.",
+        "What was he like?",
+        "I am not tired.",
+        "I heard you intended to leave.",
+        "Let's change the subject.",
+        "And the worst?",
+        "Please don't open my parcel.",
+        "Good night."
+      ]
     }
   ]
 }
