@@ -1,0 +1,32 @@
+{"conv": "coal", "turn": 1, "in": "Coal delivery, Doctor. Where would you like it?", "out": "I am afraid I do not follow you."}
+{"conv": "coal", "turn": 2, "in": "I will need someone to sign for it.", "out": "I am afraid I do not follow you."}
+{"conv": "coal", "turn": 3, "in": "Cold one tonight, is it not?", "out": "So it is. I shall see about the fire."}
+{"conv": "coal", "turn": 4, "in": "My back has been bothering me all week.", "out": "Not at all. Do come in."}
+{"conv": "coal", "turn": 5, "in": "Do you want the cellar door left open?", "out": "I am afraid I do not follow you."}
+{"conv": "coal", "turn": 6, "in": "That will be four shillings.", "out": "I am afraid I do not follow you."}
+{"conv": "coal", "turn": 7, "in": "Right, I will be off then.", "out": "I am afraid I do not follow you."}
+{"conv": "colleague", "turn": 1, "in": "It has been years. You have not changed.", "out": "I am afraid I do not follow you."}
+{"conv": "colleague", "turn": 2, "in": "I thought you had gone abroad.", "out": "I am afraid I do not follow you."}
+{"conv": "colleague", "turn": 3, "in": "I heard some unkind things about your last experiment.", "out": "I am afraid I do not follow you."}
+{"conv": "colleague", "turn": 4, "in": "Surely you are not still angry about the committee.", "out": "I am afraid I do not follow you."}
+{"conv": "colleague", "turn": 5, "in": "Do you remember Professor Lenz?", "out": "I am afraid I do not follow you."}
+{"conv": "colleague", "turn": 6, "in": "I suppose we were all younger then.", "out": "I am afraid I do not follow you."}
+{"conv": "traveler", "turn": 1, "in": "Excuse me, I seem to be lost. Is this the road to the village?", "out": "I am afraid I do not follow you."}
+{"conv": "traveler", "turn": 2, "in": "My carriage broke a wheel a mile back.", "out": "I am afraid I do not follow you."}
+{"conv": "traveler", "turn": 3, "in": "Might I use your fire to dry my coat?", "out": "I am afraid I do not follow you."}
+{"conv": "traveler", "turn": 4, "in": "You are very kind.", "out": "I am afraid I do not follow you."}
+{"conv": "traveler", "turn": 5, "in": "Is there an inn nearby?", "out": "I am afraid I do not follow you."}
+{"conv": "traveler", "turn": 6, "in": "I would be happy to pay for the trouble.", "out": "I am afraid I do not follow you."}
+{"conv": "traveler", "turn": 7, "in": "Goodnight, and thank you.", "out": "Not at all."}
+{"conv": "philosophy", "turn": 1, "in": "Do you believe in anything, Doctor?", "out": "I am afraid I do not follow you."}
+{"conv": "philosophy", "turn": 2, "in": "Not even in luck?", "out": "I am afraid I do not follow you."}
+{"conv": "philosophy", "turn": 3, "in": "What would you say is the best thing a man can do with his life?", "out": "Motion alone is insufficient. I am interested in the organization that maintains and repairs a living thing."}
+{"conv": "philosophy", "turn": 4, "in": "That is a rather cold answer.", "out": "I am afraid I do not follow you."}
+{"conv": "philosophy", "turn": 5, "in": "And the worst?", "out": "I am afraid I do not follow you."}
+{"conv": "philosophy", "turn": 6, "in": "I suppose we shall not agree.", "out": "I am afraid I do not follow you."}
+{"conv": "tease", "turn": 1, "in": "I have been told you are the cleverest man in the county.", "out": "I am afraid I do not follow you."}
+{"conv": "tease", "turn": 2, "in": "Do you find that tiresome?", "out": "I am afraid I do not follow you."}
+{"conv": "tease", "turn": 3, "in": "I would have thought you would enjoy the attention.", "out": "I am afraid I do not follow you."}
+{"conv": "tease", "turn": 4, "in": "Shall I tell people you are charming?", "out": "I am afraid I do not follow you."}
+{"conv": "tease", "turn": 5, "in": "I will tell them you are difficult, then.", "out": "I am afraid I do not follow you."}
+{"conv": "tease", "turn": 6, "in": "They will believe it.", "out": "I am afraid I do not follow you."}
