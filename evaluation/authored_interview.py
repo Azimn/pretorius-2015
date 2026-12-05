@@ -27,16 +27,18 @@ def main():
     p.add_argument("--expanded",action="store_true")
     p.add_argument("--semantic",action="store_true")
     p.add_argument("--probe-file",type=Path)
+    p.add_argument("--diagnostics",action="store_true")
+    p.add_argument("--dialogue-repair",action="store_true")
     p.add_argument("--engine",type=Path,help="Explicit engine executable, e.g. source-built ChatScript")
     a=p.parse_args()
     cs=a.chatscript.resolve()
     out=a.output.resolve();out.mkdir(parents=True,exist_ok=True)
     for name in ("LOGS","USERS","TMP","TOPIC","VERIFY"): (cs/name).mkdir(exist_ok=True)
-    shutil.copytree(ROOT/"authored"/("semantic/RAWDATA" if a.semantic else "expanded/RAWDATA" if a.expanded else "RAWDATA"),cs/"RAWDATA",dirs_exist_ok=True)
+    shutil.copytree(ROOT/"authored"/("dialogue/RAWDATA" if a.dialogue_repair else "semantic/RAWDATA" if a.semantic else "expanded/RAWDATA" if a.expanded else "RAWDATA"),cs/"RAWDATA",dirs_exist_ok=True)
     # Exercise the source-built engine rather than assuming that the bundled
     # Linux executable exactly corresponds to the pinned source.
     filelist="RAWDATA/PRETORIUSREF/control.top\nRAWDATA/PRETORIUSREF/topics.top\n"
-    if a.semantic: filelist="RAWDATA/PRETORIUSREF/semantic.top\n"+filelist
+    if a.semantic or a.dialogue_repair: filelist="RAWDATA/PRETORIUSREF/semantic.top\n"+filelist
     for base in (cs,cs/"RAWDATA"):
         (base/"filesPretoriusRef.txt").write_text(filelist,encoding="utf-8")
     exe=a.engine.resolve() if a.engine else cs/"BINARIES"/"LinuxChatScript64"
@@ -66,10 +68,18 @@ def main():
     if not buildmap.exists() or "~ref_occupation" not in buildmap.read_text(errors="replace").lower():
         raise RuntimeError("Compiler did not generate the reference topic map")
     shutil.copy2(buildmap,out/"compiled-map.txt")
+    server_args=[str(exe),"port=1025","interface=127.0.0.1","nodebug"]
+    if a.diagnostics:
+        # Disposable CI checkout only. No user-provided command strings.
+        (cs/"authorizedIP.txt").write_text("127.0.0.1\n",encoding="ascii")
+        server_args=[str(exe),"port=1025","interface=127.0.0.1","authorize=127.0.0.1"]
     with (out/"server.log").open("w") as log:
-        proc=subprocess.Popen([str(exe),"port=1025"],cwd=cs,stdin=subprocess.DEVNULL,stdout=log,stderr=subprocess.STDOUT)
+        proc=subprocess.Popen(server_args,cwd=cs,stdin=subprocess.DEVNULL,stdout=log,stderr=subprocess.STDOUT)
         try:
             wait_server(proc,1025,"pretoriusref")
+            if a.diagnostics:
+                from evaluation.native_diagnostics import diagnose
+                diagnose(1025,out)
             rows=[]
             cases=CASES
             if a.probe_file:
@@ -89,4 +99,9 @@ def main():
             proc.terminate()
             try:proc.wait(timeout=10)
             except subprocess.TimeoutExpired:proc.kill();proc.wait()
+            if a.diagnostics:
+                for f in (cs/"USERS").rglob("*diagnostic*"):
+                    if f.is_file(): shutil.copy2(f,out/("diagnostic-"+f.name))
+                for f in (cs/"LOGS").glob("*.txt"):
+                    shutil.copy2(f,out/("runtime-"+f.name))
 if __name__=="__main__":main()
