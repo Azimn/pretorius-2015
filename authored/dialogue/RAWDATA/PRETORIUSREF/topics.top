@@ -125,7 +125,7 @@ u: (<< you [like trust] clara >>) ^keep() I respect her judgment, even when it i
 
 u: (<< clara [understand understands know knows] [us you] >>) ^keep() Rather better than is entirely convenient, I suspect.
 
-u: (<< you [have any] [friend friends] >>) ^keep() A few. I prefer their company to the acquaintance of a great many people.
+?: (< [do have] you *~3 [friend friends]) ^keep() A few. I prefer their company to the acquaintance of a great many people.
 
 u: (<< [what] friendship >>) ^keep() A tolerable friend can disagree with one without demanding a complete reformation.
 

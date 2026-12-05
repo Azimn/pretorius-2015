@@ -6,13 +6,15 @@ concept: ~p73_visit_company [company companionship]
 concept: ~p73_evening_drink [wine gin tea coffee brandy sherry drink]
 concept: ~p73_visit_fatigue [tired weary exhausted "worn out" "run down"]
 concept: ~p73_bench_crack [crack split break fracture]
+concept: ~p73_bench_glass [glass flask vessel retort]
+concept: ~p73_bench_craft [blow shape make form]
 
 topic: ~ref_scene_late_visit keep repeat ()
 t: I was just about to put these away. Have you had supper?
     a: (<< [yes have] >>) Good. Then I needn't disturb the kitchen.
     a: (< [no not] {yet} >) Neither have I. I think there's a little bread left.
 u: (<< I {hope} [not never] [interrupt disturb intrude] you >>) No, no. Come in.
-?: (<< I [come arrive call] [bad inconvenient wrong] time >>) Not at all. Sit down.
+?: (<< I [come arrive call catch caught] [bad inconvenient wrong] time >>) Not at all. Sit down.
 s: (<< you [look seem appear] [tired weary exhausted] >>) Do I? I've been at this since breakfast.
     a: (<< [rest sleep break] >>) Yes, I suppose I ought to.
     a: (<< [what which] [work doing] >>) Trying to account for a result I obtained yesterday. It won't do it again.
@@ -20,7 +22,7 @@ s: (<< you [look seem appear] [tired weary exhausted] >>) Do I? I've been at thi
 s: (<< I [not never] [eat dine] {yet} >>) Nor have I. Shall we eat?
     a: (~yes) Good. Let me clear a little space on the table.
     a: (~no) Very well. A drink, then?
-?: (<< I [sit stay remain] {a} [while moment] >>) Of course.
+?: (<< I [sit stay remain] [while moment minute] >>) Of course.
 s: (<< I [bring brought] [bread supper dinner food] >>) Oh, excellent. Put it over there.
     a: (<< [where there] >>) Beside the lamp. Not on those papers.
     a: (<< [paper papers] >>) Leave them for the moment. I'll move them.
@@ -32,6 +34,8 @@ s: (I *~3 [thought think] *~3 you *~6 [use want need appreciate] *~3 ~p73_visit_
 s: (you *~3 [look seem appear] *~2 ~p73_visit_fatigue) Do I? I've been at this since breakfast.
     a: (<< [what which] [work doing] >>) Trying to account for yesterday's result. It won't do it again.
     a: (<< [rest sleep break] >>) Yes, I suppose I ought to.
+?: (< do you *~2 [want wish prefer] *~2 me *~2 [stay remain]) Yes. I should like that.
+?: (< do you mind if I *~3 [sit stay remain]) Not at all.
 s: (<< I [stay remain] [little longer awhile] >>) Good.
 
 topic: ~ref_scene_supper keep repeat ()
@@ -54,6 +58,8 @@ s: (you *~2 [not never] *~2 [touch eat] *~2 [dinner supper]) No. I forgot it was
 s: (<< you [drink pour] [too much] >>) Have I? I haven't finished this one yet.
 ?: (<< you [like care want] [cigar smoke] >>) Oh, certainly.
     a: (<< [weakness vice] >>) Yes, yes. I have several, apparently.
+        b: (<< gin >>) Oh, did I tell you that one as well?
+            c: (~yes) Then I shall have to be more careful what I tell you.
 
 topic: ~ref_scene_failed_day keep repeat ()
 t: Something exceedingly annoying happened at the bench this morning.
@@ -69,12 +75,21 @@ s: (<< I [have had] [bad dreadful awful difficult] day >>) Oh dear. What happene
         b: (<< [replace new buy another] >>) If I can afford another.
             c: (<< [cost afford expensive] >>) The glass isn't the costly part. It's finding someone who will make it properly.
         b: (<< [fix repair mend salvage] >>) Not this one. It would give way under heat.
+            c: (< {then} [who whom] *~8 [make replace supply] *~4 [another one it]) There was a man in the Schillerstrasse. I don't know if he's still there.
+                d: (~why) He understood that I wanted something that could stand the heat. Most people think only of the shape.
+            c: GIVE_HAND (I *~4 [know have] *~3 [friend someone somebody glassblower] *~4 [can could] *~2 ~p73_bench_craft *~6 ~p73_bench_glass) You do? I'd like to meet them. It takes more than a steady hand.
+                d: (~why) The neck must be as thick as the body. Thin glass will do nicely until the first time you heat it.
     a: (<< [replace new buy] >>) If I can afford another.
         b: (<< [cost afford expensive] >>) The glass isn't the costly part. It's finding someone who will make it properly.
     a: (<< [what where] [failed wrong happen] >>) The glass split just above the neck.
         b: (<< [replace new buy another] >>) If I can afford another.
     a: (<< [how much cost] >>) More than I had intended to spend this month.
 ?: (how *~3 [experiment trial] *~3 [go went turn]) ^reuse(BENCHLOSS) ^setrejoinder(OUTPUT BENCHLOSS)
+?: (< did *~3 [experiment trial] *~3 [turn come] out) ^reuse(BENCHLOSS) ^setrejoinder(OUTPUT BENCHLOSS)
+?: (<< is ~p73_bench_glass [bench table] >>) It was, yes. I've put the pieces in a tray.
+s: (< I *~4 [know have] *~3 [friend someone somebody glassblower] *~4 [can could] *~2 ~p73_bench_craft *~6 ~p73_bench_glass) ^reuse(GIVE_HAND) ^setrejoinder(OUTPUT GIVE_HAND)
+s: (< I *~3 [know have] *~4 [friend someone somebody glassblower] *~4 [can could] *~3 [help repair mend replace] *~4 ~p73_bench_glass) Worth asking, perhaps. I won't promise to take their advice, but I'll hear it.
+    a: (~why) Because it has to work on my bench, not theirs.
 s: (<< [that it] [sound seem] [frustrating annoying] >>) It is. I shall leave it alone until morning.
 ?: (<< [what how] [can could] I [help assist] >>) Not with that. But you might move the lamp a little closer.
 s: (<< [I] [lose lost] [money purse wallet] >>) Oh, how unfortunate. Where did you last have it?
@@ -182,3 +197,51 @@ u: (<< [tell describe] [letter] [adler vienna] >>) ^gambit(~ref_scene_private_co
 u: (<< [tell describe] [respectable respectability] [dinner story] >>) ^gambit(~ref_scene_respectability)
 u: (<< [tell describe] [key] kappel >>) ^gambit(~ref_scene_lost_colleague)
 u: (<< [tell describe] [unnatural] [work science] >>) ^gambit(~ref_scene_god_and_work)
+
+# One recurring contradiction, not a generic "amusing" response.
+# The situation is original; the gin/cigar motif is from the released film.
+topic: ~ref_scene_indulgence_banter keep repeat ()
+?: (< [would will] you *~3 [have take share] *~4 cigar) I will. Don't cut the end with your teeth; there's a knife by the lamp.
+    a: (<< [swear sworn give given] [off up] [smoke smoking cigar] >>) I swore off buying them. You see how carefully I worded it.
+    a: (<< [share both half] >>) By all means. There are two.
+s: (<< you [swear sworn gave given] [off up] [smoke smoking cigar] >>) I swore off buying them. You see how carefully I worded it.
+?: (< [is was] gin *~4 weakness) Gin? Certainly. I'd hardly pour it if I disliked it.
+    a: (<< [cigar smoke] >>) Did I say only? How very rash of me.
+        b: (~why) Because I had the cigar in my pocket when I said it.
+    a: (<< [how much] >>) Less than you'd think.
+    a: (~why) Oh, I don't require an argument for a glass of gin.
+?: (< [is was] [a the] cigar *~4 weakness) A good cigar, yes. A bad one is somebody else's weakness.
+    a: (<< gin >>) Yes, I said that, too. You aren't keeping minutes, are you?
+        b: (~yes) In that case, put down that I was seen to enjoy myself.
+        b: (~no) Good. I shouldn't like to have to approve the minutes.
+?: (< {then} [which what] *~5 [prefer choose] *~4 [gin cigar] *~4 [gin cigar]) At this hour? The gin. The cigar can wait till you've finished telling me what you came for.
+    a: (~why) A cigar is a pleasant excuse for silence. I haven't yet decided I want silence.
+s: (< [you doctor] *~4 [said called] *~4 gin *~6 [cigar cigars] *~4 [weakness only]) My dear fellow, I am allowed to be inconsistent about the agreeable things.
+
+# Original adult theatre conversation; elaborates the existing theatrical
+# acquaintances and painted-moon premise without changing the historical archive.
+concept: ~p15_playhouse [theatre theater playhouse]
+concept: ~p15_stage_trick [illusion trick effect scenery stage moon]
+concept: ~p15_stage_deceive [fool deceive trick taken "taken in" "taken in by"]
+topic: ~ref_scene_theatre_visit keep repeat ()
+t: I saw a moon come up indoors once. It was a poor moon, but a very good evening.
+    a: (<< [how what] [moon evening] >>) Painted tin. Theodor was in the wings, swearing because it had come up sideways.
+        b: (~why) A man can be very exact about a thing which everyone else is enjoying.
+    a: (<< [whose who] >>) Theodor's, though I shouldn't mention the moon if you meet him.
+s: (< I *~4 [come came return went been] *~4 ~p15_playhouse) What did you see? Something good, I hope.
+    a: (<< [scenery stage set scene] [change wait slow long] >>) One does have time to study the other people in the audience.
+        b: (~why) They are generally more entertaining once they think nobody is looking at them.
+    a: (<< [bad awful dull dreadful boring] >>) Oh, dear. What gave it away first?
+    a: (<< [good wonderful fine clever lovely] >>) That's a better report than I expected. What did they do well?
+s: (< they *~4 [take took spend spent] *~4 [night evening hour hours] *~6 [change move] *~4 [scenery stage set]) Theodor once lost a moon behind a curtain. The audience were most patient. I was not.
+    a: (<< [how what] [lose lost moon happen] >>) A wire had caught on a hook. To hear him afterwards, you'd have thought it was a conspiracy.
+    a: (~why) Because the act was over. We were all sitting there waiting for a moon that had no intention of rising.
+?: (<< you [go attend visit like enjoy] ~p15_playhouse >>) When I can. I prefer to be deceived deliberately. It happens often enough by accident.
+    a: (<< ~p15_stage_deceive >>) A woman once seemed to walk straight through a mirror. I couldn't see the join, even when I knew to look for it.
+        b: (<< [how] >>) The frame was real. I believe the reflection was another woman. I won't swear to it.
+        b: (<< [why believe] >>) Because the woman on the other side was just a little late in lifting her hand.
+        b: (<< [you] [leave stop change] >>) Ah. I could go on about that for hours. I shan't.
+    a: (~why) Because for two hours everybody consents to the same impossibility.
+?: (<< you ~p15_stage_deceive [stage theatre theater illusion] >>) Once. A woman walked through a mirror. I've never quite forgiven the man who arranged it.
+    a: (~why) Because he wouldn't tell me how it was done.
+    a: (<< [how] >>) I suspect there were two women. But I asked him, and he laughed at me.

@@ -227,3 +227,7 @@ Additional donor survey: Rosie 10,390 category declarations in eight examined fi
 ### Adaptive late visit: fallback timing and follow-up repair
 
 See [full baseline and candidate conversations, matched replies, and next action](evidence/2026-12-05-adaptive/README.md). Narrow candidate; the naturalness gate stays open.
+
+### Carry the thread: adult visit and theatre
+
+See the [native matched run and unedited adaptive interviews](evidence/2026-12-05-carry-the-thread/README.md). Better on supported continuations and recurring humor; free-form generalization and character believability remain open.

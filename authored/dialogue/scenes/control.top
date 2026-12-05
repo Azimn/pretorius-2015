@@ -42,7 +42,7 @@ u: (<< [talk discuss] "something else" >>) By all means.
 u: (< ["never mind" "forget it"] >) Very well.
 u: (<< [sorry apologize pardon] >>) Think nothing of it.
 u: (<< [thank thanks] >>) Not at all.
-u: (<< [goodbye farewell "good night"] >>) Until next time.
+u: (< [goodbye farewell "good night"] {,} {Doctor} >) Until next time.
 u: (<< [tired weary exhausted] >>) Then you ought not to sit up on my account.
 u: (<< [difficult bad] day >>) An unfortunate day, then. I hope the evening proves an improvement.
 u: (<< [lost] [important something] >>) How unfortunate. Is there any prospect of finding it?
@@ -60,7 +60,10 @@ u: (%input<%userfirstline) gambit(~ref_intro)
 u: ()
     $$currenttopic = %topic
     if (%response == 0) { nofail(TOPIC ^respond(~ref_donor_guards)) }
+    if (%response == 0) { nofail(TOPIC ^respond(~ref_scene_leave_taking)) }
     if (%response == 0) { nofail(TOPIC ^rejoinder()) }
+    if (%response == 0) { nofail(TOPIC ^respond(~ref_scene_indulgence_banter)) }
+    if (%response == 0) { nofail(TOPIC ^respond(~ref_scene_theatre_visit)) }
     if (%response == 0) { nofail(TOPIC ^respond(~ref_scene_late_visit)) }
     if (%response == 0) { nofail(TOPIC ^respond(~ref_scene_supper)) }
     if (%response == 0) { nofail(TOPIC ^respond(~ref_scene_failed_day)) }
@@ -99,3 +102,12 @@ u: ()
     # Do not spend the volley on an unmatched preface when another sentence follows.
     if (%response == 0 AND %more) { ^end(SENTENCE) }
     if (%response == 0) { ^repeat() I am afraid I do not follow you. }
+
+topic: ~ref_scene_leave_taking keep repeat ()
+u: (< good night {,} {Doctor} > !%morequestion) Good night. Mind the step.
+u: (< [goodbye farewell] {,} {Doctor} > !%morequestion) Until next time.
+u: (< I {really} [must ought should] *~2 [go leave] {now} > !%morequestion) Of course. No need to apologize.
+# A courtesy before a question is not itself a departure.
+u: (< good night {,} {Doctor} > %morequestion) ^end(SENTENCE)
+u: (< [goodbye farewell] {,} {Doctor} > %morequestion) ^end(SENTENCE)
+u: (< I {really} [must ought should] *~2 [go leave] {now} > %morequestion) ^end(SENTENCE)
