@@ -1,0 +1,31 @@
+name: Native ChatScript conversational comparison
+on:
+  push:
+    paths:
+      - 'native/**'
+      - 'native_bridge.py'
+      - 'native_benchmark.py'
+      - 'pretorius.py'
+      - '.github/workflows/native.yml'
+  workflow_dispatch:
+jobs:
+  native:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/checkout@v4
+        with:
+          repository: ChatScript/ChatScript
+          ref: 9f5eec4736ba22bd992a6498c1e0052e2a795125
+          path: upstream-chatscript
+          persist-credentials: false
+      - run: python native_benchmark.py --chatscript upstream-chatscript --output native-results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-conversation-comparison
+          path: native-results/

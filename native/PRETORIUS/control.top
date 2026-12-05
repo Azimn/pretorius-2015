@@ -16,6 +16,7 @@ pretorius
 topic: ~p_control system ()
 u: (%input<%userfirstline) gambit(~p_social)
 u: ()
+    $currenttopic = %topic
     if (%response == 0) { nofail(TOPIC ^rejoinder()) }
     if (%response == 0) { nofail(TOPIC ^respond(~p_direct)) }
     if (%response == 0)
@@ -28,5 +29,5 @@ u: ()
             if (%response != 0) { ^end(RULE) }
         }
     }
-    if (%response == 0) { nofail(TOPIC ^respond(%topic)) }
+    if (%response == 0) { nofail(TOPIC ^respond($currenttopic)) }
     if (%response == 0) { ^repeat() P2015_NO_MATCH }

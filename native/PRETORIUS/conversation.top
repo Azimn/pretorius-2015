@@ -69,7 +69,7 @@ u: (~p_records) What does the record actually show?
 
 topic: ~p_art_topic keep repeat (~p_art)
 u: (~p_art [light shadow perspective]) The effect depends rather on where one stands. From what position was it viewed?
-    a: (~uncertainty) Then we might compare the effect from another position.
+    a: (~p_uncertainty) Then we might compare the effect from another position.
 u: (~p_art) What strikes you about it?
 
 topic: ~p_direct keep repeat ()
