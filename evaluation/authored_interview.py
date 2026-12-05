@@ -29,13 +29,21 @@ def main():
     out=a.output.resolve();out.mkdir(parents=True,exist_ok=True)
     for name in ("LOGS","USERS","TMP","TOPIC","VERIFY"): (cs/name).mkdir(exist_ok=True)
     shutil.copytree(ROOT/"authored"/"RAWDATA",cs/"RAWDATA",dirs_exist_ok=True)
+    # The pinned executable has successfully built the stock filesHarry.txt.
+    # Reuse that known entry-point name in this disposable checkout, not the
+    # live learner or upstream repo. Keep an explicit root-level copy as well.
+    filelist="RAWDATA/PRETORIUSREF/control.top\nRAWDATA/PRETORIUSREF/topics.top\n"
+    (cs/"RAWDATA"/"filesHarry.txt").write_text(filelist,encoding="utf-8")
+    (cs/"filesHarry.txt").write_text(filelist,encoding="utf-8")
+    for rel in filelist.splitlines(): assert (cs/rel).is_file(),rel
+    print("Build root:",cs,"file list:",(cs/"filesHarry.txt").read_text(),flush=True)
     exe=cs/"BINARIES"/"LinuxChatScript64";exe.chmod(exe.stat().st_mode|0o111)
     with (out/"build.log").open("w") as log:
-        result=subprocess.run([str(exe),"local","build1=filesPretoriusRef.txt"],cwd=cs,stdin=subprocess.DEVNULL,stdout=log,stderr=subprocess.STDOUT,timeout=180)
+        result=subprocess.run([str(exe),"local","build1=filesHarry.txt"],cwd=cs,stdin=subprocess.DEVNULL,stdout=log,stderr=subprocess.STDOUT,timeout=180)
     print((out/"build.log").read_text(errors="replace"),flush=True)
     if result.returncode:
         # Preserve compiler diagnostics, normally written in LOGS rather than stdout.
-        for f in (cs/"LOGS").glob("*.txt"):
+        for f in list((cs/"LOGS").glob("*.txt"))+list((cs/"USERS").glob("*build*log*.txt")):
             shutil.copy2(f,out/("compiler-"+f.name))
             print(f.name,f.read_text(errors="replace")[-16000:],flush=True)
         raise RuntimeError("Authored ChatScript build returned "+str(result.returncode))
