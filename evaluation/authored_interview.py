@@ -28,9 +28,13 @@ def main():
     p.add_argument("--semantic",action="store_true")
     p.add_argument("--probe-file",type=Path)
     p.add_argument("--diagnostics",action="store_true")
+    p.add_argument("--native-route-trace", action="store_true",
+                   help="Record native rule IDs for a synthetic batch without changing replies")
     p.add_argument("--dialogue-repair",action="store_true")
     p.add_argument("--donor-batch",action="store_true")
     p.add_argument("--scene-batch",action="store_true")
+    p.add_argument("--general-layer",action="store_true",
+                   help="Opt in to the imported native general speech-act families")
     p.add_argument("--interactive",action="store_true")
     p.add_argument("--proposition-visit", action="store_true",
                    help="Opt-in proposition and initiative layer; preserves other controls")
@@ -39,6 +43,10 @@ def main():
     p.add_argument("--port", type=int, default=1025)
     p.add_argument("--engine",type=Path,help="Explicit engine executable, e.g. source-built ChatScript")
     a=p.parse_args()
+    if a.general_layer:
+        a.scene_batch = True
+    if a.native_route_trace and (a.interactive or a.diagnostics):
+        p.error("--native-route-trace is for isolated batch evaluation only")
     if a.proposition_visit and not (a.scene_batch and a.interactive):
         p.error("--proposition-visit requires --scene-batch --interactive")
     if a.idle_seconds < 0:
@@ -64,6 +72,34 @@ def main():
         shutil.copy2(scene/"scenes.top",cs/"RAWDATA"/"PRETORIUSREF"/"scenes.top")
         shutil.copy2(scene/"control.top",cs/"RAWDATA"/"PRETORIUSREF"/"control.top")
         filelist="RAWDATA/PRETORIUSREF/scenes.top\n"+filelist
+    if a.general_layer:
+        general=ROOT/"authored"/"dialogue"/"general"
+        raw=cs/"RAWDATA"/"PRETORIUSREF"
+        shutil.copy2(general/"integrated_control.top",raw/"control.top")
+        for name in ("general.top","social.top"):
+            shutil.copy2(general/name,raw/name)
+        filelist="RAWDATA/PRETORIUSREF/general.top\nRAWDATA/PRETORIUSREF/social.top\n"+filelist
+    route_log = cs/"TMP"/"p15-route.txt"
+    if a.native_route_trace:
+        route_log.unlink(missing_ok=True)
+        control_file = cs/"RAWDATA"/"PRETORIUSREF"/"control.top"
+        ctl = control_file.read_text(encoding="utf-8")
+        marker = "$cs_control_main = ~ref_control"
+        if marker not in ctl:
+            raise RuntimeError("Route instrumentation requires the expected authored controller")
+        if a.general_layer:
+            marker = "$cs_control_post = ~ref_general_post"
+            if marker not in ctl:
+                raise RuntimeError("General-layer trace requires the normal post-pass")
+            ctl = ctl.replace(marker, "$cs_control_post = ~ref_route_trace", 1)
+            ctl += ('\ntopic: ~ref_route_trace system ()\nt: () '
+                    'if (%response == 0) { ^log(FILE TMP/p15-route.txt %user %input POST_FALLBACK "\\n") } '
+                    'else { ^log(FILE TMP/p15-route.txt %user %input ^responseruleid(-1) "\\n") } '
+                    'nofail(TOPIC ^gambit(~ref_general_post))\n')
+        else:
+            ctl = ctl.replace(marker, marker+"\n$cs_control_post = ~ref_route_trace", 1)
+            ctl += '\ntopic: ~ref_route_trace system ()\nt: ^log(FILE TMP/p15-route.txt %user %input ^responseruleid(-1) "\\n")\n'
+        control_file.write_text(ctl, encoding="utf-8")
     for base in (cs,cs/"RAWDATA"):
         (base/"filesPretoriusRef.txt").write_text(filelist,encoding="utf-8")
     exe=a.engine.resolve() if a.engine else cs/"BINARIES"/"LinuxChatScript64"
@@ -92,6 +128,8 @@ def main():
         raise RuntimeError("Source-engine compiler returned "+str(result.returncode))
     if not buildmap.exists() or "~ref_occupation" not in buildmap.read_text(errors="replace").lower():
         raise RuntimeError("Compiler did not generate the reference topic map")
+    if a.general_layer and "~ref_general_fallback" not in buildmap.read_text(errors="replace").lower():
+        raise RuntimeError("Compiler did not generate the general-layer topic map")
     shutil.copy2(buildmap,out/"compiled-map.txt")
     server_args=[str(exe),"port="+str(a.port),"interface=127.0.0.1","nodebug"]
     if a.diagnostics:
@@ -146,6 +184,10 @@ def main():
                         rows.append(row);print(json.dumps(row,ensure_ascii=False),flush=True)
                 finally: d.close()
             (out/"interviews.json").write_text(json.dumps(rows,indent=2),encoding="utf-8")
+            if a.native_route_trace:
+                if not route_log.exists():
+                    raise RuntimeError("No native route evidence recorded")
+                shutil.copy2(route_log,out/"native-routes.txt")
             assert any("septimus" in x["authored"].lower() or "scientist" in x["authored"].lower() or "research" in x["authored"].lower() for x in rows), "No evidence custom authoring was loaded"
         finally:
             proc.terminate()
