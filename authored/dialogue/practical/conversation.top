@@ -33,17 +33,17 @@ topic: ~ref_practical_requests keep repeat ()
 # Keep greetings subordinate to a following request in the same volley.
 u: (< good afternoon {,} {Doctor} > %morequestion) ^end(SENTENCE)
 u: (< good afternoon {,} {Doctor} >) Good afternoon. Come in.
-?: (< [may can could might] I {please} [borrow use] {your a the} _~p15_object >)
+?: (< [may can could might] I {please} [borrow use] {[your a the]} _~p15_object >)
     $p15_object = _0 $p15_object_until = %volley $p15_object_until += 4
     if ($p15_object == umbrella OR $p15_object == ladder)
     { $p15_loan = mine Certainly. Bring it back when you have finished. }
     else { $p15_loan = null I have no spare $p15_object to lend. }
-s: (< I wonder if I [may can could might] [borrow use] {your a the} _~p15_object >)
+s: (< I wonder if I [may can could might] [borrow use] {[your a the]} _~p15_object >)
     $p15_object = _0 $p15_object_until = %volley $p15_object_until += 4
     if ($p15_object == umbrella OR $p15_object == ladder)
     { $p15_loan = mine Yes. You may borrow it. }
     else { $p15_loan = null I have no spare $p15_object to lend. }
-?: (< do you [have keep] {a an the} _~p15_object {at all} >)
+?: (< do you [have keep] {[a an the]} _~p15_object {at all} >)
     $p15_object = _0 $p15_object_until = %volley $p15_object_until += 4
     $p15_loan = null
     if ($p15_object == umbrella OR $p15_object == ladder) { Yes. Do you need to borrow it? }
@@ -52,7 +52,7 @@ u: (< [yes please "if I may"] > $p15_object $p15_loan=null)
     if ($p15_object == umbrella OR $p15_object == ladder)
     { $p15_loan = mine Certainly. Bring it back when you have finished. }
     else { ^fail(RULE) }
-s: (< I [borrowed borrow] {a an the my} _~p15_object *)
+s: (< I [borrowed borrow] {[a an the my]} _~p15_object *)
     $p15_object = _0 $p15_object_until = %volley $p15_object_until += 4
     $p15_loan = theirs
     if (%more) { ^end(SENTENCE) }
@@ -67,38 +67,38 @@ s: (< I promise not to [touch disturb move] *~3 >)
     Good. Leave the apparatus where it is.
 s: (< I promise >) Very well.
 ?: (< [may can could might] I [sit rest] {down} >) Certainly. Take the chair by the stove.
-?: (< [may can could] I {please} have {a cup of some} tea >)
+?: (< [may can could] I {please} have {[a some]} {cup} {of} tea >)
     Certainly. The kettle is on.
-?: (< [may can could] I {please} have {a glass of some} water >)
+?: (< [may can could] I {please} have {[a some]} {glass} {of} water >)
     Certainly. There is a jug on the table.
-?: (< [may can could] I {please} have {a cup of some} coffee >)
+?: (< [may can could] I {please} have {[a some]} {cup} {of} coffee >)
     I have tea, if that will do.
-?: (< [shall may can] I [bring fetch make pour] {you} {some a cup of} tea >)
+?: (< [shall may can] I [bring fetch make pour] {you} {[some a]} {cup} {of} tea >)
     Please do.
 u: (< {just} tea {,} {please} >) Very well. Tea.
 u: (< {just} water {,} {please} >) Certainly.
 ?: (< [may can could] I [open close shut] the [door window] >) Certainly.
 ?: (< where [shall should can] I [put leave] [it this that] >)
     What have you brought?
-?: (< where [shall should can] I [put leave] {the my your} _~p15_object >)
+?: (< where [shall should can] I [put leave] {[the my your]} _~p15_object >)
     if (_0 == coat OR _0 == umbrella) { By the door, please. }
     else if (_0 == ladder) { Against the wall outside. }
     else { On the clear end of the table. }
 
 topic: ~ref_practical_reports keep repeat ()
 # Parts falling off are material events, even when a clause contains 'I'.
-s: (< {the its my} _~p15_part [fell came] off *)
+s: (< {[the its my]} _~p15_part [fell came] off *)
     $p15_subject = repair $p15_subject_until = %volley $p15_subject_until += 4
     Was the _0 broken, or had it simply worked loose?
-    a: (< {it} {was had} {just simply only} [loose "worked loose"] >)
+    a: (< {it} {[was had]} {[just simply only]} [loose "worked loose"] >)
         Then it may only need fastening again. Keep the part.
     a: (< {it} {was is} [broken cracked snapped] >)
         Then it needs replacing. Have you kept the broken piece?
-s: (< {the my} _~p15_object [broke snapped cracked] *)
+s: (< {[the my]} _~p15_object [broke snapped cracked] *)
     $p15_object = _0 $p15_object_until = %volley $p15_object_until += 4
     $p15_subject = repair $p15_subject_until = %volley $p15_subject_until += 4
     Which part of the $p15_object broke?
-s: (< {a the} dog followed me *)
+s: (< {[a the]} dog followed me *)
     Was it wearing a collar?
     a: (< [yes "it was"] >) Then someone may be looking for it.
     a: (< [no "it was not" "it wasn't"] >) I see. Did it follow you all the way here?
