@@ -136,6 +136,7 @@ class Doctor:
                     self.set_context(speaker,learned["label"])
                 else:
                     m=re.fullmatch(r"(?:what (?:is|are)|tell me about|have you heard of|do you know|do you remember) (.+?)[?!.]?",text,re.I)
+                    if any(re.fullmatch(pattern,text,re.I) for pattern,_ in SEED): m=None
                     if m and valid_term(clean(m[1])):
                         term=clean(m[1])
                         reply=self.pick((f"What is {term}?",f"I am not acquainted with {term}. Will you explain?",f"{term}? I don't believe I know it. Tell me about it."),speaker)

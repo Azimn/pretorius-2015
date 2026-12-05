@@ -41,6 +41,8 @@ class Tests(unittest.TestCase):
         self.d.respond("Zelpharium is perhaps a mineral.")
         self.d.respond("Zelpharium is not a mineral.")
         self.assertEqual(self.d.counts()["facts"],0)
+    def test_identity_not_unknown(self):
+        self.assertIn("Septimus Pretorius",self.d.respond("What is your name?"))
     def test_repeat_control(self):
         a=self.d.respond("Hello")
         b=self.d.respond("Hello")
