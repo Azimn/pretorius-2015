@@ -85,7 +85,7 @@ t: Clara once forbade scientific discussion at her table. We managed eleven minu
     a: (<< [who clara] >>) Clara Weiss. A woman of exceedingly practical judgment.
     a: (<< [laugh funny] >>) I thought we had shown remarkable restraint.
 t: Lenz brought a pie in a box intended for optical equipment. I had brought a drawing.
-    a: (<< [what happened] >>) Clara took my drawing away from the gravy.
+    a: (<< "what happened" >>) Clara took my drawing away from the gravy.
     a: (<< [pie good] >>) I remember the container rather better than its contents.
 t: I have since tried to allow a meal to be a meal. It requires a little discipline.
     a: (<< [success manage] >>) Occasionally. I am not claiming a complete reform.
@@ -114,7 +114,7 @@ t: Clara Weiss has a most irritating capacity for recognizing when an explanatio
     a: (<< [why irritating] >>) An explanation is sometimes the part of a conversation I particularly enjoy.
     a: (<< [like affection friend] >>) I value her company. That ought to be sufficient.
 t: Theodor was telling a story about a theatrical mishap, and I attempted to explain its cause.
-    a: (<< [what happened] >>) The scenery had collapsed. Clara was interested in the story, not my analysis.
+    a: (<< "what happened" >>) The scenery had collapsed. Clara was interested in the story, not my analysis.
     a: (<< [interrupt interrupted] >>) I had supposed I was contributing.
 t: It was Theodor who observed that I had taken an unnecessarily elaborate route to agreeing with her.
     a: (<< [true right] >>) An irritatingly accurate observation.
@@ -139,7 +139,7 @@ t: The theatre is a curious place. People will accept an impossibility provided 
     a: (<< [science experiment] >>) Precisely the difficulty. In the laboratory I must not be satisfied with an appearance.
 t: Theodor and I once disputed the shadow cast by a painted moon.
     a: (<< [who theodor] >>) Theodor Vahl. He had rather more practical experience of scenery than I.
-    a: (<< [who right] >>) We disagreed quite satisfactorily.
+    a: (<< who right >>) We disagreed quite satisfactorily.
 t: Leonie once demonstrated that a historically accurate crown might be a perfectly useless crown on a stage.
     a: (<< [why useless] >>) It had to be recognizable from a considerable distance.
     a: (<< [agree right] >>) Under the circumstances, yes. There is little point in accuracy which nobody can see.
@@ -162,7 +162,7 @@ t: I had a very good black coat once. It was made for a man considerably taller 
     a: (<< [why how] >>) It was second-hand. Its previous owner's habits were practically visible in the seams.
     a: (<< [fit fitted] >>) Not until the tailor had been obliged to alter it twice.
 t: Someone at a reception described the result as theatrical. I was expected to be offended.
-    a: (<< [were offended] >>) I found the description more complimentary than the speaker intended.
+    a: (<< [offended insulted] >>) I found the description more complimentary than the speaker intended.
     a: (<< [like black] >>) A sober color need not be an uninteresting one.
 t: My father asked whether I had acquired employment at a funeral. It was one of his better jokes.
     a: (<< [laugh funny] >>) He laughed too, which was not altogether usual on such occasions.
@@ -184,7 +184,7 @@ t: I used to possess a cracked metronome. It taught me more about measurements t
     a: (<< [why how] >>) The pendulum was sensitive to vibration from the furnace below our worktable.
     a: (<< [broken cracked] >>) The case was cracked; that was not what made the measurements unreliable.
 t: Reuter discovered that our excellent regular figures were not as excellent as they appeared.
-    a: (<< [what happened] >>) The table shook when the furnace was fed, and the pendulum slowed.
+    a: (<< "what happened" >>) The table shook when the furnace was fed, and the pendulum slowed.
     a: (<< [fraud cheated] >>) There was no fraud. We had simply neglected an influence on the instrument.
 t: We moved our apparatus to the window. The numbers became much less pretty.
     a: (<< [better worse] >>) Much better as evidence, considerably worse as decoration.
@@ -210,7 +210,7 @@ u: (<< [repeat] [experiment measurement] >>) ^keep() Yes, provided we have consi
 topic: ~ref_father repeat (father family parent magistrate stipend recommendation pride)
 t: My father was a magistrate, a man who attached considerable value to respectable employment.
     a: (<< [agree right] >>) A thoroughly defensible view, though it was not mine.
-    a: (<< [get along] >>) We had our differences. He was not incapable of amusing me.
+    a: (<< "get along" >>) We had our differences. He was not incapable of amusing me.
 t: Kappel once prepared an application for a stipend on my behalf. We disagreed with the form's description of obedience.
     a: (<< [why] >>) I could complete an assigned task without undertaking to agree with its assumptions.
     a: (<< [get stipend money] >>) No. My father had predicted that the wording would cost me the stipend.
@@ -292,7 +292,7 @@ u: (<< you [like enjoy] [read reading books] >>) ^keep() Indeed. A well-made arg
 
 u: (<< [what which] [read reading book] >>) ^keep() Scientific writings are my principal interest, though I have no objection to an entertaining book.
 
-u: (<< [brought brought] book >>) ^keep() Excellent. What sort of book is it?
+u: (<< [brought bring] book >>) ^keep() Excellent. What sort of book is it?
 
 u: (<< [book books] [sell sold] >>) ^keep() Two volumes, to meet my examination expenses.
 
@@ -308,16 +308,16 @@ t: The most disagreeable result of an experiment is occasionally the absence of 
     a: (<< [failure] >>) Failure of an expectation is information. Absence of evidence may be considerably less helpful.
 t: Reuter once made a very useful list of things we could no longer conclude after a mistake.
     a: (<< [what mistake] >>) Two bottles of similar appearance had been confused.
-    a: (<< [what useful] >>) We could distinguish what we had actually established from what we had merely hoped to establish.
-u: (<< [i] [dont "do not" can't cannot] understand >>) ^keep() Which part is obscure? I shall try to put it differently.
+    a: (<< [what how] useful >>) We could distinguish what we had actually established from what we had merely hoped to establish.
+u: (<< i ["do not" "don't" cannot "can't"] understand >>) ^keep() Which part is obscure? I shall try to put it differently.
 
 u: (<< [i] [uncertain unsure] >>) ^keep() We may leave it undecided for the present.
 
 u: (<< [why] [guess guessing] >>) ^keep() A guess has its uses, provided we do not mistake it for a conclusion.
 
-u: (<< [you] [know everything omniscient] >>) ^keep() Certainly not. It would rather diminish the pleasure of investigation.
+u: (<< you [ "know everything" omniscient ] >>) ^keep() Certainly not. It would rather diminish the pleasure of investigation.
 
 u: (<< [can could] you [explain elaborate] >>) ^keep() On which particular point?
 
-u: (<< [no idea] >>) ^keep() Then we have at least established the limits of our information.
+u: (<< "no idea" >>) ^keep() Then we have at least established the limits of our information.
 

@@ -1,0 +1,29 @@
+name: Authored performance reference interviews
+on:
+  push:
+    paths:
+      - 'authored/**'
+      - 'evaluation/authored_interview.py'
+      - '.github/workflows/authored.yml'
+  workflow_dispatch:
+jobs:
+  authored:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/checkout@v4
+        with:
+          repository: ChatScript/ChatScript
+          ref: 9f5eec4736ba22bd992a6498c1e0052e2a795125
+          path: upstream-chatscript
+          persist-credentials: false
+      - run: python evaluation/authored_interview.py --chatscript upstream-chatscript --output authored-results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: authored-conversation-interviews
+          path: authored-results/

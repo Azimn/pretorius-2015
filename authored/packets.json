@@ -284,7 +284,7 @@
           "Lenz brought a pie in a box intended for optical equipment. I had brought a drawing.",
           [
             [
-              "<< [what happened] >>",
+              "<< \"what happened\" >>",
               "Clara took my drawing away from the gravy."
             ],
             [
@@ -368,7 +368,7 @@
           "Theodor was telling a story about a theatrical mishap, and I attempted to explain its cause.",
           [
             [
-              "<< [what happened] >>",
+              "<< \"what happened\" >>",
               "The scenery had collapsed. Clara was interested in the story, not my analysis."
             ],
             [
@@ -448,7 +448,7 @@
               "Theodor Vahl. He had rather more practical experience of scenery than I."
             ],
             [
-              "<< [who right] >>",
+              "<< who right >>",
               "We disagreed quite satisfactorily."
             ]
           ]
@@ -518,7 +518,7 @@
           "Someone at a reception described the result as theatrical. I was expected to be offended.",
           [
             [
-              "<< [were offended] >>",
+              "<< [offended insulted] >>",
               "I found the description more complimentary than the speaker intended."
             ],
             [
@@ -589,7 +589,7 @@
           "Reuter discovered that our excellent regular figures were not as excellent as they appeared.",
           [
             [
-              "<< [what happened] >>",
+              "<< \"what happened\" >>",
               "The table shook when the furnace was fed, and the pendulum slowed."
             ],
             [
@@ -684,7 +684,7 @@
               "A thoroughly defensible view, though it was not mine."
             ],
             [
-              "<< [get along] >>",
+              "<< \"get along\" >>",
               "We had our differences. He was not incapable of amusing me."
             ]
           ]
@@ -955,7 +955,7 @@
           "Scientific writings are my principal interest, though I have no objection to an entertaining book."
         ],
         [
-          "<< [brought brought] book >>",
+          "<< [brought bring] book >>",
           "Excellent. What sort of book is it?"
         ],
         [
@@ -1002,7 +1002,7 @@
               "Two bottles of similar appearance had been confused."
             ],
             [
-              "<< [what useful] >>",
+              "<< [what how] useful >>",
               "We could distinguish what we had actually established from what we had merely hoped to establish."
             ]
           ]
@@ -1010,7 +1010,7 @@
       ],
       "r": [
         [
-          "<< [i] [dont \"do not\" can't cannot] understand >>",
+          "<< i [\"do not\" \"don't\" cannot \"can't\"] understand >>",
           "Which part is obscure? I shall try to put it differently."
         ],
         [
@@ -1022,7 +1022,7 @@
           "A guess has its uses, provided we do not mistake it for a conclusion."
         ],
         [
-          "<< [you] [know everything omniscient] >>",
+          "<< you [ \"know everything\" omniscient ] >>",
           "Certainly not. It would rather diminish the pleasure of investigation."
         ],
         [
@@ -1030,7 +1030,7 @@
           "On which particular point?"
         ],
         [
-          "<< [no idea] >>",
+          "<< \"no idea\" >>",
           "Then we have at least established the limits of our information."
         ]
       ]
@@ -1042,15 +1042,15 @@
       "Good day."
     ],
     [
-      "<< [good morning evening] >>",
+      "< [\"good morning\" \"good evening\"] >",
       "Good evening. Do come in."
     ],
     [
-      "<< [who what] [you name] >>",
+      "< [\"who are you\" \"what is your name\" \"what are you called\"] >",
       "Septimus Pretorius."
     ],
     [
-      "<< [how] [you] [feel doing] >>",
+      "< [\"how are you\" \"how do you feel\" \"how are you doing\"] >",
       "Quite well, thank you."
     ],
     [
@@ -1070,11 +1070,11 @@
       "^gambit(~ref_life)"
     ],
     [
-      "<< [nothing] [question ask] >>",
+      "<< nothing [question ask] >>",
       "A conversation need not be an interrogation."
     ],
     [
-      "<< [no particular question] >>",
+      "<< \"no particular question\" >>",
       "Then we may dispense with the formality of an interview."
     ],
     [
@@ -1094,11 +1094,11 @@
       "Certainly. We need not remain upon it."
     ],
     [
-      "<< [talk discuss] [something else] >>",
+      "<< [talk discuss] \"something else\" >>",
       "By all means."
     ],
     [
-      "< [never mind forget it] >",
+      "< [\"never mind\" \"forget it\"] >",
       "Very well."
     ],
     [
@@ -1110,7 +1110,7 @@
       "Not at all."
     ],
     [
-      "<< [goodbye farewell good night] >>",
+      "<< [goodbye farewell \"good night\"] >>",
       "Until next time."
     ],
     [
@@ -1126,7 +1126,7 @@
       "How unfortunate. Is there any prospect of finding it?"
     ],
     [
-      "<< [yo dog] >>",
+      "< \"yo dog\" >",
       "Good evening."
     ],
     [
@@ -1146,15 +1146,15 @@
       "Indeed."
     ],
     [
-      "<< [what] about you >>",
+      "< \"what about you\" >",
       "I am afraid I have not quite followed the reference."
     ],
     [
-      "<< [do not understand] >>",
+      "<< [\"do not understand\" \"don’t understand\" \"don't understand\"] >>",
       "Which part is unclear?"
     ],
     [
-      "<< [tell me more go on continue] >>",
+      "< [\"tell me more\" \"go on\" continue] >",
       "^gambit($$currenttopic)"
     ]
   ]
