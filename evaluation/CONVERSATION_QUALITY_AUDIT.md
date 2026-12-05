@@ -30,3 +30,32 @@ These examples were selected to diagnose failures, not estimate their population
 5. Use independent human reviewers and anonymized transcript comparison for naturalness, relevance, context continuity, initiative and character voice, scored separately. Include basic factual grounding and resource use as separate measures. Do not collapse these into a single score. Record disagreement. No numerical threshold or experimental claim is set here.
 
 No additional cognitive organ or expansion of the historical curriculum is required to begin this milestone. The thirty-five-event historical pilot should remain a regression control while conversational quality is improved. Do not train on evaluation prompts. Do not restart full lifetime simulation until representative conversational failures have been repaired and improvement demonstrated on new material.
+
+## December 4 follow-up: independent predecessor comparison and engine blockers
+
+The following are selected actual failures, not constructed examples. Source: historical PARRY comparison https://github.com/Azimn/pretorius-2015/actions/runs/47472005849 . The 35-event Python checkpoint is the developed control, with learning disabled. PARRY is a different character; these comparisons concern conversational function rather than whether Pretorius should imitate PARRY's personality.
+
+| Input | Actual Pretorius | Actual PARRY (case normalized) | Diagnosis and next authoring action |
+|---|---|---|---|
+| What do you do for a living? | I cannot say that I know. What do you mean? | I work at Sears. | Missing self-disclosure: write specific occupation answer variants and associated interests. |
+| What interests you? | I should prefer not to guess. What is it? | I enjoy horseracing. | No personal topic repertoire; provide enduring preoccupations as speakable material. |
+| Tell me more. | Well then, what aspect interests you? | I went to the track at Bay Meadows a while back. | No preceding proposition to elaborate; add short ordered anecdote gambits with context-dependent continuation. |
+| Would you like some tea? | I cannot say that I know. What do you mean? | Well, I don't know. | Neither handles hospitality convincingly here. Write direct accept/decline responses; distinguish offer from factual question. |
+| I brought a book. | May I ask what you intend to do with a book? | So? | Both miss the social move. Use acknowledgment and follow-up appropriate to a gift or conversational object. |
+| Never mind. | That is unfamiliar to me. Tell me about it. | Anything else? | Topic abandonment misclassified as unfamiliar fact; end the thread. |
+| What would you like to discuss? | I cannot say that I know. What do you mean? | I went to the track at Bay Meadows a while back. | Lacks initiative; allow selected character concerns to start a topic. |
+| Goodbye. | Goodbye. Do call again. | I used to go to the track every week. | Existing Pretorius succeeds; PARRY overcommits to its preferred subject. Keep exits and do not make all questions pivot to the character's obsessions. |
+
+These diagnoses are based on the actual responses, not proof of a particular unobserved internal failure. The next iteration is writing and testing conversational routes, not adding an organ. In addition to the established naturalness dimensions, inspect whether the mature voice can sustain dry wit, theatrical arguments, anger at theological prohibition, poetic observations, reserve, affection and plain ordinary speech. Do not make profanity or poetry universal defaults. A recognizably situated brief reply may be better than a brilliant irrelevant line.
+
+### Native execution status
+
+- 14.1 bundled build: runs 47473212680 and 47473372095, internal build exit 4 even with file list present; the observed symptom is consistent with file lookup, but its underlying cause remains unresolved.
+- 14.1 interactive compiler: run 47473954527, timeout before verified map; no dialogue.
+- 14.1 source build: run 47474284686, fatal missing curl/curl.h; compilation did not reach authored topics. Added libcurl build dependency. This does not resolve earlier compiler errors by itself.
+- 13.4 official release is a distinct compatibility candidate, pinned to 8ff9006b5ddee13a067a39285ba50744f6ba7089. No claim it is superior. The latest official release and master are 14.1 (May 6, 2024). https://github.com/ChatScript/ChatScript/releases
+- RiveScript Python 1.15.0 portable comparison uses the original existing interpreter, not a new cognitive engine. First run 47474886674 failed importing six; pinned the upstream six dependency. This is a narrower linguistic reference, not a full ChatScript port. Raw transcripts, not merely positive test assertions, are the next gate.
+
+### Revised development approach
+
+Preserve the 13-packet baseline; expanded native repertoire combines 29 subject packets, 86 gambits, 253 responders and 204 rejoinders (543 entries). The portable reference has 219 direct triggers and 483 contextual triggers; many entries reuse the same authored lines. Neither inventory is evidence of improvement. New fictional adult anecdotes are authorized, while the film remains the sole canon. No new childhood or abusive developmental scenes. Maintain the existing learner as a separate control. New public probes test theological disagreement, poetry, private relationships, ordinary offers, conversational repairs, and interlocutor-specific plain speech. They are development probes, not a held-out or blinded assessment. Do not tune the final quality benchmark on them.
