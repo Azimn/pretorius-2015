@@ -45,7 +45,7 @@
   },
   "clock": {
     "open": "The clock stopped on the mantel. It ticked again when I tilted the case. I had wound it that morning.",
-    "entry": ["mantel clock", "stopped clock", "the clock stopped", "clock story"],
+    "entry": ["mantel clock", "stopped clock", "the clock stopped", "clock story", "clock"],
     "native_anchor": [],
     "entities": {
       "clock": ["clock", "timepiece", "case", "it"],

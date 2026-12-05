@@ -180,7 +180,11 @@ def assess(text: str, case: dict) -> tuple[Assessment, ...]:
     entities = case.get("entities", {})
     for chunk, question, separator in clauses[:16]:
         normalized = _words(re.sub(r"^\s*(?:no|yes|well|right),\s*", "", chunk))
-        if not normalized or _NON_CLAIM.search(normalized):
+        # A conversational repair or a comparison is not a direct assertion
+        # of its referenced alternative. Leave unsupported scope unresolved.
+        disavowal = re.search(r"\b(?:not|never) (?:saying|claiming|asserting|suggesting|arguing)\b", normalized)
+        comparison = re.search(r"\b(?:more|less|rather|likelier|better|worse)\b.*\bthan\b|\btoo elaborate\b", normalized)
+        if not normalized or _NON_CLAIM.search(normalized) or disavowal or comparison:
             inherit = None
             inherit_negation = False
             continue

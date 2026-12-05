@@ -28,6 +28,25 @@ class TrialVisitTests(unittest.TestCase):
         self.assertIn("hand", reply)
         self.assertEqual(trace["kind"], "evidence_followup")
 
+    def test_interruption_and_explicit_return_preserve_assessment(self):
+        self.t.reply("Tell me about the stopped clock.", 1)
+        self.t.reply("Perhaps something jammed.", 2)
+        self.t.reply("By the way, how do you take your tea?", 3)
+        reply, trace = self.t.reply("Back to the clock; which explanation?", 4)
+        self.assertEqual(trace["kind"], "resumed")
+        self.assertIn("tilted", reply)
+        _, trace = self.t.reply("Back to the clock: maybe a spring failed.", 5)
+        self.assertEqual(trace["assessments"][0]["hypothesis"], "lost_power")
+
+    def test_a_disavowal_is_not_the_referenced_proposition(self):
+        self.t.reply("Tell me about the mirror.", 1)
+        _, trace = self.t.reply("I'm not claiming there were two women.", 2)
+        self.assertNotEqual(trace["kind"], "proposition")
+
+    def test_genuine_farewell_overrides_prior_argument(self):
+        _, trace = self.t.reply("That still seems plausible. Good night, Doctor.", 2)
+        self.assertEqual(trace["kind"], "farewell")
+
     def test_idle_is_bounded_and_stops_after_departure(self):
         self.t.reply("Tell me about the mirror.", 0)
         self.t.reply("Perhaps another woman stood there.", 1)

@@ -10,9 +10,10 @@ from time import monotonic
 from proposal_semantics import assess
 
 CASE_PATH = Path(__file__).parent / "authored/dialogue/scenes/proposition_cases.json"
-CLOSE = re.compile(r"^(?:good ?night|goodbye|farewell)\b|\b(?:i must be going|i ought to be going)\b", re.I)
+CLOSE = re.compile(r"(?:^|[.!?]\s*)(?:good ?night|goodbye|farewell)(?:\s*,?\s*doctor)?\s*[.!?]*\s*$|\b(?:i must be going|i ought to be going)\b", re.I)
 DROP = re.compile(r"\b(?:never mind|leave (?:that|it|the .{1,15}) (?:alone|aside)|drop (?:it|that|the subject)|rather not discuss|talk about something else)\b", re.I)
-REOPEN = re.compile(r"\b(?:back to|return to|tell me about|would you (?:tell|describe)|what happened to)\b", re.I)
+REOPEN = re.compile(r"\b(?:back to|return to|tell me about|would you (?:tell|describe)|what happened to|what about your|which explanation)\b", re.I)
+RETURN = re.compile(r"\b(?:back to|return to|which explanation)\b", re.I)
 WHY = re.compile(r"^(?:why[?!. ]*$|(?:what|which) (?:evidence|clue)|(?:what|why) makes you|how (?:would|could|can|did) you (?:tell|know|check)|are you sure)", re.I)
 PIVOT = re.compile(r"\b(?:but first|before that|before we go|by the way|on another subject|before you answer)\b", re.I)
 REPAIR = re.compile(r"\b(?:that's not what i meant|that is not what i meant|you misunderstood|you've misunderstood|i meant something else)\b", re.I)
@@ -29,6 +30,7 @@ class TrialVisit:
         self.known = set()
         self.last = ()
         self.closed = set()
+        self.remembered = {}
         self.stage = 0
         self.quiet_since = 0
         self.idle_seconds = idle_seconds
@@ -102,7 +104,17 @@ class TrialVisit:
             else:
                 return ("Very well. We needn't talk about it.", {"kind": "released"})
         if target and REOPEN.search(q):
-            return self.open(target)
+            if RETURN.search(q) and target in self.remembered and target not in self.closed:
+                self.case = target
+                self.last = self.remembered[target]
+                self.stage = 0
+                self.native_stale = True
+                if not assess(q, self.cases[target]):
+                    _, label, notes = self.describe(self.last[0], self.cases[target])
+                    return ("We were considering " + label + ". " + " ".join(notes),
+                            {"kind": "resumed", "case": target})
+            else:
+                return self.open(target)
 
         if self.case and self.stage > 6:
             self.case = None
@@ -118,12 +130,18 @@ class TrialVisit:
             result = assess(q, case)
             if result:
                 self.last = tuple(result)
+                self.remembered[self.case] = self.last
                 self.stage = 0
                 self.native_stale = True
                 rows = [self.describe(a, case) for a in self.last]
                 if len(rows) > 1:
                     bits = [f"As for {label}: {lead[0].lower()+lead[1:]}" for lead, label, _ in rows]
                     observations = list(dict.fromkeys(note for _, _, notes in rows for note in notes))
+                    # The opening alone cannot account for the hand, but a
+                    # positively proposed double covers that observation jointly.
+                    if any(a.hypothesis == "double" and a.proposition.polarity and a.supports
+                           for a in self.last):
+                        observations = [x for x in observations if x != "It leaves the late hand unexplained."]
                     text = " ".join(bits + observations)
                 else:
                     lead, _, notes = rows[0]

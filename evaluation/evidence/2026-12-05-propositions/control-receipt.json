@@ -1,0 +1,9 @@
+{
+  "prior": "evaluation/evidence/2026-12-05-donor-context/matched-replies.jsonl",
+  "prior_sha256": "12605f40728481923a8ba7b82052e29fc103f5e58578d1adcc1e875d7de4024f",
+  "inputs": 404,
+  "unchanged": 404,
+  "case_store": "fresh",
+  "reply_rows_sha256": "687352d0a88c0b403437a56f6b82f07b3f00a7e3f1c50026b2836db33688ed42",
+  "mode": "prior native scene control, proposition flag off"
+}
