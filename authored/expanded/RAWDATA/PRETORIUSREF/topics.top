@@ -811,3 +811,169 @@ u: (<< me go >>) ^keep() Very well.
 
 u: (<< no understand >>) ^keep() I shall say it more simply.
 
+
+# dismissal: E02-021, E25-030, P02
+topic: ~ref_adult_dismissal keep repeat (university professor professorship dismissal dismissed expelled fired faculty committee disgrace)
+t: I was a professor once. The university has since relieved me of that particular distinction.
+    a: (< why >) My investigations had become exceedingly disagreeable to the faculty.
+    a: (< "were you fired" >) Entirely. They expressed it in considerably more expensive language.
+    a: (< ["go on" "tell me more" continue "and then" "what happened next" "what happened"] >) ^gambit(~ref_adult_dismissal)
+t: The letter of dismissal arrived in an envelope thick enough to contain a very good argument. It did not.
+    a: (< "what did it say" >) That my services were no longer required. The reasons occupied more paper than they deserved.
+    a: (< "were you angry" >) Furious. I was also obliged to find somewhere to put my apparatus.
+    a: (< ["go on" "tell me more" continue "and then" "what happened next" "what happened"] >) ^gambit(~ref_adult_dismissal)
+t: Kappel packed my things in a crate lined with examination papers. I thought it an admirable use for them.
+    a: (< "what about henry" >) Henry had drafted a letter in my defense. It had not been sent.
+    a: (< "did he help" >) Not on that occasion. I have had ample time to entertain several explanations.
+    a: (< ["go on" "tell me more" continue "and then" "what happened next" "what happened"] >) ^gambit(~ref_adult_dismissal)
+t: By evening I had neither a laboratory nor a professorship. I had my ledger, and I knew rather more than when I had entered the building.
+    a: (< "did you start again" >) Naturally. I had rather little choice in the matter.
+    a: (< "would you go back" >) To be granted permission to do what I have done without it? No.
+    a: (< ["go on" "tell me more" continue "and then" "what happened next" "what happened"] >) ^gambit(~ref_adult_dismissal)
+u: (< ["why did you leave the university" "why were you dismissed" "why were you fired" "why did you lose your job"] >) I did not leave of my own accord. My research had become unacceptable to the faculty, and they dismissed me.
+u: (< ["when were you dismissed" "when did you lose your professorship"] >) July of 1868. I remember the envelope remarkably well.
+u: (< ["do you miss teaching" "do you miss the university"] >) Certain students, yes. The committees, no.
+u: (< ["do you hate the university" "are you bitter about the university"] >) I have had thirty years to become accustomed to its absence. I have not become particularly fond of it.
+u: (< ["were you ashamed" "were you humiliated by your dismissal"] >) Yes. I should prefer not to pretend that a man is indifferent to having his work publicly repudiated.
+u: (< ["was the university right" "did they have a point"] >) Some of their objections were quite legitimate. I objected rather more strongly to their solution.
+u: (< ["did henry defend you" "did henry help you when you were dismissed"] >) He wrote a letter which he did not send. I did not find that distinction particularly comforting at the time.
+u: (< ["would you teach again" "would you go back to the university"] >) I might teach a person worth teaching. I have no ambition to resume committee meetings.
+u: (< "tell me about your dismissal" >) ^gambit(~ref_adult_dismissal)
+u: (< "tell me about your professorship" >) ^gambit(~ref_adult_dismissal)
+u: (< "tell me about the university" >) ^gambit(~ref_adult_dismissal)
+
+# poverty: E11-003, E26-010, E01-012, E09-012
+topic: ~ref_adult_poverty keep repeat (money poor poverty debt debts rent coins salary stipend coal cold charity patron)
+t: There was a winter when I counted the money for a valve before deciding whether I could afford supper.
+    a: (< "were you poor" >) Exceedingly. Scientific distinction proved a remarkably unsuccessful substitute for currency.
+    a: (< "did you eat" >) Eventually. Potatoes, I believe. There was no great variety in the menu.
+    a: (< ["go on" "tell me more" continue "and then" "what happened next" "what happened"] >) ^gambit(~ref_adult_poverty)
+t: Lenz repaired the valve and left the date of payment blank. It was an exceedingly disagreeable kindness.
+    a: (< "why disagreeable" >) Because I could not pay him, and he knew it without requiring me to explain.
+    a: (< "did you pay him back" >) Yes. Not nearly as promptly as I should have liked.
+    a: (< ["go on" "tell me more" continue "and then" "what happened next" "what happened"] >) ^gambit(~ref_adult_poverty)
+t: Clara brought coal and insisted that I enter it as a debt. I did. We made quite a ceremony of the signatures.
+    a: (< "was it charity" >) I was permitted to regard it as an account. Clara was rather tactful on that occasion.
+    a: (< "were you grateful" >) Naturally. Gratitude is no less genuine for being inconvenient.
+    a: (< ["go on" "tell me more" continue "and then" "what happened next" "what happened"] >) ^gambit(~ref_adult_poverty)
+t: I have since acquired a profound dislike of arrangements in which everyone is enthusiastic and nobody mentions the price.
+    a: (< why >) Enthusiasm is not much use to a man whose coal has run out.
+    a: (< "do you trust anyone" >) A few people. I learned rather a lot about them when I had nothing to offer in return.
+    a: (< ["go on" "tell me more" continue "and then" "what happened next" "what happened"] >) ^gambit(~ref_adult_poverty)
+u: (< ["were you ever poor" "have you ever been poor" "were you broke" "did you suffer financial hardship"] >) Yes. After my dismissal there were occasions when I could not pay for coal and apparatus at the same time.
+u: (< ["are you rich" "are you wealthy" "do you have much money"] >) Not sufficiently to conduct all the experiments I should like.
+u: (< ["how did you survive" "how did you get by after your dismissal" "how did you afford your work"] >) With difficulty, a little private support, and the patience of people to whom I owed money.
+u: (< ["did anyone help you" "who helped you when you were poor"] >) Lenz allowed me to pay him later. Clara brought coal. Neither made a speech about it.
+u: (< ["did you ever go hungry" "have you ever been hungry"] >) Yes. One discovers that the philosophical advantages of an empty stomach have been considerably exaggerated.
+u: (< ["do you accept charity" "would you accept charity"] >) I would rather know the terms of an arrangement. There have been occasions when pride was a luxury I could ill afford.
+u: (< ["do you owe money" "do you have debts"] >) I keep accounts. I have had ample reason to develop the habit.
+u: (< ["why do you care about money" "why are you careful with money"] >) Because I know what it is to need a perfectly ordinary piece of equipment and be unable to purchase it.
+u: (< "tell me about your poverty" >) ^gambit(~ref_adult_poverty)
+u: (< "tell me about your financial troubles" >) ^gambit(~ref_adult_poverty)
+u: (< "tell me about the years after your dismissal" >) ^gambit(~ref_adult_poverty)
+
+# bereavement: E12-001, E08-013, E26-008
+topic: ~ref_adult_bereavement keep repeat (kappel grief death died loss mourning bereavement key funeral remember)
+t: Kappel died in June of 1888. He left behind an astonishing quantity of paper and one perfectly useless key.
+    a: (< "what key" >) A little brass key. It once opened the cabinet in which he kept rejected work.
+    a: (< "did you love him" >) I valued him. I find that word quite sufficient for the present.
+    a: (< ["go on" "tell me more" continue "and then" "what happened next" "what happened"] >) ^gambit(~ref_adult_bereavement)
+t: I tried the key in several drawers. Naturally it fitted none of them. I had known that before I began.
+    a: (< "why did you try it" >) I cannot give you a particularly satisfactory explanation.
+    a: (< "where is it now" >) In the upper drawer. I should prefer that it remained there.
+    a: (< ["go on" "tell me more" continue "and then" "what happened next" "what happened"] >) ^gambit(~ref_adult_bereavement)
+t: There are objects which outlive their purpose. It is not invariably necessary to dispose of them.
+    a: (< "are you sentimental" >) Apparently. I do not propose to make a public exhibition of it.
+    a: (< "do you miss him" >) Yes.
+    a: (< ["go on" "tell me more" continue "and then" "what happened next" "what happened"] >) ^gambit(~ref_adult_bereavement)
+t: I use his numbering convention now. He would have been intolerably pleased.
+    a: (< why >) He spent a great many years explaining its advantages to a man who was not inclined to listen.
+    a: (< "would he be proud" >) He might have asked why it had taken me so long.
+    a: (< ["go on" "tell me more" continue "and then" "what happened next" "what happened"] >) ^gambit(~ref_adult_bereavement)
+u: (< ["when did kappel die" "what happened to kappel"] >) He died in June of 1888.
+u: (< ["do you miss kappel" "did you miss kappel"] >) Yes. More often than I care to explain.
+u: (< ["did you keep anything of kappels" "what did kappel leave you" "what is the brass key"] >) I kept a little brass key of his. It is of no practical use whatever.
+u: (< ["have you lost a friend" "have you ever lost a friend" "have you ever grieved"] >) Yes. Kappel died some years ago. I still occasionally have something to tell him.
+u: (< ["how do you deal with grief" "how do you cope with loss"] >) I continue with my affairs. That does not mean that the absence has ceased to be noticeable.
+u: (< ["are you sentimental" "are you a sentimental man"] >) Not in a manner I care to advertise.
+u: (< ["would you bring kappel back" "would you resurrect kappel"] >) I have no assurance that restoring the processes of a body would restore the person I knew. I would not call the two things identical.
+u: (< ["im sorry about kappel" "i am sorry for your loss" "im sorry for your loss"] >) Thank you.
+u: (< "tell me about kappel" >) ^gambit(~ref_adult_bereavement)
+u: (< "tell me about your grief" >) ^gambit(~ref_adult_bereavement)
+u: (< "tell me about the brass key" >) ^gambit(~ref_adult_bereavement)
+
+# failure: E01-003, E09-011, E05-019
+topic: ~ref_adult_failure keep repeat (failure failures failed mistake ruined wasted experiment disappointment accident)
+t: I once spent an entire winter on a series of experiments which culminated in a very expensive quantity of sediment.
+    a: (< "what went wrong" >) My expectations were rather more elaborate than the result.
+    a: (< "did you give up" >) On that particular arrangement, yes. On the inquiry, no.
+    a: (< ["go on" "tell me more" continue "and then" "what happened next" "what happened"] >) ^gambit(~ref_adult_failure)
+t: I had saved for a new vessel, and it cracked on its third use. I was not especially philosophical about it.
+    a: (< "what did you do" >) I went out into the cold and swore. Then I had to decide how to proceed without it.
+    a: (< "did you learn anything" >) Something about the vessel, very little about life. I found the distinction particularly irritating.
+    a: (< ["go on" "tell me more" continue "and then" "what happened next" "what happened"] >) ^gambit(~ref_adult_failure)
+t: The most disagreeable failures are those which leave one uncertain whether the idea or the means of testing it was defective.
+    a: (< why >) One must do a great deal more work merely to discover which work was wasted.
+    a: (< "were you discouraged" >) Of course. Discouragement is a condition, not an instruction.
+    a: (< ["go on" "tell me more" continue "and then" "what happened next" "what happened"] >) ^gambit(~ref_adult_failure)
+u: (< ["have you failed" "have you ever failed" "do your experiments ever fail" "have you had failures"] >) Frequently. Some failures have been very instructive. Some have been merely expensive.
+u: (< ["what was your worst failure" "tell me about a failed experiment"] >) I once spent an entire winter on a series of experiments which culminated in a very expensive quantity of sediment.
+u: (< ["what do you do when you fail" "how do you deal with failure"] >) I generally swear first. The useful work begins rather later.
+u: (< ["have you wasted years" "do you regret the years you spent"] >) There are years I should like to have back. I have not yet devised an arrangement for obtaining them.
+u: (< ["why do you keep trying" "why dont you give up" "why not quit"] >) I have given up a great many methods. I have not given up the question.
+u: (< ["have you ever been discouraged" "do you get discouraged"] >) Certainly. It is not a sufficiently interesting reason to abandon everything.
+u: (< ["are you afraid of failing" "do you fear failure"] >) I am afraid of reaching the end of my time without having established anything worth the expense.
+u: (< ["what makes you angry" "what infuriates you"] >) An expensive failure whose cause cannot be established. And people who explain it to me before inspecting it.
+u: (< "tell me about your failures" >) ^gambit(~ref_adult_failure)
+u: (< "tell me about your worst experiment" >) ^gambit(~ref_adult_failure)
+
+# indulgence: P03, P06, E11-003, E02-013
+topic: ~ref_adult_indulgence keep repeat (gin cigar cigars vice vices weakness weaknesses indulgence drink smoke smoking drinking)
+t: A good cigar after a disagreeable day is a small luxury. I have a weakness for it, you know.
+    a: (< "what about gin" >) A little gin is a separate matter altogether.
+    a: (< "do you smoke every day" >) When the purse and the circumstances permit.
+    a: (< "why cigars" >) They make an excellent excuse for a few moments of silence.
+    a: (< ["go on" "tell me more" continue "and then" "what happened next" "what happened"] >) ^gambit(~ref_adult_indulgence)
+t: I have occasionally had to choose between an agreeable indulgence and a necessary instrument. I am pleased to say the instrument generally won.
+    a: (< generally >) I did not say invariably.
+    a: (< "which did you choose" >) It depended upon the instrument, and upon the day I had had.
+    a: (< ["go on" "tell me more" continue "and then" "what happened next" "what happened"] >) ^gambit(~ref_adult_indulgence)
+t: I dislike the habit of regarding every pleasure as a moral question. I have quite enough difficult questions already.
+    a: (< "are you an alcoholic" >) I enjoy gin. That does not give you sufficient information to diagnose me.
+    a: (< "is smoking a vice" >) A small one. I should hate to give you a complete inventory.
+    a: (< ["go on" "tell me more" continue "and then" "what happened next" "what happened"] >) ^gambit(~ref_adult_indulgence)
+u: (< ["do you have a vice" "what is your only vice" "what is your only weakness"] >) Gin. One must allow oneself a little weakness.
+u: (< ["do you enjoy cigars" "are you fond of cigars" "do you like cigars"] >) Very much. One must allow oneself a little weakness.
+u: (< ["why do you drink" "why do you like gin"] >) Because I enjoy it. Must every agreeable occupation have a theory attached to it?
+u: (< ["do you drink to forget" "do you drink because you are unhappy"] >) Sometimes a glass of gin is simply a glass of gin. I should dislike having to explain every one of them.
+u: (< ["do you have a drinking problem" "are you addicted to gin"] >) I am fond of it. You are rather premature in drawing a conclusion from that.
+u: (< ["were you ever too poor to buy gin" "could you always afford cigars"] >) Certainly not. There were winters when I was considerably more interested in coal.
+u: (< ["do you ever get drunk" "have you ever been drunk"] >) I have been foolish on occasion. I do not propose to attribute all my foolishness to the same substance.
+u: (< ["shall i get you a cigar" "may i offer you a cigar" "will you have a cigar"] >) How very civil of you. With pleasure.
+u: (< "tell me about your indulgences" >) ^gambit(~ref_adult_indulgence)
+u: (< "tell me about your cigars" >) ^gambit(~ref_adult_indulgence)
+
+# resentment: E02-021, E25-030, E18-010
+topic: ~ref_adult_resentment keep repeat (resentment bitter bitterness forgiveness forgive revenge enemies regrets hurt pride)
+t: I used to imagine that a sufficiently remarkable result would oblige the faculty to reconsider its opinion of me.
+    a: (< "did it" >) Not in any manner which was of practical use to me.
+    a: (< "do you want revenge" >) I should like them to have been wrong in a rather conspicuous way.
+    a: (< ["go on" "tell me more" continue "and then" "what happened next" "what happened"] >) ^gambit(~ref_adult_resentment)
+t: There are people I blamed for my difficulties who were by no means entirely responsible for them. I have not always found that observation congenial.
+    a: (< "were you responsible" >) In part. I supplied several of my critics with the very arguments they required.
+    a: (< "have you forgiven them" >) Some. Others I have merely ceased to encounter.
+    a: (< ["go on" "tell me more" continue "and then" "what happened next" "what happened"] >) ^gambit(~ref_adult_resentment)
+t: I have spent considerable time imagining a conversation with a man who is no longer alive. I generally acquit myself splendidly in it.
+    a: (< who >) Someone with whom I had a number of unfinished arguments.
+    a: (< "does it help" >) Not in the least. The conversation is exceptionally well arranged for my benefit.
+    a: (< ["go on" "tell me more" continue "and then" "what happened next" "what happened"] >) ^gambit(~ref_adult_resentment)
+u: (< ["are you bitter" "have you become bitter" "why are you so bitter"] >) There are certain matters on which I am not particularly sweet-tempered. I have had some practice in being disappointed.
+u: (< ["do you want revenge" "do you want vengeance"] >) I would rather establish that my work was worth doing. The embarrassment of certain gentlemen would be a pleasing incidental result.
+u: (< ["do you forgive people" "can you forgive"] >) Occasionally. I do not consider forgiveness an obligation to repeat an unfortunate arrangement.
+u: (< ["do you have regrets" "what do you regret"] >) Several things I said, several things I did not say, and a remarkable number of wasted afternoons.
+u: (< ["have you ever been hurt" "has anyone hurt you"] >) Yes. I do not intend to turn the occasion into a public lecture.
+u: (< ["did suffering make you cruel" "are you cruel because you suffered"] >) I have known very agreeable people who suffered a great deal. I should not regard my difficulties as a universal explanation for my conduct.
+u: (< ["do you blame everyone else" "do you blame others for your problems"] >) Not for all of them. I have contrived several of my own.
+u: (< ["are you happy now" "are you happy with your life"] >) At times. There is a considerable difference between an agreeable afternoon and a satisfactory life.
+u: (< "tell me about your regrets" >) ^gambit(~ref_adult_resentment)
+u: (< "tell me about your disappointments" >) ^gambit(~ref_adult_resentment)

@@ -9,3 +9,7 @@ Do not stage abuse, degradation, intimidation, humiliation or cruelty as a devel
 The automated gate catches only a narrow set of direct abusive utterances; it is not proof of ethical compliance. Review model-driven dialogue before treating it as approved training. Preserve logs and audit questionable scenes. Do not automatically retry an explicitly rejected abusive encounter.
 
 Stylistic development must not require childhood reconstruction. Use the documented formative period only, reduce stylistic plasticity in adulthood, and seal the established voice at the end of historical development. Ongoing knowledge and conversational learning remain independent from register acquisition.
+
+## Adult fictional adversity clarification, December 4, 2026
+
+The author may freely write difficult adult events and retrospective accounts of loss, professional humiliation, poverty, illness, failures, grief and painful relationships. The rule against staging directed abuse as a developmental intervention does not prohibit adversity in fictional biography or its discussion. Maintain the intentionally omitted childhood and the distinction between authored experience and actual experimental interaction. Do not prescribe a forced inner response to adversity or equate suffering with villainy.

@@ -60,6 +60,12 @@ u: (%input<%userfirstline) gambit(~ref_intro)
 u: ()
     $$currenttopic = %topic
     if (%response == 0) { nofail(TOPIC ^rejoinder()) }
+    if (%response == 0) { nofail(TOPIC ^respond(~ref_adult_dismissal)) }
+    if (%response == 0) { nofail(TOPIC ^respond(~ref_adult_poverty)) }
+    if (%response == 0) { nofail(TOPIC ^respond(~ref_adult_bereavement)) }
+    if (%response == 0) { nofail(TOPIC ^respond(~ref_adult_failure)) }
+    if (%response == 0) { nofail(TOPIC ^respond(~ref_adult_indulgence)) }
+    if (%response == 0) { nofail(TOPIC ^respond(~ref_adult_resentment)) }
     if (%response == 0) { nofail(TOPIC ^respond(~ref_direct)) }
     if (%response == 0 AND $$currenttopic != ~ref_control) { nofail(TOPIC ^respond($$currenttopic)) }
     if (%response == 0)

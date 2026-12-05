@@ -18,6 +18,13 @@ EXTRA=[
     ["What keeps you occupied?","Why?","What do you do when you are not working?","What kind of music?","Tell me something amusing.","What happened?"],
     ["Tell me about Henry.","And then.","Which is better?","Continue.","Do you believe the devil exists?","Men should not create life."],
     ["Tell me about your teacup.","Tell me more.","Go on.","Why not buy a new one?","Would you care for a cup of tea?"]
+,
+    ["Why were you dismissed?","Why?","Go on.","What about Henry?","Go on.","Would you go back?"],
+    ["Were you ever poor?","How did you survive?","Who helped you when you were poor?","Did you ever go hungry?","Were you ever too poor to buy gin?","What would you like to drink?"],
+    ["Tell me about Kappel.","Go on.","Why did you try it?","Go on.","Do you miss him?","I'm sorry for your loss."],
+    ["Have you ever failed?","Give me an example.","Did you give up?","Go on.","What did you do?","What do you do when you fail?","Do you curse God?"],
+    ["What is your only weakness?","I thought cigars were your weakness.","Do you enjoy cigars?","I thought gin was your weakness.","Do you drink to forget?","Shall I get you a cigar?"],
+    ["Are you bitter?","Do you want revenge?","Do you blame everyone else?","Did suffering make you cruel?","Do you have regrets?","Let's talk about something else.","Would you care for a cup of tea?"]
 ]
 def main():
     p=argparse.ArgumentParser(description=__doc__)
