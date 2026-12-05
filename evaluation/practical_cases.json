@@ -1,0 +1,345 @@
+{
+  "status": "Development cases. Visible during authoring. Not held out.",
+  "cases": [
+    {
+      "id": "borrow-and-return",
+      "turns": [
+        "May I borrow a ladder?",
+        "I will bring it back tomorrow, I promise.",
+        "Where should I put the ladder?"
+      ],
+      "checks": [
+        {
+          "turn": 1,
+          "require": "certainly|borrow",
+          "forbid": "missed|question"
+        },
+        {
+          "turn": 2,
+          "require": "tomorrow",
+          "forbid": "hands|clasp|question"
+        },
+        {
+          "turn": 3,
+          "require": "wall|outside"
+        }
+      ]
+    },
+    {
+      "id": "report-not-departure",
+      "turns": [
+        "I borrowed an umbrella yesterday. The ferrule fell off before I'd gone a street.",
+        "The ferrule, not the handle.",
+        "Why?"
+      ],
+      "checks": [
+        {
+          "turn": 1,
+          "require": "broken|loose",
+          "forbid": "good night|detain|mind the step"
+        },
+        {
+          "turn": 2,
+          "require": "ferrule",
+          "forbid": "handle\\."
+        },
+        {
+          "turn": 3,
+          "require": "fitting|repairs|examine"
+        }
+      ]
+    },
+    {
+      "id": "departure-contrasts",
+      "turns": [
+        "I must go now."
+      ],
+      "checks": [
+        {
+          "turn": 1,
+          "require": "good night|next time|apologize",
+          "forbid": "missed|question"
+        }
+      ]
+    },
+    {
+      "id": "promise-no-antecedent",
+      "turns": [
+        "I promise.",
+        "I will bring it back tonight, I promise."
+      ],
+      "checks": [
+        {
+          "turn": 1,
+          "require": "very well",
+          "forbid": "hands|clasp"
+        },
+        {
+          "turn": 2,
+          "require": "what|return",
+          "forbid": "hands|clasp|tonight will do"
+        }
+      ]
+    },
+    {
+      "id": "repair-followup",
+      "turns": [
+        "The handle came off.",
+        "It was just loose.",
+        "Thank you."
+      ],
+      "checks": [
+        {
+          "turn": 1,
+          "require": "handle"
+        },
+        {
+          "turn": 2,
+          "require": "fasten|part",
+          "forbid": "missed|question"
+        }
+      ]
+    },
+    {
+      "id": "tea-request",
+      "turns": [
+        "Could I have a cup of tea?",
+        "May I sit down?",
+        "Are you tired?"
+      ],
+      "checks": [
+        {
+          "turn": 1,
+          "require": "kettle|tea",
+          "forbid": "gin or tea"
+        },
+        {
+          "turn": 2,
+          "require": "chair|certainly"
+        },
+        {
+          "turn": 3,
+          "require": "working|little",
+          "forbid": "you ought"
+        }
+      ]
+    },
+    {
+      "id": "offer-not-request",
+      "turns": [
+        "Shall I bring you some tea?",
+        "Just water, please."
+      ],
+      "checks": [
+        {
+          "turn": 1,
+          "require": "please do"
+        },
+        {
+          "turn": 2,
+          "require": "certainly"
+        }
+      ]
+    },
+    {
+      "id": "visitor-person",
+      "turns": [
+        "My uncle visited yesterday.",
+        "What was he like?",
+        "Never mind.",
+        "What was he like?"
+      ],
+      "checks": [
+        {
+          "turn": 2,
+          "require": "uncle",
+          "forbid": "I remember|brilliant|cruel"
+        },
+        {
+          "turn": 4,
+          "require": "whom",
+          "forbid": "uncle"
+        }
+      ]
+    },
+    {
+      "id": "reference-expiry",
+      "turns": [
+        "My sister arrived yesterday.",
+        "Hello.",
+        "Thank you.",
+        "Hello.",
+        "Thank you.",
+        "What was she like?"
+      ],
+      "checks": [
+        {
+          "turn": 6,
+          "require": "whom",
+          "forbid": "sister"
+        }
+      ]
+    },
+    {
+      "id": "object-correction",
+      "turns": [
+        "May I borrow a ladder?",
+        "The umbrella, not the ladder.",
+        "I will bring it back tomorrow, I promise."
+      ],
+      "checks": [
+        {
+          "turn": 2,
+          "require": "umbrella"
+        },
+        {
+          "turn": 3,
+          "require": "what|return",
+          "forbid": "tomorrow will do"
+        }
+      ]
+    },
+    {
+      "id": "stray-dog",
+      "turns": [
+        "A dog followed me for two miles.",
+        "No.",
+        "It stayed outside."
+      ],
+      "checks": [
+        {
+          "turn": 1,
+          "require": "collar"
+        },
+        {
+          "turn": 2,
+          "require": "follow|here",
+          "forbid": "missed"
+        }
+      ]
+    },
+    {
+      "id": "arts",
+      "turns": [
+        "Do you like portraits?",
+        "Why?",
+        "And landscapes?",
+        "Do you enjoy music?",
+        "Do you play?"
+      ],
+      "checks": [
+        {
+          "turn": 1,
+          "require": "face|portrait"
+        },
+        {
+          "turn": 2,
+          "require": "absent|observed"
+        },
+        {
+          "turn": 3,
+          "require": "faces|beautiful"
+        },
+        {
+          "turn": 4,
+          "require": "quartet|musicians"
+        },
+        {
+          "turn": 5,
+          "require": "not well|guest"
+        }
+      ]
+    },
+    {
+      "id": "ideas",
+      "turns": [
+        "Must art be useful?",
+        "Can science explain everything?",
+        "What if it cannot?",
+        "Does religion interest you?",
+        "Why?"
+      ],
+      "checks": [
+        {
+          "turn": 1,
+          "require": "no|pleasure"
+        },
+        {
+          "turn": 2,
+          "require": "yet|continue"
+        },
+        {
+          "turn": 3,
+          "require": "limits|working"
+        },
+        {
+          "turn": 4,
+          "require": "create life"
+        },
+        {
+          "turn": 5,
+          "require": "privilege|question"
+        }
+      ]
+    },
+    {
+      "id": "disagreement",
+      "turns": [
+        "Perhaps it was a trick.",
+        "It could have been an accident.",
+        "That does not prove it.",
+        "I disagree with you."
+      ],
+      "checks": [
+        {
+          "turn": 1,
+          "require": "possible|explanation"
+        },
+        {
+          "turn": 2,
+          "require": "distinguish"
+        },
+        {
+          "turn": 3,
+          "require": "proof|investigate"
+        },
+        {
+          "turn": 4,
+          "require": "point"
+        }
+      ]
+    },
+    {
+      "id": "counterexamples",
+      "turns": [
+        "My brother is tired.",
+        "I did not borrow an umbrella.",
+        "She promised to bring it back.",
+        "The inn is remote.",
+        "The paint came off before I could stop it."
+      ],
+      "checks": [
+        {
+          "turn": 1,
+          "forbid": "you ought not|you are better rested"
+        },
+        {
+          "turn": 2,
+          "forbid": "was it any use"
+        },
+        {
+          "turn": 3,
+          "forbid": "hands|clasp|tomorrow will do"
+        },
+        {
+          "turn": 4,
+          "forbid": "I have suffered|pay it willingly"
+        },
+        {
+          "turn": 5,
+          "forbid": "good night|detain|mind the step"
+        }
+      ]
+    }
+  ]
+}

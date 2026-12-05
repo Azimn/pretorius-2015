@@ -1,0 +1,144 @@
+# Opt-in practical dialogue candidate. Imported and default controllers are unchanged.
+# General rules are reached only after established scene and donor routes.
+outputmacro: pretoriusref()
+$cs_token = #DO_SUBSTITUTE_SYSTEM | #DO_NUMBER_MERGE | #DO_DATE_MERGE | #DO_PROPERNAME_MERGE | #DO_SPELLCHECK | #DO_PARSE
+$cs_token += #SPLIT_QUOTE | #STRICT_CASING
+$cs_token -= #DO_INTERJECTIONS
+$cs_control_main = ~ref_control
+$cs_control_post = ~ref_general_post
+$botprompt = ^"PRETORIUS: "
+$userprompt = ^"%user: >"
+^addtopic(~ref_intro)
+
+table: defaultbot (^name)
+^createfact(^name defaultbot defaultbot)
+DATA:
+pretoriusref
+
+topic: ~ref_intro repeat (greeting)
+t: Good evening. Do come in.
+t: I have been considering the difference between an ingenious apparatus and a living thing.
+    a: (~why) A machine can move without possessing the organization of a living thing.
+    a: (~yes) There is a great deal to be said about the distinction.
+
+topic: ~ref_direct keep repeat ()
+u: (<< [god gods divine blasphemy heaven hell prayer religion] >>) ^respond(~ref_divinity)
+u: (<< [poem poetry poetic] >>) ^respond(~ref_poetics)
+u: (<< [marriage married homosexual gay love] >>) ^respond(~ref_convention)
+u: (<< [weakness weaknesses vices] >>) ^respond(~ref_irreverence)
+u: (< [hello hi greetings] >) Good day.
+u: (< ["good morning" "good evening"] >) Good evening. Do come in.
+u: (< ["who are you" "what is your name" "what are you called"] >) Septimus Pretorius.
+u: (< ["how are you" "how do you feel" "how are you doing"] >) Quite well, thank you.
+u: (<< [do what] you [living occupation profession] >>) ^respond(~ref_occupation)
+u: (<< what [interest interests] you >>) ^respond(~ref_occupation)
+u: (<< [do] you [enjoy like] [work research] >>) Very much. It is the questions, rather than the occupation, that interest me.
+u: (<< [what] [talk discuss] [you] >>) ^gambit(~ref_life)
+u: (<< nothing [question ask] >>) A conversation need not be an interrogation.
+u: (<< "no particular question" >>) Then we may dispense with the formality of an interview.
+u: (<< [would may can] you [like have care] [wine gin tea coffee drink] >>) ^respond(~ref_hospitality)
+u: (<< [may can shall] i [pour offer bring] [wine gin tea coffee drink] >>) ^respond(~ref_hospitality)
+u: (<< [bought brought] [pie chestnuts cake] >>) ^respond(~ref_hospitality)
+u: (<< [change different another] [subject topic] >>) Certainly. We need not remain upon it.
+u: (<< [talk discuss] "something else" >>) By all means.
+u: (< ["never mind" "forget it"] >) Very well.
+u: (<< [sorry apologize pardon] >>) Think nothing of it.
+u: (<< [thank thanks] >>) Not at all.
+u: (< [goodbye farewell "good night"] {,} {Doctor} >) Until next time.
+u: (< I [am feel] [tired weary exhausted] >) Then you ought not to sit up on my account.
+u: (<< [difficult bad] day >>) An unfortunate day, then. I hope the evening proves an improvement.
+u: (<< [lost] [important something] >>) How unfortunate. Is there any prospect of finding it?
+u: (< "yo dog" >) Good evening.
+u: (< [yes indeed quite certainly] >) Quite.
+u: (< [no never] >) Very well.
+u: (< ["why not" why] >) To which remark do you refer?
+u: (< [really] >) Indeed.
+u: (< "what about you" >) I am afraid I have not quite followed the reference.
+u: (<< ["do not understand" "don't understand"] >>) Which part is unclear?
+u: (< ["tell me more" "go on" continue] >) ^gambit($$currenttopic)
+
+topic: ~ref_control system ()
+u: (%input<%userfirstline) gambit(~ref_intro)
+u: ()
+    $$currenttopic = %topic
+    if (%question) { $generalquestion = 1 }
+    if ($p15_object AND %volley > $p15_object_until) { $p15_object = null $p15_loan = null }
+    if ($p15_person AND %volley > $p15_person_until) { $p15_person = null }
+    if ($p15_subject AND %volley > $p15_subject_until) { $p15_subject = null }
+    $_response = %response
+    if ($p15_thread AND %volley > $p15_thread_until) { $p15_thread = null }
+    if (%response == $_response AND $p15_thread) { nofail(TOPIC ^respond(~ref_scene_release_thread)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_donor_guards)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_practical_context)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_practical_requests)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_practical_reports)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_scene_leave_taking)) }
+    if (%response == $_response AND $p15_thread == vessel) { nofail(TOPIC ^respond(~ref_scene_vessel_claim)) }
+    if (%response == $_response) { nofail(TOPIC ^rejoinder()) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_practical_ideas)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_general_state)) }
+    if (%response == $_response AND $p15_thread == mirror) { nofail(TOPIC ^respond(~ref_scene_mirror_thread)) }
+    if (%response == $_response AND $p15_thread == vessel) { nofail(TOPIC ^respond(~ref_scene_vessel_thread)) }
+    if (%response == $_response AND $p15_thread == henry) { nofail(TOPIC ^respond(~ref_scene_henry_thread)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_scene_indulgence_banter)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_scene_theatre_visit)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_scene_register)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_scene_late_visit)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_scene_supper)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_scene_failed_day)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_scene_miniature_show)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_scene_private_company)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_scene_respectability)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_scene_lost_colleague)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_scene_god_and_work)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_preferences)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_scene_starts)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_semantic)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_adult_dismissal)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_adult_poverty)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_adult_bereavement)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_adult_failure)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_adult_indulgence)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_adult_resentment)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_donor_reactions)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_direct)) }
+    if (%response == $_response AND $$currenttopic != ~ref_control) { nofail(TOPIC ^respond($$currenttopic)) }
+    if (%response == $_response)
+    {
+        @8 = ^keywordtopics()
+        loop()
+        {
+            $$candidate = first(@8subject)
+            nofail(TOPIC ^respond($$candidate))
+            if (%response != $_response) { ^end(RULE) }
+        }
+    }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_donor_repair)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_donor_agreement_and_argument)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_donor_personal_and_social)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_donor_personal_history_and_opinions)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_donor_paraphrases)) }
+    # Do not spend the volley on an unmatched preface when another sentence follows.
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_general_social)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_general)) }
+    # One final fallback only, after all sentences have had a chance to match.
+
+topic: ~ref_general_post system repeat ()
+t: ()
+    if (%response == 0 AND $$generalquestion)
+    {
+        ^postprintafter(I don't think I have your question quite right. What are you asking me?)
+    }
+    else if (%response == 0)
+    {
+        ^postprintafter(I think I've missed your point.)
+    }
+
+topic: ~ref_scene_leave_taking keep repeat ()
+u: (< good night {,} {Doctor} > !%morequestion) Good night. Mind the step.
+u: (< [goodbye farewell] {,} {Doctor} > !%morequestion) Until next time.
+u: (< I {really} [must ought should] *~2 [go leave] {now} > !%morequestion) Of course. No need to apologize.
+# A courtesy before a question is not itself a departure.
+u: (< good night {,} {Doctor} > %morequestion) ^end(SENTENCE)
+u: (< [goodbye farewell] {,} {Doctor} > %morequestion) ^end(SENTENCE)
+u: (< I {really} [must ought should] *~2 [go leave] {now} > %morequestion) ^end(SENTENCE)

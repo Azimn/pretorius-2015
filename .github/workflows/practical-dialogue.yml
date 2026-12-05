@@ -1,0 +1,44 @@
+name: Practical native dialogue review
+on:
+  push:
+    branches: ['research/reference-and-practical-dialogue']
+    paths:
+      - 'authored/dialogue/practical/**'
+      - 'evaluation/practical*'
+      - 'evaluation/authored_interview.py'
+      - '.github/workflows/practical-dialogue.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/checkout@v4
+        with:
+          repository: ChatScript/ChatScript
+          ref: 8ff9006b5ddee13a067a39285ba50744f6ba7089
+          path: upstream-chatscript
+          persist-credentials: false
+      - name: Build pinned native engine
+        run: make -C upstream-chatscript/SRC server -j2 > engine-build.log 2>&1
+      - name: Python regression
+        run: python -m unittest -q
+      - name: Development contrasts and matched baselines
+        run: python evaluation/practical_review.py --chatscript upstream-chatscript --engine upstream-chatscript/BINARIES/ChatScript --output practical-results --compare
+      - name: Frozen external probes when present
+        if: ${{ !cancelled() && hashFiles('evaluation/practical_external.json') != '' }}
+        run: python evaluation/practical_review.py --chatscript upstream-chatscript --engine upstream-chatscript/BINARIES/ChatScript --output external-results --probe-file evaluation/practical_external.json --compare --report-only
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: practical-native-evidence
+          path: |
+            practical-results/
+            external-results/
+            engine-build.log

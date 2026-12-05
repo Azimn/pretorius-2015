@@ -35,6 +35,8 @@ def main():
     p.add_argument("--scene-batch",action="store_true")
     p.add_argument("--general-layer",action="store_true",
                    help="Opt in to the imported native general speech-act families")
+    p.add_argument("--practical-dialogue", action="store_true",
+                   help="Opt in to bounded native references and practical dialogue")
     p.add_argument("--interactive",action="store_true")
     p.add_argument("--proposition-visit", action="store_true",
                    help="Opt-in proposition and initiative layer; preserves other controls")
@@ -43,6 +45,8 @@ def main():
     p.add_argument("--port", type=int, default=1025)
     p.add_argument("--engine",type=Path,help="Explicit engine executable, e.g. source-built ChatScript")
     a=p.parse_args()
+    if a.practical_dialogue:
+        a.general_layer = True
     if a.general_layer:
         a.scene_batch = True
     if a.native_route_trace and (a.interactive or a.diagnostics):
@@ -79,6 +83,12 @@ def main():
         for name in ("general.top","social.top"):
             shutil.copy2(general/name,raw/name)
         filelist="RAWDATA/PRETORIUSREF/general.top\nRAWDATA/PRETORIUSREF/social.top\n"+filelist
+    if a.practical_dialogue:
+        practical = ROOT/"authored"/"dialogue"/"practical"
+        shutil.copy2(practical/"integrated_control.top", raw/"control.top")
+        shutil.copy2(practical/"social.top", raw/"social.top")
+        shutil.copy2(practical/"conversation.top", raw/"conversation.top")
+        filelist = "RAWDATA/PRETORIUSREF/conversation.top\n" + filelist
     route_log = cs/"TMP"/"p15-route.txt"
     if a.native_route_trace:
         route_log.unlink(missing_ok=True)
