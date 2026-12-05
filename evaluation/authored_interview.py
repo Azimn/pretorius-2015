@@ -30,8 +30,11 @@ def main():
     p.add_argument("--diagnostics",action="store_true")
     p.add_argument("--dialogue-repair",action="store_true")
     p.add_argument("--donor-batch",action="store_true")
+    p.add_argument("--scene-batch",action="store_true")
+    p.add_argument("--interactive",action="store_true")
     p.add_argument("--engine",type=Path,help="Explicit engine executable, e.g. source-built ChatScript")
     a=p.parse_args()
+    if a.scene_batch: a.donor_batch=True
     if a.donor_batch: a.dialogue_repair=True
     cs=a.chatscript.resolve()
     out=a.output.resolve();out.mkdir(parents=True,exist_ok=True)
@@ -47,6 +50,11 @@ def main():
         shutil.copy2(donor/"batch01.top",cs/"RAWDATA"/"PRETORIUSREF"/"batch01.top")
         shutil.copy2(donor/"control.top",cs/"RAWDATA"/"PRETORIUSREF"/"control.top")
         filelist="RAWDATA/PRETORIUSREF/batch01.top\n"+filelist
+    if a.scene_batch:
+        scene=ROOT/"authored"/"dialogue"/"scenes"
+        shutil.copy2(scene/"scenes.top",cs/"RAWDATA"/"PRETORIUSREF"/"scenes.top")
+        shutil.copy2(scene/"control.top",cs/"RAWDATA"/"PRETORIUSREF"/"control.top")
+        filelist="RAWDATA/PRETORIUSREF/scenes.top\n"+filelist
     for base in (cs,cs/"RAWDATA"):
         (base/"filesPretoriusRef.txt").write_text(filelist,encoding="utf-8")
     exe=a.engine.resolve() if a.engine else cs/"BINARIES"/"LinuxChatScript64"
@@ -88,6 +96,19 @@ def main():
             if a.diagnostics:
                 from evaluation.native_diagnostics import diagnose
                 diagnose(1025,out)
+            if a.interactive:
+                user="interactive_visitor"
+                print("Pretorius: "+volley(1025,user,"pretoriusref",""),flush=True)
+                with (out/"interactive.jsonl").open("a",encoding="utf-8") as transcript:
+                    while True:
+                        try: q=input("Visitor: ").strip()
+                        except (EOFError,KeyboardInterrupt): break
+                        if q.casefold()=="/quit": break
+                        if not q: continue
+                        reply=volley(1025,user,"pretoriusref",q)
+                        print("Pretorius: "+reply,flush=True)
+                        transcript.write(json.dumps({"input":q,"reply":reply},ensure_ascii=False)+"\n");transcript.flush()
+                return
             rows=[]
             cases=CASES
             if a.probe_file:

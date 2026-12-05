@@ -1,0 +1,33 @@
+name: Scene-based native conversation comparison
+on:
+  push:
+    paths:
+      - 'authored/dialogue/scenes/**'
+      - 'evaluation/scene_cases.json'
+      - '.github/workflows/scene-batch.yml'
+  workflow_dispatch:
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: [donor-batch, scene-batch]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/checkout@v4
+        with:
+          repository: ChatScript/ChatScript
+          ref: 8ff9006b5ddee13a067a39285ba50744f6ba7089
+          path: upstream-chatscript
+          persist-credentials: false
+      - run: python evaluation/authored_interview.py --chatscript upstream-chatscript --output scene-results --${{ matrix.variant }} --probe-file evaluation/scene_cases.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: scenes-${{ matrix.variant }}
+          path: scene-results/

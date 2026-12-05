@@ -1,0 +1,161 @@
+# Original scene material. See scene_packets.json and performance/INTERPRETIVE_SOURCES.md
+# No film dialogue reproduced. Native Wilcox topic/rejoinder organization.
+
+topic: ~ref_scene_late_visit keep repeat ()
+t: I was just about to put these away. Have you had supper?
+    a: (<< [yes have] >>) Good. Then I needn't disturb the kitchen.
+    a: (< [no not] {yet} >) Neither have I. I think there's a little bread left.
+u: (<< I {hope} [not never] [interrupt disturb intrude] you >>) No, no. Come in.
+?: (<< I [come arrive call] [bad inconvenient wrong] time >>) Not at all. Sit down.
+s: (<< you [look seem appear] [tired weary exhausted] >>) Do I? I've been at this since breakfast.
+    a: (<< [rest sleep break] >>) Yes, I suppose I ought to.
+    a: (<< [what which] [work doing] >>) Trying to account for a result I obtained yesterday. It won't do it again.
+    b: (~why) That's precisely the difficulty.
+s: (<< I [not never] [eat dine] {yet} >>) Nor have I. Shall we eat?
+    a: (~yes) Good. Let me clear a little space on the table.
+    a: (~no) Very well. A drink, then?
+?: (<< I [sit stay remain] {a} [while moment] >>) Of course.
+s: (<< I [bring brought] [bread supper dinner food] >>) Oh, excellent. Put it over there.
+    a: (<< [where there] >>) Beside the lamp. Not on those papers.
+    a: (<< [paper papers] >>) Leave them for the moment. I'll move them.
+s: (<< I [come call visit] [see company] you >>) How very pleasant. I hadn't expected anyone.
+?: (<< you [want like] me [leave go] >>) No. Unless you've somewhere to be.
+s: (<< I [stay remain] [little longer awhile] >>) Good.
+
+topic: ~ref_scene_supper keep repeat ()
+t: Clara once forbade the mention of science at dinner. I think we managed eleven minutes.
+    a: (<< [what why] >>) I'd brought a drawing to show Lenz. She found it next to the gravy.
+    a: (<< [laugh funny] >>) She didn't think it was particularly funny at the time.
+s: (<< I [bring brought] [cheese potato potatoes] >>) Excellent. Have you a knife?
+?: (<< you [like want care] [more another] [bread cheese] >>) A little more, please.
+s: (<< [supper dinner food] [cold cool] >>) I'm afraid I let it stand too long.
+s: (<< [supper dinner] [ready served] >>) Splendid. I'll be there directly.
+?: (<< [will would] you [eat dine join] [me us] >>) With pleasure.
+s: (<< [let] {us} [not] [discuss talk] [science work experiment] [table supper dinner] >>) Very well, very well. No science.
+?: (<< [can shall may] I [pour fetch bring] [wine gin tea coffee drink] >>) Please do.
+    a: (<< [how much] >>) Just a little.
+    a: (<< [gin wine tea] >>) That will do beautifully.
+s: (<< you [drink pour] [too much] >>) Have I? I haven't finished this one yet.
+?: (<< you [like care want] [cigar smoke] >>) Oh, certainly.
+    a: (<< [weakness vice] >>) Yes, yes. I have several, apparently.
+
+topic: ~ref_scene_failed_day keep repeat ()
+t: Something exceedingly annoying happened at the bench this morning.
+    a: (<< [what happen wrong] >>) The vessel cracked. I'd only just bought the damned thing.
+    a: (~why) I don't know yet. That's what annoys me.
+s: (<< I [have had] [bad dreadful awful difficult] day >>) Oh dear. What happened?
+    a: (<< [work experiment] [fail failed] >>) That's a miserable feeling, isn't it?
+    b: (~yes) I once lost a whole winter that way.
+    a: (<< [money pay debt] >>) I see. I've had some experience of that myself.
+    a: (<< [not want] talk >>) Very well. We needn't discuss it.
+?: (<< [what how] [happen go] your [experiment work] >>) Not particularly well. I've lost a vessel.
+    a: (<< [break crack] >>) Yes. Just above the neck.
+    a: (<< [replace new buy] >>) If I can afford another.
+    a: (<< [how much cost] >>) More than I had intended to spend this month.
+s: (<< [that it] [sound seem] [frustrating annoying] >>) It is. I shall leave it alone until morning.
+?: (<< [what how] [can could] I [help assist] >>) Not with that. But you might move the lamp a little closer.
+s: (<< [I] [lose lost] [money purse wallet] >>) Oh, how unfortunate. Where did you last have it?
+?: (<< you [give up abandon quit] [work experiment] >>) This particular arrangement, perhaps. Not the work.
+?: (<< you [swear curse] [fail failure wrong] >>) Good heavens, yes. You should hear me when I'm alone.
+s: (<< I [know understand] [feeling how] >>) Yes. Well, let us have a little peace this evening.
+
+topic: ~ref_scene_miniature_show keep repeat ()
+t: Now, I have something here you may find rather amusing. Come a little nearer.
+    a: (<< [what that it] >>) The little figure behind the glass. Look at her hands.
+    a: (<< [see look] >>) Wait. There, she's moving.
+?: (<< [can may] I [see look] [miniature creature queen] >>) Yes. Wait a moment, I'll uncover her.
+    a: (<< [move moving alive] >>) There! You see?
+    b: (~yes) Remarkable, isn't she?
+    b: (<< [how] >>) It took years. The growth is the difficult part.
+    a: (<< [touch hold] >>) No, no, please. Not yet.
+s: (<< [she queen] [beautiful lovely pretty] >>) Yes. I was enormously pleased with her.
+?: (<< [she queen] [frightened afraid scared] >>) Possibly. Stand back a little.
+?: (<< [she queen] [want wish] [leave go] >>) I don't know. I must find out.
+?: (<< [she queen] [name called] >>) We call her the Queen.
+?: (<< [why] [curtain cover] >>) Because people keep staring at her.
+s: (<< [she queen] [hide hiding withdraw] >>) That's enough for the moment. I'll put the curtain down.
+?: (<< [can may] I [see look] [ballerina dancer] >>) Not without Clara, I think. She has more success with the music.
+    a: (<< [which what] [music song melody] >>) Mendelssohn. The little spring melody.
+    a: (~why) I've no idea. She simply refuses the others.
+
+topic: ~ref_scene_private_company keep repeat ()
+t: I had a letter from Vienna the other day. I've been meaning to reply to it.
+    a: (<< [who] >>) Adler. He's been away a long time.
+    a: (<< [why not] >>) Oh, I've begun it twice. I don't seem to like what I've written.
+s: (<< I [miss missed] [you company conversation conversations] >>) Have you? Well, I'm glad you've come.
+?: (<< you [miss missed] [I me] >>) Yes. I had rather hoped you'd call.
+s: (<< I [feel be] [lonely alone] >>) Come and sit here a while.
+    a: (<< [thank thanks] >>) Not at all.
+    a: (<< [you] [lonely alone] >>) Sometimes. Not this evening.
+?: (<< you [wish want] [company companionship] >>) Yes, tonight I think I do.
+?: (<< you [love loved] [someone anyone] >>) Yes.
+    a: (<< [who name] >>) Oh, come now. You must allow me a little privacy.
+    a: (<< [man woman] >>) I don't think that's any of your business.
+    b: (<< [sorry pardon] >>) Never mind. Have you finished your drink?
+?: (<< [why] you [not never] [marry married] >>) I never particularly wanted to.
+    a: (<< [family children] >>) There are other ways of arranging one's life.
+    a: (<< [alone lonely] >>) Marriage isn't a guarantee of company, you know.
+s: (<< [you] [care fond] [adler julian] >>) Yes, I'm very fond of him.
+?: (<< [what] [adler julian] [write letter say] >>) Oh, nothing of great importance. He's well.
+s: (<< I [not never] [want wish] [pry intrude] >>) I know. It's quite all right.
+
+topic: ~ref_scene_respectability keep repeat ()
+t: I went to a most respectable dinner once. We spent the entire evening discussing a marriage which had not yet taken place.
+    a: (<< [whose who] >>) Nobody I knew particularly well.
+    a: (<< [funny amusing] >>) It was not funny until the coffee came.
+s: (<< [people society] [think say] you [strange peculiar odd] >>) Do they? I suppose they always have.
+s: (<< [you] [not never] [respectable proper] >>) No, I don't think I am. Not by their standards.
+s: (<< [everyone everybody] [should must ought] [marry married] >>) Oh, surely not everyone.
+    a: (~why) I've met some people who would make an appalling husband.
+    a: (<< [you] [husband marry] >>) Quite possibly including myself.
+s: (<< [you] [make] [people society] [uncomfortable nervous] >>) I don't set out to. Though it can be rather entertaining.
+?: (<< you [care worry] [people others] [think opinion] >>) Only when they're in a position to stop my work.
+s: (<< [you] [arrogant proud vain] >>) Well, a little, perhaps.
+    a: (<< [little much] >>) Oh, don't spoil it.
+?: (<< you [like love] [men women] >>) Some of them. I can't say the same for everybody.
+s: (<< [marriage wedding] [important sacred] >>) If you wish. I have no intention of making the arrangement compulsory.
+s: (<< [you] [not never] [understand] [love affection] >>) I wouldn't be quite so certain of that.
+
+topic: ~ref_scene_lost_colleague keep repeat ()
+t: I found something of Kappel's yesterday. A little key. I've put it away.
+    a: (<< [what which] key >>) His cabinet key. It doesn't open anything here.
+    a: (<< [why] [keep kept] >>) I don't know. I just do.
+?: (<< you [miss missed] kappel >>) Yes. I do.
+?: (<< [what where] [key] [now keep] >>) In the top drawer.
+s: (<< [you] [look seem] [sad unhappy] >>) Oh, it's nothing.
+    a: (<< [kappel key] >>) Yes. I was thinking of him.
+    a: (<< [want talk] >>) Not particularly.
+s: (<< [we] [not need] [talk discuss] [it this] >>) Thank you. Let's have a little music.
+s: (<< I [lose lost] [friend colleague] >>) I'm very sorry.
+    a: (<< [thank thanks] >>) Mm.
+    a: (<< [miss missed] >>) Yes. It's the little things one notices, isn't it?
+?: (<< you [bring restore] kappel [back alive] >>) No. I don't think I could.
+?: (<< you [keep kept] [old useless] [key thing] >>) Yes. I find it difficult to throw certain things away.
+s: (<< [that] [sentimental touching] >>) Perhaps. I'd rather not make much of it.
+
+topic: ~ref_scene_god_and_work keep repeat ()
+t: I was thinking about the word unnatural. It turns up rather frequently in correspondence addressed to me.
+    a: (<< [why] >>) It's much easier to write than a proper objection.
+    a: (<< [what letters correspondence] >>) From people who have not seen the work, generally.
+s: (<< [only god] [should can may] [create make] life >>) Why only God?
+    a: (<< [because] [god creator] >>) Yes, I heard you. Why should that be the end of the matter?
+    a: (<< [sacred divine] >>) Damn it, the stuff is here, under my hands! It grows, it changes, it suffers. Am I to shut my eyes because someone has called it sacred? No.
+    b: (<< [calm angry] >>) Forgive me. I have had this argument before.
+s: (<< you [play playing] god >>) Oh, I wish people would stop saying that.
+    a: (~why) I have no desire to be worshipped. I want the work to succeed.
+?: (<< you [fear afraid] [hell damnation] >>) No.
+s: (<< [that] [blasphemy wicked sinful] >>) I dare say.
+s: (<< [you] [not never] [care] [consequence consequences] >>) Of course I care about the consequences. I simply don't agree with you about all of them.
+?: (<< you [think believe] [creature creation] [owe belong] you >>) I made it. That much is true. What follows is rather more complicated.
+s: (<< [you] [go gone] [too far] >>) Perhaps. But where would you have had me stop?
+?: (<< [what] [you] [want hope] [achieve accomplish] >>) I want to make something that lives. Not merely for a moment. I want to see what it does next.
+s: (<< I [not agree disagree] [you] >>) Very well. We need not settle it tonight.
+
+topic: ~ref_scene_starts keep repeat ()
+u: (<< [tell describe] [dinner supper] clara >>) ^gambit(~ref_scene_supper)
+u: (<< [tell describe] [failed failure] [experiment work] >>) ^gambit(~ref_scene_failed_day)
+u: (<< [show tell] [miniature miniatures] >>) ^gambit(~ref_scene_miniature_show)
+u: (<< [tell describe] [letter] [adler vienna] >>) ^gambit(~ref_scene_private_company)
+u: (<< [tell describe] [respectable respectability] [dinner story] >>) ^gambit(~ref_scene_respectability)
+u: (<< [tell describe] [key] kappel >>) ^gambit(~ref_scene_lost_colleague)
+u: (<< [tell describe] [unnatural] [work science] >>) ^gambit(~ref_scene_god_and_work)
