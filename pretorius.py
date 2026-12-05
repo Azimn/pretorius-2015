@@ -7,6 +7,7 @@ import sqlite3
 from pathlib import Path
 from dialogue import Language
 from discourse import Discourse
+from style import Style
 
 SEED = [
     (r"(?:hello|hi|good morning|good evening|greetings)[.!]?", ("Good day. What brings you here?", "Good day. Have you something in mind?", "Hello. Do come in.")),
@@ -75,9 +76,10 @@ class Doctor:
         """)
         self.language=Language(self)
         self.discourse=Discourse(self)
+        self.style=Style(self)
     def close(self): self.db.close()
     def counts(self):
-        return {t:self.db.execute("SELECT count(*) FROM "+t).fetchone()[0] for t in ("turns","facts","rules","experience_rules","lexical_aliases","constructions","construction_examples","partner_preferences","discourse_reports","discourse_patterns","replay")}
+        return {t:self.db.execute("SELECT count(*) FROM "+t).fetchone()[0] for t in ("turns","facts","rules","experience_rules","lexical_aliases","constructions","construction_examples","partner_preferences","discourse_reports","discourse_patterns","style_exposures","style_habits","style_uses","replay")}
     def pick(self, choices, speaker):
         recent={r[0] for r in self.db.execute("SELECT reply FROM turns WHERE speaker=? ORDER BY id DESC LIMIT 5",(speaker,))}
         return self.rng.choice([s for s in choices if s not in recent] or list(choices))
@@ -146,6 +148,17 @@ class Doctor:
                     return reply
         return None
     def respond(self,utterance,speaker="Visitor",event_id=None,origin="human"):
+        text=" ".join(utterance.strip().split())
+        if not text or len(text)>2000: raise ValueError("Enter 1 to 2000 characters.")
+        marker,core=self.style.split(text)
+        before=self.db.execute("SELECT coalesce(max(id),0) FROM turns").fetchone()[0]
+        reply=self._respond(core,speaker,event_id,origin)
+        row=self.db.execute("SELECT id,rule_id FROM turns WHERE id>? ORDER BY id",(before,)).fetchall()
+        if len(row)!=1: raise RuntimeError("Expected exactly one conversational turn")
+        with self.db:
+            reply=self.style.finish(row[0]["id"],row[0]["rule_id"],text,core,marker,reply,speaker,event_id,origin)
+        return reply
+    def _respond(self,utterance,speaker="Visitor",event_id=None,origin="human"):
         text=" ".join(utterance.strip().split())
         if not text or len(text)>2000: raise ValueError("Enter 1 to 2000 characters.")
         if not speaker.strip() or len(speaker)>120: raise ValueError("Invalid speaker.")
@@ -227,10 +240,15 @@ def main():
     p.add_argument("--speaker",default="Visitor")
     p.add_argument("--seed",type=int)
     p.add_argument("--frozen",action="store_true",help="Disable new facts/rules; use a fresh database for the control.")
+    p.add_argument("--seal-style",action="store_true",help="Permanently seal acquired stylistic habits in this database; knowledge learning remains enabled.")
     p.add_argument("--jsonl",action="store_true",help="Read JSON objects from stdin and write one JSON result per line.")
     a=p.parse_args()
     d=Doctor(a.db,a.seed,not a.frozen)
     try:
+        if a.seal_style:
+            d.style.seal()
+            print(json.dumps(d.style.status(),indent=2))
+            return
         if a.jsonl:
             import sys
             for line in sys.stdin:

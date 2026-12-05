@@ -69,6 +69,7 @@ class AdaptiveTeacher:
                 "Sometimes naturally mention a concrete topic with 'As for [topic], [observation].' "
                 "If he misunderstands you, clarify rather than writing a response for him. "
                 "Do not repeat the same utterance or force agreement. The doctor learns only from the text you speak. "
+                "Give each participant a distinct, period-appropriate voice and recurring natural expressions. Reuse a character’s established phrasing across encounters where available. Avoid modern slang, caricature, and deliberate imitation drills. "
                 "If no other person is present, the Scene narrator may report a perceptible event, but must not claim a human conversation. "
                 "Return JSON with speaker and text, or end:true only after the minimum exchange count.")
         system+=" "+POLICY_PROMPT
@@ -109,14 +110,14 @@ def export(d,output,profile):
         for r in d.db.execute("SELECT * FROM turns ORDER BY id"):
             f.write(json.dumps(dict(r),ensure_ascii=False)+"\n")
     with (output/"learned-rules.jsonl").open("w",encoding="utf-8") as f:
-        for table in ("rules","experience_rules","lexical_aliases","constructions","construction_examples","partner_preferences","discourse_reports","discourse_patterns"):
+        for table in ("rules","experience_rules","lexical_aliases","constructions","construction_examples","partner_preferences","discourse_reports","discourse_patterns","style_exposures","style_habits","style_uses"):
             for r in d.db.execute("SELECT * FROM "+table):
                 f.write(json.dumps({"type":table,**dict(r)},ensure_ascii=False)+"\n")
     counts=d.counts()
     completed=d.db.execute("SELECT count(*) FROM replay WHERE completed=1").fetchone()[0]
     hits=d.db.execute("SELECT coalesce(sum(hits),0) FROM experience_rules").fetchone()[0]
     distribution={r[0]:r[1] for r in d.db.execute("SELECT CASE WHEN rule_id LIKE 'experience:%' THEN 'experience-recall' WHEN rule_id LIKE 'learned:%' THEN 'learned-fact' WHEN rule_id LIKE 'seed:%' THEN 'seed' ELSE rule_id END,count(*) FROM turns GROUP BY 1")}
-    report={"profile":profile,"completed_events":completed,"counts":counts,"experience_rule_hits":hits,"reply_types":distribution,
+    report={"style":d.style.status(),"profile":profile,"completed_events":completed,"counts":counts,"experience_rule_hits":hits,"reply_types":distribution,
             "seed_rule_families":len(SEED),"limitations":"Archive mode is scripted exposure, not natural dialogue. Learning includes bounded capability constructions, aliases, partner preferences, definitions, cue-linked reports, action frames and speech acts; not unrestricted grammar induction."}
     (output/"report.json").write_text(json.dumps(report,indent=2),encoding="utf-8")
     return report
@@ -151,6 +152,8 @@ def run(args):
                 print(json.dumps(checkpoint(d,output,event,idx,profile)),flush=True)
             if done>=args.limit: break
     finally:
+        if args.model and d.db.execute("SELECT count(*) FROM replay WHERE completed=1").fetchone()[0]==len(events) and events[-1]["approximate_date"][:7]=="1899-06":
+            d.style.seal()
         print(json.dumps(export(d,output,profile),indent=2),flush=True)
         d.close()
 
