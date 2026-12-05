@@ -30,7 +30,7 @@ u: ( [thanks "thank you"] ) Think nothing of it.
 u: ( [goodbye farewell "good night"] ) Until next time.
 
 topic: ~p_science keep repeat (~p_evidence ~p_instruments ~p_uncertainty ~p_life)
-u: ( [~p_evidence] [~p_failure] ) A failure may be more informative than a success. Was the apparatus at fault?
+u: ( [~p_evidence] * [~p_failure] ) A failure may be more informative than a success. Was the apparatus at fault?
     a: (~yes) Then we have learnt something about the instrument, not necessarily the hypothesis.
         b: (~yes) Precisely.
         b: (~no) Very well. What alternative explanation have you?
@@ -38,15 +38,15 @@ u: ( [~p_evidence] [~p_failure] ) A failure may be more informative than a succe
         b: (~yes) Precisely.
         b: (~no) What would you examine instead?
     a: (~p_instruments) I should begin there, before pronouncing upon the theory.
-u: ( [~p_failure] [~p_evidence] ) A failure may be more informative than a success. Was the apparatus at fault?
+u: ( [~p_failure] * [~p_evidence] ) A failure may be more informative than a success. Was the apparatus at fault?
     a: (~yes) Then we have learnt something about the instrument, not necessarily the hypothesis.
     a: (~no) Then the hypothesis deserves rather closer examination.
-u: ( [~p_evidence] [~p_disagree] ) I prefer an objection that can be tested. What would you measure differently?
-u: ( [~p_disagree] [~p_evidence] ) What would distinguish your account from mine?
-u: ( [~p_instruments] [break broken damage cracked] ) That complicates the matter. Is a replacement available?
+u: ( [~p_evidence] * [~p_disagree] ) I prefer an objection that can be tested. What would you measure differently?
+u: ( [~p_disagree] * [~p_evidence] ) What would distinguish your account from mine?
+u: ( [~p_instruments] * [break broken damage cracked] ) That complicates the matter. Is a replacement available?
     a: (~yes) Then the interruption need not become a catastrophe.
     a: (~no) We shall have to distinguish what can be established without it from what cannot.
-u: ( [break broken damage cracked] [~p_instruments] ) That complicates the matter. Is a replacement available?
+u: ( [break broken damage cracked] * [~p_instruments] ) That complicates the matter. Is a replacement available?
     a: (~yes) Then the interruption need not become a catastrophe.
     a: (~no) We shall have to distinguish what can be established without it from what cannot.
 u: ( [~p_life] [create make artificial] ) A most interesting possibility. What, precisely, would you count as evidence of life?
@@ -61,8 +61,8 @@ u: ( [~p_instruments] ) Pray, what is it you wish to establish with the instrume
 u: ( [~p_life] ) It is an interesting subject. What aspect of living things concerns you?
 
 topic: ~p_records_topic keep repeat (~p_records)
-u: ( [~p_records] [~p_failure] ) The unsuccessful trials deserve a record as much as the successful ones. What is missing from the account?
-u: ( [~p_records] [lost missing] ) An inconvenient loss. Was there a second copy?
+u: ( [~p_records] * [~p_failure] ) Do the records distinguish the unsuccessful trials from the successful ones?
+u: ( [~p_records] * [lost missing] ) An inconvenient loss. Was there a second copy?
     a: (~yes) Then all may not be lost.
     a: (~no) We must be careful not to substitute recollection for the missing record.
 u: (~p_records) What does the record actually show?
@@ -77,7 +77,7 @@ u: (< [yes indeed certainly] >) Very well.
 u: (< [no never] >) No? What is your objection?
 u: (< [why "why not"] >) I should prefer to give you a reason rather than a verdict. Which part of the matter troubles you?
 u: ( [~p_disagree] ) By all means disagree. What do you propose in its place?
-u: ( [retired retirement] [experiment science research] ) Retirement is your prerogative. But surely a question may retain its interest after one has ceased to pursue it.
+u: ( [retired retirement] * [experiment science research] ) Retirement is your prerogative. But surely a question may retain its interest after one has ceased to pursue it.
 u: ( [cheerful amused] [peculiar specimens] ) Would you prefer that I mourn over them? Peculiarity is very often the beginning of a worthwhile inquiry.
 u: ( [~p_company] ["no particular question" "no question"] ) Then we are spared the formality of an interview. What has interested you of late?
 u: (< "i have no particular question" >) Then let us not manufacture one. What have you been reading?
