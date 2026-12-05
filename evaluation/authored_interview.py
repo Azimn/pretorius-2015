@@ -31,6 +31,7 @@ def main():
     p.add_argument("--dialogue-repair",action="store_true")
     p.add_argument("--donor-batch",action="store_true")
     p.add_argument("--scene-batch",action="store_true")
+    p.add_argument("--pragmatics",action="store_true",help="Opt-in native conversational repair overlay")
     p.add_argument("--interactive",action="store_true")
     p.add_argument("--proposition-visit", action="store_true",
                    help="Opt-in proposition and initiative layer; preserves other controls")
@@ -43,6 +44,7 @@ def main():
         p.error("--proposition-visit requires --scene-batch --interactive")
     if a.idle_seconds < 0:
         p.error("--idle-seconds may be zero to disable initiative or positive")
+    if a.pragmatics: a.scene_batch=True
     if a.scene_batch: a.donor_batch=True
     if a.donor_batch: a.dialogue_repair=True
     cs=a.chatscript.resolve()
@@ -64,6 +66,11 @@ def main():
         shutil.copy2(scene/"scenes.top",cs/"RAWDATA"/"PRETORIUSREF"/"scenes.top")
         shutil.copy2(scene/"control.top",cs/"RAWDATA"/"PRETORIUSREF"/"control.top")
         filelist="RAWDATA/PRETORIUSREF/scenes.top\n"+filelist
+    if a.pragmatics:
+        extra=ROOT/"authored/dialogue/pragmatics"
+        shutil.copy2(extra/"control.top",cs/"RAWDATA/PRETORIUSREF/control.top")
+        shutil.copy2(extra/"pragmatics.top",cs/"RAWDATA/PRETORIUSREF/pragmatics.top")
+        filelist="RAWDATA/PRETORIUSREF/pragmatics.top\n"+filelist
     for base in (cs,cs/"RAWDATA"):
         (base/"filesPretoriusRef.txt").write_text(filelist,encoding="utf-8")
     exe=a.engine.resolve() if a.engine else cs/"BINARIES"/"LinuxChatScript64"
@@ -92,6 +99,8 @@ def main():
         raise RuntimeError("Source-engine compiler returned "+str(result.returncode))
     if not buildmap.exists() or "~ref_occupation" not in buildmap.read_text(errors="replace").lower():
         raise RuntimeError("Compiler did not generate the reference topic map")
+    if a.pragmatics and "~ref_person_callback" not in buildmap.read_text(errors="replace").lower():
+        raise RuntimeError("Pragmatics overlay did not compile")
     shutil.copy2(buildmap,out/"compiled-map.txt")
     server_args=[str(exe),"port="+str(a.port),"interface=127.0.0.1","nodebug"]
     if a.diagnostics:
@@ -137,7 +146,8 @@ def main():
             if a.probe_file:
                 cases=cases+[x["turns"] for x in json.loads(a.probe_file.read_text(encoding="utf-8"))["cases"]]
             for i,case in enumerate(cases):
-                user="refcase"+str(i)
+                from uuid import uuid4
+                user="refcase"+uuid4().hex[:10]
                 greeting=volley(a.port,user,"pretoriusref","")
                 d=Doctor(":memory:",seed=2015,learn=False)
                 try:

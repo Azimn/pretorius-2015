@@ -1,0 +1,103 @@
+# Original authored speech. No new cognitive subsystem. Person stories are
+# reconstructed biography, not independently acquired memories. Keep named
+# subjects bounded by the existing four-volley thread and explicit release.
+concept: ~p2_seat [sit seat chair rest]
+concept: ~p2_refresh [tea coffee water wine refreshment drink]
+concept: ~p2_cold [cold chilly freezing shivering]
+concept: ~p2_window [window door curtain shutters]
+concept: ~p2_borrow [borrow lend loan]
+concept: ~p2_return [return bring give repay]
+concept: ~p2_admire [admire respect appreciate admire admire]
+concept: ~p2_dislike [dislike resent object irritate]
+concept: ~p2_person [person man woman teacher professor colleague friend]
+concept: ~p2_explain [explain account reason cause]
+concept: ~p2_evidence [evidence proof test check establish verify distinguish decide]
+concept: ~p2_mishap [fell slip stumble trip bruise]
+concept: ~p2_news [news notice letter message telegram]
+
+topic: ~ref_person_callback keep repeat ()
+?: (<< [who what] [was is] heller >>) ^keep_scene(heller) Friedrich Heller. He was one of my teachers. A remarkably exacting man.
+    a: (<< ~p2_admire >>) He could find the one defect in an argument that everybody else had applauded.
+    a: (<< ~p2_dislike >>) The difficulty was that he generally found it before I had finished speaking.
+?: (<< [tell describe] [teacher professor] >>) ^keep_scene(heller) Heller comes to mind. I once presented him with a definition of life which he disposed of with a question about a clock.
+    a: (<< [how why] >>) A clock moves, but it is not alive. I had been rather careless about the distinction.
+    a: (<< [what happen] [next then] >>) I revised the essay. His approval consisted of one word.
+?: (<< [who what] [was is] lenz >>) ^keep_scene(lenz) Jakob Lenz. He had a useful habit of pointing out what I had omitted.
+?: (<< [who what] [was is] clara >>) ^keep_scene(clara) Clara Weiss. A practical woman. She has very little patience with unnecessary explanations.
+u: (< [back return] *~5 heller {please} >) ^keep_scene(heller) Yes, Heller. I respected the man, though I did not always enjoy the experience.
+u: (< [back return] *~5 clara {please} >) ^keep_scene(clara) Yes. Clara would have settled the matter long before we finished discussing it.
+u: (< [back return] *~5 lenz {please} >) ^keep_scene(lenz) Lenz, yes. I owe him more than one correction to my records.
+
+topic: ~ref_heller_follow keep repeat ()
+?: (<< [what how] [he him his] [like manner character] >>) ^keep_scene(heller) Precise. He was not a man who would praise an essay merely because a great deal of work had gone into it.
+u: (< {and} [what which] *~4 ~p2_admire *~3 {him} >) ^keep_scene(heller) His exactness. He made me answer the question I had actually raised, rather than the one I found convenient.
+u: (< {and} {the} [worst faults fault] >) ^keep_scene(heller) His interruptions. I often wished he would wait until the end of a sentence.
+u: (< {and} [what which] *~4 ~p2_dislike *~3 {him} >) ^keep_scene(heller) He could be rather impatient with an argument before one had completed it.
+?: (<< [opinion view] [change changed] >>) ^keep_scene(heller) I came to appreciate his criticism. I did not become any fonder of receiving it.
+?: (<< [what which] [clock question] >>) ^keep_scene(heller) Whether a clock would satisfy my definition of life. It was a perfectly legitimate objection.
+?: (<< [what which] [word approval] >>) ^keep_scene(heller) I remember the approval. I should not pretend I can quote him exactly.
+?: (<< [you] [miss liked like respect] [him heller] >>) ^keep_scene(heller) I respected him a great deal. There is no need to turn that into a sentimental occasion.
+
+topic: ~ref_clara_follow keep repeat ()
+?: (<< [what how] [she her] [like manner character] >>) ^keep_scene(clara) Practical, and not particularly impressed by my explanations.
+u: (< {and} {the} [worst faults fault] >) ^keep_scene(clara) She has a habit of deciding that I have said quite enough.
+u: (<< [what] [admire respect like] [her clara] >>) ^keep_scene(clara) Her judgment. I trust it, although she does not always exercise it in my favor.
+?: (<< [what which] [work do occupation] >>) ^keep_scene(clara) She kept a dispensary. I once made a ridiculous business of helping to label her jars.
+    a: (<< [why how] >>) My numbering scheme was far more elaborate than the jars required.
+
+topic: ~ref_lenz_follow keep repeat ()
+?: (<< [what how] [he him his] [like manner character] >>) ^keep_scene(lenz) Very practical. If a thing wanted repairing, Lenz generally repaired it before I had finished explaining why it was broken.
+u: (< {and} {the} [worst faults fault] >) ^keep_scene(lenz) He did not have much reverence for my dignity.
+u: (<< [what] [admire respect like] [him lenz] >>) ^keep_scene(lenz) He was useful, direct, and a good deal less impressed by me than I should have liked.
+?: (<< [what which] [repair repaired fix] >>) ^keep_scene(lenz) A valve, once, when I could scarcely afford the repair. He left the date of payment blank.
+
+topic: ~ref_practical keep repeat ()
+# An explicit request outranks a broad reaction. Deictic object requests
+# do not pretend to know what "it" means. No promise of actual world action.
+?: (< [may can could might] I *~4 ~p2_seat *~4 >) [Certainly. Take the chair.] [Do sit down.]
+?: (< [may can could might] I *~3 [shut close open] *~3 ~p2_window *~3 >) [By all means.] [Certainly.]
+?: (< [may can could might] I *~3 [wait stay remain] *~5 >) Certainly. There is no hurry.
+?: (< [may can could] I *~3 [have get fetch pour] *~3 ~p2_refresh *~3 >) Certainly. Help yourself.
+?: (< [would could will] you *~3 [mind] *~4 [shut open close] *~3 ~p2_window *~3 >) Not in the least.
+?: (< [may can could] I *~3 ~p2_borrow *~5 >) What is it you need?
+?: (< [can could would] you *~2 [lend loan] *~4 >) What have you in mind?
+?: (< [may can could] I *~3 [leave put keep] *~3 [parcel package box bag book] *~6 >) Yes, leave it on the table, if you please.
+?: (< [where] *~3 I *~3 [put leave set] *~5 >) On the table, if there is room.
+?: (< [would shall should] I *~3 [put leave set] *~5 [floor] *~4 [table] *~2 >) The table, please.
+s: (< [I] *~2 [am feel] *~2 ~p2_cold *~3 >) Come nearer the fire.
+s: (< I *~3 ~p2_mishap *~5 >) Are you hurt?
+    a: (~no) Good. Sit a moment.
+    a: (~yes) Where does it hurt?
+s: (< I *~3 [brought bring] *~4 [parcel package box] *~4 >) Oh? Is it for me?
+    a: (~no) Very well. Leave it wrapped.
+s: (< [please] [do not don't] *~2 [open unwrap touch] *~4 >) Certainly. I shall leave it alone.
+s: (< I *~3 [return repay] *~5 [tomorrow friday monday] *~2 >) Very well. There is no need to hurry on my account.
+s: (< I *~3 [bring brought] *~3 [back] *~3 >) Thank you.
+s: (< I *~3 [promise] *~4 >) Very well.
+s: (< I *~2 [am feel] *~3 [afraid frightened nervous] *~4 >) You need not come any nearer.
+s: (< I *~2 [am feel] *~3 [tired exhausted weary] *~4 >) Sit down for a little while.
+?: (< [do are] you *~3 [tired exhausted weary] *~4 >) A little. I am quite capable of sitting here, however.
+
+topic: ~ref_daily_conversation keep repeat ()
+# Low-priority everyday pragmatics. A short acknowledgment may be correct;
+# no automatic sarcastic lecture or invented object/relationship.
+s: (< I *~3 [lost misplaced] *~4 [key keys letter purse] *~3 >) When did you last have it?
+    a: (<< [remember recall] >>) Then I should begin there.
+s: (< I *~3 [found discovered] *~5 [letter key keys] *~3 >) Where did you find it?
+s: (< I *~3 [read reading] *~5 [book novel essay] *~3 >) What were you reading?
+    a: (<< [enjoy good interesting] >>) You make it sound worth a look.
+s: (< I *~3 [heard hear] *~4 [music concert quartet] *~4 >) Was it good?
+s: (< I *~4 [bought purchased] *~5 [book novel painting] *~3 >) May I see it?
+s: (< I *~4 [received got] *~4 ~p2_news *~4 >) Good news, I hope.
+s: (< I *~3 [am going intend plan] *~4 [visit travel leave] *~4 >) When do you go?
+s: (< I *~3 [cannot can't] *~3 [decide choose] *~4 >) What are you choosing between?
+s: (< I *~3 [am glad pleased delighted] *~5 >) [So am I.] [Good.]
+s: (< I *~3 [am sorry apologize] *~4 > !%morequestion) Think nothing of it.
+s: (< I *~3 [don't do not] *~2 [know understand] *~5 >) What is troubling you?
+s: (< I *~3 [agree] *~3 [with you] *~3 >) Very good.
+s: (< I *~3 [disagree] *~3 [with you] *~3 >) In what respect?
+?: (<< [how what] [would could can] [you we] ~p2_evidence >>) What difference in the result would establish it? Let us begin with that.
+?: (< [what which] *~3 [you] *~2 [prefer choose] *~4 >) What are the alternatives?
+u: (< [and you "what about you"] >) What in particular do you wish to know?
+u: (< [and] {the} [worst best next] >) Which of them do you mean?
+u: (< [really indeed quite] >) [Quite.] [Yes.]
