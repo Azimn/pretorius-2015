@@ -81,3 +81,19 @@ Revised authoring actions: add natural paraphrase families for common intents; e
 Positive contrast: the same runtime accepted tea, described his occupation, initiated an ambition topic, responded to a concise interlocutor in short phrases, expressed theological irreverence and recited original poetry. These were actual outputs, but foreseeable probes. His earlier persona should not be claimed as migrated or learned.
 
 ChatScript 13.4 run https://github.com/Azimn/pretorius-2015/actions/runs/47474886681 reached script compilation and reported one explicit pattern error in control.top: why_not was occluded by why. Reordered the alternatives, removed the duplicate curly apostrophe variant, and queued a clean compatibility retest. No native dialogue success claimed from the compiler alone.
+
+### Verified repair pass
+
+Run https://github.com/Azimn/pretorius-2015/actions/runs/47475144020 completed successfully (113 exchanges, 17 conversations). Actual revised replies, not authored expectations:
+
+| Prior failed input | Actual revised reply |
+|---|---|
+| Go on. (after explaining ledger correction) | Kappel produced a ruling pen, and the page acquired two columns: intentions and results. |
+| Why don't you replace it? | Why replace a perfectly serviceable object? |
+| What would you like to drink? | A little gin would be very agreeable. |
+| Do you have a wife? | No. I have never found the arrangement necessary. |
+| You're rather vain. | I dare say. I should be a poor advocate for my work if I had no enthusiasm for it. |
+| Is that better? (Henry's assembly vs growth) | I should prefer to compare the results before awarding a prize. |
+| Go on. (after comparison) | I am told that his creation survived the fire. That is a most interesting circumstance. |
+
+Additional diagnostic variants also executed: "Have you a wife?", "Which is better?", "Why not buy a new one?", "What keeps you occupied?", and "What can I pour you?". These are tailored development cases selected with the new rules in mind, not genuinely held-out evidence. They establish local repairs, not generalized semantic competence. The use of RiveScript previous-response patterns still makes story continuity fragile under unrelated interruptions. The standalone reference has no durable learning or acquired memory. Human free-form conversation and blind quality review remain necessary. The 14.1 source-build workflow 47474886738 installed the required headers and compiled the engine, then encountered the same why-not rule-order error as 13.4. The pattern correction is committed; both native retests remain unverified at this entry.

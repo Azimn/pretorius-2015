@@ -31,6 +31,12 @@ jobs:
       - env:
           PYTHONPATH: upstream-six
         run: python evaluation/portable_interview.py --engine upstream-rivescript --db portable-state/life.sqlite3 --output portable-results/interviews.json
+      - name: Smoke test interactive console
+        env:
+          PYTHONPATH: upstream-six
+        run: |
+          printf 'What do you do for a living?\nOnly God should create life.\n/quit\n' | python authored/portable/chat.py --engine upstream-rivescript --transcript portable-results/console.jsonl
+          python -c 'import json; rows=[json.loads(l) for l in open("portable-results/console.jsonl")]; assert len(rows)==2 and "scientist" in rows[0]["reply"] and "Damn God" in rows[1]["reply"]'
       - uses: actions/upload-artifact@v4
         if: always()
         with:
