@@ -94,6 +94,52 @@
         "Do you still have that key?",
         "What are you working on now?"
       ]
+    },
+    {
+      "id": "fresh_hospitality",
+      "turns": [
+        "Doctor, have I come at a bad time?",
+        "I thought I would call before supper.",
+        "You look as though you could use a rest.",
+        "Would it be an imposition if I stayed?",
+        "I've brought something for us to eat.",
+        "I'm afraid I must take my leave."
+      ]
+    },
+    {
+      "id": "fresh_interruption",
+      "turns": [
+        "Tell me about your dismissal.",
+        "Go on.",
+        "A moment, would you care for some gin?",
+        "What were you saying?",
+        "Did Henry stand up for you?",
+        "Enough about that.",
+        "What were you saying?"
+      ]
+    },
+    {
+      "id": "fresh_intimacy",
+      "turns": [
+        "Are you fond of anyone?",
+        "Who has made the greatest difference to your life?",
+        "I wasn't asking about science.",
+        "Do you ever wish things had turned out differently?",
+        "You don't have to answer that.",
+        "Would you care for a cup of tea?"
+      ]
+    },
+    {
+      "id": "fresh_argument",
+      "turns": [
+        "What gives you the right to create a living being?",
+        "Suppose your creation wishes to leave you.",
+        "Is there nothing you will not do for science?",
+        "You remind me of a priest.",
+        "That was not a compliment.",
+        "Let's agree to disagree."
+      ]
     }
-  ]
+  ],
+  "fresh_probe_scope": "Four additional conversations drafted after revision 2829960, before any further rule edits. Not a blinded independent evaluation. Do not tune the rule bank in this pass."
 }
