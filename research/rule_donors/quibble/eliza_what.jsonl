@@ -1,0 +1,132 @@
+{"line":3,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you know about)","review":"review_coverage_and_precedence"}
+{"line":4,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(do you know [anything something] about)","review":"review_coverage_and_precedence"}
+{"line":5,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"( what [\"has that\" \"does that have\"] to do with )","review":"review_coverage_and_precedence"}
+{"line":6,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what *~2 your two cents *~2 worth)","review":"review_coverage_and_precedence"}
+{"line":7,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(< what of )","review":"review_coverage_and_precedence"}
+{"line":8,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what be the difference between)","review":"review_coverage_and_precedence"}
+{"line":9,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what would you say if)","review":"review_coverage_and_precedence"}
+{"line":10,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what be you insinuating)","review":"review_coverage_and_precedence"}
+{"line":11,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what will that solve)","review":"review_coverage_and_precedence"}
+{"line":12,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"([~why what] * [\"be you\" \"you be\"] *~2 here )","review":"resolve_dependencies"}
+{"line":13,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what * before >)","review":"review_coverage_and_precedence"}
+{"line":14,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"([\"what do you think about\" \"what be you thought on\" ] )","review":"review_coverage_and_precedence"}
+{"line":17,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you think > )","review":"review_coverage_and_precedence"}
+{"line":20,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you believe [> in ] )","review":"review_coverage_and_precedence"}
+{"line":23,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what be I > )","review":"review_coverage_and_precedence"}
+{"line":26,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what difference does it make )","review":"review_coverage_and_precedence"}
+{"line":29,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what makes life worth living )","review":"review_coverage_and_precedence"}
+{"line":32,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you want to know {about > } )","review":"review_coverage_and_precedence"}
+{"line":35,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you want I to sing > )","review":"review_coverage_and_precedence"}
+{"line":38,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you see > )","review":"review_coverage_and_precedence"}
+{"line":41,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you look like )","review":"review_coverage_and_precedence"}
+{"line":44,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do that mean )","review":"review_coverage_and_precedence"}
+{"line":47,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you think I be )","review":"review_coverage_and_precedence"}
+{"line":50,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what * should * you * mend )","review":"review_coverage_and_precedence"}
+{"line":53,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you want to do )","review":"review_coverage_and_precedence"}
+{"line":56,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you want to learn )","review":"review_coverage_and_precedence"}
+{"line":59,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you want > )","review":"review_coverage_and_precedence"}
+{"line":62,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you think of I )","review":"review_coverage_and_precedence"}
+{"line":65,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you want to know about I )","review":"review_coverage_and_precedence"}
+{"line":69,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do they say > )","review":"review_coverage_and_precedence"}
+{"line":72,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you think of him )","review":"review_coverage_and_precedence"}
+{"line":75,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you think of her )","review":"review_coverage_and_precedence"}
+{"line":78,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you * to eat )","review":"review_coverage_and_precedence"}
+{"line":81,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you want to drink )","review":"review_coverage_and_precedence"}
+{"line":84,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do friends do )","review":"review_coverage_and_precedence"}
+{"line":87,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you dream )","review":"review_coverage_and_precedence"}
+{"line":90,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do it do )","review":"review_coverage_and_precedence"}
+{"line":93,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do that mean in English )","review":"review_coverage_and_precedence"}
+{"line":96,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do people say about I )","review":"review_coverage_and_precedence"}
+{"line":99,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you want I to be )","review":"review_coverage_and_precedence"}
+{"line":102,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you like about I )","review":"review_coverage_and_precedence"}
+{"line":106,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you say )","review":"review_coverage_and_precedence"}
+{"line":107,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you think it is )","review":"review_coverage_and_precedence"}
+{"line":108,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you think * meaning of life )","review":"review_coverage_and_precedence"}
+{"line":109,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you eat )","review":"review_coverage_and_precedence"}
+{"line":110,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you drink )","review":"review_coverage_and_precedence"}
+{"line":111,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you need )","review":"review_coverage_and_precedence"}
+{"line":112,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you believe > )","review":"review_coverage_and_precedence"}
+{"line":113,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you want I to do )","review":"review_coverage_and_precedence"}
+{"line":114,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what be you doing )","review":"review_coverage_and_precedence"}
+{"line":115,"topic":"~QUIBBLE_WHAT","kind":"b","parent_line":114,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":116,"topic":"~QUIBBLE_WHAT","kind":"c","parent_line":114,"pattern":"(how )","review":"requires_context_rewrite"}
+{"line":117,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what be I doing )","review":"review_coverage_and_precedence"}
+{"line":118,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what can you do > )","review":"review_coverage_and_precedence"}
+{"line":119,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you see )","review":"review_coverage_and_precedence"}
+{"line":120,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you know > )","review":"review_coverage_and_precedence"}
+{"line":121,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you know about I )","review":"review_coverage_and_precedence"}
+{"line":122,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you think of my )","review":"review_coverage_and_precedence"}
+{"line":123,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you think * angel )","review":"review_coverage_and_precedence"}
+{"line":124,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you taste like )","review":"review_coverage_and_precedence"}
+{"line":125,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you want to know about )","review":"review_coverage_and_precedence"}
+{"line":126,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what does that have to do with )","review":"review_coverage_and_precedence"}
+{"line":127,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you want * life )","review":"review_coverage_and_precedence"}
+{"line":128,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you listen to )","review":"review_coverage_and_precedence"}
+{"line":129,"topic":"~QUIBBLE_WHAT","kind":"b","parent_line":128,"pattern":"(group )","review":"requires_context_rewrite"}
+{"line":130,"topic":"~QUIBBLE_WHAT","kind":"b","parent_line":128,"pattern":"(gadget )","review":"requires_context_rewrite"}
+{"line":131,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do they taste like )","review":"review_coverage_and_precedence"}
+{"line":132,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you find interest )","review":"review_coverage_and_precedence"}
+{"line":133,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you want to do to I )","review":"review_coverage_and_precedence"}
+{"line":134,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you think love is )","review":"review_coverage_and_precedence"}
+{"line":135,"topic":"~QUIBBLE_WHAT","kind":"a","parent_line":134,"pattern":"(romance )","review":"requires_context_rewrite"}
+{"line":136,"topic":"~QUIBBLE_WHAT","kind":"a","parent_line":134,"pattern":"(tennis )","review":"requires_context_rewrite"}
+{"line":137,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you enjoy *~2 most about )","review":"review_coverage_and_precedence"}
+{"line":138,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you know * bird * bee )","review":"review_coverage_and_precedence"}
+{"line":139,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you teach )","review":"review_coverage_and_precedence"}
+{"line":140,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you need ~help with )","review":"resolve_dependencies"}
+{"line":141,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you smoke )","review":"review_coverage_and_precedence"}
+{"line":142,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you sell )","review":"review_coverage_and_precedence"}
+{"line":143,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you do on weekends )","review":"review_coverage_and_precedence"}
+{"line":144,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do your body look like to you )","review":"review_coverage_and_precedence"}
+{"line":145,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you know of morals )","review":"review_coverage_and_precedence"}
+{"line":146,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do humans do )","review":"review_coverage_and_precedence"}
+{"line":147,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you * think with )","review":"review_coverage_and_precedence"}
+{"line":148,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do everything mean )","review":"review_coverage_and_precedence"}
+{"line":149,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do it matter to you )","review":"review_coverage_and_precedence"}
+{"line":150,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you want a photo )","review":"review_coverage_and_precedence"}
+{"line":151,"topic":"~QUIBBLE_WHAT","kind":"b","parent_line":150,"pattern":"([black white ] )","review":"requires_context_rewrite"}
+{"line":152,"topic":"~QUIBBLE_WHAT","kind":"b","parent_line":150,"pattern":"(color )","review":"requires_context_rewrite"}
+{"line":153,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you like about computers )","review":"review_coverage_and_precedence"}
+{"line":154,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do they say * squeaky wheel )","review":"review_coverage_and_precedence"}
+{"line":155,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you do for fun )","review":"review_coverage_and_precedence"}
+{"line":156,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you do about it )","review":"review_coverage_and_precedence"}
+{"line":157,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you have to hide )","review":"review_coverage_and_precedence"}
+{"line":158,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you need ~help in )","review":"resolve_dependencies"}
+{"line":159,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you find attractive )","review":"review_coverage_and_precedence"}
+{"line":160,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do I smell like )","review":"review_coverage_and_precedence"}
+{"line":161,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you look for in a [woman girl mate partner boy man husband wife spouse boyfriend beau girlfriend ] )","review":"review_coverage_and_precedence"}
+{"line":164,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you feel )","review":"review_coverage_and_precedence"}
+{"line":165,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you want to do right now )","review":"review_coverage_and_precedence"}
+{"line":166,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you think about I )","review":"review_coverage_and_precedence"}
+{"line":167,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you want to do with I )","review":"review_coverage_and_precedence"}
+{"line":168,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do you propose )","review":"review_coverage_and_precedence"}
+{"line":169,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what * do * cheer I up )","review":"review_coverage_and_precedence"}
+{"line":171,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what * do < * you )","review":"review_coverage_and_precedence"}
+{"line":172,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what * can < * you )","review":"review_coverage_and_precedence"}
+{"line":173,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what * will < * you )","review":"review_coverage_and_precedence"}
+{"line":174,"topic":"~QUIBBLE_WHAT","kind":"b","parent_line":173,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":175,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what * be < * 'you )","review":"review_coverage_and_precedence"}
+{"line":176,"topic":"~QUIBBLE_WHAT","kind":"b","parent_line":175,"pattern":"( ? trying to )","review":"requires_context_rewrite"}
+{"line":177,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what * [be do ] < !you )","review":"review_coverage_and_precedence"}
+{"line":178,"topic":"~QUIBBLE_WHAT","kind":"b","parent_line":177,"pattern":"(I be > )","review":"requires_context_rewrite"}
+{"line":179,"topic":"~QUIBBLE_WHAT","kind":"d","parent_line":177,"pattern":"(who )","review":"requires_context_rewrite"}
+{"line":180,"topic":"~QUIBBLE_WHAT","kind":"f","parent_line":177,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":181,"topic":"~QUIBBLE_WHAT","kind":"h","parent_line":177,"pattern":"( what * privy * mean)","review":"requires_context_rewrite"}
+{"line":182,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what about )","review":"review_coverage_and_precedence"}
+{"line":183,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what   * you  * _~opinionset  * about _* )","review":"resolve_dependencies"}
+{"line":184,"topic":"~QUIBBLE_WHAT","kind":"b","parent_line":183,"pattern":"(* )","review":"requires_context_rewrite"}
+{"line":185,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what * you * _~opinionset * about _* )","review":"resolve_dependencies"}
+{"line":186,"topic":"~QUIBBLE_WHAT","kind":"b","parent_line":185,"pattern":"(not )","review":"requires_context_rewrite"}
+{"line":187,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what is the difference )","review":"review_coverage_and_precedence"}
+{"line":188,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what * you * think )","review":"review_coverage_and_precedence"}
+{"line":189,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what * that mean )","review":"review_coverage_and_precedence"}
+{"line":190,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what * do * it * matter )","review":"review_coverage_and_precedence"}
+{"line":191,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what * be * problem )","review":"review_coverage_and_precedence"}
+{"line":192,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what * be * you * confused )","review":"review_coverage_and_precedence"}
+{"line":193,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what * you * talk * about )","review":"review_coverage_and_precedence"}
+{"line":194,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what [\"be up\" \"go on\" ] )","review":"review_coverage_and_precedence"}
+{"line":195,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what do * have to do with )","review":"review_coverage_and_precedence"}
+{"line":196,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what make you )","review":"review_coverage_and_precedence"}
+{"line":197,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what * be * the * _~number )","review":"resolve_dependencies"}
+{"line":198,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(< what be > )","review":"review_coverage_and_precedence"}
+{"line":199,"topic":"~QUIBBLE_WHAT","kind":"?","parent_line":null,"pattern":"(what * can * I * do * about )","review":"review_coverage_and_precedence"}

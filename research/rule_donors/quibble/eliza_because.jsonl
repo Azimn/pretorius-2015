@@ -1,0 +1,18 @@
+{"line":2,"topic":"~QUIBBLE_BECAUSE","kind":"s","parent_line":null,"pattern":"([because cause ] * be * fact )","review":"review_coverage_and_precedence"}
+{"line":3,"topic":"~QUIBBLE_BECAUSE","kind":"u","parent_line":null,"pattern":"(because why )","review":"review_coverage_and_precedence"}
+{"line":4,"topic":"~QUIBBLE_BECAUSE","kind":"u","parent_line":null,"pattern":"(< because what > )","review":"review_coverage_and_precedence"}
+{"line":5,"topic":"~QUIBBLE_BECAUSE","kind":"a","parent_line":4,"pattern":"(not )","review":"requires_context_rewrite"}
+{"line":6,"topic":"~QUIBBLE_BECAUSE","kind":"s","parent_line":null,"pattern":"(< [because cause ] > )","review":"review_coverage_and_precedence"}
+{"line":7,"topic":"~QUIBBLE_BECAUSE","kind":"a","parent_line":6,"pattern":"(< just because > )","review":"requires_context_rewrite"}
+{"line":8,"topic":"~QUIBBLE_BECAUSE","kind":"s","parent_line":null,"pattern":"(because you know )","review":"review_coverage_and_precedence"}
+{"line":9,"topic":"~QUIBBLE_BECAUSE","kind":"s","parent_line":null,"pattern":"(because I said so )","review":"review_coverage_and_precedence"}
+{"line":10,"topic":"~QUIBBLE_BECAUSE","kind":"b","parent_line":9,"pattern":"(because )","review":"requires_context_rewrite"}
+{"line":11,"topic":"~QUIBBLE_BECAUSE","kind":"s","parent_line":null,"pattern":"(because of I )","review":"review_coverage_and_precedence"}
+{"line":12,"topic":"~QUIBBLE_BECAUSE","kind":"b","parent_line":11,"pattern":"([~yes do ] )","review":"requires_context_rewrite"}
+{"line":13,"topic":"~QUIBBLE_BECAUSE","kind":"u","parent_line":null,"pattern":"(because of you )","review":"review_coverage_and_precedence"}
+{"line":14,"topic":"~QUIBBLE_BECAUSE","kind":"s","parent_line":null,"pattern":"([because cause ] )","review":"review_coverage_and_precedence"}
+{"line":15,"topic":"~QUIBBLE_BECAUSE","kind":"b","parent_line":14,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":16,"topic":"~QUIBBLE_BECAUSE","kind":"b","parent_line":14,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":17,"topic":"~QUIBBLE_BECAUSE","kind":"d","parent_line":14,"pattern":"([~no nothing ] )","review":"requires_context_rewrite"}
+{"line":18,"topic":"~QUIBBLE_BECAUSE","kind":"s","parent_line":null,"pattern":"(because $qkind=why )","review":"resolve_dependencies"}
+{"line":19,"topic":"~QUIBBLE_BECAUSE","kind":"a","parent_line":18,"pattern":"(not )","review":"requires_context_rewrite"}

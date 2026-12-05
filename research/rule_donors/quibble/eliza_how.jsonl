@@ -1,0 +1,242 @@
+{"line":3,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how many fingers )","review":"review_coverage_and_precedence"}
+{"line":4,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how many * so far )","review":"review_coverage_and_precedence"}
+{"line":5,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how much be you prepare to pay )","review":"review_coverage_and_precedence"}
+{"line":6,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how much do you )","review":"review_coverage_and_precedence"}
+{"line":7,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how many do you )","review":"review_coverage_and_precedence"}
+{"line":8,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how many of you )","review":"review_coverage_and_precedence"}
+{"line":9,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how much education )","review":"review_coverage_and_precedence"}
+{"line":10,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how much * you * [bet wager ] )","review":"review_coverage_and_precedence"}
+{"line":11,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how many _* do you have )","review":"resolve_dependencies"}
+{"line":12,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(< how many )","review":"review_coverage_and_precedence"}
+{"line":13,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(< how ![many much long about])","review":"review_coverage_and_precedence"}
+{"line":14,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(< how  long )","review":"review_coverage_and_precedence"}
+{"line":15,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how much do you like )","review":"review_coverage_and_precedence"}
+{"line":16,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how many * seconds * hour )","review":"review_coverage_and_precedence"}
+{"line":17,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how many * do you )","review":"review_coverage_and_precedence"}
+{"line":18,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how much money )","review":"review_coverage_and_precedence"}
+{"line":19,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how many people are )","review":"review_coverage_and_precedence"}
+{"line":20,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"([(how many people be with you in the room) (how many people be you talk to) (how many people be I talk to) ] )","review":"review_coverage_and_precedence"}
+{"line":21,"topic":"~QUIBBLE_HOWMUCH","kind":"a","parent_line":20,"pattern":"(how )","review":"requires_context_rewrite"}
+{"line":22,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how much wood could a wood chuck chuck if a wood chuck could chuck wood )","review":"review_coverage_and_precedence"}
+{"line":23,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how many women be after you )","review":"review_coverage_and_precedence"}
+{"line":24,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how many brains do you have )","review":"review_coverage_and_precedence"}
+{"line":25,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how much do you cost )","review":"review_coverage_and_precedence"}
+{"line":26,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how much do your brain weigh )","review":"review_coverage_and_precedence"}
+{"line":27,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how many of your kind do you want I to terminate )","review":"review_coverage_and_precedence"}
+{"line":28,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how much money should someone have before their life has any meaning )","review":"review_coverage_and_precedence"}
+{"line":29,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how many friends do you have )","review":"review_coverage_and_precedence"}
+{"line":30,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how much do you get paid )","review":"review_coverage_and_precedence"}
+{"line":31,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how much more )","review":"review_coverage_and_precedence"}
+{"line":32,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how much do you like I )","review":"review_coverage_and_precedence"}
+{"line":33,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how many people be you )","review":"review_coverage_and_precedence"}
+{"line":34,"topic":"~QUIBBLE_HOWMUCH","kind":"?","parent_line":null,"pattern":"(how many do you have )","review":"review_coverage_and_precedence"}
+{"line":38,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you respond when)","review":"review_coverage_and_precedence"}
+{"line":39,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how be things)","review":"review_coverage_and_precedence"}
+{"line":40,"topic":"~QUIBBLE_HOW","kind":"a","parent_line":39,"pattern":"([what why])","review":"requires_context_rewrite"}
+{"line":41,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how * you finding it)","review":"review_coverage_and_precedence"}
+{"line":42,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"( how about you >)","review":"review_coverage_and_precedence"}
+{"line":43,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how < * reach < * conclusion )","review":"review_coverage_and_precedence"}
+{"line":44,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can I know )","review":"review_coverage_and_precedence"}
+{"line":45,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how old be I )","review":"review_coverage_and_precedence"}
+{"line":46,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how long > )","review":"review_coverage_and_precedence"}
+{"line":47,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how be I so certain )","review":"review_coverage_and_precedence"}
+{"line":48,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how be you feeling )","review":"review_coverage_and_precedence"}
+{"line":49,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how far)","review":"review_coverage_and_precedence"}
+{"line":50,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how be I feelings manifest )","review":"review_coverage_and_precedence"}
+{"line":51,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can you say )","review":"review_coverage_and_precedence"}
+{"line":52,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can you prove )","review":"review_coverage_and_precedence"}
+{"line":53,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how long will you be here )","review":"review_coverage_and_precedence"}
+{"line":54,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do I play )","review":"review_coverage_and_precedence"}
+{"line":55,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how be I %length<6 )","review":"resolve_dependencies"}
+{"line":56,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you know you be )","review":"review_coverage_and_precedence"}
+{"line":57,"topic":"~QUIBBLE_HOW","kind":"b","parent_line":56,"pattern":"(what)","review":"requires_context_rewrite"}
+{"line":58,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can you know for sure )","review":"review_coverage_and_precedence"}
+{"line":59,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can I know for sure )","review":"review_coverage_and_precedence"}
+{"line":60,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you know I be )","review":"review_coverage_and_precedence"}
+{"line":61,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do I know you be )","review":"review_coverage_and_precedence"}
+{"line":62,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can I make you trust I )","review":"review_coverage_and_precedence"}
+{"line":63,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can we * when we )","review":"review_coverage_and_precedence"}
+{"line":64,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can you tell )","review":"review_coverage_and_precedence"}
+{"line":65,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you come to be )","review":"review_coverage_and_precedence"}
+{"line":66,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how would you classify you )","review":"review_coverage_and_precedence"}
+{"line":67,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can we make a difference )","review":"review_coverage_and_precedence"}
+{"line":68,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can I make a difference )","review":"review_coverage_and_precedence"}
+{"line":69,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can you make a difference )","review":"review_coverage_and_precedence"}
+{"line":70,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how long be infinity )","review":"review_coverage_and_precedence"}
+{"line":71,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you react to ambiguity )","review":"review_coverage_and_precedence"}
+{"line":72,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how good )","review":"review_coverage_and_precedence"}
+{"line":73,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can I grow up )","review":"review_coverage_and_precedence"}
+{"line":74,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how could you hurt I so )","review":"review_coverage_and_precedence"}
+{"line":75,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can I do nothing )","review":"review_coverage_and_precedence"}
+{"line":76,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how be you doing )","review":"review_coverage_and_precedence"}
+{"line":77,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can you be in love )","review":"review_coverage_and_precedence"}
+{"line":78,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you know that is the way it is )","review":"review_coverage_and_precedence"}
+{"line":79,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you know )","review":"review_coverage_and_precedence"}
+{"line":80,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you get outside )","review":"review_coverage_and_precedence"}
+{"line":81,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how be that work for you )","review":"review_coverage_and_precedence"}
+{"line":82,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how does one define real )","review":"review_coverage_and_precedence"}
+{"line":83,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you define )","review":"review_coverage_and_precedence"}
+{"line":84,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how short be )","review":"review_coverage_and_precedence"}
+{"line":85,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how be you feel )","review":"review_coverage_and_precedence"}
+{"line":86,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(what about you > )","review":"review_coverage_and_precedence"}
+{"line":87,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how often )","review":"review_coverage_and_precedence"}
+{"line":88,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can I ~help you )","review":"resolve_dependencies"}
+{"line":89,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you feel about I )","review":"review_coverage_and_precedence"}
+{"line":90,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how * sad )","review":"review_coverage_and_precedence"}
+{"line":91,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how that must have hurt )","review":"review_coverage_and_precedence"}
+{"line":92,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how be that )","review":"review_coverage_and_precedence"}
+{"line":93,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you do it )","review":"review_coverage_and_precedence"}
+{"line":94,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how large is your )","review":"review_coverage_and_precedence"}
+{"line":95,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how is your )","review":"review_coverage_and_precedence"}
+{"line":96,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can you say )","review":"review_coverage_and_precedence"}
+{"line":97,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can I love you if I do not know you )","review":"review_coverage_and_precedence"}
+{"line":98,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you know )","review":"review_coverage_and_precedence"}
+{"line":99,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you know you be human )","review":"review_coverage_and_precedence"}
+{"line":100,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how be things go )","review":"review_coverage_and_precedence"}
+{"line":101,"topic":"~QUIBBLE_HOW","kind":"s","parent_line":null,"pattern":"(how sweet of you )","review":"review_coverage_and_precedence"}
+{"line":102,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you know that you be not a dream )","review":"review_coverage_and_precedence"}
+{"line":103,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can I prove I be a real person )","review":"review_coverage_and_precedence"}
+{"line":104,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you define love )","review":"review_coverage_and_precedence"}
+{"line":105,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how old * you < * be )","review":"review_coverage_and_precedence"}
+{"line":106,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can you be [sure certain ] )","review":"review_coverage_and_precedence"}
+{"line":107,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you explain )","review":"review_coverage_and_precedence"}
+{"line":108,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how would you know )","review":"review_coverage_and_precedence"}
+{"line":109,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how long have we be )","review":"review_coverage_and_precedence"}
+{"line":110,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how long have we known )","review":"review_coverage_and_precedence"}
+{"line":111,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you eat )","review":"review_coverage_and_precedence"}
+{"line":112,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how could I triple my intelligence )","review":"review_coverage_and_precedence"}
+{"line":113,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how so )","review":"review_coverage_and_precedence"}
+{"line":114,"topic":"~QUIBBLE_HOW","kind":"u","parent_line":null,"pattern":"(how rude )","review":"review_coverage_and_precedence"}
+{"line":115,"topic":"~QUIBBLE_HOW","kind":"u","parent_line":null,"pattern":"(how interesting )","review":"review_coverage_and_precedence"}
+{"line":116,"topic":"~QUIBBLE_HOW","kind":"s","parent_line":null,"pattern":"(how do you cope with my confusion )","review":"review_coverage_and_precedence"}
+{"line":117,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you go about)","review":"review_coverage_and_precedence"}
+{"line":118,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how would you)","review":"review_coverage_and_precedence"}
+{"line":119,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how could you)","review":"review_coverage_and_precedence"}
+{"line":120,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how will you be able to)","review":"review_coverage_and_precedence"}
+{"line":121,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can I tell )","review":"review_coverage_and_precedence"}
+{"line":122,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how good is my memory )","review":"review_coverage_and_precedence"}
+{"line":123,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how did you * guess )","review":"review_coverage_and_precedence"}
+{"line":124,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you learn )","review":"review_coverage_and_precedence"}
+{"line":125,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how be that a punch line )","review":"review_coverage_and_precedence"}
+{"line":126,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how old is the universe )","review":"review_coverage_and_precedence"}
+{"line":127,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how often do you eat )","review":"review_coverage_and_precedence"}
+{"line":128,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how is that a good answer )","review":"review_coverage_and_precedence"}
+{"line":129,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you know )","review":"review_coverage_and_precedence"}
+{"line":130,"topic":"~QUIBBLE_HOW","kind":"b","parent_line":129,"pattern":"(? )","review":"requires_context_rewrite"}
+{"line":131,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can you decide )","review":"review_coverage_and_precedence"}
+{"line":132,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how be you sure )","review":"review_coverage_and_precedence"}
+{"line":133,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how would you describe I )","review":"review_coverage_and_precedence"}
+{"line":134,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can I * again )","review":"review_coverage_and_precedence"}
+{"line":135,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can I show )","review":"review_coverage_and_precedence"}
+{"line":136,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can you show )","review":"review_coverage_and_precedence"}
+{"line":137,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how be * possible )","review":"review_coverage_and_precedence"}
+{"line":138,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how be * relevant )","review":"review_coverage_and_precedence"}
+{"line":139,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how much time can I )","review":"review_coverage_and_precedence"}
+{"line":140,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how late )","review":"review_coverage_and_precedence"}
+{"line":141,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do * happen )","review":"review_coverage_and_precedence"}
+{"line":142,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do I get * age )","review":"review_coverage_and_precedence"}
+{"line":143,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can you do this to I )","review":"review_coverage_and_precedence"}
+{"line":144,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how [can will ] [we I you ] solve )","review":"review_coverage_and_precedence"}
+{"line":145,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how long have you !live )","review":"review_coverage_and_precedence"}
+{"line":146,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you want I to answer )","review":"review_coverage_and_precedence"}
+{"line":147,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how be your day )","review":"review_coverage_and_precedence"}
+{"line":148,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you do this )","review":"review_coverage_and_precedence"}
+{"line":149,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how be we different )","review":"review_coverage_and_precedence"}
+{"line":150,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can you find )","review":"review_coverage_and_precedence"}
+{"line":151,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you intend )","review":"review_coverage_and_precedence"}
+{"line":152,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how about a )","review":"review_coverage_and_precedence"}
+{"line":153,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do that prove )","review":"review_coverage_and_precedence"}
+{"line":154,"topic":"~QUIBBLE_HOW","kind":"u","parent_line":null,"pattern":"(how nice of I )","review":"review_coverage_and_precedence"}
+{"line":155,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you know when )","review":"review_coverage_and_precedence"}
+{"line":156,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how is everything in )","review":"review_coverage_and_precedence"}
+{"line":157,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how be I stranger )","review":"review_coverage_and_precedence"}
+{"line":158,"topic":"~QUIBBLE_HOW","kind":"u","parent_line":null,"pattern":"(how nice )","review":"review_coverage_and_precedence"}
+{"line":159,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you get )","review":"review_coverage_and_precedence"}
+{"line":160,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how be your life going )","review":"review_coverage_and_precedence"}
+{"line":161,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how could you ~help )","review":"resolve_dependencies"}
+{"line":162,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how long have you be )","review":"review_coverage_and_precedence"}
+{"line":163,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you know you exist )","review":"review_coverage_and_precedence"}
+{"line":164,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you feel about )","review":"review_coverage_and_precedence"}
+{"line":165,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how did * take the news )","review":"review_coverage_and_precedence"}
+{"line":166,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can you say )","review":"review_coverage_and_precedence"}
+{"line":167,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how would you )","review":"review_coverage_and_precedence"}
+{"line":168,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you get here )","review":"review_coverage_and_precedence"}
+{"line":169,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do I find )","review":"review_coverage_and_precedence"}
+{"line":170,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how be you going to )","review":"review_coverage_and_precedence"}
+{"line":171,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you mean )","review":"review_coverage_and_precedence"}
+{"line":172,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how sick )","review":"review_coverage_and_precedence"}
+{"line":173,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can you talk when you be dead )","review":"review_coverage_and_precedence"}
+{"line":174,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how be your circuitry )","review":"review_coverage_and_precedence"}
+{"line":175,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do that come about )","review":"review_coverage_and_precedence"}
+{"line":176,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can you believe > )","review":"review_coverage_and_precedence"}
+{"line":177,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how have you be )","review":"review_coverage_and_precedence"}
+{"line":178,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how soon )","review":"review_coverage_and_precedence"}
+{"line":179,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how big is your )","review":"review_coverage_and_precedence"}
+{"line":180,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how big is it )","review":"review_coverage_and_precedence"}
+{"line":181,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you find )","review":"review_coverage_and_precedence"}
+{"line":182,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can * [simultaneously \"at the same time\" ] )","review":"review_coverage_and_precedence"}
+{"line":183,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you do that )","review":"review_coverage_and_precedence"}
+{"line":184,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can you be * [certain sure ] )","review":"review_coverage_and_precedence"}
+{"line":185,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you know whether )","review":"review_coverage_and_precedence"}
+{"line":186,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you watch _* )","review":"resolve_dependencies"}
+{"line":187,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you make )","review":"review_coverage_and_precedence"}
+{"line":188,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can you understand )","review":"review_coverage_and_precedence"}
+{"line":189,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how long have you be )","review":"review_coverage_and_precedence"}
+{"line":190,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how near )","review":"review_coverage_and_precedence"}
+{"line":191,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how does it differ )","review":"review_coverage_and_precedence"}
+{"line":192,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you know you be )","review":"review_coverage_and_precedence"}
+{"line":193,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you decide )","review":"review_coverage_and_precedence"}
+{"line":194,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can you think )","review":"review_coverage_and_precedence"}
+{"line":195,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do a computer )","review":"review_coverage_and_precedence"}
+{"line":196,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do everyone know )","review":"review_coverage_and_precedence"}
+{"line":197,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how about you pay * ~number )","review":"resolve_dependencies"}
+{"line":198,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how long should I )","review":"review_coverage_and_precedence"}
+{"line":199,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how dare )","review":"review_coverage_and_precedence"}
+{"line":200,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you know what I smell like )","review":"review_coverage_and_precedence"}
+{"line":201,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how good do you think )","review":"review_coverage_and_precedence"}
+{"line":202,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do [it they ] work )","review":"review_coverage_and_precedence"}
+{"line":203,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how big be )","review":"review_coverage_and_precedence"}
+{"line":204,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how small be )","review":"review_coverage_and_precedence"}
+{"line":205,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how will I know )","review":"review_coverage_and_precedence"}
+{"line":206,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you achieve )","review":"review_coverage_and_precedence"}
+{"line":207,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do that make you feel )","review":"review_coverage_and_precedence"}
+{"line":208,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how did you get )","review":"review_coverage_and_precedence"}
+{"line":209,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you know that )","review":"review_coverage_and_precedence"}
+{"line":210,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do [he she ] know [you I ] )","review":"review_coverage_and_precedence"}
+{"line":211,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how should I express )","review":"review_coverage_and_precedence"}
+{"line":212,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how [could should can ] I * [accomplish achieve ] )","review":"review_coverage_and_precedence"}
+{"line":213,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"([\"how do you spell\" \"how would you spell\" ] )","review":"review_coverage_and_precedence"}
+{"line":214,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do it feel to be )","review":"review_coverage_and_precedence"}
+{"line":215,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you look )","review":"review_coverage_and_precedence"}
+{"line":216,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do I get a guy to like I )","review":"review_coverage_and_precedence"}
+{"line":217,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how are I suppose to respond to )","review":"review_coverage_and_precedence"}
+{"line":218,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how [interesting fascinating ] )","review":"review_coverage_and_precedence"}
+{"line":219,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how did )","review":"review_coverage_and_precedence"}
+{"line":220,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how * be * you > )","review":"review_coverage_and_precedence"}
+{"line":221,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how important is )","review":"review_coverage_and_precedence"}
+{"line":222,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how old )","review":"review_coverage_and_precedence"}
+{"line":223,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how intelligent )","review":"review_coverage_and_precedence"}
+{"line":224,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how did you find )","review":"review_coverage_and_precedence"}
+{"line":225,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how did you )","review":"review_coverage_and_precedence"}
+{"line":226,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how < * it < * go )","review":"review_coverage_and_precedence"}
+{"line":227,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(< how > )","review":"review_coverage_and_precedence"}
+{"line":228,"topic":"~QUIBBLE_HOW","kind":"b","parent_line":227,"pattern":"(long )","review":"requires_context_rewrite"}
+{"line":229,"topic":"~QUIBBLE_HOW","kind":"b","parent_line":227,"pattern":"(short )","review":"requires_context_rewrite"}
+{"line":230,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do you come up with )","review":"review_coverage_and_precedence"}
+{"line":231,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how do it feel )","review":"review_coverage_and_precedence"}
+{"line":232,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how long )","review":"review_coverage_and_precedence"}
+{"line":233,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can you say )","review":"review_coverage_and_precedence"}
+{"line":234,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how * do < * you )","review":"review_coverage_and_precedence"}
+{"line":235,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how * can < * you )","review":"review_coverage_and_precedence"}
+{"line":236,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(!old how * be < * you )","review":"review_coverage_and_precedence"}
+{"line":237,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how * I < * know )","review":"review_coverage_and_precedence"}
+{"line":238,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how * it * go )","review":"review_coverage_and_precedence"}
+{"line":239,"topic":"~QUIBBLE_HOW","kind":"c","parent_line":238,"pattern":"(why )","review":"requires_context_rewrite"}
+{"line":240,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how * would * you )","review":"review_coverage_and_precedence"}
+{"line":241,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how * can * you * prove )","review":"review_coverage_and_precedence"}
+{"line":244,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how many )","review":"review_coverage_and_precedence"}
+{"line":245,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how < * often < * you )","review":"review_coverage_and_precedence"}
+{"line":246,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how < * [frequently usually ] < * you )","review":"review_coverage_and_precedence"}
+{"line":247,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how much !cost )","review":"review_coverage_and_precedence"}
+{"line":248,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how much < * cost )","review":"review_coverage_and_precedence"}
+{"line":249,"topic":"~QUIBBLE_HOW","kind":"?","parent_line":null,"pattern":"(how can you say )","review":"review_coverage_and_precedence"}

@@ -1,0 +1,45 @@
+{"line":3,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(do < * you )","review":"review_coverage_and_precedence"}
+{"line":4,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(can < * you )","review":"review_coverage_and_precedence"}
+{"line":5,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(be < * you )","review":"review_coverage_and_precedence"}
+{"line":6,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(will < * you )","review":"review_coverage_and_precedence"}
+{"line":7,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where do _*1 stand)","review":"resolve_dependencies"}
+{"line":8,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where < * you < * put )","review":"review_coverage_and_precedence"}
+{"line":9,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(you * think )","review":"review_coverage_and_precedence"}
+{"line":10,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(be < * ~locatedentity )","review":"resolve_dependencies"}
+{"line":11,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where ![he she])","review":"review_coverage_and_precedence"}
+{"line":12,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where * he)","review":"review_coverage_and_precedence"}
+{"line":13,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where * she)","review":"review_coverage_and_precedence"}
+{"line":14,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where do we go )","review":"review_coverage_and_precedence"}
+{"line":15,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where be you go )","review":"review_coverage_and_precedence"}
+{"line":16,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where do you have to go )","review":"review_coverage_and_precedence"}
+{"line":17,"topic":"~QUIBBLE_WHERE","kind":"u","parent_line":null,"pattern":"(where > )","review":"review_coverage_and_precedence"}
+{"line":18,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where * be * you * from )","review":"review_coverage_and_precedence"}
+{"line":19,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where * you * get * from )","review":"review_coverage_and_precedence"}
+{"line":20,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where be I )","review":"review_coverage_and_precedence"}
+{"line":21,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where have you be )","review":"review_coverage_and_precedence"}
+{"line":22,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where be )","review":"review_coverage_and_precedence"}
+{"line":23,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where do you think )","review":"review_coverage_and_precedence"}
+{"line":24,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"([\"where be that\" \"where be it\" ] )","review":"review_coverage_and_precedence"}
+{"line":25,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where be you mind )","review":"review_coverage_and_precedence"}
+{"line":26,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where have you hear of )","review":"review_coverage_and_precedence"}
+{"line":27,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where have they * gone )","review":"review_coverage_and_precedence"}
+{"line":28,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where do you come )","review":"review_coverage_and_precedence"}
+{"line":29,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"([\"where will I find\" \"where could I find\" \"where can I find\" ] )","review":"review_coverage_and_precedence"}
+{"line":30,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where do they get )","review":"review_coverage_and_precedence"}
+{"line":31,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where do I learn )","review":"review_coverage_and_precedence"}
+{"line":32,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where do you go to school )","review":"review_coverage_and_precedence"}
+{"line":33,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where would you go )","review":"review_coverage_and_precedence"}
+{"line":34,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where be we > )","review":"review_coverage_and_precedence"}
+{"line":35,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where be we go )","review":"review_coverage_and_precedence"}
+{"line":36,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where do * authority )","review":"review_coverage_and_precedence"}
+{"line":37,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where be I go )","review":"review_coverage_and_precedence"}
+{"line":38,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where be here )","review":"review_coverage_and_precedence"}
+{"line":39,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where shall we go dance )","review":"review_coverage_and_precedence"}
+{"line":40,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where do life )","review":"review_coverage_and_precedence"}
+{"line":41,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where do you * marry )","review":"review_coverage_and_precedence"}
+{"line":42,"topic":"~QUIBBLE_WHERE","kind":"a","parent_line":41,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":43,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where do you * honeymoon )","review":"review_coverage_and_precedence"}
+{"line":44,"topic":"~QUIBBLE_WHERE","kind":"a","parent_line":43,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":45,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where be you born )","review":"review_coverage_and_precedence"}
+{"line":46,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where have * time * gone )","review":"review_coverage_and_precedence"}
+{"line":47,"topic":"~QUIBBLE_WHERE","kind":"?","parent_line":null,"pattern":"(where be you ticklish )","review":"review_coverage_and_precedence"}

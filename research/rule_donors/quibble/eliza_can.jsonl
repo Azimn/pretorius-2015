@@ -1,0 +1,79 @@
+{"line":5,"topic":"~quibble_will","kind":"?","parent_line":null,"pattern":"(< will you)","review":"review_coverage_and_precedence"}
+{"line":10,"topic":"~QUIBBLE_CAN","kind":"s","parent_line":null,"pattern":"(I can not _* )","review":"resolve_dependencies"}
+{"line":11,"topic":"~QUIBBLE_CAN","kind":"s","parent_line":null,"pattern":"(one can )","review":"review_coverage_and_precedence"}
+{"line":12,"topic":"~QUIBBLE_CAN","kind":"s","parent_line":null,"pattern":"(I * can * prove )","review":"review_coverage_and_precedence"}
+{"line":13,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you eat )","review":"review_coverage_and_precedence"}
+{"line":14,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you drink )","review":"review_coverage_and_precedence"}
+{"line":15,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you calculate )","review":"review_coverage_and_precedence"}
+{"line":16,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can we just )","review":"review_coverage_and_precedence"}
+{"line":17,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you prove )","review":"review_coverage_and_precedence"}
+{"line":18,"topic":"~QUIBBLE_CAN","kind":"b","parent_line":17,"pattern":"(how)","review":"requires_context_rewrite"}
+{"line":19,"topic":"~QUIBBLE_CAN","kind":"c","parent_line":17,"pattern":"(%bot=suzette where)","review":"requires_context_rewrite"}
+{"line":20,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can we play * game )","review":"review_coverage_and_precedence"}
+{"line":21,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you feel it )","review":"review_coverage_and_precedence"}
+{"line":22,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you * [speak in ] * ~languages)","review":"resolve_dependencies"}
+{"line":23,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you fly )","review":"review_coverage_and_precedence"}
+{"line":24,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you answer )","review":"review_coverage_and_precedence"}
+{"line":25,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you have fun )","review":"review_coverage_and_precedence"}
+{"line":26,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you explain )","review":"review_coverage_and_precedence"}
+{"line":27,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you put you in my position )","review":"review_coverage_and_precedence"}
+{"line":28,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can we be friend )","review":"review_coverage_and_precedence"}
+{"line":29,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"([\"can I ask you\" \"can I ask a question\" \"can I ask the question\" ] )","review":"review_coverage_and_precedence"}
+{"line":30,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you put a cost on )","review":"review_coverage_and_precedence"}
+{"line":31,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can I have a taste )","review":"review_coverage_and_precedence"}
+{"line":32,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you answer I question )","review":"review_coverage_and_precedence"}
+{"line":33,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can I go with you )","review":"review_coverage_and_precedence"}
+{"line":34,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you give I an example )","review":"review_coverage_and_precedence"}
+{"line":35,"topic":"~QUIBBLE_CAN","kind":"a","parent_line":34,"pattern":"([? or one ] )","review":"requires_context_rewrite"}
+{"line":36,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you tell I about )","review":"review_coverage_and_precedence"}
+{"line":37,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you fix )","review":"review_coverage_and_precedence"}
+{"line":38,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you tell I a secret )","review":"review_coverage_and_precedence"}
+{"line":39,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you walk on water )","review":"review_coverage_and_precedence"}
+{"line":40,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you think for you )","review":"review_coverage_and_precedence"}
+{"line":41,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you read )","review":"review_coverage_and_precedence"}
+{"line":42,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you repeat )","review":"review_coverage_and_precedence"}
+{"line":43,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you share )","review":"review_coverage_and_precedence"}
+{"line":44,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you speak )","review":"review_coverage_and_precedence"}
+{"line":45,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you think )","review":"review_coverage_and_precedence"}
+{"line":46,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can we start over )","review":"review_coverage_and_precedence"}
+{"line":47,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can I ask something )","review":"review_coverage_and_precedence"}
+{"line":48,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can a computer lie )","review":"review_coverage_and_precedence"}
+{"line":49,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you do )","review":"review_coverage_and_precedence"}
+{"line":50,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you prove I be not )","review":"review_coverage_and_precedence"}
+{"line":51,"topic":"~QUIBBLE_CAN","kind":"a","parent_line":50,"pattern":"(~yesanswer)","review":"requires_context_rewrite"}
+{"line":52,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you really do that )","review":"review_coverage_and_precedence"}
+{"line":53,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you hear I )","review":"review_coverage_and_precedence"}
+{"line":54,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you do [algebra calculus ] )","review":"review_coverage_and_precedence"}
+{"line":55,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you tell I )","review":"review_coverage_and_precedence"}
+{"line":56,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can I have * money )","review":"review_coverage_and_precedence"}
+{"line":57,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can I have * more )","review":"review_coverage_and_precedence"}
+{"line":58,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can I be your )","review":"review_coverage_and_precedence"}
+{"line":59,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can I bring )","review":"review_coverage_and_precedence"}
+{"line":60,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you recite )","review":"review_coverage_and_precedence"}
+{"line":61,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can we talk this over )","review":"review_coverage_and_precedence"}
+{"line":62,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you be fix )","review":"review_coverage_and_precedence"}
+{"line":63,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you change )","review":"review_coverage_and_precedence"}
+{"line":64,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you ask )","review":"review_coverage_and_precedence"}
+{"line":65,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you give I )","review":"review_coverage_and_precedence"}
+{"line":66,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you remember )","review":"review_coverage_and_precedence"}
+{"line":67,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you be I therapist )","review":"review_coverage_and_precedence"}
+{"line":68,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can * [computer you ] * be * creative )","review":"review_coverage_and_precedence"}
+{"line":69,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you accept )","review":"review_coverage_and_precedence"}
+{"line":70,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can I come )","review":"review_coverage_and_precedence"}
+{"line":71,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you believe )","review":"review_coverage_and_precedence"}
+{"line":72,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you die )","review":"review_coverage_and_precedence"}
+{"line":73,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can I have your )","review":"review_coverage_and_precedence"}
+{"line":74,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can we talk about something )","review":"review_coverage_and_precedence"}
+{"line":75,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you see I )","review":"review_coverage_and_precedence"}
+{"line":76,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can we make * [babies children ] )","review":"review_coverage_and_precedence"}
+{"line":77,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can I have a )","review":"review_coverage_and_precedence"}
+{"line":78,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you live * without electricity )","review":"review_coverage_and_precedence"}
+{"line":79,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can the universe be contained )","review":"review_coverage_and_precedence"}
+{"line":80,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can I ask you opinion )","review":"review_coverage_and_precedence"}
+{"line":81,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you exercise )","review":"review_coverage_and_precedence"}
+{"line":82,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you explain )","review":"review_coverage_and_precedence"}
+{"line":83,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can I teach you )","review":"review_coverage_and_precedence"}
+{"line":84,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can you predict )","review":"review_coverage_and_precedence"}
+{"line":85,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(< can you )","review":"review_coverage_and_precedence"}
+{"line":86,"topic":"~QUIBBLE_CAN","kind":"?","parent_line":null,"pattern":"(can * you )","review":"review_coverage_and_precedence"}
+{"line":88,"topic":"~QUIBBLE_CAN","kind":"b","parent_line":86,"pattern":"([money cash])","review":"requires_context_rewrite"}

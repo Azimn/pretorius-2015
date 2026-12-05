@@ -1,0 +1,109 @@
+{"line":4,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you wish )","review":"review_coverage_and_precedence"}
+{"line":5,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do it * follow that )","review":"review_coverage_and_precedence"}
+{"line":6,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do * you * understand * difference )","review":"review_coverage_and_precedence"}
+{"line":7,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do * that * answer * your * question )","review":"review_coverage_and_precedence"}
+{"line":9,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(< 'do * you )","review":"review_coverage_and_precedence"}
+{"line":10,"topic":"~QUIBBLE_DO","kind":"b","parent_line":9,"pattern":"(~yes)","review":"requires_context_rewrite"}
+{"line":11,"topic":"~QUIBBLE_DO","kind":"b","parent_line":9,"pattern":"( most *~2 do)","review":"requires_context_rewrite"}
+{"line":12,"topic":"~QUIBBLE_DO","kind":"d","parent_line":9,"pattern":"(curious curiosity)","review":"requires_context_rewrite"}
+{"line":13,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(< did * you )","review":"review_coverage_and_precedence"}
+{"line":14,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(< !~humanname does )","review":"resolve_dependencies"}
+{"line":15,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(< do < * sometimes < * you )","review":"review_coverage_and_precedence"}
+{"line":16,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(< do < * always < * you )","review":"review_coverage_and_precedence"}
+{"line":17,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(< do * you * have )","review":"review_coverage_and_precedence"}
+{"line":18,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(< do _* you _* remember _* )","review":"resolve_dependencies"}
+{"line":19,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(I * think )","review":"review_coverage_and_precedence"}
+{"line":20,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(< do ![you I ] )","review":"review_coverage_and_precedence"}
+{"line":21,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(< do * you * come * from )","review":"review_coverage_and_precedence"}
+{"line":22,"topic":"~QUIBBLE_DO","kind":"b","parent_line":21,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":23,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you suppose _* )","review":"resolve_dependencies"}
+{"line":24,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do it * follow that )","review":"review_coverage_and_precedence"}
+{"line":25,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do * you * understand * difference )","review":"review_coverage_and_precedence"}
+{"line":26,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do * that * answer * your * question )","review":"review_coverage_and_precedence"}
+{"line":27,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"( do * you * \"to go\")","review":"review_coverage_and_precedence"}
+{"line":28,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you wish )","review":"review_coverage_and_precedence"}
+{"line":29,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(will you do it again )","review":"review_coverage_and_precedence"}
+{"line":32,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you ~want )","review":"resolve_dependencies"}
+{"line":33,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you exist )","review":"review_coverage_and_precedence"}
+{"line":34,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you know )","review":"review_coverage_and_precedence"}
+{"line":35,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do we )","review":"review_coverage_and_precedence"}
+{"line":36,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you talk to you )","review":"review_coverage_and_precedence"}
+{"line":37,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you talk < * ~languages )","review":"resolve_dependencies"}
+{"line":38,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you ~like )","review":"resolve_dependencies"}
+{"line":39,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you care about )","review":"review_coverage_and_precedence"}
+{"line":40,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you care * if )","review":"review_coverage_and_precedence"}
+{"line":41,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you have )","review":"review_coverage_and_precedence"}
+{"line":42,"topic":"~QUIBBLE_DO","kind":"b","parent_line":41,"pattern":"(what happen)","review":"requires_context_rewrite"}
+{"line":43,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you ~want )","review":"resolve_dependencies"}
+{"line":44,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you love )","review":"review_coverage_and_precedence"}
+{"line":45,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you know who * be )","review":"review_coverage_and_precedence"}
+{"line":46,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you even )","review":"review_coverage_and_precedence"}
+{"line":47,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you understand )","review":"review_coverage_and_precedence"}
+{"line":48,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you realize )","review":"review_coverage_and_precedence"}
+{"line":49,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do that work )","review":"review_coverage_and_precedence"}
+{"line":50,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do this bore )","review":"review_coverage_and_precedence"}
+{"line":51,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you think it * will ~help )","review":"resolve_dependencies"}
+{"line":52,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you like I )","review":"review_coverage_and_precedence"}
+{"line":53,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you speak * other )","review":"review_coverage_and_precedence"}
+{"line":54,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do it please you )","review":"review_coverage_and_precedence"}
+{"line":55,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do she )","review":"review_coverage_and_precedence"}
+{"line":56,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you believe )","review":"review_coverage_and_precedence"}
+{"line":57,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do that matter )","review":"review_coverage_and_precedence"}
+{"line":58,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"([\"do you need\" \"do you want\" ] ~help)","review":"resolve_dependencies"}
+{"line":59,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you know anything about )","review":"review_coverage_and_precedence"}
+{"line":60,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you know _~humanname )","review":"resolve_dependencies"}
+{"line":61,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you feel better )","review":"review_coverage_and_precedence"}
+{"line":62,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you feel )","review":"review_coverage_and_precedence"}
+{"line":63,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you enjoy )","review":"review_coverage_and_precedence"}
+{"line":64,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you consider )","review":"review_coverage_and_precedence"}
+{"line":65,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do I really want to know )","review":"review_coverage_and_precedence"}
+{"line":66,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you think about )","review":"review_coverage_and_precedence"}
+{"line":67,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do that make )","review":"review_coverage_and_precedence"}
+{"line":68,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you think it )","review":"review_coverage_and_precedence"}
+{"line":69,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do I want to change )","review":"review_coverage_and_precedence"}
+{"line":70,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do I really need )","review":"review_coverage_and_precedence"}
+{"line":71,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you understand the nature )","review":"review_coverage_and_precedence"}
+{"line":72,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you have * to spare )","review":"review_coverage_and_precedence"}
+{"line":73,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you bleed )","review":"review_coverage_and_precedence"}
+{"line":74,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you ever )","review":"review_coverage_and_precedence"}
+{"line":75,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you even have )","review":"review_coverage_and_precedence"}
+{"line":76,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do that make you )","review":"review_coverage_and_precedence"}
+{"line":77,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(< do that mean )","review":"review_coverage_and_precedence"}
+{"line":78,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you care to explain )","review":"review_coverage_and_precedence"}
+{"line":79,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you remember )","review":"review_coverage_and_precedence"}
+{"line":80,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do it matter )","review":"review_coverage_and_precedence"}
+{"line":81,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you understand )","review":"review_coverage_and_precedence"}
+{"line":82,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do I listen )","review":"review_coverage_and_precedence"}
+{"line":83,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do that answer )","review":"review_coverage_and_precedence"}
+{"line":84,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you have free will )","review":"review_coverage_and_precedence"}
+{"line":85,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you know where )","review":"review_coverage_and_precedence"}
+{"line":86,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you know why )","review":"review_coverage_and_precedence"}
+{"line":87,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you know how )","review":"review_coverage_and_precedence"}
+{"line":88,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do many people )","review":"review_coverage_and_precedence"}
+{"line":89,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you know much )","review":"review_coverage_and_precedence"}
+{"line":90,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you appreciate )","review":"review_coverage_and_precedence"}
+{"line":91,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you mind if )","review":"review_coverage_and_precedence"}
+{"line":92,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you believe in )","review":"review_coverage_and_precedence"}
+{"line":93,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you need )","review":"review_coverage_and_precedence"}
+{"line":94,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you want I to )","review":"review_coverage_and_precedence"}
+{"line":95,"topic":"~QUIBBLE_DO","kind":"b","parent_line":94,"pattern":"(do you)","review":"requires_context_rewrite"}
+{"line":96,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you believe everything )","review":"review_coverage_and_precedence"}
+{"line":97,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you have a )","review":"review_coverage_and_precedence"}
+{"line":98,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do I hear voices )","review":"review_coverage_and_precedence"}
+{"line":99,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you have a soul )","review":"review_coverage_and_precedence"}
+{"line":100,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you mean )","review":"review_coverage_and_precedence"}
+{"line":101,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you go )","review":"review_coverage_and_precedence"}
+{"line":102,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"([\"do you watch\" \"do you see\" \"do you view\" ] )","review":"review_coverage_and_precedence"}
+{"line":103,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you hear )","review":"review_coverage_and_precedence"}
+{"line":104,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you know which )","review":"review_coverage_and_precedence"}
+{"line":105,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you think * 'and )","review":"review_coverage_and_precedence"}
+{"line":106,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you work for the government )","review":"review_coverage_and_precedence"}
+{"line":107,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you often )","review":"review_coverage_and_precedence"}
+{"line":108,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do that represent )","review":"review_coverage_and_precedence"}
+{"line":109,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you value )","review":"review_coverage_and_precedence"}
+{"line":110,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do I reputation )","review":"review_coverage_and_precedence"}
+{"line":111,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you own )","review":"review_coverage_and_precedence"}
+{"line":112,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do I still )","review":"review_coverage_and_precedence"}
+{"line":113,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(do you still )","review":"review_coverage_and_precedence"}
+{"line":114,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(< you do )","review":"review_coverage_and_precedence"}
+{"line":115,"topic":"~QUIBBLE_DO","kind":"?","parent_line":null,"pattern":"(< do you )","review":"review_coverage_and_precedence"}

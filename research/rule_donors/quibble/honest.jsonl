@@ -1,0 +1,104 @@
+{"line":5,"topic":"~INTENT","kind":"u","parent_line":null,"pattern":"()","review":"review_coverage_and_precedence"}
+{"line":8,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"( ~noanswer  )","review":"requires_context_rewrite"}
+{"line":11,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(~yesanswer  )","review":"requires_context_rewrite"}
+{"line":14,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"([~emohello ~emohowzit ] )","review":"requires_context_rewrite"}
+{"line":17,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(~emogoodbye  )","review":"requires_context_rewrite"}
+{"line":20,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(!? I *~3 [\"leave you\" go] *~2  [now soon] > )","review":"requires_context_rewrite"}
+{"line":23,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(~emoskeptic  )","review":"requires_context_rewrite"}
+{"line":26,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(~emothanks)","review":"requires_context_rewrite"}
+{"line":29,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(~emoapology)","review":"requires_context_rewrite"}
+{"line":32,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(~emodisgust)","review":"requires_context_rewrite"}
+{"line":35,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(~emoignorance)","review":"requires_context_rewrite"}
+{"line":38,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(~emobeg)","review":"requires_context_rewrite"}
+{"line":41,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(~emomisunderstand )","review":"requires_context_rewrite"}
+{"line":44,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(~emoprotest )","review":"requires_context_rewrite"}
+{"line":47,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"([~emolaugh ~emosad ~emohappy  ~emosurprise ~emobored  ~emopain ~emocurse] )","review":"requires_context_rewrite"}
+{"line":50,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(~emomutual)","review":"requires_context_rewrite"}
+{"line":53,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(![correct right ?] ~mainsubject=I _*~2 ~goodness _*~2 you )","review":"requires_context_rewrite"}
+{"line":56,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(![correct right ?] ~mainsubject=you < * ~mainverb=be _*~2 ~goodness )","review":"requires_context_rewrite"}
+{"line":59,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(![wrong ?] ~mainsubject=I _*~2 ~badness _*~2 you )","review":"requires_context_rewrite"}
+{"line":62,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(![wrong ? ~bodily_states]  ~mainsubject=you < *  ~mainverb=be _*~2 ~badness )","review":"requires_context_rewrite"}
+{"line":65,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(!? << ~mainsubject=I  ~goodness  ~mainobject >> )","review":"requires_context_rewrite"}
+{"line":68,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(!? ~mainsubject=I < * ~badness < * ~mainobject )","review":"requires_context_rewrite"}
+{"line":73,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(? [mine my])","review":"requires_context_rewrite"}
+{"line":76,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(!? !~mainsubject=you < * my < * ~mainverb )","review":"requires_context_rewrite"}
+{"line":79,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(? ['I 'me])","review":"requires_context_rewrite"}
+{"line":82,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(!? ~mainsubject=I < * [believe think hope like dislike  (take * on ) ] )","review":"requires_context_rewrite"}
+{"line":85,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(!? ~mainsubject=I < * ~mainverb )","review":"requires_context_rewrite"}
+{"line":90,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(? !not  < [~tell would will could can might ] * 'you )","review":"requires_context_rewrite"}
+{"line":93,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(? [can shall could might] we)","review":"requires_context_rewrite"}
+{"line":96,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(? < [can may shall might could ] 'I)","review":"requires_context_rewrite"}
+{"line":99,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(? << you  [~OPINION_VERBS ~opinion  like hope wish  opinion view attitude interest  hate dislike position viewpoint ] >> )","review":"requires_context_rewrite"}
+{"line":102,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(? your)","review":"requires_context_rewrite"}
+{"line":105,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(? 'you)","review":"requires_context_rewrite"}
+{"line":108,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(!? your < * ~mainverb )","review":"requires_context_rewrite"}
+{"line":111,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(!? ~mainsubject=you < * ~mainverb )","review":"requires_context_rewrite"}
+{"line":116,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(? < ~why  )","review":"requires_context_rewrite"}
+{"line":119,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(?  < how  )","review":"requires_context_rewrite"}
+{"line":122,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(?  < where  )","review":"requires_context_rewrite"}
+{"line":125,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(?  < who  )","review":"requires_context_rewrite"}
+{"line":128,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(?  < when  )","review":"requires_context_rewrite"}
+{"line":131,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(? ![tell show ~list I you we who ~why when where how]   << ~mainsubject ~mainverb >> )","review":"requires_context_rewrite"}
+{"line":134,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(? ![I you we] )","review":"requires_context_rewrite"}
+{"line":137,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"(!?  ![you I we] * ~mainsubject < * ~mainverb )","review":"requires_context_rewrite"}
+{"line":139,"topic":"~INTENT","kind":"a","parent_line":5,"pattern":"()","review":"requires_context_rewrite"}
+{"line":143,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"()","review":"review_coverage_and_precedence"}
+{"line":145,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==disagree )","review":"resolve_dependencies"}
+{"line":160,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==agree )","review":"resolve_dependencies"}
+{"line":169,"topic":"~HONEST_RESPONSE","kind":"?","parent_line":null,"pattern":"($$intent==why )","review":"resolve_dependencies"}
+{"line":172,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==i_request how )","review":"resolve_dependencies"}
+{"line":175,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==i_request what )","review":"resolve_dependencies"}
+{"line":178,"topic":"~HONEST_RESPONSE","kind":"?","parent_line":null,"pattern":"($$intent==i_request )","review":"resolve_dependencies"}
+{"line":181,"topic":"~HONEST_RESPONSE","kind":"?","parent_line":null,"pattern":"($$intent==how ![about much])","review":"resolve_dependencies"}
+{"line":184,"topic":"~HONEST_RESPONSE","kind":"?","parent_line":null,"pattern":"($$intent=how about )","review":"resolve_dependencies"}
+{"line":186,"topic":"~HONEST_RESPONSE","kind":"?","parent_line":null,"pattern":"($$intent==how much)","review":"resolve_dependencies"}
+{"line":188,"topic":"~HONEST_RESPONSE","kind":"?","parent_line":null,"pattern":"($$intent==where )","review":"resolve_dependencies"}
+{"line":191,"topic":"~HONEST_RESPONSE","kind":"?","parent_line":null,"pattern":"($$intent==when )","review":"resolve_dependencies"}
+{"line":194,"topic":"~HONEST_RESPONSE","kind":"?","parent_line":null,"pattern":"($$intent==who )","review":"resolve_dependencies"}
+{"line":198,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==i_request )","review":"resolve_dependencies"}
+{"line":201,"topic":"~HONEST_RESPONSE","kind":"b","parent_line":198,"pattern":"(* )","review":"requires_context_rewrite"}
+{"line":202,"topic":"~HONEST_RESPONSE","kind":"c","parent_line":198,"pattern":"(who )","review":"requires_context_rewrite"}
+{"line":204,"topic":"~HONEST_RESPONSE","kind":"?","parent_line":null,"pattern":"($$intent==i_question )","review":"resolve_dependencies"}
+{"line":208,"topic":"~HONEST_RESPONSE","kind":"?","parent_line":null,"pattern":"($$intent==my_question )","review":"resolve_dependencies"}
+{"line":210,"topic":"~HONEST_RESPONSE","kind":"b","parent_line":208,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":211,"topic":"~HONEST_RESPONSE","kind":"b","parent_line":208,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":212,"topic":"~HONEST_RESPONSE","kind":"c","parent_line":208,"pattern":"(often)","review":"requires_context_rewrite"}
+{"line":214,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==i_like_you )","review":"resolve_dependencies"}
+{"line":216,"topic":"~HONEST_RESPONSE","kind":"b","parent_line":214,"pattern":"(~why)","review":"requires_context_rewrite"}
+{"line":218,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==i_dislike_you )","review":"resolve_dependencies"}
+{"line":222,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==i_opinion )","review":"resolve_dependencies"}
+{"line":225,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==i_fact  you )","review":"resolve_dependencies"}
+{"line":228,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==i_fact  !you )","review":"resolve_dependencies"}
+{"line":230,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==i_fact )","review":"resolve_dependencies"}
+{"line":232,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==i_like_something )","review":"resolve_dependencies"}
+{"line":234,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==i_dislike_something )","review":"resolve_dependencies"}
+{"line":236,"topic":"~HONEST_RESPONSE","kind":"b","parent_line":234,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":237,"topic":"~HONEST_RESPONSE","kind":"b","parent_line":234,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":241,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==you_request < !~qwords )","review":"resolve_dependencies"}
+{"line":244,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==you_request ~why )","review":"resolve_dependencies"}
+{"line":246,"topic":"~HONEST_RESPONSE","kind":"b","parent_line":244,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":248,"topic":"~HONEST_RESPONSE","kind":"?","parent_line":null,"pattern":"($$intent==you_request  when )","review":"resolve_dependencies"}
+{"line":251,"topic":"~HONEST_RESPONSE","kind":"b","parent_line":248,"pattern":"(what )","review":"requires_context_rewrite"}
+{"line":253,"topic":"~HONEST_RESPONSE","kind":"?","parent_line":null,"pattern":"($$intent==you_request  where )","review":"resolve_dependencies"}
+{"line":255,"topic":"~HONEST_RESPONSE","kind":"b","parent_line":253,"pattern":"(what )","review":"requires_context_rewrite"}
+{"line":257,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==you_request who )","review":"resolve_dependencies"}
+{"line":259,"topic":"~HONEST_RESPONSE","kind":"a","parent_line":257,"pattern":"(try )","review":"requires_context_rewrite"}
+{"line":261,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==you_opinion )","review":"resolve_dependencies"}
+{"line":267,"topic":"~HONEST_RESPONSE","kind":"?","parent_line":null,"pattern":"($$intent==you_question )","review":"resolve_dependencies"}
+{"line":271,"topic":"~HONEST_RESPONSE","kind":"?","parent_line":null,"pattern":"($$intent==your_question )","review":"resolve_dependencies"}
+{"line":273,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==you_mutual )","review":"resolve_dependencies"}
+{"line":277,"topic":"~HONEST_RESPONSE","kind":"?","parent_line":null,"pattern":"($$intent==world_question )","review":"resolve_dependencies"}
+{"line":285,"topic":"~HONEST_RESPONSE","kind":"s","parent_line":null,"pattern":"($$intent==world_fact )","review":"resolve_dependencies"}
+{"line":289,"topic":"~HONEST_RESPONSE","kind":"s","parent_line":null,"pattern":"($$intent==you_misunderstand )","review":"resolve_dependencies"}
+{"line":294,"topic":"~HONEST_RESPONSE","kind":"s","parent_line":null,"pattern":"($$intent==you_protest )","review":"resolve_dependencies"}
+{"line":296,"topic":"~HONEST_RESPONSE","kind":"b","parent_line":294,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":297,"topic":"~HONEST_RESPONSE","kind":"b","parent_line":294,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":299,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==skeptic )","review":"resolve_dependencies"}
+{"line":301,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==thanks )","review":"resolve_dependencies"}
+{"line":303,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==beg )","review":"resolve_dependencies"}
+{"line":305,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==ignorance )","review":"resolve_dependencies"}
+{"line":307,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==apology )","review":"resolve_dependencies"}
+{"line":309,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==disgust)","review":"resolve_dependencies"}
+{"line":311,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==bye )","review":"resolve_dependencies"}
+{"line":313,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==greeting )","review":"resolve_dependencies"}
+{"line":315,"topic":"~HONEST_RESPONSE","kind":"u","parent_line":null,"pattern":"($$intent==ackgrunt)","review":"resolve_dependencies"}

@@ -1,0 +1,13 @@
+{"line":5,"topic":"~quibble_ALL","kind":"u","parent_line":null,"pattern":"([never not ] )","review":"review_coverage_and_precedence"}
+{"line":7,"topic":"~quibble_ALL","kind":"u","parent_line":null,"pattern":"(who)","review":"review_coverage_and_precedence"}
+{"line":9,"topic":"~quibble_ALL","kind":"u","parent_line":null,"pattern":"(what )","review":"review_coverage_and_precedence"}
+{"line":11,"topic":"~quibble_ALL","kind":"u","parent_line":null,"pattern":"(when )","review":"review_coverage_and_precedence"}
+{"line":13,"topic":"~quibble_ALL","kind":"u","parent_line":null,"pattern":"(where )","review":"review_coverage_and_precedence"}
+{"line":15,"topic":"~quibble_ALL","kind":"u","parent_line":null,"pattern":"(~why)","review":"resolve_dependencies"}
+{"line":17,"topic":"~quibble_ALL","kind":"u","parent_line":null,"pattern":"(how [many much] )","review":"review_coverage_and_precedence"}
+{"line":19,"topic":"~quibble_ALL","kind":"u","parent_line":null,"pattern":"(![much many] how)","review":"review_coverage_and_precedence"}
+{"line":21,"topic":"~quibble_ALL","kind":"u","parent_line":null,"pattern":"([because cause ] )","review":"review_coverage_and_precedence"}
+{"line":23,"topic":"~quibble_ALL","kind":"u","parent_line":null,"pattern":"(will )","review":"review_coverage_and_precedence"}
+{"line":25,"topic":"~quibble_ALL","kind":"u","parent_line":null,"pattern":"(can )","review":"review_coverage_and_precedence"}
+{"line":27,"topic":"~quibble_ALL","kind":"u","parent_line":null,"pattern":"(do )","review":"review_coverage_and_precedence"}
+{"line":32,"topic":"~quibble_ALL","kind":"u","parent_line":null,"pattern":"()","review":"review_coverage_and_precedence"}

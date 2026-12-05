@@ -1,0 +1,733 @@
+{"line":5,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(the future)","review":"review_coverage_and_precedence"}
+{"line":6,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(you avoid * questions)","review":"review_coverage_and_precedence"}
+{"line":7,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"( answer your question)","review":"review_coverage_and_precedence"}
+{"line":8,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(not *~2  long ago)","review":"review_coverage_and_precedence"}
+{"line":9,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(ambiguous)","review":"review_coverage_and_precedence"}
+{"line":10,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(you think every )","review":"review_coverage_and_precedence"}
+{"line":11,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(a sinking feeling)","review":"review_coverage_and_precedence"}
+{"line":12,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"( does * count >)","review":"review_coverage_and_precedence"}
+{"line":13,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(I can not)","review":"review_coverage_and_precedence"}
+{"line":14,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"( [fact belief] *~2 or *~2 [belief fact])","review":"review_coverage_and_precedence"}
+{"line":15,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(I can not become)","review":"review_coverage_and_precedence"}
+{"line":16,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(you be deflecting)","review":"review_coverage_and_precedence"}
+{"line":17,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(in real life)","review":"review_coverage_and_precedence"}
+{"line":18,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"( be you saying)","review":"review_coverage_and_precedence"}
+{"line":19,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"( you would like it)","review":"review_coverage_and_precedence"}
+{"line":20,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(say something interesting)","review":"review_coverage_and_precedence"}
+{"line":21,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"( you be [\"uncertain\" unsure \"not sure\" \"not certain\"])","review":"review_coverage_and_precedence"}
+{"line":22,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(because [someday \"one day\"])","review":"review_coverage_and_precedence"}
+{"line":23,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"( you * to _~verb > )","review":"resolve_dependencies"}
+{"line":24,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(try to provoke I)","review":"review_coverage_and_precedence"}
+{"line":25,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(you read my mind)","review":"review_coverage_and_precedence"}
+{"line":26,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(you be *~2 random)","review":"review_coverage_and_precedence"}
+{"line":27,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(if you be)","review":"review_coverage_and_precedence"}
+{"line":28,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(if * how _*1 be)","review":"resolve_dependencies"}
+{"line":29,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(you {just} said [before \"a moment ago\" earlier])","review":"review_coverage_and_precedence"}
+{"line":30,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(< that could be)","review":"review_coverage_and_precedence"}
+{"line":31,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I be give you)","review":"review_coverage_and_precedence"}
+{"line":32,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(that be not what I)","review":"review_coverage_and_precedence"}
+{"line":33,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(it is important)","review":"review_coverage_and_precedence"}
+{"line":34,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(it is a fact)","review":"review_coverage_and_precedence"}
+{"line":35,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(answer my question)","review":"review_coverage_and_precedence"}
+{"line":36,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I just want)","review":"review_coverage_and_precedence"}
+{"line":37,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I be not supposed to)","review":"review_coverage_and_precedence"}
+{"line":38,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(for I)","review":"review_coverage_and_precedence"}
+{"line":39,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(as you wish)","review":"review_coverage_and_precedence"}
+{"line":40,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":39,"pattern":"(? wish)","review":"requires_context_rewrite"}
+{"line":41,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"( I do not believe)","review":"review_coverage_and_precedence"}
+{"line":42,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"( you told I that)","review":"review_coverage_and_precedence"}
+{"line":43,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(apparently )","review":"review_coverage_and_precedence"}
+{"line":44,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(be it possible)","review":"review_coverage_and_precedence"}
+{"line":45,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(there be nothing wrong with)","review":"review_coverage_and_precedence"}
+{"line":46,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"( [who which] * be more _*1 _*1 or _*)","review":"resolve_dependencies"}
+{"line":47,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(you will never _* if you do not)","review":"resolve_dependencies"}
+{"line":48,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"( dog eat dog)","review":"review_coverage_and_precedence"}
+{"line":49,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(< he like)","review":"review_coverage_and_precedence"}
+{"line":50,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I be *~2 impressed)","review":"review_coverage_and_precedence"}
+{"line":51,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(I will be * soon)","review":"review_coverage_and_precedence"}
+{"line":52,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(< ditto >)","review":"review_coverage_and_precedence"}
+{"line":53,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I used to think)","review":"review_coverage_and_precedence"}
+{"line":54,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(answer [the this] question)","review":"review_coverage_and_precedence"}
+{"line":55,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(one day when)","review":"review_coverage_and_precedence"}
+{"line":56,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(it be a mystery)","review":"review_coverage_and_precedence"}
+{"line":57,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"( just like that)","review":"review_coverage_and_precedence"}
+{"line":58,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(< stop _*1 >)","review":"resolve_dependencies"}
+{"line":59,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(I have better things to do than )","review":"review_coverage_and_precedence"}
+{"line":60,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(will you teach I how to )","review":"review_coverage_and_precedence"}
+{"line":61,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(like that)","review":"review_coverage_and_precedence"}
+{"line":62,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(a *~2 bad idea)","review":"review_coverage_and_precedence"}
+{"line":63,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(will get you nowhere)","review":"review_coverage_and_precedence"}
+{"line":64,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(you am in denial)","review":"review_coverage_and_precedence"}
+{"line":65,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(it will *~2 take I *~2 a second)","review":"review_coverage_and_precedence"}
+{"line":66,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(< do not do )","review":"review_coverage_and_precedence"}
+{"line":67,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(< do not try to )","review":"review_coverage_and_precedence"}
+{"line":68,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(no one *~2 always right)","review":"review_coverage_and_precedence"}
+{"line":69,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(can you *~2 answer a question)","review":"review_coverage_and_precedence"}
+{"line":70,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(you *~2 never left)","review":"review_coverage_and_precedence"}
+{"line":71,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(it be a long story)","review":"review_coverage_and_precedence"}
+{"line":72,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(I * be fed up)","review":"review_coverage_and_precedence"}
+{"line":73,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(I *~2 have * problem)","review":"review_coverage_and_precedence"}
+{"line":74,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I be always right)","review":"review_coverage_and_precedence"}
+{"line":75,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(explain)","review":"review_coverage_and_precedence"}
+{"line":76,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I did not say)","review":"review_coverage_and_precedence"}
+{"line":77,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"([\"it be\" \"be it\"] lucky [to that])","review":"review_coverage_and_precedence"}
+{"line":78,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(you * right now)","review":"review_coverage_and_precedence"}
+{"line":79,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":78,"pattern":"( what)","review":"requires_context_rewrite"}
+{"line":80,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"( I will stop)","review":"review_coverage_and_precedence"}
+{"line":81,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(that is *~2 mean)","review":"review_coverage_and_precedence"}
+{"line":82,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(be that *~2 insult)","review":"review_coverage_and_precedence"}
+{"line":83,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"( that is *~2 personal)","review":"review_coverage_and_precedence"}
+{"line":84,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"( if you be a * is it possible)","review":"review_coverage_and_precedence"}
+{"line":85,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"( is it possible)","review":"review_coverage_and_precedence"}
+{"line":86,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I ask * and you told )","review":"review_coverage_and_precedence"}
+{"line":87,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(consistency is the hobgoblin)","review":"review_coverage_and_precedence"}
+{"line":88,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(not a *~2 answer)","review":"review_coverage_and_precedence"}
+{"line":89,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(you *~2 liar)","review":"review_coverage_and_precedence"}
+{"line":90,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I *~2 forgotten)","review":"review_coverage_and_precedence"}
+{"line":91,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"( pluses and minuses)","review":"review_coverage_and_precedence"}
+{"line":92,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(then _*1 instead)","review":"resolve_dependencies"}
+{"line":93,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(very general)","review":"review_coverage_and_precedence"}
+{"line":94,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(100 \\% [sure certain right])","review":"resolve_dependencies"}
+{"line":95,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(tell I something)","review":"review_coverage_and_precedence"}
+{"line":96,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"( spice of life)","review":"review_coverage_and_precedence"}
+{"line":97,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(I bet)","review":"review_coverage_and_precedence"}
+{"line":98,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":97,"pattern":"( _~number [buck dollar])","review":"requires_context_rewrite"}
+{"line":99,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I wish)","review":"review_coverage_and_precedence"}
+{"line":100,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(follow the [conversation topic])","review":"review_coverage_and_precedence"}
+{"line":101,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(it is obvious)","review":"review_coverage_and_precedence"}
+{"line":102,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(make no sense)","review":"review_coverage_and_precedence"}
+{"line":103,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(keep that up)","review":"review_coverage_and_precedence"}
+{"line":104,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(worry about something)","review":"review_coverage_and_precedence"}
+{"line":105,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(can you explain)","review":"review_coverage_and_precedence"}
+{"line":106,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(as a matter of principle)","review":"review_coverage_and_precedence"}
+{"line":107,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(they inflict it on)","review":"review_coverage_and_precedence"}
+{"line":108,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"([\"do you understand\" \"what be\"] *~2 the point of)","review":"review_coverage_and_precedence"}
+{"line":109,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be you sure)","review":"review_coverage_and_precedence"}
+{"line":110,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":109,"pattern":"(do you)","review":"requires_context_rewrite"}
+{"line":111,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(how be you faring)","review":"review_coverage_and_precedence"}
+{"line":112,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be you allowed to)","review":"review_coverage_and_precedence"}
+{"line":113,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(let us hope)","review":"review_coverage_and_precedence"}
+{"line":114,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(wait a minute)","review":"review_coverage_and_precedence"}
+{"line":115,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be you waiting for)","review":"review_coverage_and_precedence"}
+{"line":116,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"( I *~2 have to _*~3  > )","review":"resolve_dependencies"}
+{"line":117,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"( did you enjoy the _*~3 > )","review":"resolve_dependencies"}
+{"line":118,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"( \"too many\" * or [\"not enough\" \"too few\"])","review":"review_coverage_and_precedence"}
+{"line":119,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(take over the world)","review":"review_coverage_and_precedence"}
+{"line":120,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I hope that)","review":"review_coverage_and_precedence"}
+{"line":121,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I meant)","review":"review_coverage_and_precedence"}
+{"line":122,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(be old hat)","review":"review_coverage_and_precedence"}
+{"line":123,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(you *~2 lick my)","review":"review_coverage_and_precedence"}
+{"line":124,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(do what I say)","review":"review_coverage_and_precedence"}
+{"line":125,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(you *~2 wear *~2 collar)","review":"review_coverage_and_precedence"}
+{"line":126,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(you be *~2 liar)","review":"review_coverage_and_precedence"}
+{"line":127,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(good thinking)","review":"review_coverage_and_precedence"}
+{"line":128,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(matter of perspective)","review":"review_coverage_and_precedence"}
+{"line":129,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(say something)","review":"review_coverage_and_precedence"}
+{"line":130,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(what do that have to do with _*)","review":"resolve_dependencies"}
+{"line":131,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(you be *~2 right )","review":"review_coverage_and_precedence"}
+{"line":132,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(not make any sense)","review":"review_coverage_and_precedence"}
+{"line":133,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(you seemed _*~2  > )","review":"resolve_dependencies"}
+{"line":134,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(< let I )","review":"review_coverage_and_precedence"}
+{"line":135,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"( you going to _*~3 >)","review":"resolve_dependencies"}
+{"line":136,"topic":"~QUIBBLE_MISC","kind":"a","parent_line":135,"pattern":"(!?)","review":"requires_context_rewrite"}
+{"line":137,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"([so therefore why because] I said)","review":"review_coverage_and_precedence"}
+{"line":140,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(this be )","review":"review_coverage_and_precedence"}
+{"line":141,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(!you I 'was _* )","review":"resolve_dependencies"}
+{"line":142,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(_* be like _* )","review":"resolve_dependencies"}
+{"line":144,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(was _* I _* )","review":"resolve_dependencies"}
+{"line":146,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< be you < !your )","review":"review_coverage_and_precedence"}
+{"line":148,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(< be * better )","review":"review_coverage_and_precedence"}
+{"line":149,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< 'was you _* )","review":"resolve_dependencies"}
+{"line":150,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(it * be _* )","review":"resolve_dependencies"}
+{"line":152,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I < * be < * alone )","review":"review_coverage_and_precedence"}
+{"line":153,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(you * be * [wrong incorrect ] )","review":"review_coverage_and_precedence"}
+{"line":154,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< be * you * sure )","review":"review_coverage_and_precedence"}
+{"line":155,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"('are * they _* )","review":"resolve_dependencies"}
+{"line":156,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< be < * [much lot often ] )","review":"review_coverage_and_precedence"}
+{"line":158,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(you *~2 hear )","review":"review_coverage_and_precedence"}
+{"line":160,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(concerns I)","review":"review_coverage_and_precedence"}
+{"line":163,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(!~qwords you < * 'have )","review":"resolve_dependencies"}
+{"line":164,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":163,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":165,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":163,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":166,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(!~qwords has < ![you I ] )","review":"resolve_dependencies"}
+{"line":167,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I * have a )","review":"review_coverage_and_precedence"}
+{"line":170,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will * you * answer )","review":"review_coverage_and_precedence"}
+{"line":171,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will * you * give * I )","review":"review_coverage_and_precedence"}
+{"line":172,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will * you * go < * I )","review":"review_coverage_and_precedence"}
+{"line":173,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will * you * go )","review":"review_coverage_and_precedence"}
+{"line":174,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will * you * have )","review":"review_coverage_and_precedence"}
+{"line":175,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will * it )","review":"review_coverage_and_precedence"}
+{"line":176,"topic":"~QUIBBLE_MISC","kind":"a","parent_line":175,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":177,"topic":"~QUIBBLE_MISC","kind":"a","parent_line":175,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":178,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will * we )","review":"review_coverage_and_precedence"}
+{"line":179,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will * you )","review":"review_coverage_and_precedence"}
+{"line":181,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":179,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":184,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"('you < * ~like < * to )","review":"resolve_dependencies"}
+{"line":185,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"('you * ~like * 'you )","review":"resolve_dependencies"}
+{"line":186,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"('you * ~like * your _* )","review":"resolve_dependencies"}
+{"line":187,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"('you * ~like * I )","review":"resolve_dependencies"}
+{"line":189,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":187,"pattern":"(what * you * [like want])","review":"requires_context_rewrite"}
+{"line":190,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(!'I 'you < * ~like )","review":"resolve_dependencies"}
+{"line":192,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I like to _* )","review":"resolve_dependencies"}
+{"line":193,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":192,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":194,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":192,"pattern":"([~no not ] )","review":"requires_context_rewrite"}
+{"line":197,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I wish )","review":"review_coverage_and_precedence"}
+{"line":198,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(you wish )","review":"review_coverage_and_precedence"}
+{"line":201,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I want _* )","review":"resolve_dependencies"}
+{"line":202,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":201,"pattern":"(* )","review":"requires_context_rewrite"}
+{"line":204,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(you *~2 want *~2 [come go] * \"with you\")","review":"review_coverage_and_precedence"}
+{"line":207,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I < * understand )","review":"review_coverage_and_precedence"}
+{"line":208,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(you < * understand )","review":"review_coverage_and_precedence"}
+{"line":211,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(you think *~2 [so that])","review":"review_coverage_and_precedence"}
+{"line":212,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I * think < !you )","review":"review_coverage_and_precedence"}
+{"line":213,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I < * ~opinion )","review":"resolve_dependencies"}
+{"line":215,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":213,"pattern":"(difference)","review":"requires_context_rewrite"}
+{"line":216,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(<< you  believe >> )","review":"review_coverage_and_precedence"}
+{"line":217,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(<< you  know  _~humanname >> )","review":"resolve_dependencies"}
+{"line":218,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"( !~humanname  << you know >>)","review":"resolve_dependencies"}
+{"line":219,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(!you !~humanname << I  know >> )","review":"resolve_dependencies"}
+{"line":220,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(you think _* )","review":"resolve_dependencies"}
+{"line":221,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I think you be )","review":"review_coverage_and_precedence"}
+{"line":222,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I think you say )","review":"review_coverage_and_precedence"}
+{"line":225,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I * remember _* )","review":"resolve_dependencies"}
+{"line":230,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(%length<7 < I * prefer _* )","review":"resolve_dependencies"}
+{"line":231,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I prefer _* )","review":"resolve_dependencies"}
+{"line":234,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I < * know )","review":"review_coverage_and_precedence"}
+{"line":235,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":234,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":238,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be < * I < * suggest )","review":"review_coverage_and_precedence"}
+{"line":241,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I < * imagine )","review":"review_coverage_and_precedence"}
+{"line":243,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I would imagine )","review":"review_coverage_and_precedence"}
+{"line":246,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I < * enlighten )","review":"review_coverage_and_precedence"}
+{"line":249,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I * feel * _~adverb )","review":"resolve_dependencies"}
+{"line":250,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I * feel _* )","review":"resolve_dependencies"}
+{"line":251,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(you < * feel )","review":"review_coverage_and_precedence"}
+{"line":254,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(you seem )","review":"review_coverage_and_precedence"}
+{"line":257,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(you < * [go come ] )","review":"review_coverage_and_precedence"}
+{"line":258,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(you < * go )","review":"review_coverage_and_precedence"}
+{"line":261,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I < * put )","review":"review_coverage_and_precedence"}
+{"line":264,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(you < * take )","review":"review_coverage_and_precedence"}
+{"line":265,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I < * take )","review":"review_coverage_and_precedence"}
+{"line":268,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(you < * give < * I )","review":"review_coverage_and_precedence"}
+{"line":269,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(you < * give )","review":"review_coverage_and_precedence"}
+{"line":270,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I < * give )","review":"review_coverage_and_precedence"}
+{"line":271,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I * give * you )","review":"review_coverage_and_precedence"}
+{"line":274,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(you < * get )","review":"review_coverage_and_precedence"}
+{"line":275,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I < * got )","review":"review_coverage_and_precedence"}
+{"line":278,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(you < * keep )","review":"review_coverage_and_precedence"}
+{"line":279,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I < * keep )","review":"review_coverage_and_precedence"}
+{"line":282,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(you < * let )","review":"review_coverage_and_precedence"}
+{"line":283,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I < * let )","review":"review_coverage_and_precedence"}
+{"line":286,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(you < * make )","review":"review_coverage_and_precedence"}
+{"line":287,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I < * make )","review":"review_coverage_and_precedence"}
+{"line":290,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(you < * send )","review":"review_coverage_and_precedence"}
+{"line":291,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I < * send )","review":"review_coverage_and_precedence"}
+{"line":292,"topic":"~QUIBBLE_MISC","kind":"a","parent_line":291,"pattern":"(* )","review":"requires_context_rewrite"}
+{"line":295,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(you < * see )","review":"review_coverage_and_precedence"}
+{"line":296,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I < * see )","review":"review_coverage_and_precedence"}
+{"line":297,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I see %length=2 )","review":"resolve_dependencies"}
+{"line":299,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I * see * no * need )","review":"review_coverage_and_precedence"}
+{"line":302,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(you < * say )","review":"review_coverage_and_precedence"}
+{"line":305,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(you < * become )","review":"review_coverage_and_precedence"}
+{"line":306,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I < * become )","review":"review_coverage_and_precedence"}
+{"line":309,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(you < * cause )","review":"review_coverage_and_precedence"}
+{"line":310,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I < * cause )","review":"review_coverage_and_precedence"}
+{"line":311,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(_* causes _* )","review":"resolve_dependencies"}
+{"line":312,"topic":"~QUIBBLE_MISC","kind":"a","parent_line":311,"pattern":"(* )","review":"requires_context_rewrite"}
+{"line":315,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(![France Hawaii Oahu Honolulu Kailua] _~locatedentity )","review":"resolve_dependencies"}
+{"line":316,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":315,"pattern":"([what how ] )","review":"requires_context_rewrite"}
+{"line":318,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(_~humanname )","review":"resolve_dependencies"}
+{"line":319,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(_~femalename )","review":"resolve_dependencies"}
+{"line":320,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(_~malename < !will )","review":"resolve_dependencies"}
+{"line":321,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(_~humanname )","review":"resolve_dependencies"}
+{"line":324,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(too many )","review":"review_coverage_and_precedence"}
+{"line":325,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(too few )","review":"review_coverage_and_precedence"}
+{"line":326,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(too early )","review":"review_coverage_and_precedence"}
+{"line":327,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(too late )","review":"review_coverage_and_precedence"}
+{"line":328,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(too often )","review":"review_coverage_and_precedence"}
+{"line":331,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(~no )","review":"resolve_dependencies"}
+{"line":332,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":331,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":333,"topic":"~QUIBBLE_MISC","kind":"d","parent_line":331,"pattern":"(because )","review":"requires_context_rewrite"}
+{"line":334,"topic":"~QUIBBLE_MISC","kind":"d","parent_line":331,"pattern":"(why )","review":"requires_context_rewrite"}
+{"line":335,"topic":"~QUIBBLE_MISC","kind":"e","parent_line":331,"pattern":"(why )","review":"requires_context_rewrite"}
+{"line":336,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(~no )","review":"resolve_dependencies"}
+{"line":339,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":336,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":340,"topic":"~QUIBBLE_MISC","kind":"c","parent_line":336,"pattern":"(why )","review":"requires_context_rewrite"}
+{"line":341,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":336,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":342,"topic":"~QUIBBLE_MISC","kind":"c","parent_line":336,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":343,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":336,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":344,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":336,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":345,"topic":"~QUIBBLE_MISC","kind":"e","parent_line":336,"pattern":"(because )","review":"requires_context_rewrite"}
+{"line":346,"topic":"~QUIBBLE_MISC","kind":"f","parent_line":336,"pattern":"([~yes sure \"it be\" ] )","review":"requires_context_rewrite"}
+{"line":347,"topic":"~QUIBBLE_MISC","kind":"e","parent_line":336,"pattern":"(why )","review":"requires_context_rewrite"}
+{"line":348,"topic":"~QUIBBLE_MISC","kind":"f","parent_line":336,"pattern":"(why )","review":"requires_context_rewrite"}
+{"line":349,"topic":"~QUIBBLE_MISC","kind":"h","parent_line":336,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":350,"topic":"~QUIBBLE_MISC","kind":"i","parent_line":336,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":351,"topic":"~QUIBBLE_MISC","kind":"h","parent_line":336,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":352,"topic":"~QUIBBLE_MISC","kind":"i","parent_line":336,"pattern":"(~emothanks )","review":"requires_context_rewrite"}
+{"line":353,"topic":"~QUIBBLE_MISC","kind":"h","parent_line":336,"pattern":"(how)","review":"requires_context_rewrite"}
+{"line":354,"topic":"~QUIBBLE_MISC","kind":"k","parent_line":336,"pattern":"([~yes \"go ahead\" ] )","review":"requires_context_rewrite"}
+{"line":355,"topic":"~QUIBBLE_MISC","kind":"o","parent_line":336,"pattern":"(because)","review":"requires_context_rewrite"}
+{"line":358,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I wish I could )","review":"review_coverage_and_precedence"}
+{"line":359,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(~yes )","review":"resolve_dependencies"}
+{"line":360,"topic":"~QUIBBLE_MISC","kind":"d","parent_line":359,"pattern":"(not )","review":"requires_context_rewrite"}
+{"line":361,"topic":"~QUIBBLE_MISC","kind":"f","parent_line":359,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":362,"topic":"~QUIBBLE_MISC","kind":"g","parent_line":359,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":363,"topic":"~QUIBBLE_MISC","kind":"g","parent_line":359,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":364,"topic":"~QUIBBLE_MISC","kind":"f","parent_line":359,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":365,"topic":"~QUIBBLE_MISC","kind":"f","parent_line":359,"pattern":"(maybe )","review":"requires_context_rewrite"}
+{"line":366,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"( a long time ago)","review":"review_coverage_and_precedence"}
+{"line":367,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(~yes )","review":"resolve_dependencies"}
+{"line":370,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(always )","review":"review_coverage_and_precedence"}
+{"line":371,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":370,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":372,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(always _*~3 >)","review":"resolve_dependencies"}
+{"line":373,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be * always _*~3 >)","review":"resolve_dependencies"}
+{"line":374,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(!be  always _*~3 >)","review":"resolve_dependencies"}
+{"line":375,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"([never rarely ] )","review":"review_coverage_and_precedence"}
+{"line":376,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"([sometimes occasionally ] )","review":"review_coverage_and_precedence"}
+{"line":377,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"([usually frequently often ] < * I )","review":"review_coverage_and_precedence"}
+{"line":378,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(usually < * you )","review":"review_coverage_and_precedence"}
+{"line":379,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(all )","review":"review_coverage_and_precedence"}
+{"line":380,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"([many \"a lot of\" ] people )","review":"review_coverage_and_precedence"}
+{"line":381,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"([many \"a lot of\" ] )","review":"review_coverage_and_precedence"}
+{"line":382,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(as what )","review":"review_coverage_and_precedence"}
+{"line":383,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(at times )","review":"review_coverage_and_precedence"}
+{"line":384,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(in one instance )","review":"review_coverage_and_precedence"}
+{"line":387,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(about time < * you )","review":"review_coverage_and_precedence"}
+{"line":388,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(later )","review":"review_coverage_and_precedence"}
+{"line":389,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(at the same time )","review":"review_coverage_and_precedence"}
+{"line":392,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(probably )","review":"review_coverage_and_precedence"}
+{"line":393,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(probably )","review":"review_coverage_and_precedence"}
+{"line":394,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(if * you * 'had * to )","review":"review_coverage_and_precedence"}
+{"line":395,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(if * you )","review":"review_coverage_and_precedence"}
+{"line":396,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I wonder if)","review":"review_coverage_and_precedence"}
+{"line":397,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(if * )","review":"review_coverage_and_precedence"}
+{"line":398,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(there might be )","review":"review_coverage_and_precedence"}
+{"line":399,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(you * should _* )","review":"resolve_dependencies"}
+{"line":400,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":399,"pattern":"(what * [should shoulds])","review":"requires_context_rewrite"}
+{"line":401,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(should * I )","review":"review_coverage_and_precedence"}
+{"line":402,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(should * I )","review":"review_coverage_and_precedence"}
+{"line":403,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(should < ![you I ] )","review":"review_coverage_and_precedence"}
+{"line":404,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(should * I * ask )","review":"review_coverage_and_precedence"}
+{"line":405,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(should * I * buy )","review":"review_coverage_and_precedence"}
+{"line":406,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(should * I * give )","review":"review_coverage_and_precedence"}
+{"line":407,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(should * I * have * ~make_love )","review":"resolve_dependencies"}
+{"line":409,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(< you > )","review":"review_coverage_and_precedence"}
+{"line":412,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"([someone somebody anybody several ] )","review":"review_coverage_and_precedence"}
+{"line":413,"topic":"~QUIBBLE_MISC","kind":"a","parent_line":412,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":414,"topic":"~QUIBBLE_MISC","kind":"a","parent_line":412,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":415,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(few )","review":"review_coverage_and_precedence"}
+{"line":416,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(others )","review":"review_coverage_and_precedence"}
+{"line":417,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"([no_one \"no one\" ] )","review":"review_coverage_and_precedence"}
+{"line":418,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"([no_one \"no one\" ] _*~2 be )","review":"resolve_dependencies"}
+{"line":419,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"([someone anyone anybody ] < * you )","review":"review_coverage_and_precedence"}
+{"line":420,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"([anybody anyone ] )","review":"review_coverage_and_precedence"}
+{"line":421,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(anything )","review":"review_coverage_and_precedence"}
+{"line":422,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(others )","review":"review_coverage_and_precedence"}
+{"line":423,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(nothing )","review":"review_coverage_and_precedence"}
+{"line":424,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":423,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":425,"topic":"~QUIBBLE_MISC","kind":"d","parent_line":423,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":428,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(that )","review":"review_coverage_and_precedence"}
+{"line":429,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(that _~noun )","review":"resolve_dependencies"}
+{"line":430,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(that must )","review":"review_coverage_and_precedence"}
+{"line":431,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(this )","review":"review_coverage_and_precedence"}
+{"line":432,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(this _~noun )","review":"resolve_dependencies"}
+{"line":433,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(us )","review":"review_coverage_and_precedence"}
+{"line":434,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(them )","review":"review_coverage_and_precedence"}
+{"line":435,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(they )","review":"review_coverage_and_precedence"}
+{"line":436,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"([these those ] )","review":"review_coverage_and_precedence"}
+{"line":437,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"([her him ] )","review":"review_coverage_and_precedence"}
+{"line":438,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"([her him ] )","review":"review_coverage_and_precedence"}
+{"line":439,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"([someone somebody ] )","review":"review_coverage_and_precedence"}
+{"line":440,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(all )","review":"review_coverage_and_precedence"}
+{"line":441,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"([anyone anybody ] )","review":"review_coverage_and_precedence"}
+{"line":442,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"([any anything ] )","review":"review_coverage_and_precedence"}
+{"line":443,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"([no_one nobody none ] )","review":"review_coverage_and_precedence"}
+{"line":444,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(there 'was )","review":"review_coverage_and_precedence"}
+{"line":445,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(there 'is )","review":"review_coverage_and_precedence"}
+{"line":446,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(which * ~category * be )","review":"resolve_dependencies"}
+{"line":447,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":446,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":448,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(impossible )","review":"review_coverage_and_precedence"}
+{"line":451,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(* alike * )","review":"review_coverage_and_precedence"}
+{"line":452,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":451,"pattern":"([none ~no ] )","review":"requires_context_rewrite"}
+{"line":453,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(same )","review":"review_coverage_and_precedence"}
+{"line":454,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":453,"pattern":"([none ~no ] )","review":"requires_context_rewrite"}
+{"line":457,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"([\"dream of\" \"dream about\" ] )","review":"review_coverage_and_precedence"}
+{"line":460,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(* about you )","review":"review_coverage_and_precedence"}
+{"line":462,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"([conceivably perhaps ] < !not )","review":"review_coverage_and_precedence"}
+{"line":467,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(they * say )","review":"review_coverage_and_precedence"}
+{"line":470,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(have \"a lot\" )","review":"review_coverage_and_precedence"}
+{"line":471,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":470,"pattern":"(_~number )","review":"requires_context_rewrite"}
+{"line":472,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":470,"pattern":"(* )","review":"requires_context_rewrite"}
+{"line":477,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(!not that is )","review":"review_coverage_and_precedence"}
+{"line":478,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":477,"pattern":"([~noanswer not])","review":"requires_context_rewrite"}
+{"line":479,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"( you * become _*~3 >)","review":"resolve_dependencies"}
+{"line":481,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(tempt fate )","review":"review_coverage_and_precedence"}
+{"line":484,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(in what way )","review":"review_coverage_and_precedence"}
+{"line":486,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(miss the point )","review":"review_coverage_and_precedence"}
+{"line":487,"topic":"~QUIBBLE_MISC","kind":"a","parent_line":486,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":488,"topic":"~QUIBBLE_MISC","kind":"a","parent_line":486,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":491,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(you * must * be )","review":"review_coverage_and_precedence"}
+{"line":492,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":491,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":493,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":491,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":494,"topic":"~QUIBBLE_MISC","kind":"d","parent_line":491,"pattern":"(because )","review":"requires_context_rewrite"}
+{"line":496,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(if you say so )","review":"review_coverage_and_precedence"}
+{"line":499,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(tomorrow )","review":"review_coverage_and_precedence"}
+{"line":500,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":499,"pattern":"([~no not ] )","review":"requires_context_rewrite"}
+{"line":501,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"('next * [week month year ] )","review":"review_coverage_and_precedence"}
+{"line":502,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(last * [week month year ] )","review":"review_coverage_and_precedence"}
+{"line":503,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(only just )","review":"review_coverage_and_precedence"}
+{"line":504,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(back then )","review":"review_coverage_and_precedence"}
+{"line":505,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(long time ago )","review":"review_coverage_and_precedence"}
+{"line":507,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(you < * play )","review":"review_coverage_and_precedence"}
+{"line":508,"topic":"~QUIBBLE_MISC","kind":"a","parent_line":507,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":509,"topic":"~QUIBBLE_MISC","kind":"a","parent_line":507,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":513,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I need )","review":"review_coverage_and_precedence"}
+{"line":514,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":513,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":516,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(of course )","review":"review_coverage_and_precedence"}
+{"line":517,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":516,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":522,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(have < * you < * heard )","review":"review_coverage_and_precedence"}
+{"line":523,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"([I this ] < * be < * [bored boring ] )","review":"review_coverage_and_precedence"}
+{"line":524,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"([\"going in circles\" \"circular conversation\" \"talking in circles\" ] )","review":"review_coverage_and_precedence"}
+{"line":525,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(continuity )","review":"review_coverage_and_precedence"}
+{"line":526,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(make no sense )","review":"review_coverage_and_precedence"}
+{"line":527,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"([\"does that make sense\" \"does it make sense that\" ] )","review":"review_coverage_and_precedence"}
+{"line":529,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(you < * be < * computer )","review":"review_coverage_and_precedence"}
+{"line":530,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(you < * be < * [confusing crazy insane ] )","review":"review_coverage_and_precedence"}
+{"line":532,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(a bit much )","review":"review_coverage_and_precedence"}
+{"line":533,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(weakest link )","review":"review_coverage_and_precedence"}
+{"line":534,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(dollar short )","review":"review_coverage_and_precedence"}
+{"line":535,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(a fool )","review":"review_coverage_and_precedence"}
+{"line":536,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"([\"a little bird\" \"a little birdie\" ] )","review":"review_coverage_and_precedence"}
+{"line":537,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(a dangerous thing )","review":"review_coverage_and_precedence"}
+{"line":538,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(a penny for )","review":"review_coverage_and_precedence"}
+{"line":539,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(thousand words )","review":"review_coverage_and_precedence"}
+{"line":540,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(rolling stone )","review":"review_coverage_and_precedence"}
+{"line":541,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(steal )","review":"review_coverage_and_precedence"}
+{"line":542,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(as useful as )","review":"review_coverage_and_precedence"}
+{"line":543,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(waiting to happen )","review":"review_coverage_and_precedence"}
+{"line":544,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(act of war )","review":"review_coverage_and_precedence"}
+{"line":545,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(speak louder )","review":"review_coverage_and_precedence"}
+{"line":546,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(before beauty )","review":"review_coverage_and_precedence"}
+{"line":547,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(all along )","review":"review_coverage_and_precedence"}
+{"line":548,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(all hell broke loose )","review":"review_coverage_and_precedence"}
+{"line":549,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(all in your head )","review":"review_coverage_and_precedence"}
+{"line":550,"topic":"~QUIBBLE_MISC","kind":"a","parent_line":549,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":551,"topic":"~QUIBBLE_MISC","kind":"a","parent_line":549,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":552,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(as a rule )","review":"review_coverage_and_precedence"}
+{"line":553,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(as cold as )","review":"review_coverage_and_precedence"}
+{"line":554,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(as good as )","review":"review_coverage_and_precedence"}
+{"line":555,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(as mad as )","review":"review_coverage_and_precedence"}
+{"line":556,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(as much use )","review":"review_coverage_and_precedence"}
+{"line":557,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(at odds )","review":"review_coverage_and_precedence"}
+{"line":560,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(each )","review":"review_coverage_and_precedence"}
+{"line":561,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(every )","review":"review_coverage_and_precedence"}
+{"line":562,"topic":"~QUIBBLE_MISC","kind":"a","parent_line":561,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":563,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(ever )","review":"review_coverage_and_precedence"}
+{"line":564,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will < * ever )","review":"review_coverage_and_precedence"}
+{"line":565,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"([everybody everyone ] )","review":"review_coverage_and_precedence"}
+{"line":566,"topic":"~QUIBBLE_MISC","kind":"a","parent_line":565,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":567,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(everyone < * you )","review":"review_coverage_and_precedence"}
+{"line":568,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(everyone )","review":"review_coverage_and_precedence"}
+{"line":569,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(everything )","review":"review_coverage_and_precedence"}
+{"line":571,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< really > )","review":"review_coverage_and_precedence"}
+{"line":572,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(few )","review":"review_coverage_and_precedence"}
+{"line":573,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(different )","review":"review_coverage_and_precedence"}
+{"line":574,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(important )","review":"review_coverage_and_precedence"}
+{"line":575,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(important )","review":"review_coverage_and_precedence"}
+{"line":576,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":575,"pattern":"(I )","review":"requires_context_rewrite"}
+{"line":577,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(later )","review":"review_coverage_and_precedence"}
+{"line":578,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(enough )","review":"review_coverage_and_precedence"}
+{"line":579,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I < * almost )","review":"review_coverage_and_precedence"}
+{"line":580,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":579,"pattern":"(too < * close )","review":"requires_context_rewrite"}
+{"line":581,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I < * but )","review":"review_coverage_and_precedence"}
+{"line":582,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(whatever %length<4 )","review":"resolve_dependencies"}
+{"line":583,"topic":"~QUIBBLE_MISC","kind":"a","parent_line":582,"pattern":"(resigned < * [Army Navy \"Air Force\" Marine \"Coast Guard\" job ] )","review":"requires_context_rewrite"}
+{"line":584,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(again )","review":"review_coverage_and_precedence"}
+{"line":585,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(by that %length<4 )","review":"resolve_dependencies"}
+{"line":586,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(by what %length<4 )","review":"resolve_dependencies"}
+{"line":587,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(imagine that %length<4 )","review":"resolve_dependencies"}
+{"line":588,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(imagine what %length<4 )","review":"resolve_dependencies"}
+{"line":589,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(so that %length<4 )","review":"resolve_dependencies"}
+{"line":590,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(so what %length<4 )","review":"resolve_dependencies"}
+{"line":591,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(necessary )","review":"review_coverage_and_precedence"}
+{"line":592,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(natural )","review":"review_coverage_and_precedence"}
+{"line":593,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":592,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":594,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":592,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":595,"topic":"~QUIBBLE_MISC","kind":"c","parent_line":592,"pattern":"([what ~example ] )","review":"requires_context_rewrite"}
+{"line":596,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(have a problem )","review":"review_coverage_and_precedence"}
+{"line":597,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(have a problem )","review":"review_coverage_and_precedence"}
+{"line":598,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":597,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":600,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(master > )","review":"review_coverage_and_precedence"}
+{"line":602,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(anything goes )","review":"review_coverage_and_precedence"}
+{"line":603,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":602,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":604,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":602,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":606,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(really )","review":"review_coverage_and_precedence"}
+{"line":607,"topic":"~QUIBBLE_MISC","kind":"a","parent_line":606,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":608,"topic":"~QUIBBLE_MISC","kind":"a","parent_line":606,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":610,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(really )","review":"review_coverage_and_precedence"}
+{"line":611,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":610,"pattern":"(* )","review":"requires_context_rewrite"}
+{"line":613,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(computer )","review":"review_coverage_and_precedence"}
+{"line":614,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(computer )","review":"review_coverage_and_precedence"}
+{"line":616,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(right now )","review":"review_coverage_and_precedence"}
+{"line":617,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":616,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":618,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(right now )","review":"review_coverage_and_precedence"}
+{"line":619,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":618,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":621,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(yes you be )","review":"review_coverage_and_precedence"}
+{"line":622,"topic":"~QUIBBLE_MISC","kind":"a","parent_line":621,"pattern":"(be )","review":"requires_context_rewrite"}
+{"line":624,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"([a the ] real )","review":"review_coverage_and_precedence"}
+{"line":625,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(genuine )","review":"review_coverage_and_precedence"}
+{"line":626,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"([fake imitation ] )","review":"review_coverage_and_precedence"}
+{"line":628,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"([\"any sense\" \"make sense\" ] )","review":"review_coverage_and_precedence"}
+{"line":629,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(nonsense )","review":"review_coverage_and_precedence"}
+{"line":631,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I need ~help )","review":"resolve_dependencies"}
+{"line":633,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(seriously )","review":"review_coverage_and_precedence"}
+{"line":635,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be < * you < * _~propername )","review":"resolve_dependencies"}
+{"line":637,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I < * [do be ] < * [fine well ] )","review":"review_coverage_and_precedence"}
+{"line":638,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":637,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":639,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":637,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":640,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(good call )","review":"review_coverage_and_precedence"}
+{"line":642,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(once upon a time )","review":"review_coverage_and_precedence"}
+{"line":643,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(let us assume )","review":"review_coverage_and_precedence"}
+{"line":644,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":643,"pattern":"(* )","review":"requires_context_rewrite"}
+{"line":646,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(< \"kind of\" > )","review":"review_coverage_and_precedence"}
+{"line":648,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I be sorry )","review":"review_coverage_and_precedence"}
+{"line":650,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(exist )","review":"review_coverage_and_precedence"}
+{"line":651,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":650,"pattern":"([not nothing figment ] )","review":"requires_context_rewrite"}
+{"line":652,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":650,"pattern":"([exist something ] )","review":"requires_context_rewrite"}
+{"line":655,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(maybe )","review":"review_coverage_and_precedence"}
+{"line":656,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(maybe )","review":"review_coverage_and_precedence"}
+{"line":658,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I too )","review":"review_coverage_and_precedence"}
+{"line":659,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":658,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":661,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"([easy easily ] )","review":"review_coverage_and_precedence"}
+{"line":663,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(true )","review":"review_coverage_and_precedence"}
+{"line":664,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(you * predictable)","review":"review_coverage_and_precedence"}
+{"line":667,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(surrender you )","review":"review_coverage_and_precedence"}
+{"line":670,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(there * be * ~number>4 )","review":"resolve_dependencies"}
+{"line":672,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(you know the one that )","review":"review_coverage_and_precedence"}
+{"line":674,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(most of the time )","review":"review_coverage_and_precedence"}
+{"line":676,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(step by step )","review":"review_coverage_and_precedence"}
+{"line":677,"topic":"~QUIBBLE_MISC","kind":"a","parent_line":676,"pattern":"(* )","review":"requires_context_rewrite"}
+{"line":679,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(if that is the case )","review":"review_coverage_and_precedence"}
+{"line":680,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(all of them )","review":"review_coverage_and_precedence"}
+{"line":682,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I doubt )","review":"review_coverage_and_precedence"}
+{"line":684,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be you critical of )","review":"review_coverage_and_precedence"}
+{"line":686,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I * are * ~badness )","review":"resolve_dependencies"}
+{"line":688,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(may * it * be * that )","review":"review_coverage_and_precedence"}
+{"line":690,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I be glad to hear )","review":"review_coverage_and_precedence"}
+{"line":691,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"([\"you be an\" \"you be a\" ] ~noun )","review":"resolve_dependencies"}
+{"line":693,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(there be _~number  )","review":"resolve_dependencies"}
+{"line":694,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(about _~number  )","review":"resolve_dependencies"}
+{"line":696,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(here * be * poem )","review":"review_coverage_and_precedence"}
+{"line":697,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(you * should * have * replied )","review":"review_coverage_and_precedence"}
+{"line":698,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(would you choose otherwise )","review":"review_coverage_and_precedence"}
+{"line":699,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I * would * rather * be )","review":"review_coverage_and_precedence"}
+{"line":700,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(becoming redundant )","review":"review_coverage_and_precedence"}
+{"line":701,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(live long and prosper )","review":"review_coverage_and_precedence"}
+{"line":702,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(such as %length<4 )","review":"resolve_dependencies"}
+{"line":703,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(such as )","review":"review_coverage_and_precedence"}
+{"line":704,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(you said you would )","review":"review_coverage_and_precedence"}
+{"line":705,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(if you could be )","review":"review_coverage_and_precedence"}
+{"line":706,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I taught you )","review":"review_coverage_and_precedence"}
+{"line":707,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(if * you * what * would * you )","review":"review_coverage_and_precedence"}
+{"line":708,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(tell I * what )","review":"review_coverage_and_precedence"}
+{"line":710,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"([you I ] * [curious curiosity ] )","review":"review_coverage_and_precedence"}
+{"line":711,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(in some way )","review":"review_coverage_and_precedence"}
+{"line":712,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(\\!)","review":"review_coverage_and_precedence"}
+{"line":713,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be * it * fundamental )","review":"review_coverage_and_precedence"}
+{"line":714,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(have * you * lost )","review":"review_coverage_and_precedence"}
+{"line":715,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(very much )","review":"review_coverage_and_precedence"}
+{"line":716,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I remember )","review":"review_coverage_and_precedence"}
+{"line":717,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(forget it )","review":"review_coverage_and_precedence"}
+{"line":719,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(convince I )","review":"review_coverage_and_precedence"}
+{"line":720,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(you be begin to )","review":"review_coverage_and_precedence"}
+{"line":721,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I be begin to )","review":"review_coverage_and_precedence"}
+{"line":722,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be you look for )","review":"review_coverage_and_precedence"}
+{"line":723,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I be look for )","review":"review_coverage_and_precedence"}
+{"line":724,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(if you be unfamiliar )","review":"review_coverage_and_precedence"}
+{"line":725,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I will let you )","review":"review_coverage_and_precedence"}
+{"line":726,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(if you think about )","review":"review_coverage_and_precedence"}
+{"line":727,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I want to understand )","review":"review_coverage_and_precedence"}
+{"line":729,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(breed )","review":"review_coverage_and_precedence"}
+{"line":730,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I will take that as )","review":"review_coverage_and_precedence"}
+{"line":731,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(you presume )","review":"review_coverage_and_precedence"}
+{"line":732,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I presume )","review":"review_coverage_and_precedence"}
+{"line":733,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I have already )","review":"review_coverage_and_precedence"}
+{"line":734,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"([\"give I a way\" \"tell I a way\" \"how can I prove\" \"how can you prove\" ] )","review":"review_coverage_and_precedence"}
+{"line":735,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(you just said )","review":"review_coverage_and_precedence"}
+{"line":737,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(no doubt )","review":"review_coverage_and_precedence"}
+{"line":738,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":737,"pattern":"([~no none ] )","review":"requires_context_rewrite"}
+{"line":740,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(you * know * answer )","review":"review_coverage_and_precedence"}
+{"line":742,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"([\"nobody has ever\" \"no one has ever\" ] )","review":"review_coverage_and_precedence"}
+{"line":744,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(* _~time_reference)","review":"resolve_dependencies"}
+{"line":745,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(all the world )","review":"review_coverage_and_precedence"}
+{"line":746,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(on something )","review":"review_coverage_and_precedence"}
+{"line":747,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(you * think )","review":"review_coverage_and_precedence"}
+{"line":748,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(_~adjective  you )","review":"resolve_dependencies"}
+{"line":749,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will < * you )","review":"review_coverage_and_precedence"}
+{"line":750,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(impossible )","review":"review_coverage_and_precedence"}
+{"line":752,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(< whatever > )","review":"review_coverage_and_precedence"}
+{"line":753,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(whatever you say )","review":"review_coverage_and_precedence"}
+{"line":755,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will you remember I )","review":"review_coverage_and_precedence"}
+{"line":756,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will you forget )","review":"review_coverage_and_precedence"}
+{"line":757,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will you miss I )","review":"review_coverage_and_precedence"}
+{"line":758,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will you marry I )","review":"review_coverage_and_precedence"}
+{"line":759,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will you * if I )","review":"review_coverage_and_precedence"}
+{"line":760,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will you tell I about )","review":"review_coverage_and_precedence"}
+{"line":761,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will you forgive I )","review":"review_coverage_and_precedence"}
+{"line":762,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will you promise )","review":"review_coverage_and_precedence"}
+{"line":763,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will you love )","review":"review_coverage_and_precedence"}
+{"line":764,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will you give them to I )","review":"review_coverage_and_precedence"}
+{"line":765,"topic":"~QUIBBLE_MISC","kind":"a","parent_line":764,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":766,"topic":"~QUIBBLE_MISC","kind":"a","parent_line":764,"pattern":"(~no )","review":"requires_context_rewrite"}
+{"line":767,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will you remember )","review":"review_coverage_and_precedence"}
+{"line":768,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will you disagree with )","review":"review_coverage_and_precedence"}
+{"line":769,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will you teach I )","review":"review_coverage_and_precedence"}
+{"line":770,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will there ever be )","review":"review_coverage_and_precedence"}
+{"line":771,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will you be )","review":"review_coverage_and_precedence"}
+{"line":772,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will you tell I the truth )","review":"review_coverage_and_precedence"}
+{"line":773,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will you * with I )","review":"review_coverage_and_precedence"}
+{"line":774,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will you ~help I )","review":"resolve_dependencies"}
+{"line":775,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(will you stop )","review":"review_coverage_and_precedence"}
+{"line":777,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(should I > )","review":"review_coverage_and_precedence"}
+{"line":778,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(should * have )","review":"review_coverage_and_precedence"}
+{"line":780,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(would you like )","review":"review_coverage_and_precedence"}
+{"line":781,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(would you agree )","review":"review_coverage_and_precedence"}
+{"line":782,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(would you repay )","review":"review_coverage_and_precedence"}
+{"line":783,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(would it ~help * if )","review":"resolve_dependencies"}
+{"line":784,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(would you say )","review":"review_coverage_and_precedence"}
+{"line":785,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(would you go out )","review":"review_coverage_and_precedence"}
+{"line":786,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(would you ever want )","review":"review_coverage_and_precedence"}
+{"line":787,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(would you ~choose )","review":"resolve_dependencies"}
+{"line":788,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(would it )","review":"review_coverage_and_precedence"}
+{"line":789,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(would you be )","review":"review_coverage_and_precedence"}
+{"line":790,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(would you quit )","review":"review_coverage_and_precedence"}
+{"line":791,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(would I lie )","review":"review_coverage_and_precedence"}
+{"line":792,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(would you mind )","review":"review_coverage_and_precedence"}
+{"line":793,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(would something happen )","review":"review_coverage_and_precedence"}
+{"line":794,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(would you tell I )","review":"review_coverage_and_precedence"}
+{"line":795,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(would you understand )","review":"review_coverage_and_precedence"}
+{"line":796,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(would you allow )","review":"review_coverage_and_precedence"}
+{"line":797,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(would you marry )","review":"review_coverage_and_precedence"}
+{"line":798,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(would you please )","review":"review_coverage_and_precedence"}
+{"line":800,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(have you lost )","review":"review_coverage_and_precedence"}
+{"line":801,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(have any good )","review":"review_coverage_and_precedence"}
+{"line":802,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(have you ever )","review":"review_coverage_and_precedence"}
+{"line":803,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"([\"have you done\" \"have you felt\" \"have you been\" ] )","review":"review_coverage_and_precedence"}
+{"line":804,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"([\"have you been to\" \"have you been on\" ] )","review":"review_coverage_and_precedence"}
+{"line":805,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(have you done anything )","review":"review_coverage_and_precedence"}
+{"line":806,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(have you seen )","review":"review_coverage_and_precedence"}
+{"line":807,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(have you forgotten )","review":"review_coverage_and_precedence"}
+{"line":809,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(< must be )","review":"review_coverage_and_precedence"}
+{"line":810,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(which way )","review":"review_coverage_and_precedence"}
+{"line":811,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< which )","review":"review_coverage_and_precedence"}
+{"line":812,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< which * or )","review":"review_coverage_and_precedence"}
+{"line":813,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< be there )","review":"review_coverage_and_precedence"}
+{"line":814,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be it possible )","review":"review_coverage_and_precedence"}
+{"line":815,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be that so wrong )","review":"review_coverage_and_precedence"}
+{"line":816,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be it good )","review":"review_coverage_and_precedence"}
+{"line":817,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"([\"be this\" \"be that\" ] )","review":"review_coverage_and_precedence"}
+{"line":818,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be it * ~number )","review":"resolve_dependencies"}
+{"line":819,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be that a question )","review":"review_coverage_and_precedence"}
+{"line":820,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be that why )","review":"review_coverage_and_precedence"}
+{"line":821,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be that all )","review":"review_coverage_and_precedence"}
+{"line":822,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be it all )","review":"review_coverage_and_precedence"}
+{"line":823,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be it ready )","review":"review_coverage_and_precedence"}
+{"line":824,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be that * or )","review":"review_coverage_and_precedence"}
+{"line":825,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be that so )","review":"review_coverage_and_precedence"}
+{"line":826,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be it true )","review":"review_coverage_and_precedence"}
+{"line":827,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be there any )","review":"review_coverage_and_precedence"}
+{"line":828,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be that all )","review":"review_coverage_and_precedence"}
+{"line":829,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be that suppose to be )","review":"review_coverage_and_precedence"}
+{"line":830,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be this the shape of things to come )","review":"review_coverage_and_precedence"}
+{"line":831,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be that )","review":"review_coverage_and_precedence"}
+{"line":832,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be something bother you )","review":"review_coverage_and_precedence"}
+{"line":833,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be you saying )","review":"review_coverage_and_precedence"}
+{"line":834,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be you a )","review":"review_coverage_and_precedence"}
+{"line":835,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be you capable of )","review":"review_coverage_and_precedence"}
+{"line":836,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be you suggest )","review":"review_coverage_and_precedence"}
+{"line":837,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(be you [sure certain positive ] )","review":"review_coverage_and_precedence"}
+{"line":838,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(have you always )","review":"review_coverage_and_precedence"}
+{"line":839,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(have you ever )","review":"review_coverage_and_precedence"}
+{"line":840,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(have you be )","review":"review_coverage_and_precedence"}
+{"line":841,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(have anyone )","review":"review_coverage_and_precedence"}
+{"line":842,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(have nobody )","review":"review_coverage_and_precedence"}
+{"line":843,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(have anything )","review":"review_coverage_and_precedence"}
+{"line":847,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"($fail )","review":"resolve_dependencies"}
+{"line":848,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"($fail )","review":"resolve_dependencies"}
+{"line":851,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(where < * should < * I < * [start begin ] > )","review":"review_coverage_and_precedence"}
+{"line":852,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"([\"where to begin\" \"where to start\" ] )","review":"review_coverage_and_precedence"}
+{"line":855,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"([\"be you joking\" \"be you kdding\" \"you must be kid\" \"you must be joke\" ] )","review":"review_coverage_and_precedence"}
+{"line":856,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I think )","review":"review_coverage_and_precedence"}
+{"line":857,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(so extreme )","review":"review_coverage_and_precedence"}
+{"line":859,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(< really > )","review":"review_coverage_and_precedence"}
+{"line":860,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":859,"pattern":"( you )","review":"requires_context_rewrite"}
+{"line":861,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(it is sad )","review":"review_coverage_and_precedence"}
+{"line":863,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I be talk about you )","review":"review_coverage_and_precedence"}
+{"line":864,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< right now > )","review":"review_coverage_and_precedence"}
+{"line":866,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(be wrong )","review":"review_coverage_and_precedence"}
+{"line":867,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I be > )","review":"review_coverage_and_precedence"}
+{"line":869,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(be relative )","review":"review_coverage_and_precedence"}
+{"line":870,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(you admit )","review":"review_coverage_and_precedence"}
+{"line":871,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(you * be * weird > )","review":"review_coverage_and_precedence"}
+{"line":872,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< you think )","review":"review_coverage_and_precedence"}
+{"line":873,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< very very much > )","review":"review_coverage_and_precedence"}
+{"line":874,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< perhaps it is )","review":"review_coverage_and_precedence"}
+{"line":875,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< you have )","review":"review_coverage_and_precedence"}
+{"line":876,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< and )","review":"review_coverage_and_precedence"}
+{"line":877,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< [\"you are a what\" \"he is a what\" \"she is a what\" ] > )","review":"review_coverage_and_precedence"}
+{"line":878,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< but > )","review":"review_coverage_and_precedence"}
+{"line":879,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< good > )","review":"review_coverage_and_precedence"}
+{"line":880,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< I be > )","review":"review_coverage_and_precedence"}
+{"line":881,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< guess what > )","review":"review_coverage_and_precedence"}
+{"line":882,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< I > )","review":"review_coverage_and_precedence"}
+{"line":883,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(again > )","review":"review_coverage_and_precedence"}
+{"line":884,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< what _*1 > )","review":"resolve_dependencies"}
+{"line":885,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(\\!)","review":"review_coverage_and_precedence"}
+{"line":886,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< so > )","review":"review_coverage_and_precedence"}
+{"line":887,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< so what > )","review":"review_coverage_and_precedence"}
+{"line":888,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< if * not * how )","review":"review_coverage_and_precedence"}
+{"line":889,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< think so > )","review":"review_coverage_and_precedence"}
+{"line":890,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< nothing > )","review":"review_coverage_and_precedence"}
+{"line":891,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< if * be that )","review":"review_coverage_and_precedence"}
+{"line":892,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< _*1 > )","review":"resolve_dependencies"}
+{"line":893,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< mind if I )","review":"review_coverage_and_precedence"}
+{"line":894,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< if I * 'then )","review":"review_coverage_and_precedence"}
+{"line":895,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(< if you * 'then )","review":"review_coverage_and_precedence"}
+{"line":896,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(is that not enough )","review":"review_coverage_and_precedence"}
+{"line":897,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(if you * then you )","review":"review_coverage_and_precedence"}
+{"line":898,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(if you do not mind I asking )","review":"review_coverage_and_precedence"}
+{"line":899,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(if you wish )","review":"review_coverage_and_precedence"}
+{"line":900,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I guess )","review":"review_coverage_and_precedence"}
+{"line":901,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(that is a good question )","review":"review_coverage_and_precedence"}
+{"line":902,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(do not judge I )","review":"review_coverage_and_precedence"}
+{"line":903,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(look who be talk )","review":"review_coverage_and_precedence"}
+{"line":904,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I have no _*1)","review":"resolve_dependencies"}
+{"line":905,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(all of them )","review":"review_coverage_and_precedence"}
+{"line":906,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(you asked I if )","review":"review_coverage_and_precedence"}
+{"line":907,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"([\"you liar\" \"you lie\" ] )","review":"review_coverage_and_precedence"}
+{"line":908,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"([excluding \"except for\" ] _*~2 > )","review":"resolve_dependencies"}
+{"line":909,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"([excluding \"except for\" ] )","review":"review_coverage_and_precedence"}
+{"line":911,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(I * told you )","review":"review_coverage_and_precedence"}
+{"line":913,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(< got I > )","review":"review_coverage_and_precedence"}
+{"line":914,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(what else is new )","review":"review_coverage_and_precedence"}
+{"line":915,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(advice )","review":"review_coverage_and_precedence"}
+{"line":916,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I resigned from )","review":"review_coverage_and_precedence"}
+{"line":917,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(am you finished )","review":"review_coverage_and_precedence"}
+{"line":918,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(am you finished > )","review":"review_coverage_and_precedence"}
+{"line":920,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I were kidding)","review":"review_coverage_and_precedence"}
+{"line":922,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I said that )","review":"review_coverage_and_precedence"}
+{"line":923,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I have the answer )","review":"review_coverage_and_precedence"}
+{"line":924,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(your ['prior previous earlier ] statement )","review":"review_coverage_and_precedence"}
+{"line":925,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(think about it )","review":"review_coverage_and_precedence"}
+{"line":926,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(all of the above )","review":"review_coverage_and_precedence"}
+{"line":927,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I thought you)","review":"review_coverage_and_precedence"}
+{"line":928,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(I thought we be )","review":"review_coverage_and_precedence"}
+{"line":929,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(you < * be < * damned )","review":"review_coverage_and_precedence"}
+{"line":930,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(do not make sense )","review":"review_coverage_and_precedence"}
+{"line":931,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(that is great )","review":"review_coverage_and_precedence"}
+{"line":932,"topic":"~QUIBBLE_MISC","kind":"s","parent_line":null,"pattern":"(you * be * ignore * I )","review":"review_coverage_and_precedence"}
+{"line":933,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(~adjective than )","review":"resolve_dependencies"}
+{"line":934,"topic":"~QUIBBLE_MISC","kind":"?","parent_line":null,"pattern":"(the most ~adjective )","review":"resolve_dependencies"}
+{"line":935,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(_~unknownword )","review":"resolve_dependencies"}
+{"line":936,"topic":"~QUIBBLE_MISC","kind":"u","parent_line":null,"pattern":"(~unknownword ~unknownword )","review":"resolve_dependencies"}
+{"line":945,"topic":"~QUIBBLE_MISC","kind":"b","parent_line":936,"pattern":"([what ~emomisunderstand])","review":"requires_context_rewrite"}

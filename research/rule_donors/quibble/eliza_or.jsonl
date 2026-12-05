@@ -1,0 +1,76 @@
+{"line":2,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"($fail )","review":"resolve_dependencies"}
+{"line":3,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"($fail )","review":"resolve_dependencies"}
+{"line":4,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(do you like {to } _* or _* ~choose {to } _* )","review":"resolve_dependencies"}
+{"line":5,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(do you !~choose _* or do you _* )","review":"resolve_dependencies"}
+{"line":6,"topic":"~QUIBBLE_OR","kind":"b","parent_line":5,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":7,"topic":"~QUIBBLE_OR","kind":"d","parent_line":5,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":8,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(do you !~choose _* or !do you _* )","review":"resolve_dependencies"}
+{"line":9,"topic":"~QUIBBLE_OR","kind":"b","parent_line":8,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":10,"topic":"~QUIBBLE_OR","kind":"d","parent_line":8,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":11,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(do you like {to } _* or _* _~choose {to } _* )","review":"resolve_dependencies"}
+{"line":12,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(you select _* or _* _~choose {to } _* )","review":"resolve_dependencies"}
+{"line":13,"topic":"~QUIBBLE_OR","kind":"b","parent_line":12,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":14,"topic":"~QUIBBLE_OR","kind":"d","parent_line":12,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":15,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(you select _* or !~choose _* )","review":"resolve_dependencies"}
+{"line":16,"topic":"~QUIBBLE_OR","kind":"b","parent_line":15,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":17,"topic":"~QUIBBLE_OR","kind":"d","parent_line":15,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":19,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(you pick _* or _* _~choose {to } _* )","review":"resolve_dependencies"}
+{"line":20,"topic":"~QUIBBLE_OR","kind":"b","parent_line":19,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":21,"topic":"~QUIBBLE_OR","kind":"d","parent_line":19,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":22,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(you pick _* or !~choose _* )","review":"resolve_dependencies"}
+{"line":23,"topic":"~QUIBBLE_OR","kind":"b","parent_line":22,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":24,"topic":"~QUIBBLE_OR","kind":"d","parent_line":22,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":26,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(you choose {to } _* or _* _~choose {to } _* )","review":"resolve_dependencies"}
+{"line":27,"topic":"~QUIBBLE_OR","kind":"b","parent_line":26,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":28,"topic":"~QUIBBLE_OR","kind":"d","parent_line":26,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":29,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(you choose {to } _* or !~choose {to } _* )","review":"resolve_dependencies"}
+{"line":30,"topic":"~QUIBBLE_OR","kind":"b","parent_line":29,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":31,"topic":"~QUIBBLE_OR","kind":"d","parent_line":29,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":33,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(you prefer {to } _* or _* _~choose {to } _* )","review":"resolve_dependencies"}
+{"line":34,"topic":"~QUIBBLE_OR","kind":"b","parent_line":33,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":35,"topic":"~QUIBBLE_OR","kind":"d","parent_line":33,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":36,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(you prefer {to } _* or !~choose {to } _* )","review":"resolve_dependencies"}
+{"line":37,"topic":"~QUIBBLE_OR","kind":"b","parent_line":36,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":38,"topic":"~QUIBBLE_OR","kind":"d","parent_line":36,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":40,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(you like {to } _* or _* _~choose {to } _* )","review":"resolve_dependencies"}
+{"line":41,"topic":"~QUIBBLE_OR","kind":"b","parent_line":40,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":42,"topic":"~QUIBBLE_OR","kind":"d","parent_line":40,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":43,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(you like {to } _* or !~choose {to } _* )","review":"resolve_dependencies"}
+{"line":44,"topic":"~QUIBBLE_OR","kind":"b","parent_line":43,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":45,"topic":"~QUIBBLE_OR","kind":"d","parent_line":43,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":47,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(you desire {to } _* or _* _~choose {to } _* )","review":"resolve_dependencies"}
+{"line":48,"topic":"~QUIBBLE_OR","kind":"b","parent_line":47,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":49,"topic":"~QUIBBLE_OR","kind":"d","parent_line":47,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":50,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(you desire {to } _* or !~choose {to } _* )","review":"resolve_dependencies"}
+{"line":51,"topic":"~QUIBBLE_OR","kind":"b","parent_line":50,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":52,"topic":"~QUIBBLE_OR","kind":"d","parent_line":50,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":54,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(you favor !to _* or _* _~choose {to } _* )","review":"resolve_dependencies"}
+{"line":55,"topic":"~QUIBBLE_OR","kind":"b","parent_line":54,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":56,"topic":"~QUIBBLE_OR","kind":"d","parent_line":54,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":57,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(you favor !to _* or !~choose _* )","review":"resolve_dependencies"}
+{"line":58,"topic":"~QUIBBLE_OR","kind":"b","parent_line":57,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":59,"topic":"~QUIBBLE_OR","kind":"d","parent_line":57,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":61,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(you rather ![be have ] _* or _* _~choose {to } _* )","review":"resolve_dependencies"}
+{"line":62,"topic":"~QUIBBLE_OR","kind":"b","parent_line":61,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":63,"topic":"~QUIBBLE_OR","kind":"d","parent_line":61,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":64,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(you rather ![be have ] _* or !~choose _* )","review":"resolve_dependencies"}
+{"line":65,"topic":"~QUIBBLE_OR","kind":"b","parent_line":64,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":66,"topic":"~QUIBBLE_OR","kind":"d","parent_line":64,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":67,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(you rather {be have } _* or _* rather {be have } _* )","review":"resolve_dependencies"}
+{"line":68,"topic":"~QUIBBLE_OR","kind":"b","parent_line":67,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":69,"topic":"~QUIBBLE_OR","kind":"d","parent_line":67,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":70,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(you rather {be have } _* or !rather {be have } _*)","review":"resolve_dependencies"}
+{"line":71,"topic":"~QUIBBLE_OR","kind":"b","parent_line":70,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":72,"topic":"~QUIBBLE_OR","kind":"d","parent_line":70,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":73,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(be you _* or !be you _* )","review":"resolve_dependencies"}
+{"line":74,"topic":"~QUIBBLE_OR","kind":"b","parent_line":73,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":75,"topic":"~QUIBBLE_OR","kind":"d","parent_line":73,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":76,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(be you _* or be you _* )","review":"resolve_dependencies"}
+{"line":77,"topic":"~QUIBBLE_OR","kind":"b","parent_line":76,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":78,"topic":"~QUIBBLE_OR","kind":"d","parent_line":76,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":79,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(be you _* or be I _* )","review":"resolve_dependencies"}
+{"line":80,"topic":"~QUIBBLE_OR","kind":"a","parent_line":79,"pattern":"( why)","review":"requires_context_rewrite"}
+{"line":81,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"([\"what be\" \"which be\" ] _~adjective _* or _* )","review":"resolve_dependencies"}
+{"line":82,"topic":"~QUIBBLE_OR","kind":"a","parent_line":81,"pattern":"( ~why)","review":"requires_context_rewrite"}
+{"line":83,"topic":"~QUIBBLE_OR","kind":"?","parent_line":null,"pattern":"(all _* or just _* )","review":"resolve_dependencies"}
+{"line":84,"topic":"~QUIBBLE_OR","kind":"a","parent_line":83,"pattern":"( ~why)","review":"requires_context_rewrite"}

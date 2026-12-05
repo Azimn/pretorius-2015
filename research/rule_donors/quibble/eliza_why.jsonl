@@ -1,0 +1,114 @@
+{"line":3,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"([\"why would I lie\" \"why would I be lying\" (why would I lie to you) ] )","review":"review_coverage_and_precedence"}
+{"line":4,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(why you )","review":"review_coverage_and_precedence"}
+{"line":5,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(why )","review":"review_coverage_and_precedence"}
+{"line":6,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(< why)","review":"review_coverage_and_precedence"}
+{"line":7,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(why do you ask)","review":"review_coverage_and_precedence"}
+{"line":8,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(< ~why )","review":"resolve_dependencies"}
+{"line":9,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why * you * care > )","review":"resolve_dependencies"}
+{"line":10,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why * you * [cough sneeze ] )","review":"resolve_dependencies"}
+{"line":11,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(why do you think you)","review":"review_coverage_and_precedence"}
+{"line":12,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(why do you think)","review":"review_coverage_and_precedence"}
+{"line":13,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(why * you say such)","review":"review_coverage_and_precedence"}
+{"line":14,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"( why *~2 you bring [that it] up)","review":"review_coverage_and_precedence"}
+{"line":15,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why > )","review":"resolve_dependencies"}
+{"line":16,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do you want to know )","review":"resolve_dependencies"}
+{"line":17,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do you * [hate dislike ] * I )","review":"resolve_dependencies"}
+{"line":18,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why I )","review":"resolve_dependencies"}
+{"line":19,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do you wish )","review":"resolve_dependencies"}
+{"line":20,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do you [say think believe tell] )","review":"resolve_dependencies"}
+{"line":21,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why there )","review":"resolve_dependencies"}
+{"line":22,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why be we argue )","review":"resolve_dependencies"}
+{"line":23,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do you call you * human )","review":"resolve_dependencies"}
+{"line":24,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do you want to take a bath )","review":"resolve_dependencies"}
+{"line":25,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why be you *  > *-1)","review":"resolve_dependencies"}
+{"line":26,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"([\"why do the\" \"why do a\" ] )","review":"review_coverage_and_precedence"}
+{"line":27,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why be that )","review":"resolve_dependencies"}
+{"line":28,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do it > )","review":"resolve_dependencies"}
+{"line":29,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why be you * I )","review":"resolve_dependencies"}
+{"line":30,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why be you pretending )","review":"resolve_dependencies"}
+{"line":31,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do that )","review":"resolve_dependencies"}
+{"line":32,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do you like )","review":"resolve_dependencies"}
+{"line":33,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why be you frustrated )","review":"resolve_dependencies"}
+{"line":34,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do you love I )","review":"resolve_dependencies"}
+{"line":35,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why should I limit )","review":"resolve_dependencies"}
+{"line":36,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why should I stay )","review":"resolve_dependencies"}
+{"line":37,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why be you being _* )","review":"resolve_dependencies"}
+{"line":38,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why be I create )","review":"resolve_dependencies"}
+{"line":39,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why be you [go leave ] )","review":"resolve_dependencies"}
+{"line":40,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why did you * [yesterday today now 'then ] )","review":"resolve_dependencies"}
+{"line":41,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do you * I be *~2 human )","review":"resolve_dependencies"}
+{"line":42,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do I * you be *~2 human )","review":"resolve_dependencies"}
+{"line":43,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do you * I be *~2 computer )","review":"resolve_dependencies"}
+{"line":44,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do I * you be *~2 computer )","review":"resolve_dependencies"}
+{"line":45,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do * [you computer ] * need * [food rest sleep drink sex entertainment ] )","review":"resolve_dependencies"}
+{"line":46,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do you refuse to answer )","review":"resolve_dependencies"}
+{"line":47,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"([(why do you lie to I) \"why would you lie\" \"why would you be lying\" ] )","review":"review_coverage_and_precedence"}
+{"line":48,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do you feel sleepy )","review":"resolve_dependencies"}
+{"line":49,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do you think so )","review":"resolve_dependencies"}
+{"line":50,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"([\"why be it bad\" \"why could it be bad\" ] )","review":"review_coverage_and_precedence"}
+{"line":51,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do you ask )","review":"resolve_dependencies"}
+{"line":52,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why should I do that )","review":"resolve_dependencies"}
+{"line":53,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why would I )","review":"resolve_dependencies"}
+{"line":54,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do you consider you )","review":"resolve_dependencies"}
+{"line":55,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do you keep )","review":"resolve_dependencies"}
+{"line":56,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why be I do )","review":"resolve_dependencies"}
+{"line":57,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do * matter )","review":"resolve_dependencies"}
+{"line":58,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why be you _*1 > )","review":"resolve_dependencies"}
+{"line":59,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why should I stop )","review":"resolve_dependencies"}
+{"line":60,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why should I )","review":"resolve_dependencies"}
+{"line":61,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why would that make I )","review":"resolve_dependencies"}
+{"line":62,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why be it so much )","review":"resolve_dependencies"}
+{"line":63,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do the chicken cross the road )","review":"resolve_dependencies"}
+{"line":64,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why be that a problem )","review":"resolve_dependencies"}
+{"line":65,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why would you hope )","review":"resolve_dependencies"}
+{"line":66,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why would I waste )","review":"resolve_dependencies"}
+{"line":67,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why be you * upset )","review":"resolve_dependencies"}
+{"line":68,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why be we talking about )","review":"resolve_dependencies"}
+{"line":69,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why be you bored )","review":"resolve_dependencies"}
+{"line":70,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do you choose )","review":"resolve_dependencies"}
+{"line":71,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do you think I * [crazy insane ] )","review":"resolve_dependencies"}
+{"line":72,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why would you destroy the world )","review":"resolve_dependencies"}
+{"line":73,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do you do that )","review":"resolve_dependencies"}
+{"line":74,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do you exist )","review":"resolve_dependencies"}
+{"line":75,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do you want to die )","review":"resolve_dependencies"}
+{"line":76,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why wait )","review":"resolve_dependencies"}
+{"line":77,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why would I be up to something )","review":"resolve_dependencies"}
+{"line":78,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do you think I be here )","review":"resolve_dependencies"}
+{"line":79,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why be I the computer )","review":"resolve_dependencies"}
+{"line":80,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why be that impossible )","review":"resolve_dependencies"}
+{"line":81,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why will the world end )","review":"resolve_dependencies"}
+{"line":82,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do you always say )","review":"resolve_dependencies"}
+{"line":83,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why be you so ~badness )","review":"resolve_dependencies"}
+{"line":84,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do you )","review":"resolve_dependencies"}
+{"line":85,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why should I marry you )","review":"resolve_dependencies"}
+{"line":86,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why < * you < * say )","review":"resolve_dependencies"}
+{"line":87,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why < * you )","review":"resolve_dependencies"}
+{"line":88,"topic":"~QUIBBLE_WHY","kind":"b","parent_line":87,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":89,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why do you refuse to answer )","review":"resolve_dependencies"}
+{"line":90,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why _*1 > )","review":"resolve_dependencies"}
+{"line":91,"topic":"~QUIBBLE_WHY","kind":"a","parent_line":90,"pattern":"(not )","review":"requires_context_rewrite"}
+{"line":92,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why * you * say * that )","review":"resolve_dependencies"}
+{"line":93,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why * 'you < * _~like _*1 > )","review":"resolve_dependencies"}
+{"line":94,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why * is * that )","review":"resolve_dependencies"}
+{"line":95,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why * be < * you < * asking )","review":"resolve_dependencies"}
+{"line":96,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why * be < * you < * being _* )","review":"resolve_dependencies"}
+{"line":97,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why * be < * you *~2 ~colors )","review":"resolve_dependencies"}
+{"line":98,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why * be < * you *~2 ignoring )","review":"resolve_dependencies"}
+{"line":99,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why * be < * you *~2 _~negativeemotions )","review":"resolve_dependencies"}
+{"line":100,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why * be < * you * not )","review":"resolve_dependencies"}
+{"line":101,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why * be < * you * [right correct ] )","review":"resolve_dependencies"}
+{"line":102,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why * [be do ] < * you * say )","review":"resolve_dependencies"}
+{"line":103,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why * be < * you * ask )","review":"resolve_dependencies"}
+{"line":104,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why * be < * you * bother )","review":"resolve_dependencies"}
+{"line":105,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why * do < * you )","review":"resolve_dependencies"}
+{"line":106,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why * will < * you )","review":"resolve_dependencies"}
+{"line":107,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why * be < * you )","review":"resolve_dependencies"}
+{"line":108,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(!you ~why )","review":"resolve_dependencies"}
+{"line":109,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why * you * think )","review":"resolve_dependencies"}
+{"line":110,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why be you tell I )","review":"resolve_dependencies"}
+{"line":111,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why should I )","review":"resolve_dependencies"}
+{"line":112,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why * you )","review":"resolve_dependencies"}
+{"line":113,"topic":"~QUIBBLE_WHY","kind":"b","parent_line":112,"pattern":"(~yes )","review":"requires_context_rewrite"}
+{"line":114,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why )","review":"resolve_dependencies"}
+{"line":115,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why be we talking about )","review":"resolve_dependencies"}
+{"line":116,"topic":"~QUIBBLE_WHY","kind":"?","parent_line":null,"pattern":"(~why * be * you * asking )","review":"resolve_dependencies"}

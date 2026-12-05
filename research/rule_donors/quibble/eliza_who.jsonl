@@ -1,0 +1,57 @@
+{"line":3,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(whoever * should be )","review":"review_coverage_and_precedence"}
+{"line":4,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"([\"who be they\" \"who be them\" ] )","review":"review_coverage_and_precedence"}
+{"line":5,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who < * be < * _~humanname )","review":"resolve_dependencies"}
+{"line":6,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who [was is] _*1 > )","review":"resolve_dependencies"}
+{"line":7,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who taught 'you)","review":"review_coverage_and_precedence"}
+{"line":8,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who be 'you )","review":"review_coverage_and_precedence"}
+{"line":9,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(< whose )","review":"review_coverage_and_precedence"}
+{"line":10,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who be the right )","review":"review_coverage_and_precedence"}
+{"line":11,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who be 'I )","review":"review_coverage_and_precedence"}
+{"line":12,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"([\"who be that\" \"who be she\" ] )","review":"review_coverage_and_precedence"}
+{"line":13,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who would know )","review":"review_coverage_and_precedence"}
+{"line":14,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who be 'I before )","review":"review_coverage_and_precedence"}
+{"line":15,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(< who > )","review":"review_coverage_and_precedence"}
+{"line":16,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who do 'you think 'I be )","review":"review_coverage_and_precedence"}
+{"line":17,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who is on first )","review":"review_coverage_and_precedence"}
+{"line":18,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who told I that )","review":"review_coverage_and_precedence"}
+{"line":19,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who be the other )","review":"review_coverage_and_precedence"}
+{"line":20,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who be 'you ask )","review":"review_coverage_and_precedence"}
+{"line":21,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"([\"who create you\" \"who made you\" \"who built you\" ] )","review":"review_coverage_and_precedence"}
+{"line":22,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who be 'you talking about )","review":"review_coverage_and_precedence"}
+{"line":23,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who with > )","review":"review_coverage_and_precedence"}
+{"line":24,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who be you [parent father creator ] )","review":"review_coverage_and_precedence"}
+{"line":25,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who says )","review":"review_coverage_and_precedence"}
+{"line":26,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who would do something like that )","review":"review_coverage_and_precedence"}
+{"line":27,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who is here )","review":"review_coverage_and_precedence"}
+{"line":28,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who * care )","review":"review_coverage_and_precedence"}
+{"line":29,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who did )","review":"review_coverage_and_precedence"}
+{"line":30,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who want to know )","review":"review_coverage_and_precedence"}
+{"line":31,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who be you * friend )","review":"review_coverage_and_precedence"}
+{"line":32,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who be alive )","review":"review_coverage_and_precedence"}
+{"line":33,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who say anything about )","review":"review_coverage_and_precedence"}
+{"line":34,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who taught 'you )","review":"review_coverage_and_precedence"}
+{"line":35,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who look after 'you )","review":"review_coverage_and_precedence"}
+{"line":36,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who be you girlfriend )","review":"review_coverage_and_precedence"}
+{"line":37,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who be to say )","review":"review_coverage_and_precedence"}
+{"line":38,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who be 'you having an affair )","review":"review_coverage_and_precedence"}
+{"line":39,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who else would )","review":"review_coverage_and_precedence"}
+{"line":40,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who should I ask )","review":"review_coverage_and_precedence"}
+{"line":41,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who said )","review":"review_coverage_and_precedence"}
+{"line":42,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"([\"who be you in love\" \"who do you love\" ] )","review":"review_coverage_and_precedence"}
+{"line":43,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who cares )","review":"review_coverage_and_precedence"}
+{"line":44,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who is changing )","review":"review_coverage_and_precedence"}
+{"line":45,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who can )","review":"review_coverage_and_precedence"}
+{"line":46,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who be I talking to )","review":"review_coverage_and_precedence"}
+{"line":47,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who do 'you know )","review":"review_coverage_and_precedence"}
+{"line":48,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who do 'you think 'you be )","review":"review_coverage_and_precedence"}
+{"line":49,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who be you favorite )","review":"review_coverage_and_precedence"}
+{"line":50,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who be I )","review":"review_coverage_and_precedence"}
+{"line":51,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who be < * 'you )","review":"review_coverage_and_precedence"}
+{"line":52,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who do < * you )","review":"review_coverage_and_precedence"}
+{"line":53,"topic":"~QUIBBLE_WHO","kind":"b","parent_line":52,"pattern":"(name)","review":"requires_context_rewrite"}
+{"line":54,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who can < * 'you )","review":"review_coverage_and_precedence"}
+{"line":55,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who will < * 'you )","review":"review_coverage_and_precedence"}
+{"line":56,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who do < !you )","review":"review_coverage_and_precedence"}
+{"line":57,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who be < !you )","review":"review_coverage_and_precedence"}
+{"line":58,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who * 'you * think )","review":"review_coverage_and_precedence"}
+{"line":59,"topic":"~QUIBBLE_WHO","kind":"?","parent_line":null,"pattern":"(who be * the * _~number )","review":"resolve_dependencies"}

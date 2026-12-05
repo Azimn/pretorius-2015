@@ -1,0 +1,114 @@
+{
+  "status": "reference-only, not compiled",
+  "donors": [
+    {
+      "repo": "ChatScript/ChatScript",
+      "ref": "9f5eec4736ba22bd992a6498c1e0052e2a795125",
+      "license": "MIT",
+      "license_file": "LICENSE-ChatScript.txt",
+      "scope": "RAWDATA/QUIBBLE, pattern inventory only",
+      "declarations": 1987,
+      "extractable_single_line_patterns": 1987,
+      "files": [
+        {
+          "path": "RAWDATA/QUIBBLE/eliza_because.top",
+          "declarations": 18,
+          "patterns": 18
+        },
+        {
+          "path": "RAWDATA/QUIBBLE/eliza_can.top",
+          "declarations": 79,
+          "patterns": 79
+        },
+        {
+          "path": "RAWDATA/QUIBBLE/eliza_do.top",
+          "declarations": 109,
+          "patterns": 109
+        },
+        {
+          "path": "RAWDATA/QUIBBLE/eliza_how.top",
+          "declarations": 242,
+          "patterns": 242
+        },
+        {
+          "path": "RAWDATA/QUIBBLE/eliza_misc.top",
+          "declarations": 733,
+          "patterns": 733
+        },
+        {
+          "path": "RAWDATA/QUIBBLE/eliza_not.top",
+          "declarations": 228,
+          "patterns": 228
+        },
+        {
+          "path": "RAWDATA/QUIBBLE/eliza_or.top",
+          "declarations": 76,
+          "patterns": 76
+        },
+        {
+          "path": "RAWDATA/QUIBBLE/eliza_what.top",
+          "declarations": 132,
+          "patterns": 132
+        },
+        {
+          "path": "RAWDATA/QUIBBLE/eliza_when.top",
+          "declarations": 37,
+          "patterns": 37
+        },
+        {
+          "path": "RAWDATA/QUIBBLE/eliza_where.top",
+          "declarations": 45,
+          "patterns": 45
+        },
+        {
+          "path": "RAWDATA/QUIBBLE/eliza_who.top",
+          "declarations": 57,
+          "patterns": 57
+        },
+        {
+          "path": "RAWDATA/QUIBBLE/eliza_why.top",
+          "declarations": 114,
+          "patterns": 114
+        },
+        {
+          "path": "RAWDATA/QUIBBLE/honest.top",
+          "declarations": 104,
+          "patterns": 104
+        },
+        {
+          "path": "RAWDATA/QUIBBLE/quibble.top",
+          "declarations": 13,
+          "patterns": 13
+        }
+      ]
+    },
+    {
+      "repo": "drwallace/aiml-en-us-foundation-alice",
+      "ref": "06bf75be7749424de9a3239958cca8e3fe2340eb",
+      "license": "GNU GPL per inspected source header; check version/individual files",
+      "script_files": 66,
+      "script_bytes": 11499744,
+      "status": "reference link only; no copied GPL material"
+    },
+    {
+      "repo": "pandorabots/Free-AIML",
+      "ref": "d03bc8c54f217187b7b373a6f87819afe620cee0",
+      "license": "MIT",
+      "script_files": 37,
+      "script_bytes": 1790790,
+      "status": "inspect relevant functions, not full Mitsuku personality"
+    },
+    {
+      "repo": "opencog/loving-ai",
+      "ref": "fdc24260edc979b3b325c282e3172aacdab3812d",
+      "license": "repository-level license not identified",
+      "script_files": 109,
+      "script_bytes": 2301457,
+      "status": "study only; do not redistribute original material; inventory includes ontology and inactive variants"
+    },
+    {
+      "url": "https://sourceforge.net/projects/angiebot/files/",
+      "status": "study only; package not downloaded or license verified"
+    }
+  ]
+}

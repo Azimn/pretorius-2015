@@ -1,0 +1,37 @@
+{"line":4,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(when [will be can do have])","review":"review_coverage_and_precedence"}
+{"line":5,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(when you be not)","review":"review_coverage_and_precedence"}
+{"line":6,"topic":"~QUIBBLE_WHEN","kind":"u","parent_line":null,"pattern":"(when I grow up)","review":"review_coverage_and_precedence"}
+{"line":7,"topic":"~QUIBBLE_WHEN","kind":"u","parent_line":null,"pattern":"(when you grow up)","review":"review_coverage_and_precedence"}
+{"line":8,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(when did you start)","review":"review_coverage_and_precedence"}
+{"line":9,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"( when %tense=future  < * I )","review":"resolve_dependencies"}
+{"line":10,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"([\"when did you\" \"when did I\" ] )","review":"review_coverage_and_precedence"}
+{"line":11,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(when > )","review":"review_coverage_and_precedence"}
+{"line":12,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(when will it be possible )","review":"review_coverage_and_precedence"}
+{"line":13,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"([\"when will it\" \"when be it\" ] )","review":"review_coverage_and_precedence"}
+{"line":14,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(when you * how )","review":"review_coverage_and_precedence"}
+{"line":15,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(when do one * end * begin )","review":"review_coverage_and_precedence"}
+{"line":16,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(when is a _*1 not a _*1 )","review":"resolve_dependencies"}
+{"line":17,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(when be I )","review":"review_coverage_and_precedence"}
+{"line":18,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(when did I )","review":"review_coverage_and_precedence"}
+{"line":19,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(when did I lie )","review":"review_coverage_and_precedence"}
+{"line":20,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(when will you ask I )","review":"review_coverage_and_precedence"}
+{"line":21,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"([\"when will I meet you\" (when be we go to meet) ] )","review":"review_coverage_and_precedence"}
+{"line":22,"topic":"~QUIBBLE_WHEN","kind":"a","parent_line":21,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":23,"topic":"~QUIBBLE_WHEN","kind":"b","parent_line":21,"pattern":"(~why )","review":"requires_context_rewrite"}
+{"line":24,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(when did it start )","review":"review_coverage_and_precedence"}
+{"line":25,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(when be you taught )","review":"review_coverage_and_precedence"}
+{"line":26,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(when will this happen )","review":"review_coverage_and_precedence"}
+{"line":27,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(when be I ready )","review":"review_coverage_and_precedence"}
+{"line":28,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(when be you ready )","review":"review_coverage_and_precedence"}
+{"line":29,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(when do you sleep )","review":"review_coverage_and_precedence"}
+{"line":30,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(when will you )","review":"review_coverage_and_precedence"}
+{"line":31,"topic":"~QUIBBLE_WHEN","kind":"s","parent_line":null,"pattern":"(when I )","review":"review_coverage_and_precedence"}
+{"line":32,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(do < * you )","review":"review_coverage_and_precedence"}
+{"line":33,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(can < * you )","review":"review_coverage_and_precedence"}
+{"line":34,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(be < * you )","review":"review_coverage_and_precedence"}
+{"line":35,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(will < * you )","review":"review_coverage_and_precedence"}
+{"line":36,"topic":"~QUIBBLE_WHEN","kind":"b","parent_line":35,"pattern":"( ? trying to )","review":"requires_context_rewrite"}
+{"line":37,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(you * think )","review":"review_coverage_and_precedence"}
+{"line":38,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(I * [talk converse interact ] * you )","review":"review_coverage_and_precedence"}
+{"line":39,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"(should * I )","review":"review_coverage_and_precedence"}
+{"line":40,"topic":"~QUIBBLE_WHEN","kind":"?","parent_line":null,"pattern":"()","review":"review_coverage_and_precedence"}
