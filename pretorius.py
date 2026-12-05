@@ -66,10 +66,14 @@ class Doctor:
           hits INTEGER NOT NULL DEFAULT 0, source_turn INTEGER NOT NULL REFERENCES turns(id));
         CREATE TABLE IF NOT EXISTS context(speaker TEXT PRIMARY KEY, topic TEXT, pending INTEGER NOT NULL DEFAULT 0);
         CREATE TABLE IF NOT EXISTS replay(event_id TEXT PRIMARY KEY, date TEXT NOT NULL, completed INTEGER NOT NULL DEFAULT 0);
+        CREATE TABLE IF NOT EXISTS experience_rules(cue TEXT NOT NULL, label TEXT NOT NULL,
+          claim TEXT NOT NULL, speaker TEXT NOT NULL, event_id TEXT,
+          source_turn INTEGER NOT NULL REFERENCES turns(id), hits INTEGER NOT NULL DEFAULT 0,
+          PRIMARY KEY(cue,source_turn));
         """)
     def close(self): self.db.close()
     def counts(self):
-        return {t:self.db.execute("SELECT count(*) FROM "+t).fetchone()[0] for t in ("turns","facts","rules","replay")}
+        return {t:self.db.execute("SELECT count(*) FROM "+t).fetchone()[0] for t in ("turns","facts","rules","experience_rules","replay")}
     def pick(self, choices, speaker):
         recent={r[0] for r in self.db.execute("SELECT reply FROM turns WHERE speaker=? ORDER BY id DESC LIMIT 5",(speaker,))}
         return self.rng.choice([s for s in choices if s not in recent] or list(choices))
@@ -94,10 +98,53 @@ class Doctor:
         c=self.db.execute("INSERT OR IGNORE INTO rules(subject,pattern,source_turn) VALUES(?,?,?)",
                           (key(subject),question_pattern(subject),turn))
         return c.rowcount==1
+    def experience(self,text,speaker,event_id,origin):
+        """Acquire contextual reports, not assumed truths or fabricated experiences."""
+        report=re.fullmatch(r"(?:as for|about|concerning|regarding|i remember|i recall) (.{1,100}?)[,:] (.{1,600})",text,re.I)
+        query=re.fullmatch(r"(?:do you remember|what do you remember about|what do you recall about|tell me about|what happened with|what happened regarding) (.{1,100}?)[?!.]?",text,re.I)
+        topic,_=self.context(speaker)
+        if not query and topic and re.fullmatch(r"(?:what else do you remember|what else do you recall|what else do you know about it)[?]?",text,re.I):
+            query_cue=topic
+        else:
+            query_cue=clean(query[1]) if query else None
+        with self.db:
+            if report:
+                label,claim=clean(report[1]),report[2].strip()
+                if not label or key(label) in STOP or not claim or claim.endswith("?"):
+                    return None
+                prior=self.db.execute("SELECT * FROM experience_rules WHERE cue=? AND claim=? AND speaker=?",(key(label),claim,speaker)).fetchone()
+                if prior:
+                    reply=self.pick(("Yes, you have mentioned that before.",f"I remember your account of {label}.","Quite. That accords with your earlier account."),speaker)
+                    rid="repeated-report"
+                else:
+                    reply=self.pick((f"I see. What more can you tell me about {label}?",f"That is worth remembering. What followed?",f"Interesting. What was your impression of it?"),speaker)
+                    rid="acquire-report"
+                c=self.db.execute("INSERT INTO turns(speaker,utterance,reply,event_id,origin,rule_id) VALUES(?,?,?,?,?,?)",(speaker,text,reply,event_id,origin,rid))
+                if not prior and self.learn:
+                    self.db.execute("INSERT INTO experience_rules(cue,label,claim,speaker,event_id,source_turn) VALUES(?,?,?,?,?,?)",
+                                    (key(label),label,claim,speaker,event_id,c.lastrowid))
+                    self.db.execute("UPDATE turns SET learned=1 WHERE id=?",(c.lastrowid,))
+                self.set_context(speaker,label)
+                return reply
+            if query_cue:
+                rows=list(self.db.execute("SELECT * FROM experience_rules WHERE cue=? ORDER BY hits,source_turn DESC",(key(query_cue),)))
+                if rows:
+                    r=rows[0]
+                    who="You" if r["speaker"]==speaker else r["speaker"]
+                    claim=r["claim"]
+                    reply=self.pick((f"{who} told me something about that: {claim}",
+                                     f"As I recall, {who.lower() if who=='You' else who} said: {claim}"),speaker)
+                    self.db.execute("INSERT INTO turns(speaker,utterance,reply,event_id,origin,rule_id) VALUES(?,?,?,?,?,?)",(speaker,text,reply,event_id,origin,"experience:"+r["cue"]))
+                    self.db.execute("UPDATE experience_rules SET hits=hits+1 WHERE cue=? AND source_turn=?",(r["cue"],r["source_turn"]))
+                    self.set_context(speaker,r["label"])
+                    return reply
+        return None
     def respond(self,utterance,speaker="Visitor",event_id=None,origin="human"):
         text=" ".join(utterance.strip().split())
         if not text or len(text)>2000: raise ValueError("Enter 1 to 2000 characters.")
         if not speaker.strip() or len(speaker)>120: raise ValueError("Invalid speaker.")
+        extended=self.experience(text,speaker,event_id,origin)
+        if extended is not None: return extended
         with self.db:
             topic,pending=self.context(speaker)
             d=definition(text) if not text.endswith("?") else None

@@ -1,0 +1,50 @@
+name: Full historical lifetime control
+on:
+  push:
+    paths:
+      - 'pretorius.py'
+      - 'lifetime.py'
+      - 'replay.py'
+      - 'test_lifetime.py'
+      - '.github/workflows/lifetime.yml'
+  workflow_dispatch:
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v
+      - name: Run all 450 events with learning
+        run: python lifetime.py --output active --checkpoint 50 > active.log
+      - name: Run all 450 events without learning
+        run: python lifetime.py --output frozen --checkpoint 50 --frozen > frozen.log
+      - name: Compare actual growth
+        shell: python
+        run: |
+          import json, pathlib
+          a=json.loads(pathlib.Path('active/report.json').read_text())
+          b=json.loads(pathlib.Path('frozen/report.json').read_text())
+          assert a['completed_events']==b['completed_events']==450
+          assert a['counts']['experience_rules']>400
+          assert b['counts']['experience_rules']==0
+          comparison={'active':a,'frozen':b}
+          pathlib.Path('comparison.json').write_text(json.dumps(comparison,indent=2))
+          print(json.dumps(comparison,indent=2))
+          import os
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'a') as f:
+              f.write('## Full archive control results\n\n'+'| Metric | Active | Frozen |\n|---|---:|---:|\n')
+              for key in ('turns','facts','rules','experience_rules','replay'):
+                  f.write(f"| {key} | {a['counts'][key]} | {b['counts'][key]} |\n")
+              f.write(f"| experience recall hits | {a['experience_rule_hits']} | {b['experience_rule_hits']} |\n")
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pretorius-lifetime-control
+          path: |
+            active/
+            frozen/
+            comparison.json
+            active.log
+            frozen.log

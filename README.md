@@ -37,3 +37,18 @@ The unchanged source records are from [Septimus Web Sim, pinned revision](https:
 ## Evaluation and limits
 
 The first milestone is offline acquisition of a new rule, persistent recall, graceful uncertainty, source tracking, a no-learning control and an interrupted replay recovery test. A 450-event source replay is a plumbing test only. Human conversational quality, unconstrained rule induction, richer syntax, emotional development, actual historical fidelity, and sustained teacher-driven development are not established. The simple definition extractor can misunderstand language and is deliberately conservative. This initial Python implementation is a rapid independent reference, not a C99 port or ChatScript engine. Keep the learning and conversation tests independent from existing cognitive architectures.
+
+## Full lifetime curriculum
+
+Run all 450 historical scenes, with the local model dynamically playing the other participants. The doctor generates every reply and writes his own acquired rules. Use a new folder for each experimental condition.
+
+```powershell
+python lifetime.py --model qwen3:14b --output lived-1899 --turns 24 --minimum 8
+python pretorius.py --db lived-1899/life.sqlite3
+```
+
+The model must already be running in Ollama. Training resumes on the next incomplete event, and saves a SQLite snapshot every 25 completed events. The two scenes with no other participant are labeled simulated observations. At 8 to 24 exchanges per scene, a full adaptive run would involve 3,600 to 10,800 exchanges (subject to interruption). This is the recorded life from age 17, not a complete childhood or the subsequent Tower simulation.
+
+For a reproducible, offline source-grounded baseline, run `python lifetime.py --output archive-control`. That mode is an intentionally mechanical six-turn exchange per source event, not an LLM-generated simulation. Use `--frozen` with a different output directory to compare learning disabled. GitHub Actions executes both full control runs, compares actual growth, and publishes the state databases, dialogue transcripts, rule records and checkpoint files as an artifact. No external model credentials are required for this control.
+
+The runtime acquires cue-linked reports through ordinary utterances such as "About the blue ledger: Anna found a missing page." It creates a new persisted cue-specific recall rule, preserves speaker, source turn and event provenance, and supports questions such as "What do you recall about the blue ledger?" The reported claim is not verified fact or an authored autobiographical memory. An acquired rule is a limited pattern/response family, not a learned grammatical construction. The teacher cannot directly edit the learner. The adaptive model path still requires separate qualification. Do not confuse the scripted archive-control artifact with the resulting adaptive individual.

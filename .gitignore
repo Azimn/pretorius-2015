@@ -3,3 +3,7 @@ __pycache__/
 *.sqlite3
 *.sqlite3-*
 .env
+
+/development/
+/lived-1899/
+/archive-control/
