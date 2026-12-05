@@ -1,0 +1,38 @@
+name: Natural conversation probes
+on:
+  push:
+    paths:
+      - 'authored/portable/**'
+      - 'evaluation/conversation_probes.json'
+      - 'evaluation/conversation_probe.py'
+      - '.github/workflows/conversation-probes.yml'
+  workflow_dispatch:
+jobs:
+  probes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/checkout@v4
+        with:
+          repository: aichaos/rivescript-python
+          ref: c26ed9e5db3d56e41be6b9f56a0b31404e611ea9
+          path: upstream-rivescript
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: benjaminp/six
+          ref: ebd9b3af90247b8858d415a05e96e9ee61e48d07
+          path: upstream-six
+          persist-credentials: false
+      - env:
+          PYTHONPATH: upstream-six
+        run: python evaluation/conversation_probe.py --engine upstream-rivescript --output conversation-results/probes.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: natural-conversation-transcripts
+          path: conversation-results/

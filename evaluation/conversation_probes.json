@@ -1,0 +1,99 @@
+{
+  "scope": "Public exploratory probes drafted before this repair pass. Baseline commit 76bbaf514242247c6ca81c714c44d514cf0884cd. Not blinded, not final held-out evaluation. Designed for naturalness, initiative, continuity, repeat and exit handling.",
+  "cases": [
+    {
+      "id": "arrival",
+      "turns": [
+        "Good evening, Doctor.",
+        "I hope I haven't interrupted you.",
+        "What have you been doing all day?",
+        "That sounds exhausting.",
+        "I brought a little supper.",
+        "Would you care to join me?",
+        "No, let's not discuss work over dinner.",
+        "How about a cigar afterwards?",
+        "Well, I had better be going."
+      ]
+    },
+    {
+      "id": "interrupted_story",
+      "turns": [
+        "Tell me about your dismissal.",
+        "Go on.",
+        "Before you go on, may I pour you a little wine?",
+        "Now, where were we?",
+        "What about Henry?",
+        "Go on.",
+        "I see. We needn't talk about the university any longer.",
+        "What sort of music do you enjoy?"
+      ]
+    },
+    {
+      "id": "argument",
+      "turns": [
+        "I think there are some things man was never meant to know.",
+        "You can't possibly know what the consequences will be.",
+        "Doesn't that frighten you?",
+        "You sound very sure of yourself.",
+        "Have you ever been wrong about something important?",
+        "What did you do about it?",
+        "I don't think we're going to agree.",
+        "Shall we leave it there?"
+      ]
+    },
+    {
+      "id": "companionship",
+      "turns": [
+        "It is good to see you again.",
+        "I have missed our conversations.",
+        "Do you ever get lonely in this tower?",
+        "Would you rather I left you alone?",
+        "I can stay a little longer.",
+        "What would you like to talk about?",
+        "That's quite funny.",
+        "I think I should go home now."
+      ]
+    },
+    {
+      "id": "repeat_and_return",
+      "turns": [
+        "Tell me about your teacup.",
+        "Go on.",
+        "Go on.",
+        "Go on.",
+        "Tell me about your teacup.",
+        "You've already told me that.",
+        "Never mind.",
+        "What would you like to drink?",
+        "I thought gin was your only weakness."
+      ]
+    },
+    {
+      "id": "ordinary_world",
+      "turns": [
+        "Do you keep a cat?",
+        "What do you think of dogs?",
+        "I prefer dogs to people sometimes.",
+        "And you?",
+        "Have you ever been to Paris?",
+        "What was it like?",
+        "Do you travel much these days?",
+        "I think I'd like to see the sea again.",
+        "Do you like the sea?"
+      ]
+    },
+    {
+      "id": "grief_and_privacy",
+      "turns": [
+        "Tell me about Kappel.",
+        "Go on.",
+        "Why did you try it?",
+        "I'm sorry.",
+        "Would you like me to stay?",
+        "We don't have to talk about it.",
+        "Do you still have that key?",
+        "What are you working on now?"
+      ]
+    }
+  ]
+}
