@@ -38,6 +38,11 @@ jobs:
           assert after['sealed']
           print(json.dumps({'historical_active':a,'historical_frozen':b,'after_modern_chat':after,'knowledge_reply':reply},indent=2))
           d.close()
+      - name: Collect untrained and developmental fidelity interviews
+        run: |
+          python fidelity_interview.py --output style-active/interview-untrained.jsonl
+          python fidelity_interview.py --db style-active/checkpoint-020.sqlite3 --output style-active/interview-developed.jsonl
+          cat style-active/interview-untrained.jsonl style-active/interview-developed.jsonl
       - uses: actions/upload-artifact@v4
         with:
           name: developmental-voice-stability

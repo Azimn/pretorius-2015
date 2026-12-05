@@ -78,3 +78,7 @@ Stylistic plasticity is distinct from knowledge acquisition. The character may l
 The initial mechanism learns a bounded discourse-opening inventory (e.g. "Pray,"), not arbitrary slang or whole-person style transfer. Actual habits are initially empty, require exposure evidence and are reused sparsely in compatible questions, never by echoing the current teacher line. Original incoming utterances, actual replies, exposures and uses remain auditable. The static five-form lexicon is reviewed and constrained; it is not open-ended phrase discovery. No claim of human developmental equivalence or film-quality voice is made.
 
 The alternate twenty-event style curriculum (`python historical_pilot.py --style-curriculum --output style-pilot`) adds different recurring expressions for the historical participants while retaining the original authored curriculum for comparison. It is authored fictional dialogue, not a transcription, and not a complete model of historical speech. CI tests transfer into the Doctor's own replies and locks the learned inventory before an ordinary modern-chat exposure challenge.
+
+## Mature character fidelity
+
+See [FIDELITY.md](FIDELITY.md) for the distinction between film canon, reconstructed developmental history and a mature character evaluation. The non-training interview tool collects original prompts and actual runtime replies without changing the source state. Public development cases are not an independent held-out assessment.
