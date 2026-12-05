@@ -112,8 +112,23 @@ def main():
     run_cmd([str(exe),"local","build1=filesHarry.txt"],cs,output/"harry-build.log")
     harry,_=serve(exe,cs,a.port,"harry",output)
     shutil.copytree(ROOT/"native"/"PRETORIUS",cs/"RAWDATA"/"PRETORIUS",dirs_exist_ok=True)
-    shutil.copy2(ROOT/"native"/"filesPretorius.txt",cs/"RAWDATA"/"filesPretorius.txt")
-    run_cmd([str(exe),"local","build1=filesPretorius.txt"],cs,output/"pretorius-build.log")
+    # Use the explicit build-list lookup proven by authored_interview.py.
+    # Preserve the old compiler exit status and benchmark assertions.
+    filelist="RAWDATA/PRETORIUS/control.top\nRAWDATA/PRETORIUS/conversation.top\n"
+    for base in (cs,cs/"RAWDATA"):
+        (base/"filesPretorius.txt").write_text(filelist,encoding="utf-8")
+    buildmap=cs/"TOPIC"/"BUILD1"/"map1.txt"
+    if buildmap.exists(): buildmap.unlink()
+    try:
+        run_cmd([str(exe),"root="+str(cs),"local","userlogging=file",
+                 "buildfiles="+str(cs/"RAWDATA"),"build1=filesPretorius.txt"],
+                cs,output/"pretorius-build.log")
+    finally:
+        for f in list((cs/"LOGS").glob("*.txt"))+list((cs/"USERS").glob("*build*log*.txt")):
+            shutil.copy2(f,output/("compiler-"+f.name))
+            if "build" in f.name or "exit" in f.name:
+                print(f.name,f.read_text(errors="replace")[-24000:],flush=True)
+        if buildmap.exists(): shutil.copy2(buildmap,output/"compiled-map.txt")
     native,hybrid=serve(exe,cs,a.port+1,"pretorius",output)
     result={"upstream_harry":harry,"python_reference":python_turns(),"native_pretorius":native,"hybrid_pretorius":hybrid}
     (output/"comparison.json").write_text(json.dumps(result,indent=2),encoding="utf-8")
