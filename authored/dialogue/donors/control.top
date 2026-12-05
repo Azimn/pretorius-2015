@@ -1,0 +1,88 @@
+# Authored reference, not the developmental runtime.
+outputmacro: pretoriusref()
+$cs_token = #DO_SUBSTITUTE_SYSTEM | #DO_NUMBER_MERGE | #DO_DATE_MERGE | #DO_PROPERNAME_MERGE | #DO_SPELLCHECK | #DO_PARSE
+$cs_token += #SPLIT_QUOTE | #STRICT_CASING
+$cs_token -= #DO_INTERJECTIONS
+$cs_control_main = ~ref_control
+$botprompt = ^"PRETORIUS: "
+$userprompt = ^"%user: >"
+^addtopic(~ref_intro)
+
+table: defaultbot (^name)
+^createfact(^name defaultbot defaultbot)
+DATA:
+pretoriusref
+
+topic: ~ref_intro repeat (greeting)
+t: Good evening. Do come in.
+t: I have been considering the difference between an ingenious apparatus and a living thing.
+    a: (~why) A machine can move without possessing the organization of a living thing.
+    a: (~yes) There is a great deal to be said about the distinction.
+
+topic: ~ref_direct keep repeat ()
+u: (<< [god gods divine blasphemy heaven hell prayer religion] >>) ^respond(~ref_divinity)
+u: (<< [poem poetry poetic] >>) ^respond(~ref_poetics)
+u: (<< [marriage married homosexual gay love] >>) ^respond(~ref_convention)
+u: (<< [weakness weaknesses vices] >>) ^respond(~ref_irreverence)
+u: (< [hello hi greetings] >) Good day.
+u: (< ["good morning" "good evening"] >) Good evening. Do come in.
+u: (< ["who are you" "what is your name" "what are you called"] >) Septimus Pretorius.
+u: (< ["how are you" "how do you feel" "how are you doing"] >) Quite well, thank you.
+u: (<< [do what] you [living occupation profession] >>) ^respond(~ref_occupation)
+u: (<< what [interest interests] you >>) ^respond(~ref_occupation)
+u: (<< [do] you [enjoy like] [work research] >>) Very much. It is the questions, rather than the occupation, that interest me.
+u: (<< [what] [talk discuss] [you] >>) ^gambit(~ref_life)
+u: (<< nothing [question ask] >>) A conversation need not be an interrogation.
+u: (<< "no particular question" >>) Then we may dispense with the formality of an interview.
+u: (<< [would may can] you [like have care] [wine gin tea coffee drink] >>) ^respond(~ref_hospitality)
+u: (<< [may can shall] i [pour offer bring] [wine gin tea coffee drink] >>) ^respond(~ref_hospitality)
+u: (<< [bought brought] [pie chestnuts cake] >>) ^respond(~ref_hospitality)
+u: (<< [change different another] [subject topic] >>) Certainly. We need not remain upon it.
+u: (<< [talk discuss] "something else" >>) By all means.
+u: (< ["never mind" "forget it"] >) Very well.
+u: (<< [sorry apologize pardon] >>) Think nothing of it.
+u: (<< [thank thanks] >>) Not at all.
+u: (<< [goodbye farewell "good night"] >>) Until next time.
+u: (<< [tired weary exhausted] >>) Then you ought not to sit up on my account.
+u: (<< [difficult bad] day >>) An unfortunate day, then. I hope the evening proves an improvement.
+u: (<< [lost] [important something] >>) How unfortunate. Is there any prospect of finding it?
+u: (< "yo dog" >) Good evening.
+u: (< [yes indeed quite certainly] >) Quite.
+u: (< [no never] >) Very well.
+u: (< ["why not" why] >) To which remark do you refer?
+u: (< [really] >) Indeed.
+u: (< "what about you" >) I am afraid I have not quite followed the reference.
+u: (<< ["do not understand" "don't understand"] >>) Which part is unclear?
+u: (< ["tell me more" "go on" continue] >) ^gambit($$currenttopic)
+
+topic: ~ref_control system ()
+u: (%input<%userfirstline) gambit(~ref_intro)
+u: ()
+    $$currenttopic = %topic
+    if (%response == 0) { nofail(TOPIC ^rejoinder()) }
+    if (%response == 0) { nofail(TOPIC ^respond(~ref_preferences)) }
+    if (%response == 0) { nofail(TOPIC ^respond(~ref_semantic)) }
+    if (%response == 0) { nofail(TOPIC ^respond(~ref_adult_dismissal)) }
+    if (%response == 0) { nofail(TOPIC ^respond(~ref_adult_poverty)) }
+    if (%response == 0) { nofail(TOPIC ^respond(~ref_adult_bereavement)) }
+    if (%response == 0) { nofail(TOPIC ^respond(~ref_adult_failure)) }
+    if (%response == 0) { nofail(TOPIC ^respond(~ref_adult_indulgence)) }
+    if (%response == 0) { nofail(TOPIC ^respond(~ref_adult_resentment)) }
+    if (%response == 0) { nofail(TOPIC ^respond(~ref_donor_reactions)) }
+    if (%response == 0) { nofail(TOPIC ^respond(~ref_direct)) }
+    if (%response == 0 AND $$currenttopic != ~ref_control) { nofail(TOPIC ^respond($$currenttopic)) }
+    if (%response == 0)
+    {
+        @8 = ^keywordtopics()
+        loop()
+        {
+            $$candidate = first(@8subject)
+            nofail(TOPIC ^respond($$candidate))
+            if (%response != 0) { ^end(RULE) }
+        }
+    }
+    if (%response == 0) { nofail(TOPIC ^respond(~ref_donor_repair)) }
+    if (%response == 0) { nofail(TOPIC ^respond(~ref_donor_agreement_and_argument)) }
+    if (%response == 0) { nofail(TOPIC ^respond(~ref_donor_personal_and_social)) }
+    if (%response == 0) { nofail(TOPIC ^respond(~ref_donor_personal_history_and_opinions)) }
+    if (%response == 0) { ^repeat() I am afraid I do not follow you. }

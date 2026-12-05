@@ -29,8 +29,10 @@ def main():
     p.add_argument("--probe-file",type=Path)
     p.add_argument("--diagnostics",action="store_true")
     p.add_argument("--dialogue-repair",action="store_true")
+    p.add_argument("--donor-batch",action="store_true")
     p.add_argument("--engine",type=Path,help="Explicit engine executable, e.g. source-built ChatScript")
     a=p.parse_args()
+    if a.donor_batch: a.dialogue_repair=True
     cs=a.chatscript.resolve()
     out=a.output.resolve();out.mkdir(parents=True,exist_ok=True)
     for name in ("LOGS","USERS","TMP","TOPIC","VERIFY"): (cs/name).mkdir(exist_ok=True)
@@ -40,6 +42,11 @@ def main():
     filelist="RAWDATA/PRETORIUSREF/control.top\nRAWDATA/PRETORIUSREF/topics.top\n"
     if a.semantic or a.dialogue_repair: filelist="RAWDATA/PRETORIUSREF/semantic.top\n"+filelist
     if a.dialogue_repair: filelist="RAWDATA/PRETORIUSREF/preferences.top\n"+filelist
+    if a.donor_batch:
+        donor=ROOT/"authored"/"dialogue"/"donors"
+        shutil.copy2(donor/"batch01.top",cs/"RAWDATA"/"PRETORIUSREF"/"batch01.top")
+        shutil.copy2(donor/"control.top",cs/"RAWDATA"/"PRETORIUSREF"/"control.top")
+        filelist="RAWDATA/PRETORIUSREF/batch01.top\n"+filelist
     for base in (cs,cs/"RAWDATA"):
         (base/"filesPretoriusRef.txt").write_text(filelist,encoding="utf-8")
     exe=a.engine.resolve() if a.engine else cs/"BINARIES"/"LinuxChatScript64"
