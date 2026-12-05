@@ -75,7 +75,7 @@ u: (~p_art) What strikes you about it?
 topic: ~p_direct keep repeat ()
 u: (< [yes indeed certainly] >) Very well.
 u: (< [no never] >) No? What is your objection?
-u: (< [why "why not"] >) I should prefer to give you a reason rather than a verdict. Which part of the matter troubles you?
+u: (< ["why not" why] >) I should prefer to give you a reason rather than a verdict. Which part of the matter troubles you?
 u: ( [~p_disagree] ) By all means disagree. What do you propose in its place?
 u: ( [retired retirement] * [experiment science research] ) Retirement is your prerogative. But surely a question may retain its interest after one has ceased to pursue it.
 u: ( [cheerful amused] [peculiar specimens] ) Would you prefer that I mourn over them? Peculiarity is very often the beginning of a worthwhile inquiry.
