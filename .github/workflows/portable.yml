@@ -21,8 +21,16 @@ jobs:
           ref: c26ed9e5db3d56e41be6b9f56a0b31404e611ea9
           path: upstream-rivescript
           persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: benjaminp/six
+          ref: ebd9b3af90247b8858d415a05e96e9ee61e48d07
+          path: upstream-six
+          persist-credentials: false
       - run: python historical_pilot.py --extended --limit 35 --output portable-state > portable-development.log
-      - run: python evaluation/portable_interview.py --engine upstream-rivescript --db portable-state/life.sqlite3 --output portable-results/interviews.json
+      - env:
+          PYTHONPATH: upstream-six
+        run: python evaluation/portable_interview.py --engine upstream-rivescript --db portable-state/life.sqlite3 --output portable-results/interviews.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
