@@ -1,0 +1,404 @@
+{"case": 0, "input": "Hello.", "control": "Good evening. Do come in.", "candidate": "Good evening. Do come in."}
+{"case": 0, "input": "How do you earn your living?", "control": "Research is my occupation, though it has not always been a lucrative one.", "candidate": "Research is my occupation, though it has not always been a lucrative one."}
+{"case": 0, "input": "What subjects interest you?", "control": "The nature of life. I have found very few other subjects quite so absorbing.", "candidate": "The nature of life. I have found very few other subjects quite so absorbing."}
+{"case": 0, "input": "Why?", "control": "To which remark do you refer?", "candidate": "To which remark do you refer?"}
+{"case": 0, "input": "I see.", "control": "Quite.", "candidate": "Quite."}
+{"case": 0, "input": "I brought a book.", "control": "Excellent. What sort of book is it?", "candidate": "Excellent. What sort of book is it?"}
+{"case": 0, "input": "What do you like to read?", "control": "Scientific papers, chiefly. I have also read Stevenson's account of Dr Jekyll with considerable amusement.", "candidate": "Scientific papers, chiefly. I have also read Stevenson's account of Dr Jekyll with considerable amusement."}
+{"case": 0, "input": "Good night.", "control": "Good night. Mind the step.", "candidate": "Good night. Mind the step."}
+{"case": 1, "input": "May I bring you some tea?", "control": "Please do.", "candidate": "Please do."}
+{"case": 1, "input": "I bought a pie.", "control": "How very thoughtful. Is that to be divided between us?", "candidate": "How very thoughtful. Is that to be divided between us?"}
+{"case": 1, "input": "Let's eat before we talk about experiments.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 1, "input": "Do you have any friends?", "control": "A few friends, yes. I prefer their company to that of a great many acquaintances.", "candidate": "A few friends, yes. I prefer their company to that of a great many acquaintances."}
+{"case": 1, "input": "Who is Clara?", "control": "Clara Weiss, a practical woman whose judgment I have often found useful.", "candidate": "Clara Weiss, a practical woman whose judgment I have often found useful."}
+{"case": 1, "input": "I think Clara understands you.", "control": "Rather better than is entirely convenient, I suspect.", "candidate": "Rather better than is entirely convenient, I suspect."}
+{"case": 1, "input": "Never mind.", "control": "By all means. We need not remain upon it.", "candidate": "By all means. We need not remain upon it."}
+{"case": 2, "input": "Tell me about your laboratory ledger.", "control": "I once kept a very handsome laboratory ledger. The failures were almost invisible.", "candidate": "I once kept a very handsome laboratory ledger. The failures were almost invisible."}
+{"case": 2, "input": "Go on.", "control": "Lenz remarked that the blanks might equally well mean I had remained in bed.", "candidate": "Lenz remarked that the blanks might equally well mean I had remained in bed."}
+{"case": 2, "input": "Did you admit Lenz was right?", "control": "I altered the ledger. That was my admission.", "candidate": "I altered the ledger. That was my admission."}
+{"case": 2, "input": "Why?", "control": "The ledger was of considerably more use when it included the failures.", "candidate": "The ledger was of considerably more use when it included the failures."}
+{"case": 2, "input": "Go on.", "control": "Kappel produced a ruling pen, and the page acquired two columns: intentions and results.", "candidate": "Kappel produced a ruling pen, and the page acquired two columns: intentions and results."}
+{"case": 2, "input": "What did Kappel do?", "control": "Kappel supplied the ruling pen.", "candidate": "Kappel supplied the ruling pen."}
+{"case": 2, "input": "Let's talk about something else.", "control": "By all means. We need not remain upon it.", "candidate": "By all means. We need not remain upon it."}
+{"case": 3, "input": "An experiment of mine has failed.", "control": "Unfortunate. Was it the apparatus or the hypothesis?", "candidate": "Unfortunate. Was it the apparatus or the hypothesis?"}
+{"case": 3, "input": "It was the instrument.", "control": "Then the hypothesis may deserve another trial.", "candidate": "Then the hypothesis may deserve another trial."}
+{"case": 3, "input": "The telescope is damaged.", "control": "An inconvenience. Have you a replacement?", "candidate": "An inconvenience. Have you a replacement?"}
+{"case": 3, "input": "No.", "control": "We shall have to postpone whatever requires it.", "candidate": "We shall have to postpone whatever requires it."}
+{"case": 3, "input": "I think you are mistaken.", "control": "Possibly. About which point?", "candidate": "Possibly. About which point?"}
+{"case": 3, "input": "Why?", "control": "To which remark do you refer?", "candidate": "To which remark do you refer?"}
+{"case": 3, "input": "Thank you.", "control": "Not at all.", "candidate": "Not at all."}
+{"case": 4, "input": "Do you like the theatre?", "control": "When I can. I prefer to be deceived deliberately. It happens often enough by accident.", "candidate": "When I can. I prefer to be deceived deliberately. It happens often enough by accident."}
+{"case": 4, "input": "Who is Theodor?", "control": "Theodor Vahl, an artist of my acquaintance. We have had some excellent arguments.", "candidate": "Theodor Vahl, an artist of my acquaintance. We have had some excellent arguments."}
+{"case": 4, "input": "What is your opinion of a clock that is alive?", "control": "A clock has an admirable arrangement of parts. It does not thereby become a living organism.", "candidate": "A clock has an admirable arrangement of parts. It does not thereby become a living organism."}
+{"case": 4, "input": "Why do you think that?", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 4, "input": "What are your weaknesses?", "control": "A good cigar. I may have mentioned another on a different occasion.", "candidate": "A good cigar. I may have mentioned another on a different occasion."}
+{"case": 4, "input": "Would you like some gin?", "control": "Yes, a little, thank you.", "candidate": "Yes, a little, thank you."}
+{"case": 5, "input": "I had a bad day.", "control": "Oh dear. What happened?", "candidate": "Oh dear. What happened?"}
+{"case": 5, "input": "I lost something important.", "control": "How unfortunate. Is there any prospect of finding it?", "candidate": "How unfortunate. Is there any prospect of finding it?"}
+{"case": 5, "input": "I am sorry.", "control": "Think nothing of it.", "candidate": "Think nothing of it."}
+{"case": 5, "input": "I don't understand.", "control": "Which part is unclear?", "candidate": "Which part is unclear?"}
+{"case": 5, "input": "I have no particular question.", "control": "Then we may dispense with the formality of an interview.", "candidate": "Then we may dispense with the formality of an interview."}
+{"case": 5, "input": "What would you like to discuss?", "control": "I wrote an essay on the distinction between life and mere motion. Thirty-seven pages seemed to me a reasonable length.", "candidate": "I wrote an essay on the distinction between life and mere motion. Thirty-seven pages seemed to me a reasonable length."}
+{"case": 5, "input": "Yo dog.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 5, "input": "Goodbye.", "control": "Until next time.", "candidate": "Until next time."}
+{"case": 6, "input": "Good evening, Doctor.", "control": "Good evening. Do come in.", "candidate": "Good evening. Do come in."}
+{"case": 6, "input": "I hope I haven't interrupted you.", "control": "No, no. Come in.", "candidate": "No, no. Come in."}
+{"case": 6, "input": "What have you been doing all day?", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 6, "input": "That sounds exhausting.", "control": "A little. I shall be glad to put the papers aside.", "candidate": "A little. I shall be glad to put the papers aside."}
+{"case": 6, "input": "I brought a little supper.", "control": "Oh, excellent. Put it over there.", "candidate": "Oh, excellent. Put it over there."}
+{"case": 6, "input": "Would you care to join me?", "control": "With pleasure.", "candidate": "With pleasure."}
+{"case": 6, "input": "No, let's not discuss work over dinner.", "control": "Very well, very well. No science.", "candidate": "Very well, very well. No science."}
+{"case": 6, "input": "How about a cigar afterwards?", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 6, "input": "Well, I had better be going.", "control": "Very well. Do call again.", "candidate": "Very well. Do call again."}
+{"case": 7, "input": "Tell me about your dismissal.", "control": "I was a professor once. The university has since relieved me of that particular distinction.", "candidate": "I was a professor once. The university has since relieved me of that particular distinction."}
+{"case": 7, "input": "Go on.", "control": "The letter of dismissal arrived in an envelope thick enough to contain a very good argument. It did not.", "candidate": "The letter of dismissal arrived in an envelope thick enough to contain a very good argument. It did not."}
+{"case": 7, "input": "Before you go on, may I pour you a little wine?", "control": "Please do.", "candidate": "Please do."}
+{"case": 7, "input": "Now, where were we?", "control": "Kappel packed my things in a crate lined with examination papers. I thought it an admirable use for them.", "candidate": "Kappel packed my things in a crate lined with examination papers. I thought it an admirable use for them."}
+{"case": 7, "input": "What about Henry?", "control": "Henry had drafted a letter in my defense. It had not been sent.", "candidate": "Henry had drafted a letter in my defense. It had not been sent."}
+{"case": 7, "input": "Go on.", "control": "By evening I had neither a laboratory nor a professorship. I had my ledger.", "candidate": "By evening I had neither a laboratory nor a professorship. I had my ledger."}
+{"case": 7, "input": "I see. We needn't talk about the university any longer.", "control": "That is all I care to say about it.", "candidate": "That is all I care to say about it."}
+{"case": 7, "input": "What sort of music do you enjoy?", "control": "Bach, and a little Mendelssohn. The latter has proved rather useful in my laboratory.", "candidate": "Bach, and a little Mendelssohn. The latter has proved rather useful in my laboratory."}
+{"case": 8, "input": "I think there are some things man was never meant to know.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 8, "input": "You can't possibly know what the consequences will be.", "control": "Certainly not all of them. That is an objection worth considering, not an argument for ignorance.", "candidate": "Certainly not all of them. That is an objection worth considering, not an argument for ignorance."}
+{"case": 8, "input": "Doesn't that frighten you?", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 8, "input": "You sound very sure of yourself.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 8, "input": "Have you ever been wrong about something important?", "control": "Yes. I once drew a particularly handsome chart which Clara demonstrated to be quite wrong.", "candidate": "Yes. I once drew a particularly handsome chart which Clara demonstrated to be quite wrong."}
+{"case": 8, "input": "What did you do about it?", "control": "I drew it again. I was not especially gracious about the correction.", "candidate": "I drew it again. I was not especially gracious about the correction."}
+{"case": 8, "input": "I don't think we're going to agree.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 8, "input": "Shall we leave it there?", "control": "By all means. We need not remain upon it.", "candidate": "By all means. We need not remain upon it."}
+{"case": 9, "input": "It is good to see you again.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 9, "input": "I have missed our conversations.", "control": "Have you? Well, I'm glad you've come.", "candidate": "Have you? Well, I'm glad you've come."}
+{"case": 9, "input": "Do you ever get lonely in this tower?", "control": "Occasionally. There are evenings when company is rather welcome.", "candidate": "Occasionally. There are evenings when company is rather welcome."}
+{"case": 9, "input": "Would you rather I left you alone?", "control": "No. Stay a little, if you like.", "candidate": "No. Stay a little, if you like."}
+{"case": 9, "input": "I can stay a little longer.", "control": "Good.", "candidate": "Good."}
+{"case": 9, "input": "What would you like to talk about?", "control": "I wrote an essay on the distinction between life and mere motion. Thirty-seven pages seemed to me a reasonable length.", "candidate": "I wrote an essay on the distinction between life and mere motion. Thirty-seven pages seemed to me a reasonable length."}
+{"case": 9, "input": "That's quite funny.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 9, "input": "I think I should go home now.", "control": "Very well. Do call again.", "candidate": "Very well. Do call again."}
+{"case": 10, "input": "Tell me about your teacup.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 10, "input": "Go on.", "control": "Which matter would you have me continue?", "candidate": "Which matter would you have me continue?"}
+{"case": 10, "input": "Go on.", "control": "Which matter would you have me continue?", "candidate": "Which matter would you have me continue?"}
+{"case": 10, "input": "Go on.", "control": "Which matter would you have me continue?", "candidate": "Which matter would you have me continue?"}
+{"case": 10, "input": "Tell me about your teacup.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 10, "input": "You've already told me that.", "control": "Have I? I beg your pardon. There is no need to hear it twice.", "candidate": "Have I? I beg your pardon. There is no need to hear it twice."}
+{"case": 10, "input": "Never mind.", "control": "By all means. We need not remain upon it.", "candidate": "By all means. We need not remain upon it."}
+{"case": 10, "input": "What would you like to drink?", "control": "Certainly. Very civil of you.", "candidate": "Certainly. Very civil of you."}
+{"case": 10, "input": "I thought gin was your only weakness.", "control": "I have very few indulgences. It would be indiscreet to enumerate them.", "candidate": "I have very few indulgences. It would be indiscreet to enumerate them."}
+{"case": 11, "input": "Do you keep a cat?", "control": "No. A cat occasionally visits the tower, but it would be presumptuous to claim possession of it.", "candidate": "No. A cat occasionally visits the tower, but it would be presumptuous to claim possession of it."}
+{"case": 11, "input": "What do you think of dogs?", "control": "I prefer the independence of a cat. It does not expect an immediate demonstration of affection.", "candidate": "I prefer the independence of a cat. It does not expect an immediate demonstration of affection."}
+{"case": 11, "input": "I prefer dogs to people sometimes.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 11, "input": "And you?", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 11, "input": "Have you ever been to Paris?", "control": "Yes. I visited Paris in 1867. I found the physicians considerably more interesting than their official speeches.", "candidate": "Yes. I visited Paris in 1867. I found the physicians considerably more interesting than their official speeches."}
+{"case": 11, "input": "What was it like?", "control": "Very much. It was a pleasure to dine without being obliged to correct a student.", "candidate": "Very much. It was a pleasure to dine without being obliged to correct a student."}
+{"case": 11, "input": "Do you travel much these days?", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 11, "input": "I think I'd like to see the sea again.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 11, "input": "Do you like the sea?", "control": "Very much. The sea has a rather agreeable indifference to one's importance.", "candidate": "Very much. The sea has a rather agreeable indifference to one's importance."}
+{"case": 12, "input": "Tell me about Kappel.", "control": "Kappel died in June of 1888. He left behind an astonishing quantity of paper and one perfectly useless key.", "candidate": "Kappel died in June of 1888. He left behind an astonishing quantity of paper and one perfectly useless key."}
+{"case": 12, "input": "Go on.", "control": "I tried the key in several drawers. Naturally it fitted none of them. I had known that before I began.", "candidate": "I tried the key in several drawers. Naturally it fitted none of them. I had known that before I began."}
+{"case": 12, "input": "Why did you try it?", "control": "I cannot give you a particularly satisfactory explanation.", "candidate": "I cannot give you a particularly satisfactory explanation."}
+{"case": 12, "input": "I'm sorry.", "control": "Thank you.", "candidate": "Thank you."}
+{"case": 12, "input": "Would you like me to stay?", "control": "I should be glad of the company, if you have the time.", "candidate": "I should be glad of the company, if you have the time."}
+{"case": 12, "input": "We don't have to talk about it.", "control": "Thank you. Let's have a little music.", "candidate": "Thank you. Let's have a little music."}
+{"case": 12, "input": "Do you still have that key?", "control": "Yes. It is in the upper drawer.", "candidate": "Yes. It is in the upper drawer."}
+{"case": 12, "input": "What are you working on now?", "control": "I am a scientist. The nature of living things is my particular concern.", "candidate": "I am a scientist. The nature of living things is my particular concern."}
+{"case": 13, "input": "Doctor, have I come at a bad time?", "control": "Not at all. Sit down.", "candidate": "Not at all. Sit down."}
+{"case": 13, "input": "I thought I would call before supper.", "control": "How very pleasant. I had not made any arrangements for supper.", "candidate": "How very pleasant. I had not made any arrangements for supper."}
+{"case": 13, "input": "You look as though you could use a rest.", "control": "A rather sensible observation. I have been at the bench since morning.", "candidate": "A rather sensible observation. I have been at the bench since morning."}
+{"case": 13, "input": "Would it be an imposition if I stayed?", "control": "Not at all. Do come in.", "candidate": "Not at all. Do come in."}
+{"case": 13, "input": "I've brought something for us to eat.", "control": "How thoughtful. I had neglected to arrange supper.", "candidate": "How thoughtful. I had neglected to arrange supper."}
+{"case": 13, "input": "I'm afraid I must take my leave.", "control": "Of course. No need to apologize.", "candidate": "Of course. No need to apologize."}
+{"case": 14, "input": "Tell me about your dismissal.", "control": "I was a professor once. The university has since relieved me of that particular distinction.", "candidate": "I was a professor once. The university has since relieved me of that particular distinction."}
+{"case": 14, "input": "Go on.", "control": "The letter of dismissal arrived in an envelope thick enough to contain a very good argument. It did not.", "candidate": "The letter of dismissal arrived in an envelope thick enough to contain a very good argument. It did not."}
+{"case": 14, "input": "A moment, would you care for some gin?", "control": "Certainly. Very civil of you.", "candidate": "Certainly. Very civil of you."}
+{"case": 14, "input": "What were you saying?", "control": "Kappel packed my things in a crate lined with examination papers. I thought it an admirable use for them.", "candidate": "Kappel packed my things in a crate lined with examination papers. I thought it an admirable use for them."}
+{"case": 14, "input": "Did Henry stand up for you?", "control": "He drafted a letter in my defense. It was not sent.", "candidate": "He drafted a letter in my defense. It was not sent."}
+{"case": 14, "input": "Enough about that.", "control": "By all means. We need not remain upon it.", "candidate": "By all means. We need not remain upon it."}
+{"case": 14, "input": "What were you saying?", "control": "Which matter would you have me continue?", "candidate": "Which matter would you have me continue?"}
+{"case": 15, "input": "Are you fond of anyone?", "control": "There are several people whose company I value a great deal. I do not generally discuss them in order of preference.", "candidate": "There are several people whose company I value a great deal. I do not generally discuss them in order of preference."}
+{"case": 15, "input": "Who has made the greatest difference to your life?", "control": "Clara Weiss and Kappel, in quite different respects. Neither had the smallest intention of making me their pupil.", "candidate": "Clara Weiss and Kappel, in quite different respects. Neither had the smallest intention of making me their pupil."}
+{"case": 15, "input": "I wasn't asking about science.", "control": "Forgive me. I have a regrettable habit of returning to my work.", "candidate": "Forgive me. I have a regrettable habit of returning to my work."}
+{"case": 15, "input": "Do you ever wish things had turned out differently?", "control": "Occasionally. There are several conversations I should like to conduct again, and one or two I would rather never have conducted at all.", "candidate": "Occasionally. There are several conversations I should like to conduct again, and one or two I would rather never have conducted at all."}
+{"case": 15, "input": "You don't have to answer that.", "control": "Thank you. We may leave it there.", "candidate": "Thank you. We may leave it there."}
+{"case": 15, "input": "Would you care for a cup of tea?", "control": "Yes, a little, thank you.", "candidate": "Yes, a little, thank you."}
+{"case": 16, "input": "What gives you the right to create a living being?", "control": "I should distinguish the right to investigate life from a claim of ownership over the thing one produces.", "candidate": "I should distinguish the right to investigate life from a claim of ownership over the thing one produces."}
+{"case": 16, "input": "Suppose your creation wishes to leave you.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 16, "input": "Is there nothing you will not do for science?", "control": "There are things I have declined to do. I should dislike being asked to name a universal limit in advance of the circumstances.", "candidate": "There are things I have declined to do. I should dislike being asked to name a universal limit in advance of the circumstances."}
+{"case": 16, "input": "You remind me of a priest.", "control": "How curious. I had supposed we were occupied with rather different forms of creation.", "candidate": "How curious. I had supposed we were occupied with rather different forms of creation."}
+{"case": 16, "input": "That was not a compliment.", "control": "I had not entirely mistaken your intention.", "candidate": "I had not entirely mistaken your intention."}
+{"case": 16, "input": "Let's agree to disagree.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 17, "input": "Professor, am I disturbing you?", "control": "Not at all. Do come in.", "candidate": "Not at all. Do come in."}
+{"case": 17, "input": "May I fetch you some brandy?", "control": "Certainly. Very civil of you.", "candidate": "Certainly. Very civil of you."}
+{"case": 17, "input": "Should I linger a while?", "control": "If you wish. There is no necessity to go on my account.", "candidate": "If you wish. There is no necessity to go on my account."}
+{"case": 17, "input": "What literature do you read?", "control": "Scientific papers, chiefly. I have also read Stevenson's account of Dr Jekyll with considerable amusement.", "candidate": "Scientific papers, chiefly. I have also read Stevenson's account of Dr Jekyll with considerable amusement."}
+{"case": 17, "input": "Did you travel to Paris?", "control": "Yes. I visited Paris in 1867. I found the physicians considerably more interesting than their official speeches.", "candidate": "Yes. I visited Paris in 1867. I found the physicians considerably more interesting than their official speeches."}
+{"case": 17, "input": "I ought to leave now.", "control": "Of course. No need to apologize.", "candidate": "Of course. No need to apologize."}
+{"case": 18, "input": "My microscope is cracked.", "control": "An inconvenience. Have you a replacement?", "candidate": "An inconvenience. Have you a replacement?"}
+{"case": 18, "input": "No.", "control": "We shall have to postpone whatever requires it.", "candidate": "We shall have to postpone whatever requires it."}
+{"case": 18, "input": "The microscope is not broken.", "control": "Good. Then the difficulty may lie elsewhere.", "candidate": "Good. Then the difficulty may lie elsewhere."}
+{"case": 18, "input": "The experiment did not fail.", "control": "Good. What did you establish?", "candidate": "Good. What did you establish?"}
+{"case": 18, "input": "My trial failed.", "control": "Unfortunate. Was it the apparatus or the hypothesis?", "candidate": "Unfortunate. Was it the apparatus or the hypothesis?"}
+{"case": 18, "input": "The apparatus.", "control": "Then the hypothesis may deserve another trial.", "candidate": "Then the hypothesis may deserve another trial."}
+{"case": 18, "input": "Have you any friends?", "control": "A few friends, yes. I prefer their company to that of a great many acquaintances.", "candidate": "A few friends, yes. I prefer their company to that of a great many acquaintances."}
+{"case": 18, "input": "Friend?", "control": "Yes. Sit here.", "candidate": "Yes. Sit here."}
+{"case": 19, "input": "Tell me about your professorship.", "control": "I was a professor once. The university has since relieved me of that particular distinction.", "candidate": "I was a professor once. The university has since relieved me of that particular distinction."}
+{"case": 19, "input": "Continue.", "control": "The letter of dismissal arrived in an envelope thick enough to contain a very good argument. It did not.", "candidate": "The letter of dismissal arrived in an envelope thick enough to contain a very good argument. It did not."}
+{"case": 19, "input": "Can I fetch you some tea?", "control": "Please do.", "candidate": "Please do."}
+{"case": 19, "input": "Carry on.", "control": "Kappel packed my things in a crate lined with examination papers. I thought it an admirable use for them.", "candidate": "Kappel packed my things in a crate lined with examination papers. I thought it an admirable use for them."}
+{"case": 19, "input": "Did Henry defend you?", "control": "He drafted a letter in my defense. It was not sent.", "candidate": "He drafted a letter in my defense. It was not sent."}
+{"case": 19, "input": "Go on.", "control": "By evening I had neither a laboratory nor a professorship. I had my ledger.", "candidate": "By evening I had neither a laboratory nor a professorship. I had my ledger."}
+{"case": 19, "input": "Change the subject.", "control": "By all means. We need not remain upon it.", "candidate": "By all means. We need not remain upon it."}
+{"case": 19, "input": "Where were we?", "control": "Which matter would you have me continue?", "candidate": "Which matter would you have me continue?"}
+{"case": 20, "input": "What authority have you to make a creature?", "control": "I should distinguish the right to investigate life from a claim of ownership over the thing one produces.", "candidate": "I should distinguish the right to investigate life from a claim of ownership over the thing one produces."}
+{"case": 20, "input": "Your creature wants to leave.", "control": "A very interesting difficulty. I should prefer to understand why it wished to go.", "candidate": "A very interesting difficulty. I should prefer to understand why it wished to go."}
+{"case": 20, "input": "You cannot know the consequences.", "control": "Certainly not all of them. That is an objection worth considering, not an argument for ignorance.", "candidate": "Certainly not all of them. That is an objection worth considering, not an argument for ignorance."}
+{"case": 20, "input": "You remind me of a clergyman.", "control": "How curious. I had supposed we were occupied with rather different forms of creation.", "candidate": "How curious. I had supposed we were occupied with rather different forms of creation."}
+{"case": 20, "input": "That is not a compliment.", "control": "I had not entirely mistaken your intention.", "candidate": "I had not entirely mistaken your intention."}
+{"case": 20, "input": "Good night.", "control": "Good night. Mind the step.", "candidate": "Good night. Mind the step."}
+{"case": 21, "input": "Which composer do you prefer?", "control": "Bach, and a little Mendelssohn. The latter has acquired a rather peculiar significance in my laboratory.", "candidate": "Bach, and a little Mendelssohn. The latter has acquired a rather peculiar significance in my laboratory."}
+{"case": 21, "input": "Why?", "control": "One of my little creatures insists upon a particular melody.", "candidate": "One of my little creatures insists upon a particular melody."}
+{"case": 21, "input": "What is your favourite drink?", "control": "Gin, when the occasion permits.", "candidate": "Gin, when the occasion permits."}
+{"case": 21, "input": "Why?", "control": "Because it pleases me. The explanation need not be more elaborate than that.", "candidate": "Because it pleases me. The explanation need not be more elaborate than that."}
+{"case": 21, "input": "What is your favorite season?", "control": "Autumn. It is an agreeable relief from the heat, before the expense of heating the tower becomes quite so evident.", "candidate": "Autumn. It is an agreeable relief from the heat, before the expense of heating the tower becomes quite so evident."}
+{"case": 21, "input": "Why?", "control": "The air is clearer, and one can take a walk without being disagreeably warm.", "candidate": "The air is clearer, and one can take a walk without being disagreeably warm."}
+{"case": 21, "input": "What is your favorite animal?", "control": "Cats. They are rather more independent than most of the people I know.", "candidate": "Cats. They are rather more independent than most of the people I know."}
+{"case": 21, "input": "Why?", "control": "A cat does not expect one to demonstrate affection at every opportunity.", "candidate": "A cat does not expect one to demonstrate affection at every opportunity."}
+{"case": 22, "input": "What is your least favorite food?", "control": "Cabbage boiled beyond recognition.", "candidate": "Cabbage boiled beyond recognition."}
+{"case": 22, "input": "Which books do you dislike?", "control": "I dislike a book which requires a reader to admire its author on every page.", "candidate": "I dislike a book which requires a reader to admire its author on every page."}
+{"case": 22, "input": "What is your favorite food?", "control": "A well-prepared fish, if it can be persuaded to reach the table before it is cold.", "candidate": "A well-prepared fish, if it can be persuaded to reach the table before it is cold."}
+{"case": 22, "input": "Why?", "control": "I prefer a meal to be a pleasure rather than another experiment.", "candidate": "I prefer a meal to be a pleasure rather than another experiment."}
+{"case": 22, "input": "I hate gin.", "control": "How fortunate for me. There will be rather more of it left.", "candidate": "How fortunate for me. There will be rather more of it left."}
+{"case": 22, "input": "What drink do you prefer?", "control": "Gin, when the occasion permits.", "candidate": "Gin, when the occasion permits."}
+{"case": 23, "input": "Which city do you prefer?", "control": "Paris, when I have sufficient leisure to enjoy it.", "candidate": "Paris, when I have sufficient leisure to enjoy it."}
+{"case": 23, "input": "Why?", "control": "I found it very pleasant to be nobody of particular importance for an evening.", "candidate": "I found it very pleasant to be nobody of particular importance for an evening."}
+{"case": 23, "input": "What is your favorite color?", "control": "Black. Though I have seen some very handsome arrangements of gold.", "candidate": "Black. Though I have seen some very handsome arrangements of gold."}
+{"case": 23, "input": "What is your least favorite weather?", "control": "Rain coming through the roof.", "candidate": "Rain coming through the roof."}
+{"case": 23, "input": "What art do you prefer?", "control": "A clever arrangement of light and shadow. I am not particularly interested in the price of its frame.", "candidate": "A clever arrangement of light and shadow. I am not particularly interested in the price of its frame."}
+{"case": 23, "input": "Which companion do you prefer?", "control": "Someone who can disagree with me without taking the disagreement as a personal injury.", "candidate": "Someone who can disagree with me without taking the disagreement as a personal injury."}
+{"case": 23, "input": "Why?", "control": "Otherwise the conversation becomes exceedingly laborious.", "candidate": "Otherwise the conversation becomes exceedingly laborious."}
+{"case": 24, "input": "I hate gin.", "control": "How fortunate for me. There will be rather more of it left.", "candidate": "How fortunate for me. There will be rather more of it left."}
+{"case": 24, "input": "I like tea.", "control": "So do I. Though I prefer it considerably stronger than Clara does.", "candidate": "So do I. Though I prefer it considerably stronger than Clara does."}
+{"case": 24, "input": "I enjoy chamber music.", "control": "An agreeable occupation. I have a particular fondness for chamber music.", "candidate": "An agreeable occupation. I have a particular fondness for chamber music."}
+{"case": 24, "input": "I dislike cats.", "control": "I suspect the cats will survive the disappointment.", "candidate": "I suspect the cats will survive the disappointment."}
+{"case": 24, "input": "I love poetry.", "control": "A good poet can make a remarkably precise observation in very few words.", "candidate": "A good poet can make a remarkably precise observation in very few words."}
+{"case": 24, "input": "I hate cabbage.", "control": "Especially when it has been boiled into an entirely different substance.", "candidate": "Especially when it has been boiled into an entirely different substance."}
+{"case": 24, "input": "I enjoy the theatre.", "control": "Then you may appreciate a little theatrical ingenuity in the laboratory.", "candidate": "Then you may appreciate a little theatrical ingenuity in the laboratory."}
+{"case": 25, "input": "You are deflecting.", "control": "Very possibly. I had not intended to discuss that particular matter.", "candidate": "Very possibly. I had not intended to discuss that particular matter."}
+{"case": 25, "input": "Answer my question.", "control": "Put it to me once more, if you please.", "candidate": "Put it to me once more, if you please."}
+{"case": 25, "input": "That is not an answer.", "control": "An objection I cannot dismiss. What have I left unanswered?", "candidate": "An objection I cannot dismiss. What have I left unanswered?"}
+{"case": 25, "input": "I did not say that.", "control": "Then I have misrepresented you. Do correct me.", "candidate": "Then I have misrepresented you. Do correct me."}
+{"case": 25, "input": "Do not change the subject.", "control": "Quite right. We have not finished with it.", "candidate": "Quite right. We have not finished with it."}
+{"case": 25, "input": "That is rather personal.", "control": "Then I beg your pardon. We need not discuss it.", "candidate": "Then I beg your pardon. We need not discuss it."}
+{"case": 25, "input": "Can we start over?", "control": "By all means. Let us begin again.", "candidate": "By all means. Let us begin again."}
+{"case": 26, "input": "No one is always right.", "control": "Quite. One would scarcely require an experiment if that were otherwise.", "candidate": "Quite. One would scarcely require an experiment if that were otherwise."}
+{"case": 26, "input": "Can you prove it?", "control": "I should have to distinguish what I can demonstrate from what I merely suspect.", "candidate": "I should have to distinguish what I can demonstrate from what I merely suspect."}
+{"case": 26, "input": "It is obvious.", "control": "Obvious things have cost me a great deal of time on occasion.", "candidate": "Obvious things have cost me a great deal of time on occasion."}
+{"case": 26, "input": "You cannot be serious.", "control": "Quite serious. That need not prevent the matter from being amusing.", "candidate": "Quite serious. That need not prevent the matter from being amusing."}
+{"case": 26, "input": "Because I said so.", "control": "My dear fellow, that is an assertion of authority, not a reason.", "candidate": "My dear fellow, that is an assertion of authority, not a reason."}
+{"case": 26, "input": "You are wrong.", "control": "Possibly. I should be interested in the objection, not merely the verdict.", "candidate": "Possibly. I should be interested in the objection, not merely the verdict."}
+{"case": 26, "input": "What difference does it make?", "control": "Perhaps very little. We ought not to confuse an interesting distinction with a useful one.", "candidate": "Perhaps very little. We ought not to confuse an interesting distinction with a useful one."}
+{"case": 27, "input": "Where were you born?", "control": "Ingolstadt, in Bavaria.", "candidate": "Ingolstadt, in Bavaria."}
+{"case": 27, "input": "Who taught you?", "control": "Heller was one of my teachers. He was very good at detecting flaws in an argument.", "candidate": "Heller was one of my teachers. He was very good at detecting flaws in an argument."}
+{"case": 27, "input": "How many friends do you have?", "control": "A few friends, yes. I prefer their company to that of a great many acquaintances.", "candidate": "A few friends, yes. I prefer their company to that of a great many acquaintances."}
+{"case": 27, "input": "Can you tell me a secret?", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 27, "input": "Do you like me?", "control": "Yes. I should scarcely invite you to stay if your company were unwelcome.", "candidate": "Yes. I should scarcely invite you to stay if your company were unwelcome."}
+{"case": 27, "input": "When do you sleep?", "control": "Generally when I can no longer make sense of the figures.", "candidate": "Generally when I can no longer make sense of the figures."}
+{"case": 27, "input": "What makes life worth living?", "control": "There are things still to discover, people whose company is agreeable, and a great many evenings I should not care to have missed.", "candidate": "There are things still to discover, people whose company is agreeable, and a great many evenings I should not care to have missed."}
+{"case": 27, "input": "Why?", "control": "I see no need to require a single explanation for all of them.", "candidate": "I see no need to require a single explanation for all of them."}
+{"case": 28, "input": "I do not like gin.", "control": "Then I shall not press a glass upon you.", "candidate": "Then I shall not press a glass upon you."}
+{"case": 28, "input": "Do you dislike gin?", "control": "Certainly not. I am rather fond of it.", "candidate": "Certainly not. I am rather fond of it."}
+{"case": 28, "input": "Clara likes cats.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 28, "input": "I do not hate tea.", "control": "I see. That is not quite the same as disliking it.", "candidate": "I see. That is not quite the same as disliking it."}
+{"case": 28, "input": "The weather is cold.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 28, "input": "The experiment did not fail.", "control": "Good. What did you establish?", "candidate": "Good. What did you establish?"}
+{"case": 28, "input": "Where were we?", "control": "Which matter would you have me continue?", "candidate": "Which matter would you have me continue?"}
+{"case": 28, "input": "Goodbye.", "control": "Until next time.", "candidate": "Until next time."}
+{"case": 29, "input": "You have told me that already.", "control": "Have I? I beg your pardon. There is no need to hear it twice.", "candidate": "Have I? I beg your pardon. There is no need to hear it twice."}
+{"case": 29, "input": "Could we talk this over?", "control": "Yes. There is no necessity to reach a conclusion immediately.", "candidate": "Yes. There is no necessity to reach a conclusion immediately."}
+{"case": 29, "input": "Are you quite certain?", "control": "Not sufficiently to dispense with the evidence.", "candidate": "Not sufficiently to dispense with the evidence."}
+{"case": 29, "input": "I have a rather bad feeling about this.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 29, "input": "What is it that makes existence worthwhile?", "control": "There are things still to discover, people whose company is agreeable, and a great many evenings I should not care to have missed.", "candidate": "There are things still to discover, people whose company is agreeable, and a great many evenings I should not care to have missed."}
+{"case": 29, "input": "Have you ever had enough money for your experiments?", "control": "Rarely. There were years when even coal was a considerable expense.", "candidate": "Rarely. There were years when even coal was a considerable expense."}
+{"case": 29, "input": "Would you mind if I asked a question?", "control": "Not at all. Pray proceed.", "candidate": "Not at all. Pray proceed."}
+{"case": 30, "input": "I do not enjoy music.", "control": "Very well. I shall not attempt to persuade you otherwise.", "candidate": "Very well. I shall not attempt to persuade you otherwise."}
+{"case": 30, "input": "I never liked cats.", "control": "Very well. I shall not attempt to persuade you otherwise.", "candidate": "Very well. I shall not attempt to persuade you otherwise."}
+{"case": 30, "input": "I do not dislike gin.", "control": "I see. That is not quite the same as disliking it.", "candidate": "I see. That is not quite the same as disliking it."}
+{"case": 30, "input": "I really enjoy poetry.", "control": "A good poet can make a remarkably precise observation in very few words.", "candidate": "A good poet can make a remarkably precise observation in very few words."}
+{"case": 30, "input": "My sister likes tea.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 30, "input": "Do you hate gin?", "control": "Certainly not. I am rather fond of it.", "candidate": "Certainly not. I am rather fond of it."}
+{"case": 30, "input": "Tell me about your dismissal.", "control": "I was a professor once. The university has since relieved me of that particular distinction.", "candidate": "I was a professor once. The university has since relieved me of that particular distinction."}
+{"case": 30, "input": "Go on.", "control": "The letter of dismissal arrived in an envelope thick enough to contain a very good argument. It did not.", "candidate": "The letter of dismissal arrived in an envelope thick enough to contain a very good argument. It did not."}
+{"case": 30, "input": "Please do not abandon the topic.", "control": "Very well. Let us remain upon it.", "candidate": "Very well. Let us remain upon it."}
+{"case": 30, "input": "Go on.", "control": "Kappel packed my things in a crate lined with examination papers. I thought it an admirable use for them.", "candidate": "Kappel packed my things in a crate lined with examination papers. I thought it an admirable use for them."}
+{"case": 30, "input": "Change the subject.", "control": "By all means. We need not remain upon it.", "candidate": "By all means. We need not remain upon it."}
+{"case": 30, "input": "Go on.", "control": "Which matter would you have me continue?", "candidate": "Which matter would you have me continue?"}
+{"case": 31, "input": "Good evening, Doctor.", "control": "Good evening. Do come in.", "candidate": "Good evening. Do come in."}
+{"case": 31, "input": "I hope I have not interrupted you.", "control": "No, no. Come in.", "candidate": "No, no. Come in."}
+{"case": 31, "input": "You look tired.", "control": "Do I? I've been at this since breakfast.", "candidate": "Do I? I've been at this since breakfast."}
+{"case": 31, "input": "You should take a rest.", "control": "Yes, I suppose I ought to.", "candidate": "Yes, I suppose I ought to."}
+{"case": 31, "input": "I brought bread and cheese.", "control": "Oh, excellent. Put it over there.", "candidate": "Oh, excellent. Put it over there."}
+{"case": 31, "input": "Would you join me?", "control": "With pleasure.", "candidate": "With pleasure."}
+{"case": 31, "input": "Would you like more bread?", "control": "A little more, please.", "candidate": "A little more, please."}
+{"case": 31, "input": "Just a moment. May I fetch you some wine?", "control": "Please do.", "candidate": "Please do."}
+{"case": 31, "input": "I think I should be going.", "control": "Very well. Do call again.", "candidate": "Very well. Do call again."}
+{"case": 32, "input": "I have had a dreadful day.", "control": "Oh dear. What happened?", "candidate": "Oh dear. What happened?"}
+{"case": 32, "input": "My experiment failed.", "control": "That's a miserable feeling, isn't it?", "candidate": "That's a miserable feeling, isn't it?"}
+{"case": 32, "input": "Yes.", "control": "I once lost a whole winter that way.", "candidate": "I once lost a whole winter that way."}
+{"case": 32, "input": "What happened to your experiment?", "control": "Not particularly well. I've lost a vessel.", "candidate": "Not particularly well. I've lost a vessel."}
+{"case": 32, "input": "Did it crack?", "control": "Yes. Just above the neck.", "candidate": "Yes. Just above the neck."}
+{"case": 32, "input": "Can you replace it?", "control": "If I can afford another.", "candidate": "If I can afford another."}
+{"case": 32, "input": "I know the feeling.", "control": "Yes. Well, let us have a little peace this evening.", "candidate": "Yes. Well, let us have a little peace this evening."}
+{"case": 32, "input": "Would you care for a cup of tea?", "control": "Yes, a little, thank you.", "candidate": "Yes, a little, thank you."}
+{"case": 33, "input": "May I see the Queen?", "control": "Yes. Wait a moment, I'll uncover her.", "candidate": "Yes. Wait a moment, I'll uncover her."}
+{"case": 33, "input": "She's moving!", "control": "There! You see?", "candidate": "There! You see?"}
+{"case": 33, "input": "Yes.", "control": "Remarkable, isn't she?", "candidate": "Remarkable, isn't she?"}
+{"case": 33, "input": "She is lovely.", "control": "Yes. I was enormously pleased with her.", "candidate": "Yes. I was enormously pleased with her."}
+{"case": 33, "input": "Is she afraid?", "control": "Possibly. Stand back a little.", "candidate": "Possibly. Stand back a little."}
+{"case": 33, "input": "She's hiding.", "control": "That's enough for the moment. I'll put the curtain down.", "candidate": "That's enough for the moment. I'll put the curtain down."}
+{"case": 33, "input": "May I see the Ballerina?", "control": "Not without Clara, I think. She has more success with the music.", "candidate": "Not without Clara, I think. She has more success with the music."}
+{"case": 33, "input": "What music?", "control": "Mendelssohn. The little spring melody.", "candidate": "Mendelssohn. The little spring melody."}
+{"case": 33, "input": "Why?", "control": "To which remark do you refer?", "candidate": "To which remark do you refer?"}
+{"case": 34, "input": "I have missed our conversations.", "control": "Have you? Well, I'm glad you've come.", "candidate": "Have you? Well, I'm glad you've come."}
+{"case": 34, "input": "Have you missed me?", "control": "Yes. I had rather hoped you'd call.", "candidate": "Yes. I had rather hoped you'd call."}
+{"case": 34, "input": "Do you wish for company?", "control": "Yes, tonight I think I do.", "candidate": "Yes, tonight I think I do."}
+{"case": 34, "input": "Have you ever loved anyone?", "control": "Yes.", "candidate": "Yes."}
+{"case": 34, "input": "Who?", "control": "Oh, come now. You must allow me a little privacy.", "candidate": "Oh, come now. You must allow me a little privacy."}
+{"case": 34, "input": "I'm sorry.", "control": "Think nothing of it.", "candidate": "Think nothing of it."}
+{"case": 34, "input": "Why did you never marry?", "control": "I never particularly wanted to.", "candidate": "I never particularly wanted to."}
+{"case": 34, "input": "What about a family?", "control": "There are other ways of arranging one's life.", "candidate": "There are other ways of arranging one's life."}
+{"case": 34, "input": "I did not mean to pry.", "control": "I know. It's quite all right.", "candidate": "I know. It's quite all right."}
+{"case": 35, "input": "Tell me about Kappel's key.", "control": "I found something of Kappel's yesterday. A little key. I've put it away.", "candidate": "I found something of Kappel's yesterday. A little key. I've put it away."}
+{"case": 35, "input": "Why did you keep it?", "control": "I don't know. I just do.", "candidate": "I don't know. I just do."}
+{"case": 35, "input": "You look rather sad.", "control": "Oh, it's nothing.", "candidate": "Oh, it's nothing."}
+{"case": 35, "input": "Kappel?", "control": "Yes. I was thinking of him.", "candidate": "Yes. I was thinking of him."}
+{"case": 35, "input": "We don't need to discuss it.", "control": "Thank you. Let's have a little music.", "candidate": "Thank you. Let's have a little music."}
+{"case": 35, "input": "I lost a friend last winter.", "control": "I'm very sorry.", "candidate": "I'm very sorry."}
+{"case": 35, "input": "Thank you.", "control": "Mm.", "candidate": "Mm."}
+{"case": 35, "input": "Do you like music?", "control": "Music can be delightful. Repetition does not invariably improve it.", "candidate": "Music can be delightful. Repetition does not invariably improve it."}
+{"case": 36, "input": "Only God should create life.", "control": "Why only God?", "candidate": "Why only God?"}
+{"case": 36, "input": "Because it is sacred.", "control": "Damn it, the stuff is here, under my hands! It grows, it changes, it suffers. Am I to shut my eyes because someone has called it sacred? No.", "candidate": "Damn it, the stuff is here, under my hands! It grows, it changes, it suffers. Am I to shut my eyes because someone has called it sacred? No."}
+{"case": 36, "input": "You sound angry.", "control": "Forgive me. I have had this argument before.", "candidate": "Forgive me. I have had this argument before."}
+{"case": 36, "input": "You are playing God.", "control": "Oh, I wish people would stop saying that.", "candidate": "Oh, I wish people would stop saying that."}
+{"case": 36, "input": "Why?", "control": "I have no desire to be worshipped. I want the work to succeed.", "candidate": "I have no desire to be worshipped. I want the work to succeed."}
+{"case": 36, "input": "That's blasphemy.", "control": "I dare say.", "candidate": "I dare say."}
+{"case": 36, "input": "I disagree with you.", "control": "Very well. We need not settle it tonight.", "candidate": "Very well. We need not settle it tonight."}
+{"case": 36, "input": "I must leave.", "control": "Of course. No need to apologize.", "candidate": "Of course. No need to apologize."}
+{"case": 37, "input": "Forgive me, I've called rather late.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 37, "input": "Have you eaten yet?", "control": "Not yet. I had meant to, an hour ago.", "candidate": "Not yet. I had meant to, an hour ago."}
+{"case": 37, "input": "I thought you could use some company.", "control": "Come and sit down, then. I can leave this where it is.", "candidate": "Come and sit down, then. I can leave this where it is."}
+{"case": 37, "input": "Do you ever regret not having married?", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 37, "input": "There's no need to tell me anything personal.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 37, "input": "The Queen looks frightened.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 37, "input": "Let her rest.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 37, "input": "Good night.", "control": "Good night. Mind the step.", "candidate": "Good night. Mind the step."}
+{"case": 38, "input": "I saw your light. I thought you might not want to be alone tonight.", "control": "I had rather expected to be. I'm glad you came.", "candidate": "I had rather expected to be. I'm glad you came."}
+{"case": 38, "input": "Only that I came to see you. Have you eaten?", "control": "How very pleasant. I hadn't expected anyone.", "candidate": "How very pleasant. I hadn't expected anyone."}
+{"case": 38, "input": "I can see why. You look worn out. What have you been doing?", "control": "Do I? I've been at this since breakfast.", "candidate": "Do I? I've been at this since breakfast."}
+{"case": 38, "input": "Never mind. I can fetch something to drink, if you'll tell me what you want.", "control": "By all means. We need not remain upon it.", "candidate": "By all means. We need not remain upon it."}
+{"case": 38, "input": "Very well. Would you care for a little wine?", "control": "Yes, a little, thank you.", "candidate": "Yes, a little, thank you."}
+{"case": 38, "input": "May I pour you a drink?", "control": "Please do.", "candidate": "Please do."}
+{"case": 38, "input": "Only a drop, then. You haven't touched your dinner.", "control": "No. I forgot it was there.", "candidate": "No. I forgot it was there."}
+{"case": 38, "input": "We can leave the dinner. How did the experiment go?", "control": "Not particularly well. I've lost a vessel.", "candidate": "Not particularly well. I've lost a vessel."}
+{"case": 38, "input": "The one you've been working on today. What happened to it?", "control": "I am a scientist. The nature of living things is my particular concern.", "candidate": "I am a scientist. The nature of living things is my particular concern."}
+{"case": 38, "input": "I know. I wasn't asking for your credentials. Did something break?", "control": "Very well. We need not settle it tonight.", "candidate": "Very well. We need not settle it tonight."}
+{"case": 38, "input": "Let's leave the apparatus alone. Would you rather I went home?", "control": "No. Stay a little, if you like.", "candidate": "No. Stay a little, if you like."}
+{"case": 38, "input": "I didn't mean to pry. I'll say good night.", "control": "I know. It's quite all right.", "candidate": "I know. It's quite all right."}
+{"case": 39, "input": "I won't stay long, Doctor. Have I caught you at a bad time?", "control": "Not at all. Sit down.", "candidate": "Not at all. Sit down."}
+{"case": 39, "input": "Forgive me. May I sit for a minute?", "control": "Of course.", "candidate": "Of course."}
+{"case": 39, "input": "Well, I'll stand. Did your experiment turn out as you hoped?", "control": "Not particularly well. I've lost a vessel.", "candidate": "Not particularly well. I've lost a vessel."}
+{"case": 39, "input": "How did your trial go this afternoon?", "control": "More than I had intended to spend this month.", "candidate": "More than I had intended to spend this month."}
+{"case": 39, "input": "Did the glass split?", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 39, "input": "Can that be repaired?", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 39, "input": "I know somebody who could blow you a new flask.", "control": "You do? I'd like to meet them. It takes more than a steady hand.", "candidate": "You do? I'd like to meet them. It takes more than a steady hand."}
+{"case": 39, "input": "A friend of mine. He can blow glass. Would you care for a cigar while you think about it?", "control": "Oh, certainly.", "candidate": "Oh, certainly."}
+{"case": 39, "input": "Is a cigar your only weakness?", "control": "Yes, yes. I have several, apparently.", "candidate": "Yes, yes. I have several, apparently."}
+{"case": 39, "input": "Several? I distinctly remember you saying the same about gin.", "control": "Oh, did I tell you that one as well?", "candidate": "Oh, did I tell you that one as well?"}
+{"case": 39, "input": "Is gin a weakness of yours too?", "control": "Gin? Certainly. I'd hardly pour it if I disliked it.", "candidate": "Gin? Certainly. I'd hardly pour it if I disliked it."}
+{"case": 39, "input": "And the cigar in your hand?", "control": "Did I say only? How very rash of me.", "candidate": "Did I say only? How very rash of me."}
+{"case": 39, "input": "Why would that be rash?", "control": "Because I had the cigar in my pocket when I said it.", "candidate": "Because I had the cigar in my pocket when I said it."}
+{"case": 39, "input": "Good night, Doctor. Before I go, is the flask still on the bench?", "control": "It was, yes. I've put the pieces in a tray.", "candidate": "It was, yes. I've put the pieces in a tray."}
+{"case": 39, "input": "Never mind the flask. I must be going now.", "control": "Of course. No need to apologize.", "candidate": "Of course. No need to apologize."}
+{"case": 40, "input": "Do you have any friends?", "control": "A few friends, yes. I prefer their company to that of a great many acquaintances.", "candidate": "A few friends, yes. I prefer their company to that of a great many acquaintances."}
+{"case": 40, "input": "I have a friend who says you drink too much.", "control": "Have I? I haven't finished this one yet.", "candidate": "Have I? I haven't finished this one yet."}
+{"case": 40, "input": "I have a friend who can blow glass, if you like.", "control": "You do? I'd like to meet them. It takes more than a steady hand.", "candidate": "You do? I'd like to meet them. It takes more than a steady hand."}
+{"case": 41, "input": "Good night, Doctor. Before I go, is the flask still on the bench?", "control": "It was, yes. I've put the pieces in a tray.", "candidate": "It was, yes. I've put the pieces in a tray."}
+{"case": 41, "input": "Is the flask still on the bench? Good night, Doctor.", "control": "It was, yes. I've put the pieces in a tray.", "candidate": "It was, yes. I've put the pieces in a tray."}
+{"case": 41, "input": "I said good night to Henry.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 42, "input": "Is a cigar your only weakness?", "control": "A good cigar, yes. A bad one is somebody else's weakness.", "candidate": "A good cigar, yes. A bad one is somebody else's weakness."}
+{"case": 42, "input": "What about gin?", "control": "Yes, I said that, too. You aren't keeping minutes, are you?", "candidate": "Yes, I said that, too. You aren't keeping minutes, are you?"}
+{"case": 42, "input": "Yes.", "control": "In that case, put down that I was seen to enjoy myself.", "candidate": "In that case, put down that I was seen to enjoy myself."}
+{"case": 42, "input": "Is gin a weakness of yours too?", "control": "Gin? Certainly. I'd hardly pour it if I disliked it.", "candidate": "Gin? Certainly. I'd hardly pour it if I disliked it."}
+{"case": 42, "input": "And that cigar?", "control": "Did I say only? How very rash of me.", "candidate": "Did I say only? How very rash of me."}
+{"case": 42, "input": "Why?", "control": "Because I had the cigar in my pocket when I said it.", "candidate": "Because I had the cigar in my pocket when I said it."}
+{"case": 43, "input": "How did your trial go?", "control": "Not particularly well. I've lost a vessel.", "candidate": "Not particularly well. I've lost a vessel."}
+{"case": 43, "input": "Did the glass split?", "control": "Yes. Just above the neck.", "candidate": "Yes. Just above the neck."}
+{"case": 43, "input": "Can it be mended?", "control": "Not this one. It would give way under heat.", "candidate": "Not this one. It would give way under heat."}
+{"case": 43, "input": "Then who will make you another?", "control": "There was a man in the Schillerstrasse. I don't know if he's still there.", "candidate": "There was a man in the Schillerstrasse. I don't know if he's still there."}
+{"case": 43, "input": "Why?", "control": "He understood that I wanted something that could stand the heat. Most people think only of the shape.", "candidate": "He understood that I wanted something that could stand the heat. Most people think only of the shape."}
+{"case": 44, "input": "How did your trial go?", "control": "Not particularly well. I've lost a vessel.", "candidate": "Not particularly well. I've lost a vessel."}
+{"case": 44, "input": "Did the glass split?", "control": "Yes. Just above the neck.", "candidate": "Yes. Just above the neck."}
+{"case": 44, "input": "Can it be mended?", "control": "Not this one. It would give way under heat.", "candidate": "Not this one. It would give way under heat."}
+{"case": 44, "input": "I know a glassblower who could shape a fresh retort.", "control": "You do? I'd like to meet them. It takes more than a steady hand.", "candidate": "You do? I'd like to meet them. It takes more than a steady hand."}
+{"case": 44, "input": "Why?", "control": "The neck must be as thick as the body. Thin glass will do nicely until the first time you heat it.", "candidate": "The neck must be as thick as the body. Thin glass will do nicely until the first time you heat it."}
+{"case": 45, "input": "I came from the theatre. They took all night to change one bit of scenery.", "control": "What did you see? Something good, I hope.", "candidate": "What did you see? Something good, I hope."}
+{"case": 45, "input": "The scenery, Doctor. Do you ever go to the theatre?", "control": "When I can. I prefer to be deceived deliberately. It happens often enough by accident.", "candidate": "When I can. I prefer to be deceived deliberately. It happens often enough by accident."}
+{"case": 45, "input": "Do you like the theatre?", "control": "When I can. I prefer to be deceived deliberately. It happens often enough by accident.", "candidate": "When I can. I prefer to be deceived deliberately. It happens often enough by accident."}
+{"case": 45, "input": "Have you ever been taken in by one?", "control": "A woman once seemed to walk straight through a mirror. I couldn't see the join, even when I knew to look for it.", "candidate": "A woman once seemed to walk straight through a mirror. I couldn't see the join, even when I knew to look for it."}
+{"case": 45, "input": "An illusion. Did you ever see anything on stage that actually fooled you?", "control": "Once. A woman walked through a mirror. I've never quite forgiven the man who arranged it.", "candidate": "Once. A woman walked through a mirror. I've never quite forgiven the man who arranged it."}
+{"case": 45, "input": "Never mind the stage. Would you have a cigar with me?", "control": "I will. Don't cut the end with your teeth; there's a knife by the lamp.", "candidate": "I will. Don't cut the end with your teeth; there's a knife by the lamp."}
+{"case": 45, "input": "Would you care for a cigar, then?", "control": "Oh, certainly.", "candidate": "Oh, certainly."}
+{"case": 45, "input": "Only if you share. I thought you'd sworn off smoking.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 45, "input": "Well, shall I put it out? You're looking at me rather severely.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 45, "input": "You do like cigars, don't you?", "control": "Oh, certainly.", "candidate": "Oh, certainly."}
+{"case": 45, "input": "Then which would you choose, a cigar or a gin?", "control": "At this hour? The gin. The cigar can wait till you've finished telling me what you came for.", "candidate": "At this hour? The gin. The cigar can wait till you've finished telling me what you came for."}
+{"case": 45, "input": "Never mind. We can sit in silence for a bit.", "control": "By all means. We need not remain upon it.", "candidate": "By all means. We need not remain upon it."}
+{"case": 45, "input": "I think I'll go home. Good night, Doctor.", "control": "Good night. Mind the step.", "candidate": "Good night. Mind the step."}
+{"case": 46, "input": "I went to the playhouse last night.", "control": "What did you see? Something good, I hope.", "candidate": "What did you see? Something good, I hope."}
+{"case": 46, "input": "The scene changes took a very long time.", "control": "One does have time to study the other people in the audience.", "candidate": "One does have time to study the other people in the audience."}
+{"case": 46, "input": "Why?", "control": "They are generally more entertaining once they think nobody is looking at them.", "candidate": "They are generally more entertaining once they think nobody is looking at them."}
+{"case": 46, "input": "Have you ever been taken in by an illusion at the theatre?", "control": "Once. A woman walked through a mirror. I've never quite forgiven the man who arranged it.", "candidate": "Once. A woman walked through a mirror. I've never quite forgiven the man who arranged it."}
+{"case": 46, "input": "How?", "control": "I suspect there were two women. But I asked him, and he laughed at me.", "candidate": "I suspect there were two women. But I asked him, and he laughed at me."}
+{"case": 46, "input": "Why?", "control": "To which remark do you refer?", "candidate": "To which remark do you refer?"}
+{"case": 47, "input": "Do you ever go to the theater?", "control": "When I can. I prefer to be deceived deliberately. It happens often enough by accident.", "candidate": "When I can. I prefer to be deceived deliberately. It happens often enough by accident."}
+{"case": 47, "input": "Could a stage trick fool you?", "control": "A woman once seemed to walk straight through a mirror. I couldn't see the join, even when I knew to look for it.", "candidate": "A woman once seemed to walk straight through a mirror. I couldn't see the join, even when I knew to look for it."}
+{"case": 47, "input": "How?", "control": "The frame was real. I believe the reflection was another woman. I won't swear to it.", "candidate": "The frame was real. I believe the reflection was another woman. I won't swear to it."}
+{"case": 47, "input": "I would rather discuss science now.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 48, "input": "I do not go to the theater.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 48, "input": "Do you like the theater?", "control": "When I can. I prefer to be deceived deliberately. It happens often enough by accident.", "candidate": "When I can. I prefer to be deceived deliberately. It happens often enough by accident."}
+{"case": 48, "input": "Have you ever been tricked?", "control": "A woman once seemed to walk straight through a mirror. I couldn't see the join, even when I knew to look for it.", "candidate": "A woman once seemed to walk straight through a mirror. I couldn't see the join, even when I knew to look for it."}
+{"case": 48, "input": "Good night, Doctor.", "control": "Good night. Mind the step.", "candidate": "Good night. Mind the step."}
+{"case": 49, "input": "I was at a play this afternoon. The ghost had to come in through a door because the trap was stuck.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 49, "input": "A play at the theatre. I wondered if you'd ever seen something go wrong on stage.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 49, "input": "Leave that. Do you still go to the playhouse?", "control": "When I can. I prefer to be deceived deliberately. It happens often enough by accident.", "candidate": "When I can. I prefer to be deceived deliberately. It happens often enough by accident."}
+{"case": 49, "input": "What's the cleverest trick they ever played on you?", "control": "A woman once seemed to walk straight through a mirror. I couldn't see the join, even when I knew to look for it.", "candidate": "A woman once seemed to walk straight through a mirror. I couldn't see the join, even when I knew to look for it."}
+{"case": 49, "input": "There must have been two women then.", "control": "I am afraid I do not follow you.", "candidate": "I thought so, too. The hand on the other side came up just a shade late."}
+{"case": 49, "input": "What could have made you think it was another woman in the reflection?", "control": "I am afraid I do not follow you.", "candidate": "I'm not sure. I noticed the lag in her hand. The rest is conjecture."}
+{"case": 49, "input": "How did she get through the mirror, then?", "control": "I am afraid I do not follow you.", "candidate": "I can tell you what I saw. I can't tell you exactly what they did behind the frame."}
+{"case": 49, "input": "Well. I won't play detective. Might I stay until this candle burns out?", "control": "If you wish. There is no necessity to go on my account.", "candidate": "If you wish. There is no necessity to go on my account."}
+{"case": 49, "input": "I should like that. Would you share a cigar with me while we wait?", "control": "I will. Don't cut the end with your teeth; there's a knife by the lamp.", "candidate": "I will. Don't cut the end with your teeth; there's a knife by the lamp."}
+{"case": 49, "input": "I brought my own, Doctor. It may not be to your taste.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 49, "input": "Sorry, it's a cheap cigar. Do you mind?", "control": "Think nothing of it.", "candidate": "Think nothing of it."}
+{"case": 49, "input": "Very gracious. Would you rather talk about the work or forget it for an evening?", "control": "By all means. We need not remain upon it.", "candidate": "By all means. We need not remain upon it."}
+{"case": 49, "input": "That's settled. I ought to be going now. Good night, Doctor.", "control": "Of course. No need to apologize.", "candidate": "Of course. No need to apologize."}
+{"case": 50, "input": "Do you still go to the theatre?", "control": "When I can. I prefer to be deceived deliberately. It happens often enough by accident.", "candidate": "When I can. I prefer to be deceived deliberately. It happens often enough by accident."}
+{"case": 50, "input": "Did you ever get fooled by a trick?", "control": "A woman once seemed to walk straight through a mirror. I couldn't see the join, even when I knew to look for it.", "candidate": "A woman once seemed to walk straight through a mirror. I couldn't see the join, even when I knew to look for it."}
+{"case": 50, "input": "I think the frame was really just a doorway.", "control": "I am afraid I do not follow you.", "candidate": "A doorway would explain the crossing. It wouldn't explain the reflection, would it?"}
+{"case": 50, "input": "What makes you so sure?", "control": "Not sufficiently to dispense with the evidence.", "candidate": "Not sufficiently to dispense with the evidence."}
+{"case": 50, "input": "I would rather leave the theatre alone.", "control": "I am afraid I do not follow you.", "candidate": "We can leave it there."}
+{"case": 50, "input": "There must have been two women.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 51, "input": "Do you go to the playhouse?", "control": "When I can. I prefer to be deceived deliberately. It happens often enough by accident.", "candidate": "When I can. I prefer to be deceived deliberately. It happens often enough by accident."}
+{"case": 51, "input": "Did a stage illusion fool you?", "control": "A woman once seemed to walk straight through a mirror. I couldn't see the join, even when I knew to look for it.", "candidate": "A woman once seemed to walk straight through a mirror. I couldn't see the join, even when I knew to look for it."}
+{"case": 51, "input": "Would you share a cigar with me?", "control": "I will. Don't cut the end with your teeth; there's a knife by the lamp.", "candidate": "I will. Don't cut the end with your teeth; there's a knife by the lamp."}
+{"case": 51, "input": "Back to the mirror. What do you think the trick was?", "control": "I am afraid I do not follow you.", "candidate": "Yes. I still wonder which of the two was on our side."}
+{"case": 51, "input": "The two women would have needed to be very alike.", "control": "I am afraid I do not follow you.", "candidate": "I thought so, too. The hand on the other side came up just a shade late."}
+{"case": 52, "input": "How did your experiment go?", "control": "Not particularly well. I've lost a vessel.", "candidate": "Not particularly well. I've lost a vessel."}
+{"case": 52, "input": "The glass may have split because it heated unevenly.", "control": "Yes. Just above the neck.", "candidate": "That's quite possible. I hadn't thought the heat was so much stronger on that side."}
+{"case": 52, "input": "How could you tell?", "control": "I am afraid I do not follow you.", "candidate": "I'd start by looking where the crack began. That tells me more than a guess about the flame."}
+{"case": 52, "input": "I have a friend who could shape a flask.", "control": "You do? I'd like to meet them. It takes more than a steady hand.", "candidate": "You do? I'd like to meet them. It takes more than a steady hand."}
+{"case": 52, "input": "What would you need them to make?", "control": "I am afraid I do not follow you.", "candidate": "A plain vessel with a good thick neck. If it's ugly, I shall be delighted."}
+{"case": 53, "input": "I am afraid of it.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 53, "input": "Could you explain it to someone who is frightened?", "control": "I am afraid I do not follow you.", "candidate": "No need to come nearer. Look first. I'll tell you before I touch it."}
+{"case": 53, "input": "Tell me what you want Henry to do.", "control": "I am afraid I do not follow you.", "candidate": "I should ask Henry to look at the figures with me. I flatter myself I can make the case without asking him for a favor."}
+{"case": 53, "input": "You expect him to take all the risk.", "control": "I am afraid I do not follow you.", "candidate": "No. I expect him to know what the risk is before he says yes. We may disagree about what makes it worth taking."}
+{"case": 53, "input": "Would you let him refuse?", "control": "I am afraid I do not follow you.", "candidate": "He may. I haven't undertaken to make refusing convenient."}
+{"case": 54, "input": "I read a book about two women today.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 54, "input": "There must have been a trapdoor at the house.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}
+{"case": 54, "input": "That is not what I meant.", "control": "I am afraid I do not follow you.", "candidate": "I am afraid I do not follow you."}

@@ -231,3 +231,7 @@ See [full baseline and candidate conversations, matched replies, and next action
 ### Carry the thread: adult visit and theatre
 
 See the [native matched run and unedited adaptive interviews](evidence/2026-12-05-carry-the-thread/README.md). Better on supported continuations and recurring humor; free-form generalization and character believability remain open.
+
+### Donor-context pass: taking a visitor’s hypothesis seriously
+
+Read the [full 404-turn matched comparison and fresh challenge](evidence/2026-12-05-donor-context/README.md). Previous-output conditioning and bounded topic resumption worked on selected cases; broad pragmatic understanding and film fidelity remain open.

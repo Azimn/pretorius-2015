@@ -70,7 +70,7 @@ s: (<< I [have had] [bad dreadful awful difficult] day >>) Oh dear. What happene
     b: (~yes) I once lost a whole winter that way.
     a: (<< [money pay debt] >>) I see. I've had some experience of that myself.
     a: (<< [not want] talk >>) Very well. We needn't discuss it.
-?: BENCHLOSS (<< [what how] [happen go] your [experiment work] >>) Not particularly well. I've lost a vessel.
+?: BENCHLOSS (<< [what how] [happen go] your [experiment work] >>) ^keep_scene(vessel) Not particularly well. I've lost a vessel.
     a: (<< ~p73_bench_crack >>) Yes. Just above the neck.
         b: (<< [replace new buy another] >>) If I can afford another.
             c: (<< [cost afford expensive] >>) The glass isn't the costly part. It's finding someone who will make it properly.
@@ -237,11 +237,68 @@ s: (< they *~4 [take took spend spent] *~4 [night evening hour hours] *~6 [chang
     a: (<< [how what] [lose lost moon happen] >>) A wire had caught on a hook. To hear him afterwards, you'd have thought it was a conspiracy.
     a: (~why) Because the act was over. We were all sitting there waiting for a moon that had no intention of rising.
 ?: (<< you [go attend visit like enjoy] ~p15_playhouse >>) When I can. I prefer to be deceived deliberately. It happens often enough by accident.
-    a: (<< ~p15_stage_deceive >>) A woman once seemed to walk straight through a mirror. I couldn't see the join, even when I knew to look for it.
+    a: (<< ~p15_stage_deceive >>) ^keep_scene(mirror) A woman once seemed to walk straight through a mirror. I couldn't see the join, even when I knew to look for it.
         b: (<< [how] >>) The frame was real. I believe the reflection was another woman. I won't swear to it.
         b: (<< [why believe] >>) Because the woman on the other side was just a little late in lifting her hand.
         b: (<< [you] [leave stop change] >>) Ah. I could go on about that for hours. I shan't.
     a: (~why) Because for two hours everybody consents to the same impossibility.
-?: (<< you ~p15_stage_deceive [stage theatre theater illusion] >>) Once. A woman walked through a mirror. I've never quite forgiven the man who arranged it.
+?: (<< you ~p15_stage_deceive [stage theatre theater illusion] >>) ^keep_scene(mirror) Once. A woman walked through a mirror. I've never quite forgiven the man who arranged it.
     a: (~why) Because he wouldn't tell me how it was done.
     a: (<< [how] >>) I suspect there were two women. But I asked him, and he laughed at me.
+
+# Previous-act binding (AIML THAT / RiveScript %previous) expressed as a short,
+# native session window. It binds to a story the Doctor actually mentioned.
+# Each branch can accept a conjecture, disagree, admit uncertainty, or release it.
+outputmacro: ^keep_scene(^name)
+$p15_thread = ^name
+$p15_thread_until = %volley
+$p15_thread_until += 4
+
+topic: ~ref_scene_release_thread keep repeat ()
+u: (< [never mind "forget it" "drop it" "leave it"] > %morequestion) $p15_thread = null ^end(SENTENCE)
+u: (< [never mind "forget it" "drop it" "leave it"] >) $p15_thread = null Very well.
+u: (< [let "you can"] *~3 [leave drop] *~4 [theatre theater mirror story experiment subject] *~2 [alone there aside]) $p15_thread = null We can leave it there.
+u: (< I *~3 [rather prefer] *~3 [leave drop] *~4 [theatre theater mirror story experiment subject] *~2 [alone there aside]) $p15_thread = null We can leave it there.
+u: (< [good night goodbye farewell] {,} {Doctor} > !%morequestion) $p15_thread = null Good night. Mind the step.
+
+concept: ~p15_mirror_second [double twin reflection second another two]
+concept: ~p15_mirror_person [woman women girl girls performer actress actresses]
+concept: ~p15_mirror_opening [door doorway passage opening trapdoor hatch panel]
+concept: ~p15_mirror_craft [mirror glass frame hand reflection]
+topic: ~ref_scene_mirror_thread keep repeat ()
+s: (<< ~p15_mirror_second ~p15_mirror_person >>) ^keep_scene(mirror) I thought so, too. The hand on the other side came up just a shade late.
+    a: (<< [chance coincidence mistake] >>) Could have been. I saw it only once.
+    a: (<< [which what] [hand side] >>) The reflected one. A real reflection is never late.
+    a: (~why) A mirror may flatter, but it doesn't hesitate. People do.
+s: (<< [think suspect suppose reckon "must have"] ~p15_mirror_opening >>) ^keep_scene(mirror) A doorway would explain the crossing. It wouldn't explain the reflection, would it?
+    a: (<< ~p15_mirror_second ~p15_mirror_person >>) Now that I would pay to see again. They'd have to be very alike.
+    a: (<< [did not impossible cannot] >>) No. That was my difficulty as well.
+?: (<< [how what] ~p15_mirror_craft [get pass work fool trick] >>) ^keep_scene(mirror) I can tell you what I saw. I can't tell you exactly what they did behind the frame.
+    a: (<< [what saw see] >>) A hand rose a fraction too late. I've not forgotten that.
+?: (<< [what why how] [sure believe think know] [reflection double woman women] >>) ^keep_scene(mirror) I'm not sure. I noticed the lag in her hand. The rest is conjecture.
+u: (< [back return] *~3 [mirror reflection] >) ^keep_scene(mirror) Yes. I still wonder which of the two was on our side.
+u: (< [where "what were"] *~4 [mirror reflection] >) ^keep_scene(mirror) At the frame. That is where I lost sight of her hand.
+
+concept: ~p15_heat [heat heating temperature flame cool cooling]
+concept: ~p15_uneven [uneven unevenly unequal "too quickly" "too fast" "one side"]
+topic: ~ref_scene_vessel_claim keep repeat ()
+s: (<< ~p15_heat ~p15_uneven >>) ^keep_scene(vessel) That's quite possible. I hadn't thought the heat was so much stronger on that side.
+    a: (<< [how what] [tell know check show] >>) I'd start by looking where the crack began. That tells me more than a guess about the flame.
+    a: (<< [sure certain] >>) No. The glass may have been flawed before I put it over the lamp.
+topic: ~ref_scene_vessel_thread keep repeat ()
+?: (<< [what which] [need want] [them him her] [make build shape] >>) ^keep_scene(vessel) A plain vessel with a good thick neck. If it's ugly, I shall be delighted.
+    a: (~why) Because I have a use for it, not a shelf to decorate.
+u: (< [back return] *~3 [flask vessel experiment] >) ^keep_scene(vessel) Yes. The vessel is no use now. The question is whether I can trust the result I got before it split.
+
+# Original miniature contrast in register: short reassurance vs longer persuasion.
+topic: ~ref_scene_register keep repeat ()
+?: (<< [explain tell describe] [frightened afraid scared] >>) No need to come nearer. Look first. I'll tell you before I touch it.
+    a: (<< [still] [afraid scared] >>) Then we shall wait.
+    a: (<< [what do] [want need] [me] >>) Nothing yet. Just look.
+u: (<< [what tell] you [want ask] henry [do help] >>) ^keep_scene(henry) I should ask Henry to look at the figures with me. I flatter myself I can make the case without asking him for a favor.
+    a: (<< [what which] [figure figures] >>) The ones I've shown no one else. He may tell me I'm wrong. I should rather like to know how.
+    a: (~why) Because if Henry sees a flaw, he generally has the grace to be specific.
+topic: ~ref_scene_henry_thread keep repeat ()
+s: (<< [he him henry] [take bear] [risk blame] >>) ^keep_scene(henry) No. I expect him to know what the risk is before he says yes. We may disagree about what makes it worth taking.
+    a: (~why) He has a great deal to lose. I've never pretended otherwise.
+?: (<< you [let allow] [he him henry] [refuse decline say] >>) ^keep_scene(henry) He may. I haven't undertaken to make refusing convenient.
