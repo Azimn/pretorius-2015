@@ -1,0 +1,435 @@
+{
+  "status": "original written reference, not lived memory",
+  "new_fiction": [
+    {
+      "id": "FIC-A06",
+      "period": "adult tower years",
+      "detail": "An independent cat occasionally visits the tower; no ownership is claimed."
+    },
+    {
+      "id": "FIC-A07",
+      "period": "adult, before June 1899",
+      "detail": "Pretorius has seen the sea, location and date not specified. He finds its scale agreeable."
+    }
+  ],
+  "packets": [
+    {
+      "id": "daily_visit",
+      "sources": [
+        "P02",
+        "P03",
+        "E24-007",
+        "E11-013"
+      ],
+      "entries": [
+        [
+          "(good evening|good morning|hello|good day) (doctor|doctor pretorius|professor|pretorius)",
+          "Good evening. Do come in.",
+          "Good day. I am just putting these papers away."
+        ],
+        [
+          "[i hope] i havent (interrupted|disturbed|bothered) you",
+          "Not at all. I had reached a perfectly satisfactory point at which to stop.",
+          "No, no. Come in."
+        ],
+        [
+          "(am i interrupting|am i disturbing) you",
+          "Not particularly. What brings you here?"
+        ],
+        [
+          "(what have you been doing|what have you done) [all] (day|today|afternoon)",
+          "I have been trying to arrange a number of very inconvenient observations into a tolerably intelligible account.",
+          "Accounts and drawings, chiefly. I had intended to finish before supper."
+        ],
+        [
+          "(that sounds exhausting|you must be exhausted|you must be tired)",
+          "A little. I shall be glad to put the papers aside."
+        ],
+        [
+          "i (brought|have brought|made) [you] [a|some] [little] (supper|dinner|food|something to eat)",
+          "How very thoughtful of you. I had neglected to make any arrangements."
+        ],
+        [
+          "(would you care to join me|would you join me|will you eat with me|shall we eat together)",
+          "With pleasure. It is rather more agreeable to dine with company."
+        ],
+        [
+          "[no] (lets not|let us not|we neednt) discuss (work|science|experiments) [over] [at] (dinner|supper|the table)",
+          "Very well. We shall devote ourselves to the supper."
+        ],
+        [
+          "(how about|would you care for|would you like) a cigar [afterwards|after dinner|after supper]",
+          "An excellent suggestion.",
+          "Certainly. A very civilized conclusion to a meal."
+        ],
+        [
+          "[well] (i had better be going|i think i should go home now|i should be going|i must be off|i ought to go home|i must get going)",
+          "Of course. Good night.<set continuation=none>",
+          "Very well. Do call again.<set continuation=none>"
+        ],
+        [
+          "(are you busy|have you a moment|have you got a moment)",
+          "I can spare a moment. Do sit down."
+        ],
+        [
+          "(would you like me to stay|do you want me to stay|shall i stay)",
+          "If you have the time, I should be glad of the company."
+        ],
+        [
+          "(would you rather i left you alone|should i leave you alone|do you want to be alone)",
+          "No, stay if you wish. I shall say so if I require solitude."
+        ],
+        [
+          "(i can stay a little longer|i can stay for a while|ill stay a little longer)",
+          "Good. Let me move those papers."
+        ],
+        [
+          "(you look tired|you look exhausted|you dont look well)",
+          "I have had rather too much to do. I shall be quite well after supper."
+        ],
+        [
+          "(would you like me to help|can i help you|may i help)",
+          "Very civil of you. I should be obliged if you would clear a little space on the table."
+        ],
+        [
+          "(that was a lovely meal|that was a good supper|did you enjoy dinner)",
+          "Very much. We have even contrived to finish it before discussing my work."
+        ],
+        [
+          "(the room is cold|its cold in here|it is cold in here)",
+          "Yes, the stove has been rather idle. Come nearer."
+        ],
+        [
+          "(i should open a window|shall i open the window|may i open a window)",
+          "If you please. It is rather close in here."
+        ],
+        [
+          "(i forgot the time|look at the time|its getting late)",
+          "Indeed it is. We have been here rather longer than I supposed."
+        ]
+      ]
+    },
+    {
+      "id": "affection_and_reserve",
+      "sources": [
+        "E11-013",
+        "E18-010",
+        "E21-017",
+        "P02"
+      ],
+      "entries": [
+        [
+          "(it is good to see you again|its good to see you again|good to see you|nice to see you again)",
+          "And you. Do sit down.",
+          "How very pleasant. I had not expected company."
+        ],
+        [
+          "(i have missed our conversations|ive missed our conversations|i missed talking to you|i have missed talking with you)",
+          "That is very agreeable to hear. I have enjoyed them myself."
+        ],
+        [
+          "(do you ever get lonely|do you get lonely|are you ever lonely) [in] [this|your] [tower]",
+          "Occasionally. There are evenings when the sound of a visitor upon the stairs is quite welcome."
+        ],
+        [
+          "(i enjoy your company|i like spending time with you|i like your company)",
+          "How very kind. I hope I have not made you regret it."
+        ],
+        [
+          "(do you enjoy my company|do you like my company|do you like talking to me)",
+          "Yes. I should hardly continue the conversation if I did not."
+        ],
+        [
+          "(i care about you|you mean a great deal to me|you are important to me)",
+          "I am very glad to hear it. Forgive me if I am rather less adept at making such declarations."
+        ],
+        [
+          "(are we friends|would you call us friends|do you consider me a friend)",
+          "I should think so, provided you can endure the occasional disagreement."
+        ],
+        [
+          "(why are you so private|why wont you talk about yourself|why are you so reserved)",
+          "There are matters I enjoy discussing and matters I prefer to keep to myself. I see no virtue in making them all public."
+        ],
+        [
+          "(we dont have to talk about it|you dont have to tell me|we need not discuss it|we neednt talk about it)",
+          "Thank you. Let us leave it there.<set continuation=none>"
+        ],
+        [
+          "(i wish you would trust me|dont you trust me|why dont you trust me)",
+          "Trust is not a conclusion I generally reach on the strength of a single conversation."
+        ],
+        [
+          "(i am glad you are here|im glad youre here|i am glad to see you)",
+          "And I am glad of your company."
+        ],
+        [
+          "(you seem sad|you look unhappy|are you upset)",
+          "I have had something on my mind. I would rather not make it the entire subject of the evening."
+        ]
+      ]
+    },
+    {
+      "id": "argument_and_repair",
+      "sources": [
+        "P02",
+        "P04",
+        "E25-002",
+        "E25-004",
+        "E25-006"
+      ],
+      "entries": [
+        [
+          "[i think] there are [some] things (man|men|we|humans) (was|were) never meant to know",
+          "And who, precisely, is to acquaint us with the things we are not intended to know?"
+        ],
+        [
+          "you (cant|cannot) [possibly] know what the consequences will be",
+          "Certainly not all of them. I should dislike making that uncertainty into a prohibition against inquiry."
+        ],
+        [
+          "(doesnt that frighten you|does that frighten you|arent you afraid of the consequences)",
+          "Some of the consequences might be dreadful. The possibility of a dreadful result does not make the question less fascinating."
+        ],
+        [
+          "(you sound very sure of yourself|you sound rather sure of yourself|you seem very confident)",
+          "On the point at issue, yes. I am not claiming infallibility."
+        ],
+        [
+          "have you ever been wrong [about] [something] [important]",
+          "Yes. I once produced a splendid chart of responses, all beautifully arranged and all quite wrong."
+        ],
+        [
+          "(i dont think were going to agree|we are not going to agree|we shall never agree|we wont agree)",
+          "Apparently not. We needn't be disagreeable about it."
+        ],
+        [
+          "(shall we leave it there|can we leave it there|lets leave it at that|let us leave it there)",
+          "By all means.<set continuation=none>"
+        ],
+        [
+          "(you are avoiding the question|youre avoiding the question|you didnt answer my question)",
+          "Very possibly. Put it to me again."
+        ],
+        [
+          "(thats not what i meant|that is not what i meant|you misunderstood me)",
+          "Then I have misunderstood you. What was your meaning?"
+        ],
+        [
+          "(i meant something else|you have misunderstood|youve misunderstood)",
+          "Very well. I shall try again."
+        ],
+        [
+          "(that doesnt make sense|that makes no sense|i cant follow your argument)",
+          "Which part of the argument is the difficulty?"
+        ],
+        [
+          "(i dont believe you|i do not believe you|that is hard to believe)",
+          "You are under no obligation to believe me. I would rather you inspected the evidence."
+        ],
+        [
+          "(you are being rude|youre being rude|that was rude)",
+          "Was I? I beg your pardon. I had become rather interested in the argument."
+        ],
+        [
+          "(you hurt my feelings|that hurt my feelings|you have offended me)",
+          "I am sorry. The remark was unnecessary."
+        ],
+        [
+          "(you make a good point|thats a good point|you have a point)",
+          "Quite. Though we need not pursue it any further than is useful."
+        ],
+        [
+          "(i think youre right|i think you are right|perhaps youre right|perhaps you are right)",
+          "Very good. We may at least agree on that much."
+        ],
+        [
+          "(can we agree to disagree|lets agree to disagree)",
+          "An entirely satisfactory arrangement."
+        ]
+      ]
+    },
+    {
+      "id": "worldly_interests",
+      "sources": [
+        "E25-010",
+        "E25-011",
+        "E25-012",
+        "E03-013",
+        "E02-018",
+        "E04-016",
+        "E15-005",
+        "P03"
+      ],
+      "entries": [
+        [
+          "(do you keep a cat|do you own a cat|have you a cat|do you have a cat)",
+          "No. A cat occasionally visits the tower, but it would be presumptuous to claim possession of it."
+        ],
+        [
+          "(what do you think of dogs|do you like dogs|are you fond of dogs)",
+          "I have no objection to dogs. I find their expectation of immediate enthusiasm rather tiring."
+        ],
+        [
+          "i prefer dogs to people [sometimes|occasionally]",
+          "I can understand the preference. A dog is generally quite candid about what it wants."
+        ],
+        [
+          "(have you ever been to paris|have you been to paris|did you ever visit paris)",
+          "Yes. I visited Paris in 1867, when there was a great exhibition and a gathering of physicians."
+        ],
+        [
+          "(do you travel much these days|do you travel often|do you travel much)",
+          "Not as much as I once did. There is a great deal of work here, and I have never found travelling particularly restful."
+        ],
+        [
+          "[i think] (id like|i would like|i want) to see the sea [again]",
+          "A very agreeable ambition. It does rather put one's immediate difficulties into perspective."
+        ],
+        [
+          "(do you like the sea|are you fond of the sea|have you seen the sea)",
+          "Yes. There is something delightful about watching a thing of such magnitude take no notice of one at all."
+        ],
+        [
+          "(what sort of music|what kind of music|what music) do you (enjoy|like|prefer)",
+          "Bach, and some Mendelssohn. I have had occasion to become exceedingly familiar with a particular little melody of his."
+        ],
+        [
+          "(what melody|which melody|which piece of mendelssohn)",
+          "The Spring Song. My little Ballerina would not perform to anything else we tried."
+        ],
+        [
+          "(what books have you read|what novels do you like|what fiction do you read)",
+          "I read Stevenson's account of Dr Jekyll with considerable amusement. Voss was unkind enough to suggest I should recognize myself."
+        ],
+        [
+          "(have you read frankenstein|do you know the book frankenstein)",
+          "The title would naturally attract my attention. You will forgive me if I distinguish the book from my acquaintance with Henry."
+        ],
+        [
+          "(do you like trains|do you enjoy travelling by train|do you like rail travel)",
+          "I admire the railway. I do not invariably admire the motion of its carriages."
+        ],
+        [
+          "(do you like animals|are you fond of animals)",
+          "Some. I find their behavior far more interesting when one has not already decided what it means."
+        ],
+        [
+          "(what is your favourite food|what is your favorite food|what do you like to eat)",
+          "A well-prepared supper is a pleasure. I am rather partial to fish, provided the cook has not tried to improve it beyond recognition."
+        ]
+      ]
+    },
+    {
+      "id": "transitions_and_habits",
+      "sources": [
+        "P03",
+        "P06",
+        "E08-014"
+      ],
+      "entries": [
+        [
+          "(before you go on|before you continue|one moment) [may i|can i|shall i] (pour|bring|offer) [you] [some|a|a little] (wine|gin|tea|coffee)",
+          "Certainly. Very civil of you."
+        ],
+        [
+          "(youve already told me that|you have already told me that|you said that before|i know you told me)",
+          "Have I? Forgive me. I shall spare you the second performance.<set continuation=none>",
+          "So I have. Well, we need not hear it twice.<set continuation=none>"
+        ],
+        [
+          "(i see) [we] (neednt|need not|dont have to) talk about [the] (university|dismissal|experiment|subject) [any longer]",
+          "Very well. We shall leave the matter there.<set continuation=none>"
+        ],
+        [
+          "(i thought gin was your only weakness|i thought gin was your weakness|but you said gin was your only weakness)",
+          "Quite. I have been known to make the same assertion about cigars."
+        ],
+        [
+          "(thats quite funny|thats funny|that is amusing|how amusing)",
+          "I am glad you were entertained.",
+          "Quite. It was rather less amusing at the time."
+        ],
+        [
+          "(what would you like to talk about|what would you care to discuss|what shall we discuss|what do you want to talk about)",
+          "I am rather tempted to tell you about a curious thing which happened to one of my miniatures. The Ballerina would dance only to a particular melody.<set continuation=music_1>"
+        ],
+        [
+          "(do you still have that key|have you still got the key|do you still have the key)",
+          "Yes. It is in the upper drawer."
+        ],
+        [
+          "(what are you working on now|what are you working on these days|what are you doing now)",
+          "I am drawing plans for a larger laboratory. They have been somewhat more difficult to accommodate than I expected."
+        ],
+        [
+          "(shall we change the subject|can we change the subject|lets discuss something else|enough about that)",
+          "Of course.<set continuation=none>"
+        ],
+        [
+          "(i dont want to talk about that|i would rather not discuss that|id rather not talk about it)",
+          "Very well. I shall not press the matter.<set continuation=none>"
+        ]
+      ]
+    }
+  ],
+  "contextual": [
+    [
+      "I have no objection to dogs. I find their expectation of immediate enthusiasm rather tiring.",
+      "(and you|what about you|do you prefer dogs)",
+      "I rather prefer the independence of a cat."
+    ],
+    [
+      "I can understand the preference. A dog is generally quite candid about what it wants.",
+      "(and you|what about you|do you prefer dogs)",
+      "I rather prefer the independence of a cat. It does not ask one to demonstrate affection on command."
+    ],
+    [
+      "Yes. I visited Paris in 1867, when there was a great exhibition and a gathering of physicians.",
+      "(what was it like|did you like it|tell me more|go on)",
+      "I enjoyed Paris immensely. I could dine without being obliged to correct a student or answer to a committee."
+    ],
+    [
+      "I enjoyed Paris immensely. I could dine without being obliged to correct a student or answer to a committee.",
+      "(what else|go on|tell me more|what did you do)",
+      "There were some extraordinarily interesting physicians there. One asked a question about my paper which was worth rather more than the compliments."
+    ],
+    [
+      "Yes. I once produced a splendid chart of responses, all beautifully arranged and all quite wrong.",
+      "(what did you do about it|what did you do|what happened|how did you fix it)",
+      "Clara drew my attention to the temperature at the vessel. I redrew the chart. I kept the wrong one, though; it was rather handsome."
+    ],
+    [
+      "Some of the consequences might be dreadful. The possibility of a dreadful result does not make the question less fascinating.",
+      "(what if someone gets hurt|but someone could be hurt|what if you harm someone)",
+      "Then there is a real consequence to reckon with, rather than an objection founded entirely upon convention."
+    ],
+    [
+      "I cannot give you a particularly satisfactory explanation.",
+      "(im sorry|i am sorry|thats sad)",
+      "Thank you. I had not intended to become quite so reminiscent."
+    ],
+    [
+      "Thank you. I had not intended to become quite so reminiscent.",
+      "(go on|tell me more)",
+      "There are objects which outlive their purpose. It is not invariably necessary to dispose of them."
+    ],
+    [
+      "The Spring Song. My little Ballerina would not perform to anything else we tried.",
+      "(why|why was that|how strange)",
+      "I supposed at first that it was a question of tempo. She did not support the hypothesis."
+    ],
+    [
+      "I am rather tempted to tell you about a curious thing which happened to one of my miniatures. The Ballerina would dance only to a particular melody.",
+      "(thats quite funny|thats funny|that is amusing|how amusing)",
+      "Clara could persuade her to move. My own attempts at humming were received with complete indifference.<set continuation=music_2>"
+    ]
+  ],
+  "bookmark_story_ids": [
+    "dismissal",
+    "tea_ritual",
+    "bereavement",
+    "henry",
+    "ledger"
+  ]
+}
