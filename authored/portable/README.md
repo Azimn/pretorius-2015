@@ -1,0 +1,3 @@
+# Portable RiveScript control
+
+Uses the upstream RiveScript Python interpreter 1.15.0, pinned to c26ed9e5db3d56e41be6b9f56a0b31404e611ea9. This is a separate authoring reference using a subset of the same authored material, not a ChatScript replacement or faithful conversion. 219 direct trigger entries and 483 contextual previous-response entries. No LLM runtime or new cognitive mechanism. Exact and alternative triggers are authored deliberately; full ChatScript semantic concepts are not implemented. Review actual conversation logs before claiming improvement. The long reply bank remains the content source; the portable script is a testable independent control.

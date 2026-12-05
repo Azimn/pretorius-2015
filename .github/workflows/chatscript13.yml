@@ -1,0 +1,27 @@
+name: ChatScript 13.4 compatibility trial
+on:
+  push:
+    paths:
+      - '.github/workflows/chatscript13.yml'
+  workflow_dispatch:
+jobs:
+  legacy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/checkout@v4
+        with:
+          repository: ChatScript/ChatScript
+          ref: 8ff9006b5ddee13a067a39285ba50744f6ba7089
+          path: upstream-chatscript
+          persist-credentials: false
+      - run: python evaluation/authored_interview.py --chatscript upstream-chatscript --output authored-13-results --expanded
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: chatscript-13-compatibility
+          path: authored-13-results/

@@ -1,0 +1,32 @@
+name: Portable authored conversational reference
+on:
+  push:
+    paths:
+      - 'authored/portable/**'
+      - 'evaluation/portable_interview.py'
+      - '.github/workflows/portable.yml'
+  workflow_dispatch:
+jobs:
+  reference:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/checkout@v4
+        with:
+          repository: aichaos/rivescript-python
+          ref: c26ed9e5db3d56e41be6b9f56a0b31404e611ea9
+          path: upstream-rivescript
+          persist-credentials: false
+      - run: python historical_pilot.py --extended --limit 35 --output portable-state > portable-development.log
+      - run: python evaluation/portable_interview.py --engine upstream-rivescript --db portable-state/life.sqlite3 --output portable-results/interviews.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: portable-conversation-interviews
+          path: |
+            portable-results/
+            portable-development.log
