@@ -97,3 +97,23 @@ Run https://github.com/Azimn/pretorius-2015/actions/runs/47475144020 completed s
 | Go on. (after comparison) | I am told that his creation survived the fire. That is a most interesting circumstance. |
 
 Additional diagnostic variants also executed: "Have you a wife?", "Which is better?", "Why not buy a new one?", "What keeps you occupied?", and "What can I pour you?". These are tailored development cases selected with the new rules in mind, not genuinely held-out evidence. They establish local repairs, not generalized semantic competence. The use of RiveScript previous-response patterns still makes story continuity fragile under unrelated interruptions. The standalone reference has no durable learning or acquired memory. Human free-form conversation and blind quality review remain necessary. The 14.1 source-build workflow 47474886738 installed the required headers and compiled the engine, then encountered the same why-not rule-order error as 13.4. The pattern correction is committed; both native retests remain unverified at this entry.
+
+### Native engine verification and comparative quality audit
+
+The corrected expanded scripts compiled and executed on both official ChatScript 13.4 (https://github.com/Azimn/pretorius-2015/actions/runs/47475144033) and source-built 14.1 (https://github.com/Azimn/pretorius-2015/actions/runs/47475144019). Both jobs completed successfully. All 43 corresponding authored replies were textually identical. This removes engine release choice as an explanation for the observed differences on these particular prompts; it does not establish equivalence on all inputs, or superior quality. The 113-turn portable reference uses independently authored trigger coverage, not identical rules, so differences are confounded by authoring and routing.
+
+Actual native failures and proposed corrective work:
+
+| Input | Actual native response | Diagnosis / next action |
+|---|---|---|
+| Why? (after interests) | To which remark do you refer? | Missing local explanatory rejoinder; write a response grounded in his preceding assertion. |
+| I see. | I am afraid I do not follow you. | Ordinary acknowledgment treated as a comprehension failure. Add acknowledgment routes, without making every acknowledgment force a story. |
+| Good night. | I am afraid I do not follow you. | Common farewell failed. Inspect multiword token matching and rule precedence. |
+| Do you have any friends? | Yes. Sit here. | Plain-speech topic captured a normal-register question; narrow the short-utterance patterns and test plural/canonical matching. |
+| Go on. (after ledger opening) | I am afraid I do not follow you. | Native topic/gambit continuation failed. Trace active-topic and rejoinder selection before adding more content. |
+| Did you admit Lenz was right? | I am afraid I do not follow you. | Existing authored answer was not selected under this formulation; broaden responder pattern and verify routing. |
+| The telescope is damaged. | I am afraid I do not follow you. | Existing instrument material did not match; test word canonicalization and topic keyword routing. |
+| Why do you think that? (after living-clock answer) | I am afraid I do not follow you. | Context-bound explanation missing or not selected. Add and test a rejoinder specific to the prior claim. |
+| What do you like to read? | Indeed. A well-made argument is rather satisfying to read. | Recognizes reading but answers a yes/no preference rather than requested subject. Distinguish information-seeking and polar question patterns. |
+
+Some positive native responses: occupation, interests, accepting tea, a particular view of theatre, identifying Clara, and launching the essay anecdote when asked what he would like to discuss. The native interviews were only 43 inputs and did not test the new poetic and theological routes; those were exercised by the portable control. The next experiment should test both engines on equivalent authored routes and new paraphrases, with conversational interruptions and explicit listener-register variation. Keep 14.1 as the latest official version; retain the pinned 13.4 build as a reproducibility control. No compelling evidence yet that downgrading improves conversation. No architectural expansion or full lifetime replay is justified by this result.
