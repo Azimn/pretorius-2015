@@ -2828,7 +2828,10 @@
 + (do you have a drinking problem|are you addicted to gin)
 - I am fond of it. You are rather premature in drawing a conclusion from that.
 
-+ (were you ever too poor to buy gin|could you always afford cigars)
++ were you ever too poor to buy gin
+- Yes. There were winters when I was considerably more interested in coal.
+
++ could you always afford cigars
 - Certainly not. There were winters when I was considerably more interested in coal.
 
 + (do you ever get drunk|have you ever been drunk)
@@ -3305,9 +3308,17 @@
 % very much one must allow oneself a little weakness
 - A little gin, too. You have been keeping a rather close account.
 
-+ (why|what happened|tell me more)
++ why
+% i did not leave of my own accord my research had become unacceptable to the faculty and they dismissed me
+- The faculty objected to the direction of my research, and I had given them some convenient grounds for objecting to it. Their letter was much thicker than their argument.
+
++ (what happened|tell me more)
 % i did not leave of my own accord my research had become unacceptable to the faculty and they dismissed me
 - The letter of dismissal arrived in an envelope thick enough to contain a very good argument. It did not.
+
++ (go on|tell me more|continue|and then|what happened next|what happened)
+% the faculty objected to the direction of my research and i had given them some convenient grounds for objecting to it their letter was much thicker than their argument
+- Kappel packed my things in a crate lined with examination papers. I thought it an admirable use for them.
 
 + (what did you do|how did you survive|go on)
 % yes after my dismissal there were occasions when i could not pay for coal and apparatus at the same time

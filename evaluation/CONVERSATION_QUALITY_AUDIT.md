@@ -117,3 +117,18 @@ Actual native failures and proposed corrective work:
 | What do you like to read? | Indeed. A well-made argument is rather satisfying to read. | Recognizes reading but answers a yes/no preference rather than requested subject. Distinguish information-seeking and polar question patterns. |
 
 Some positive native responses: occupation, interests, accepting tea, a particular view of theatre, identifying Clara, and launching the essay anecdote when asked what he would like to discuss. The native interviews were only 43 inputs and did not test the new poetic and theological routes; those were exercised by the portable control. The next experiment should test both engines on equivalent authored routes and new paraphrases, with conversational interruptions and explicit listener-register variation. Keep 14.1 as the latest official version; retain the pinned 13.4 build as a reproducibility control. No compelling evidence yet that downgrading improves conversation. No architectural expansion or full lifetime replay is justified by this result.
+
+### Adult adversity conversation review
+
+Run https://github.com/Azimn/pretorius-2015/actions/runs/47475601845 completed 151 actual portable exchanges, including 38 new inputs about dismissal, poverty, grief, failed experiments, indulgences and resentment. The console smoke test also passed. Examples of actual output:
+
+| Input | Actual output | Review |
+|---|---|---|
+| Would you go back? (after dismissal account) | To be granted permission to do what I have done without it? No. | Answers from an established grievance, rather than a generic prompt. |
+| Do you miss him? (after the key anecdote) | Yes. | Appropriate short response; avoid adding ornate explanation to every expression of grief. |
+| I'm sorry for your loss. | Thank you. | Ordinary acknowledgment. |
+| I thought cigars were your weakness. | A separate weakness, surely. I am afraid the arithmetic is against me. | Intentional contradiction and recurring joke. |
+| Were you ever too poor to buy gin? | Certainly not. There were winters when I was considerably more interested in coal. | Defect: combined opposite-polarity questions, giving a contradictory opening. Split the triggers and add explicit regression assertions for both forms. |
+| Why? (after saying the faculty dismissed him) | The letter of dismissal arrived in an envelope thick enough to contain a very good argument. It did not. | Evades cause of dismissal. Keep the humorous envelope anecdote but provide a reason first, and connect that answer to the next gambit. |
+
+New writing is fictional adult biography, not film canon or proof of acquired experience. These probes were designed around the authored routes, so the success of a narrative is local evidence, not proof of unrestricted conversation. Keep variations in register, length, sincerity and humor. Do not reduce every hardship to a moral lesson or a clever aphorism. The user specifically permits adult adversity while retaining the previously established ethical childhood boundary. Latest corrections are committed; rerun results must be inspected before claiming resolution.

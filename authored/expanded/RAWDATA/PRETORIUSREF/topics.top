@@ -947,7 +947,8 @@ u: (< ["do you enjoy cigars" "are you fond of cigars" "do you like cigars"] >) V
 u: (< ["why do you drink" "why do you like gin"] >) Because I enjoy it. Must every agreeable occupation have a theory attached to it?
 u: (< ["do you drink to forget" "do you drink because you are unhappy"] >) Sometimes a glass of gin is simply a glass of gin. I should dislike having to explain every one of them.
 u: (< ["do you have a drinking problem" "are you addicted to gin"] >) I am fond of it. You are rather premature in drawing a conclusion from that.
-u: (< ["were you ever too poor to buy gin" "could you always afford cigars"] >) Certainly not. There were winters when I was considerably more interested in coal.
+u: (< "were you ever too poor to buy gin" >) Yes. There were winters when I was considerably more interested in coal.
+u: (< "could you always afford cigars" >) Certainly not. There were winters when I was considerably more interested in coal.
 u: (< ["do you ever get drunk" "have you ever been drunk"] >) I have been foolish on occasion. I do not propose to attribute all my foolishness to the same substance.
 u: (< ["shall i get you a cigar" "may i offer you a cigar" "will you have a cigar"] >) How very civil of you. With pleasure.
 u: (< "tell me about your indulgences" >) ^gambit(~ref_adult_indulgence)

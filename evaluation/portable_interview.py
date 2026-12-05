@@ -20,7 +20,7 @@ EXTRA=[
     ["Tell me about your teacup.","Tell me more.","Go on.","Why not buy a new one?","Would you care for a cup of tea?"]
 ,
     ["Why were you dismissed?","Why?","Go on.","What about Henry?","Go on.","Would you go back?"],
-    ["Were you ever poor?","How did you survive?","Who helped you when you were poor?","Did you ever go hungry?","Were you ever too poor to buy gin?","What would you like to drink?"],
+    ["Were you ever poor?","How did you survive?","Who helped you when you were poor?","Did you ever go hungry?","Were you ever too poor to buy gin?","Could you always afford cigars?","What would you like to drink?"],
     ["Tell me about Kappel.","Go on.","Why did you try it?","Go on.","Do you miss him?","I'm sorry for your loss."],
     ["Have you ever failed?","Give me an example.","Did you give up?","Go on.","What did you do?","What do you do when you fail?","Do you curse God?"],
     ["What is your only weakness?","I thought cigars were your weakness.","Do you enjoy cigars?","I thought gin was your weakness.","Do you drink to forget?","Shall I get you a cigar?"],
@@ -57,5 +57,9 @@ def main():
     assert all(x["portable"] and not x["portable"].startswith("ERR:") for x in rows)
     assert any("Damn God" in x["portable"] for x in rows)
     assert any("stars remain" in x["portable"] for x in rows)
+    # Regression checks for opposite-polarity questions about scarcity.
+    poverty={x["input"]:x["portable"] for x in rows if x["case"]==18}
+    assert poverty["Were you ever too poor to buy gin?"].startswith("Yes.")
+    assert poverty["Could you always afford cigars?"].startswith("Certainly not.")
     # This only proves that authored material runs, not that it is convincing.
 if __name__=="__main__":main()
