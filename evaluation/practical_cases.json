@@ -364,6 +364,19 @@
           "forbid": "tomorrow will do"
         }
       ]
+    },
+    {
+      "id": "yes-is-not-universal-permission",
+      "turns": [
+        "The ladder broke.",
+        "Yes."
+      ],
+      "checks": [
+        {
+          "turn": 2,
+          "forbid": "bring it back|borrow|certainly"
+        }
+      ]
     }
   ]
 }

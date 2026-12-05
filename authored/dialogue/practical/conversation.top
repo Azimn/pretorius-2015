@@ -50,10 +50,10 @@ s: (< I wonder if I [may can could might] [borrow use] {[your a the]} _~p15_obje
     $p15_loan = null
     if ($p15_object == umbrella OR $p15_object == ladder) { Yes. Do you need to borrow it? }
     else { I have no spare $p15_object to offer you. }
-u: (< [yes please (if I may)] > $p15_object $p15_loan=null)
-    if ($p15_object == umbrella OR $p15_object == ladder)
-    { $p15_loan = mine Certainly. Bring it back when you have finished. }
-    else { ^fail(RULE) }
+    a: (< [yes please (if I may)] >)
+        if ($p15_object == umbrella OR $p15_object == ladder)
+        { $p15_loan = mine Certainly. Bring it back when you have finished. }
+        else { ^fail(RULE) }
 s: (< I [borrowed borrow] {[a an the my]} _~p15_object *)
     $p15_object = _0 $p15_object_until = %volley $p15_object_until += 4
     $p15_loan = theirs
