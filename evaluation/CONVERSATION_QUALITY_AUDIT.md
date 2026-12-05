@@ -150,3 +150,32 @@ Run https://github.com/Azimn/pretorius-2015/actions/runs/47476535153 completed a
 Actual fresh failures: "Doctor, have I come at a bad time?" -> "I cannot say that I know."; "Would it be an imposition if I stayed?" -> "What precisely do you mean?"; "Did Henry stand up for you?" -> "I cannot say that I know."; "What gives you the right to create a living being?" -> "What precisely do you mean?"; "You remind me of a priest." -> "I cannot say that I know." The story bookmark did correctly resume at Kappel packing the crate after an unmatched gin interruption, and an explicit subject exit cleared it. This is a narrow functional success, not a general conversational-quality claim.
 
 Next Wilcox pass: group natural utterances by pragmatic intention, canonicalize conventional phrases, expand reusable semantic concept sets and sentence-form variations, and use active topic plus rejoinders to disambiguate them. Prefer matching intent families over accumulating exact answers to the challenge set. Use the now-working native ChatScript engine for its semantic patterns, parse and topic mechanisms; do not create a new parser or cognitive organ. Test each family with multiple novel positive and negative examples, including polarity and ambiguous contexts. Author more natural material about obligation, moral objections, companionship, and deflecting or revising a subject. Freeze this fresh challenge as a regression control. A convincing open conversation remains unproven.
+
+
+### Native semantic-family comparison
+
+Both ChatScript 13.4 variants executed the identical 155-input public suite in https://github.com/Azimn/pretorius-2015/actions/runs/47478032016. Original expanded control preserved, candidate in authored/semantic. No new cognitive subsystem. Three tracked generic responses (I am afraid I do not follow you; Which matter would you have me continue; To which remark do you refer) occurred as follows:
+
+| Probe group | Inputs | Expanded | Semantic |
+|---|---:|---:|---:|
+| Original interview | 43 | 16 | 10 |
+| Natural conversation probes | 84 | 73 | 42 |
+| Family/polarity probes | 28 | 22 | 5 |
+| Total | 155 | 111 | 57 |
+
+These are reply-form counts, not conversational quality scores. Some generic replies are appropriate; non-generic replies can be wrong. The new cases were authored by the developer with the concept families in mind, not independent blind validation. Compare actual replies, including negatives and context, rather than interpret a count as intelligence.
+
+| Input | Actual expanded | Actual semantic | Interpretation |
+|---|---|---|---|
+| Professor, am I disturbing you? | I am afraid I do not follow you. | Not at all. Do come in. | Question type + intrusion concept. |
+| May I fetch you some brandy? | I am afraid I do not follow you. | Certainly. Very civil of you. | Offer and beverage families. |
+| The microscope is not broken. | I am afraid I do not follow you. | Good. Then the difficulty may lie elsewhere. | Explicit negative precedes damage pattern. |
+| The experiment did not fail. | I am afraid I do not follow you. | Good. What did you establish? | Polarity distinction. |
+| Do you have any friends? | Yes. Sit here. | A few friends, yes. I prefer their company to that of a great many acquaintances. | Prevented inappropriate plain-speech routing. |
+| What authority have you to make a creature? | I am afraid I do not follow you. | I should distinguish the right to investigate life from a claim of ownership over the thing one produces. | Moral objection family, original interpretation. |
+| That is not a compliment. (after priest remark) | I am afraid I do not follow you. | I had not entirely mistaken your intention. | Contextual rejoinder. |
+
+Actual remaining defects: "My trial failed." failed to match (trial absent from research concept); "The apparatus." consequently had no rejoinder. Multiword continuation forms ("Go on", "Carry on", "Where were we") failed despite the single-word "Continue" working. The same issue affects greeting with title, acknowledgments and some exits. Do not assume why from source alone: inspect actual tokenization and rule traces using the upstream debugging tools. "Have you ever been to Paris?" failed while "Did you travel to Paris?" matched, showing that grammar coverage remains incomplete. Some new replies are overly polished or presumptive; the source-based performance guide still governs authoring. Native variant does not yet incorporate all portable social-topic material.
+
+Reference methods and tools: Wilcox's 2011/2013/2014 publications on concepts, canonical matching, reuse, story wrappers and verification; A.L.I.C.E. symbolic reduction as a complementary precedent; PARRY's topic-centered personal contribution. Inspected pinned Harry simplecontrol and childhood rule-reuse example (no childhood content reused), and Quibble's question/discourse-act routing. Do not import quibbles indiscriminately. The upstream ChatScript debugging manual documents :prepare (tokenization/tagging/marking), :testpattern, :testtopic, :verify and :trace. Prefer these to speculative regex patches. Next pass: use compiler/runtime diagnostic tools on multiword forms and broaden positive/negative variants of the proven semantic families. Maintain fresh, unmodified candidate challenges separately from repaired inputs. No claim of unrestricted conversation, mature fidelity, or superiority over award winners.
+
