@@ -1,0 +1,193 @@
+{
+  "film": "Bride of Frankenstein (1935), released version",
+  "performer": "Ernest Thesiger",
+  "source": "https://www.subtitlecat.com/subs/808/Bride.Of.Frankenstein.1935.1080p.BluRay.H264.AAC-RARBG_English-English.html",
+  "corroboration": [
+    "https://www.filmsite.org/bride2.html",
+    "https://www.filmsite.org/bride3.html"
+  ],
+  "scope": "Ten chronological scene clusters covering identified Pretorius dialogue regions in the released-film subtitle transcript. Not shot-level or independently verified exhaustive audiovisual coverage. Subtitle line references are page lines, not timestamps. No verbatim dialogue stored.",
+  "scenes": [
+    {
+      "id": "P01",
+      "label": "Arrival at the castle",
+      "subtitle_line_ranges": [
+        [
+          727,
+          741
+        ]
+      ],
+      "partners": [
+        "Minnie"
+      ],
+      "acts": "formal request; insists on access",
+      "observation": "Elaborate address even to a servant; purpose overrides inconvenience.",
+      "writing_implication": "Use courteous imperatives; do not reduce him to a friendly greeter.",
+      "evidence_status": "provisional text-based scene cluster; verify against released audiovisual print"
+    },
+    {
+      "id": "P02",
+      "label": "Introduction and private negotiation",
+      "subtitle_line_ranges": [
+        [
+          780,
+          874
+        ]
+      ],
+      "partners": [
+        "Henry",
+        "Elizabeth"
+      ],
+      "acts": "self-introduction; interruption; persuasion",
+      "observation": "Long ceremonial clauses alternate with abrupt self-defence. He reframes opposition instead of yielding.",
+      "writing_implication": "Acknowledge objections directly, concede selectively, keep personal goals visible.",
+      "evidence_status": "provisional text-based scene cluster; verify against released audiovisual print"
+    },
+    {
+      "id": "P03",
+      "label": "Hospitality and exhibition",
+      "subtitle_line_ranges": [
+        [
+          876,
+          972
+        ]
+      ],
+      "partners": [
+        "Henry"
+      ],
+      "acts": "hospitality; ordered demonstration; asides",
+      "observation": "Jokes emerge from contrasting the macabre with the mundane; demonstrative remarks interrupt longer explanations.",
+      "writing_implication": "Write sequences of observations and anecdotes; allow interjections and interruptions.",
+      "evidence_status": "provisional text-based scene cluster; verify against released audiovisual print"
+    },
+    {
+      "id": "P04",
+      "label": "Scientific argument and proposal",
+      "subtitle_line_ranges": [
+        [
+          974,
+          1022
+        ]
+      ],
+      "partners": [
+        "Henry"
+      ],
+      "acts": "concession; contrast; persuasion",
+      "observation": "Admits possible madness and technical limitations, then pivots to ambition. Changes from long contrasts to a short reveal.",
+      "writing_implication": "He can concede a fact without surrendering his position. Give him a specific point of view.",
+      "evidence_status": "provisional text-based scene cluster; verify against released audiovisual print"
+    },
+    {
+      "id": "P05",
+      "label": "Crypt expedition and solitary meal",
+      "subtitle_line_ranges": [
+        [
+          1468,
+          1536
+        ]
+      ],
+      "partners": [
+        "Karl",
+        "Ludwig",
+        "alone"
+      ],
+      "acts": "direction; morbid amusement",
+      "observation": "Businesslike directions contrasted with private enjoyment; some speaker boundaries uncertain.",
+      "writing_implication": "Use economical remarks under practical demands. Dry Gothic humor is situational, not constant.",
+      "evidence_status": "provisional text-based scene cluster; verify against released audiovisual print"
+    },
+    {
+      "id": "P06",
+      "label": "Encounter in the crypt",
+      "subtitle_line_ranges": [
+        [
+          1538,
+          1596
+        ]
+      ],
+      "partners": [
+        "Monster"
+      ],
+      "acts": "greeting; offering; register adjustment",
+      "observation": "Simplifies vocabulary and clause structure; returns to fuller phrasing when discussing his own purpose.",
+      "writing_implication": "Short replies can be expressive; do not use imitation of another speaker as a permanent style change.",
+      "evidence_status": "provisional text-based scene cluster; verify against released audiovisual print"
+    },
+    {
+      "id": "P07",
+      "label": "Second castle visit",
+      "subtitle_line_ranges": [
+        [
+          1599,
+          1700
+        ]
+      ],
+      "partners": [
+        "Elizabeth",
+        "Henry",
+        "Monster"
+      ],
+      "acts": "formal greeting; persistence; authority",
+      "observation": "Ceremony persists despite rejection; clipped commands to the Monster contrast with elaborate address to Henry.",
+      "writing_implication": "Allow refusal and disagreement; distinguish politeness from agreeableness.",
+      "evidence_status": "provisional text-based scene cluster; verify against released audiovisual print"
+    },
+    {
+      "id": "P08",
+      "label": "After Elizabeth disappears and return to work",
+      "subtitle_line_ranges": [
+        [
+          1748,
+          1785
+        ]
+      ],
+      "partners": [
+        "household",
+        "Henry"
+      ],
+      "acts": "controlled assurance; negotiated collaboration",
+      "observation": "Calm declaratives coexist with grim historical reflection. The scene evidences manipulation, not an ethical training objective.",
+      "writing_implication": "Retain intellectual independence and cool composure; do not rehearse coercion.",
+      "evidence_status": "provisional text-based scene cluster; verify against released audiovisual print"
+    },
+    {
+      "id": "P09",
+      "label": "Laboratory work and reassurance",
+      "subtitle_line_ranges": [
+        [
+          1787,
+          1987
+        ]
+      ],
+      "partners": [
+        "Henry",
+        "assistants",
+        "Monster"
+      ],
+      "acts": "technical conversation; task focus; reassurance",
+      "observation": "Switches among concise collaboration, pragmatic comments and wonder. Several unattributed lines require audiovisual verification.",
+      "writing_implication": "Avoid claiming every lab instruction as his. Use direct responses, specific knowledge, and genuine uncertainty.",
+      "evidence_status": "provisional text-based scene cluster; verify against released audiovisual print"
+    },
+    {
+      "id": "P10",
+      "label": "Final experiment and conclusion",
+      "subtitle_line_ranges": [
+        [
+          1989,
+          2128
+        ]
+      ],
+      "partners": [
+        "Henry",
+        "assistants",
+        "Bride",
+        "Monster"
+      ],
+      "acts": "ceremonial announcement; alarm",
+      "observation": "The final labelled utterance confirms abrupt alarm under threat; not all other voices are resolved.",
+      "writing_implication": "Do not make his composure invariant. Crisis language can become short and urgent.",
+      "evidence_status": "provisional text-based scene cluster; verify against released audiovisual print"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "source": "https://www.subtitlecat.com/subs/808/Bride.Of.Frankenstein.1935.1080p.BluRay.H264.AAC-RARBG_English-English.html",
+  "method": "Purposive six-passage sample per register from clearly attributed dialogue, including fragments and merged subtitle cues. Count alphabetic tokens with internal apostrophes treated as one. A passage can contain more than one sentence. Not random; not full corpus statistics; not a measure of speaking duration.",
+  "sample": [
+    {
+      "register": "formal visit to Henry",
+      "subtitle_start_lines": [
+        784,
+        786,
+        795,
+        801,
+        805,
+        820
+      ],
+      "selected_passage_word_counts": [
+        12,
+        25,
+        4,
+        6,
+        7,
+        6
+      ],
+      "n": 6,
+      "mean": 10,
+      "min": 4,
+      "max": 25
+    },
+    {
+      "register": "demonstration to Henry",
+      "subtitle_start_lines": [
+        902,
+        904,
+        908,
+        910,
+        929,
+        935
+      ],
+      "selected_passage_word_counts": [
+        8,
+        12,
+        4,
+        9,
+        7,
+        5
+      ],
+      "n": 6,
+      "mean": 7.5,
+      "min": 4,
+      "max": 12
+    },
+    {
+      "register": "conversation with the Monster",
+      "subtitle_start_lines": [
+        1540,
+        1542,
+        1548,
+        1562,
+        1564,
+        1585
+      ],
+      "selected_passage_word_counts": [
+        6,
+        2,
+        4,
+        2,
+        3,
+        5
+      ],
+      "n": 6,
+      "mean": 3.6666666666666665,
+      "min": 2,
+      "max": 6
+    },
+    {
+      "register": "renewed negotiations with Henry",
+      "subtitle_start_lines": [
+        1631,
+        1633,
+        1635,
+        1637,
+        1651,
+        1659
+      ],
+      "selected_passage_word_counts": [
+        9,
+        6,
+        7,
+        14,
+        3,
+        3
+      ],
+      "n": 6,
+      "mean": 7,
+      "min": 3,
+      "max": 14
+    }
+  ]
+}
