@@ -149,7 +149,7 @@ class Language:
                 label,verb,obj=clean(cap[1]),cap[2].lower(),clean(cap[3])
                 if label.lower()=="it" and pending and pending["verb"]==verb:
                     label=pending["label"]
-                if phrase(label) and personless(label) and safe_clause(obj):
+                if verb not in {'not','never','perhaps','maybe','possibly','hardly'} and phrase(label) and personless(label) and safe_clause(obj):
                     return self.example(text,speaker,event,origin,self.canonical(label),label,verb,obj)
             # Productive use: a learned verb licenses a new question about a previously unseen entity.
             capq=re.fullmatch(r"what can (.+?) ([a-zA-Z]+)",q,re.I)
