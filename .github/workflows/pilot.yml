@@ -16,10 +16,12 @@ jobs:
           import json, pathlib
           a=json.loads(pathlib.Path('pilot-active/report.json').read_text())
           b=json.loads(pathlib.Path('pilot-frozen/report.json').read_text())
-          assert a['completed_events']==b['completed_events']==5
+          assert a['completed_events']==b['completed_events']==20
           assert a['counts']['constructions']>=2
           assert b['counts']['constructions']==0
           assert a['counts']['lexical_aliases']>=1
+          assert a['counts']['discourse_patterns']>=1
+          assert b['counts']['discourse_patterns']==0
           print(json.dumps({'active':a,'frozen':b},indent=2))
       - uses: actions/upload-artifact@v4
         with:

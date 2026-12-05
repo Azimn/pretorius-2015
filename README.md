@@ -64,3 +64,9 @@ The earlier lifetime artifact is retained as a baseline. Run new training in a n
 ## Authored historical dialogue pilot
 
 `python historical_pilot.py --output historical-pilot` runs the first five encounters, with newly authored teacher-side speech grounded in the corresponding archive records. The archive itself is not edited; the pilot adds plausible dialogue and ordinary language-learning examples, not canonical quotations. The learner alone supplies all replies. A matching frozen run uses `--frozen` and a separate output directory. CI publishes actual transcripts and databases, including a checkpoint for each scene. This pilot tests transfer across encounters, not a full interactive lifetime or demonstrated believability. Neither the historical characters' predicted emotional reactions nor their expected belief changes are written to the learner.
+
+## v0.4: Ordinary speech and historical expansion
+
+The authored pilot now spans twenty recorded events from September 1859 to March 1862. Run `python historical_pilot.py --output pilot-v04` with a fresh output directory; use `--limit 5` to repeat the original five-event curriculum. New utterances are authored reconstructions, not original historical dialogue. The same archive and humane developmental boundary apply.
+
+The discourse layer learns sourced first-person action reports and induces a reusable action-question frame only after two distinct speakers report different objects for the same verb. It also handles a bounded set of ordinary speech acts, partner-scoped contextual follow-ups and topic retrieval using overlapping meaningful words. The closed seed verb lexicon, grammar and response strategies are still authored; this is not full language induction, a ChatScript port, or demonstrated general semantic understanding. Separate active/frozen runs and actual transcripts remain available in GitHub Actions. The 20-event pilot is not the full adaptive lifetime.

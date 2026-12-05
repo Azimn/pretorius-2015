@@ -1,4 +1,4 @@
-"""Five authored source-aligned encounters; the character supplies every reply.
+"""Twenty authored source-aligned encounters; the character supplies every reply.
 
 This is a deliberately authored curriculum, not spontaneous dialogue. It is
 separate from the archive-control and adaptive LLM-driven lifetime runs.
@@ -12,13 +12,13 @@ from lifetime import export,checkpoint
 
 PILOT=Path(__file__).parent/"canon"/"pilot_dialogue.json"
 
-def run(output,frozen=False):
+def run(output,frozen=False,limit=20):
     output=Path(output)
     output.mkdir(parents=True,exist_ok=True)
     d=Doctor(output/"life.sqlite3",seed=2015,learn=not frozen)
-    events=load_events()[:5]
-    scenes=json.loads(PILOT.read_text(encoding="utf-8"))
-    profile={"teacher":"authored-pilot-v1","learning":not frozen,"seed":2015}
+    scenes=json.loads(PILOT.read_text(encoding="utf-8"))[:limit]
+    events=load_events()[:len(scenes)]
+    profile={"teacher":"authored-pilot-v2","learning":not frozen,"seed":2015,"limit":limit}
     try:
         if [s["event_id"] for s in scenes]!=[e["event_id"] for e in events]:
             raise ValueError("Pilot does not match the archive prefix")
@@ -47,6 +47,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--output",default="historical-pilot")
     p.add_argument("--frozen",action="store_true")
+    p.add_argument("--limit",type=int,default=20,choices=range(1,21))
     a=p.parse_args()
-    run(a.output,a.frozen)
+    run(a.output,a.frozen,a.limit)
 if __name__=="__main__": main()
