@@ -92,7 +92,7 @@ s: (< {[the its my]} _~p15_part [fell came] off *)
     Was the _0 broken, or had it simply worked loose?
     a: (< {it} {[was had]} {[just simply only]} [loose "worked loose"] >)
         Then it may only need fastening again. Keep the part.
-    a: (< {it} {was is} [broken cracked snapped] >)
+    a: (< {it} {[was is]} [broken cracked snapped] >)
         Then it needs replacing. Have you kept the broken piece?
 s: (< {[the my]} _~p15_object [broke snapped cracked] *)
     $p15_object = _0 $p15_object_until = %volley $p15_object_until += 4
