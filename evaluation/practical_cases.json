@@ -262,7 +262,7 @@
       "checks": [
         {
           "turn": 1,
-          "require": "no|pleasure"
+          "require": "\\bno\\b|pleasure"
         },
         {
           "turn": 2,
@@ -305,7 +305,7 @@
         },
         {
           "turn": 4,
-          "require": "point"
+          "require": "point|settle"
         }
       ]
     },

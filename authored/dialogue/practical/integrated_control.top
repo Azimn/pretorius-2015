@@ -61,7 +61,7 @@ topic: ~ref_control system ()
 u: (%input<%userfirstline) gambit(~ref_intro)
 u: ()
     $$currenttopic = %topic
-    if (%question) { $generalquestion = 1 }
+    if (%question) { $$generalquestion = %question }
     if ($p15_object AND %volley > $p15_object_until) { $p15_object = null $p15_loan = null }
     if ($p15_person AND %volley > $p15_person_until) { $p15_person = null }
     if ($p15_subject AND %volley > $p15_subject_until) { $p15_subject = null }

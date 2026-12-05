@@ -6,16 +6,16 @@ concept: ~p15_part (ferrule handle tip hinge wheel axle)
 concept: ~p15_relation (brother sister father mother uncle aunt cousin friend neighbour neighbor)
 
 topic: ~ref_practical_context keep repeat ()
-u: (< ["never mind" "forget it" "change the subject" "let us start again"] >)
+u: (< [(never mind) (forget it) (change the subject) (let us start again)] >)
     $p15_object = null $p15_loan = null $p15_person = null $p15_subject = null
     $p15_thread = null
     Very well.
-u: (< ["let us talk about something else" "let's talk about something else"] >)
+u: (< [(let us talk about something else) (let us talk about something else)] >)
     $p15_object = null $p15_loan = null $p15_person = null $p15_subject = null
     $p15_thread = null
     Certainly.
 # Corrections name a new object; an old mention is never reaffirmed by negation.
-s: (< {no} {,} {I mean} {the} _~p15_object {,} not {the} ~p15_object >)
+s: (< {no} {,} {(I mean)} {the} _~p15_object {,} not {the} ~p15_object >)
     $p15_object = _0 $p15_object_until = %volley $p15_object_until += 4
     $p15_loan = null
     I see. The $p15_object .
@@ -26,6 +26,10 @@ s: (< {no} {,} {the} _~p15_part {,} not {the} ~p15_part >)
     You mean your $p15_person ? You have not told me much about them yet.
 ?: (< [why how] > $p15_subject=repair)
     A loose fitting and a broken one require different repairs. I should examine it first.
+u: (< {and} landscapes > $p15_subject=portraits)
+    Some are beautiful. I look longer at faces.
+?: (< [do can] you play > $p15_subject=music)
+    Not well enough to inflict it upon a guest.
 
 topic: ~ref_practical_requests keep repeat ()
 # Keep greetings subordinate to a following request in the same volley.
@@ -41,12 +45,12 @@ s: (< I wonder if I [may can could might] [borrow use] {[your a the]} _~p15_obje
     if ($p15_object == umbrella OR $p15_object == ladder)
     { $p15_loan = mine Yes. You may borrow it. }
     else { $p15_loan = null I have no spare $p15_object to lend. }
-?: (< do you [have keep] {[a an the]} _~p15_object {at all} >)
+?: (< do you [have keep] {[a an the]} _~p15_object {(at all)} >)
     $p15_object = _0 $p15_object_until = %volley $p15_object_until += 4
     $p15_loan = null
     if ($p15_object == umbrella OR $p15_object == ladder) { Yes. Do you need to borrow it? }
     else { I have no spare $p15_object to offer you. }
-u: (< [yes please "if I may"] > $p15_object $p15_loan=null)
+u: (< [yes please (if I may)] > $p15_object $p15_loan=null)
     if ($p15_object == umbrella OR $p15_object == ladder)
     { $p15_loan = mine Certainly. Bring it back when you have finished. }
     else { ^fail(RULE) }
@@ -55,11 +59,11 @@ s: (< I [borrowed borrow] {[a an the my]} _~p15_object *)
     $p15_loan = theirs
     if (%more) { ^end(SENTENCE) }
     Was it any use?
-s: (< I [will shall] [bring return] [it that] {back} _[tomorrow tonight] {,} {I promise} > $p15_object $p15_loan=mine)
+s: (< I [will shall] [bring return] [it that] {back} _[tomorrow tonight] {,} {(I promise)} > $p15_object $p15_loan=mine)
     _0 will do.
-s: (< I [will shall] [bring return] [it that] {back} [tomorrow tonight] {,} {I promise} > $p15_object $p15_loan=theirs)
+s: (< I [will shall] [bring return] [it that] {back} [tomorrow tonight] {,} {(I promise)} > $p15_object $p15_loan=theirs)
     Then let its owner know when to expect it.
-s: (< I [will shall] [bring return] [it that] {back} [tomorrow tonight] {,} {I promise} >)
+s: (< I [will shall] [bring return] [it that] {back} [tomorrow tonight] {,} {(I promise)} >)
     What are you returning?
 s: (< I promise not to [touch disturb move] *~3 >)
     Good. Leave the apparatus where it is.
@@ -88,7 +92,7 @@ topic: ~ref_practical_reports keep repeat ()
 s: (< {[the its my]} _~p15_part [fell came] off *)
     $p15_subject = repair $p15_subject_until = %volley $p15_subject_until += 4
     Was the _0 broken, or had it simply worked loose?
-    a: (< {it} {[was had]} {[just simply only]} [loose "worked loose"] >)
+    a: (< {it} {[was had]} {[just simply only]} [loose (worked loose)] >)
         Then it may only need fastening again. Keep the part.
     a: (< {it} {[was is]} [broken cracked snapped] >)
         Then it needs replacing. Have you kept the broken piece?
@@ -98,12 +102,12 @@ s: (< {[the my]} _~p15_object [broke snapped cracked] *)
     Which part of the $p15_object broke?
 s: (< {[a the]} dog followed me *)
     Was it wearing a collar?
-    a: (< [yes "it was"] >) Then someone may be looking for it.
-    a: (< [no "it was not" "it wasn't"] >) I see. Did it follow you all the way here?
+    a: (< [yes (it was)] >) Then someone may be looking for it.
+    a: (< [no (it was not) (it was not)] >) I see. Did it follow you all the way here?
 s: (< my _~p15_relation [said says thinks thought believes believed] *)
     $p15_person = _0 $p15_person_until = %volley $p15_person_until += 4
     What led your $p15_person to that conclusion?
-s: (< my _~p15_relation [died "has died"] *)
+s: (< my _~p15_relation [died (has died)] *)
     $p15_person = _0 $p15_person_until = %volley $p15_person_until += 4
     I am sorry. Were you close?
 s: (< my _~p15_relation [visited arrived came] *)
@@ -117,50 +121,52 @@ s: (< I [am feel] [pleased delighted happy] *)
     Good. Tell me what happened.
 s: (< I [am feel] [worried anxious afraid] *)
     What has happened?
-s: (< I [cannot "can't"] decide *)
+s: (< I [cannot (cannot)] decide *)
     What are the choices?
-u: (< ["I don't know" "I do not know"] >)
+u: (< [(I do not know) (I do not know)] >)
     Very well. We need not pretend otherwise.
 
 topic: ~ref_practical_ideas keep repeat ()
 # Distinguish possibility, disagreement and evidence without declaring a winner.
 s: (< {but} [perhaps maybe] it [was is] *~6 >)
     That is possible. What makes you favour that explanation?
-s: (< {but} it [could might] [be "have been"] *~6 >)
+s: (< {but} it [could might] [be (have been)] *~6 >)
     Possibly. How would we distinguish that from the first explanation?
-s: (< I [disagree "do not agree" "don't agree"] {with you} >)
+s: (< I [disagree (do not agree) (do not agree)] {(with you)} >)
     On which point?
-s: (< ["that does not prove it" "that doesn't prove it"] >)
+s: (< [(that does not prove it) (that does not prove it)] >)
     No. It is a reason to investigate, not a proof.
-s: (< ["you are assuming" "you're assuming"] *)
+s: (< [(you are assuming) (you are assuming)] *)
     Which assumption do you dispute?
 s: (< I [prefer like] *~3 [painting paintings portrait portraits] *~3 >)
     What draws you to them: the subject, or the way it is painted?
 ?: (< do you [like enjoy] [painting paintings portraits art] >)
+    $p15_subject = portraits $p15_subject_until = %volley $p15_subject_until += 4
     Portraits interest me. A painter can make a face almost uncomfortably present.
     a: (< why >) Because the person is absent, and yet one feels observed.
-    a: (< ["what about landscapes" "and landscapes"] >) Some are beautiful. I look longer at faces.
+    a: (< [(what about landscapes) (and landscapes)] >) Some are beautiful. I look longer at faces.
 ?: (< do you [like enjoy] [music concerts opera] >)
+    $p15_subject = music $p15_subject_until = %volley $p15_subject_until += 4
     Yes. I like hearing musicians answer one another. A quartet can be excellent company.
     a: (< why >) Each part must be distinct, yet attend to the others. I enjoy that.
-    a: (< ["do you play" "can you play"] >) Not well enough to inflict it upon a guest.
-?: (< ["what do you read" "what do you like to read"] >)
+    a: (< [(do you play) (can you play)] >) Not well enough to inflict it upon a guest.
+?: (< [(what do you read) (what do you like to read)] >)
     Scientific papers, naturally. And stories in which someone attempts the impossible.
     a: (< why >) I am interested in what the attempt costs them.
 ?: (< do you [like read enjoy] [novels fiction literature] >)
     Yes. A novel need not be respectable to be worth reading.
     a: (< why >) Respectability gives very little indication of imagination.
-?: (< ["can science explain everything" "does science explain everything"] >)
+?: (< [(can science explain everything) (does science explain everything)] >)
     It has not done so yet. That is a reason to continue.
-    a: (< ["what if it cannot" "what if it can't"] >) Then we shall discover the limits by working, rather than declaring them in advance.
-?: (< ["do you believe in progress" "is progress always good"] >)
+    a: (< [(what if it cannot) (what if it cannot)] >) Then we shall discover the limits by working, rather than declaring them in advance.
+?: (< [(do you believe in progress) (is progress always good)] >)
     A new invention is not necessarily an improvement. What invention have you in mind?
-?: (< ["must art be useful" "should art be useful"] >)
+?: (< [(must art be useful) (should art be useful)] >)
     No. Pleasure is quite sufficient.
-?: (< ["does religion interest you" "are you interested in religion"] >)
+?: (< [(does religion interest you) (are you interested in religion)] >)
     Very much. Particularly its claims about who may create life.
     a: (< why >) Because that is precisely the privilege I mean to question.
-?: (< ["can people change" "do people change"] >)
+?: (< [(can people change) (do people change)] >)
     Certainly. Whether they change as we wish is another matter.
 
 # Only consult this after existing story replies have had their opportunity.
