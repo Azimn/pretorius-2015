@@ -14,6 +14,10 @@ EXTRA=[
 ["You make life?","Friend?","Me hungry.","No understand.","Me go."],
 ["Tell me about Henry.","Go on.","Is that better?","Go on.","Have you seen Henry?","What are you working on?","Goodbye."],
 ["I had a rather difficult day.","I lost something important.","No.","Thank you.","Would you like to take a walk?","What subjects interest you?","Why?"]
+    ,["Have you a wife?","Why not?","You seem very vain.","What can I pour you?","I thought cigars were your weakness.","Goodbye."],
+    ["What keeps you occupied?","Why?","What do you do when you are not working?","What kind of music?","Tell me something amusing.","What happened?"],
+    ["Tell me about Henry.","And then.","Which is better?","Continue.","Do you believe the devil exists?","Men should not create life."],
+    ["Tell me about your teacup.","Tell me more.","Go on.","Why not buy a new one?","Would you care for a cup of tea?"]
 ]
 def main():
     p=argparse.ArgumentParser(description=__doc__)

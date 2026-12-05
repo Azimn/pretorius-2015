@@ -59,3 +59,25 @@ These diagnoses are based on the actual responses, not proof of a particular uno
 ### Revised development approach
 
 Preserve the 13-packet baseline; expanded native repertoire combines 29 subject packets, 86 gambits, 253 responders and 204 rejoinders (543 entries). The portable reference has 219 direct triggers and 483 contextual triggers; many entries reuse the same authored lines. Neither inventory is evidence of improvement. New fictional adult anecdotes are authorized, while the film remains the sole canon. No new childhood or abusive developmental scenes. Maintain the existing learner as a separate control. New public probes test theological disagreement, poetry, private relationships, ordinary offers, conversational repairs, and interlocutor-specific plain speech. They are development probes, not a held-out or blinded assessment. Do not tune the final quality benchmark on them.
+
+### First executable authored reference: 90-turn review
+
+Actual portable run: https://github.com/Azimn/pretorius-2015/actions/runs/47474937357, completed successfully. The test exercised original RiveScript 1.15.0 with the 35-event Python checkpoint as a comparison. It is a public development suite, not an independent fidelity study. The smoke assertions verify actual poetic and irreverent replies. They do not certify quality. Examples of actual remaining failures:
+
+| Input | Previous context | Actual portable reply | Diagnosis |
+|---|---|---|---|
+| Go on. | He explained why he altered his ledger. | Which matter would you have me continue? | Local rejoinder interrupts the original story; no route from the clarification back to the remaining gambit. |
+| Why don't you replace it? | He described his chipped cup returning to its place. | I am afraid I have not quite followed you. | Missing idiomatic contextual trigger, despite possessing the appropriate authored rejoinder. |
+| What would you like to drink? | Previous cup topic ended. | I cannot say that I know. | Common form of an offer is absent. |
+| Do you have a wife? | Opening question. | I cannot say that I know. | Ordinary paraphrase of marital status is absent. |
+| You're rather vain. | He declined to discuss his private love life. | I cannot say that I know. | Social appraisal not matched; insufficient variation around the adjective vain. |
+| Is that better? | He contrasted Henry's assembly with his growth methods. | I cannot say that I know. | Comparative reference to previous statement missed. |
+| Go on. | After that generic answer. | Which matter would you have me continue? | Context was lost after failure. |
+| No understand. | He told a hungry interlocutor to eat. | I shall say it more simply. | Announces repair instead of performing it. |
+| Why? | He asked the visitor's objection. | To which remark do you refer? | Does not explain why he asked the question. |
+
+Revised authoring actions: add natural paraphrase families for common intents; explicitly attach continuation of a story after a relevant clarification; answer comparison and why questions about the preceding line; perform repair rather than promise repair. Added a second public diagnostic set of 23 exchanges. Avoid inferring a general comprehension capability from matching a new trigger. Prefer human reviewer judgments and truly unseen conversations after this correction cycle.
+
+Positive contrast: the same runtime accepted tea, described his occupation, initiated an ambition topic, responded to a concise interlocutor in short phrases, expressed theological irreverence and recited original poetry. These were actual outputs, but foreseeable probes. His earlier persona should not be claimed as migrated or learned.
+
+ChatScript 13.4 run https://github.com/Azimn/pretorius-2015/actions/runs/47474886681 reached script compilation and reported one explicit pattern error in control.top: why_not was occluded by why. Reordered the alternatives, removed the duplicate curly apostrophe variant, and queued a clean compatibility retest. No native dialogue success claimed from the compiler alone.

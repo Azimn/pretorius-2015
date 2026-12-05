@@ -49,10 +49,10 @@ u: (<< [lost] [important something] >>) How unfortunate. Is there any prospect o
 u: (< "yo dog" >) Good evening.
 u: (< [yes indeed quite certainly] >) Quite.
 u: (< [no never] >) Very well.
-u: (< [why "why not"] >) To which remark do you refer?
+u: (< ["why not" why] >) To which remark do you refer?
 u: (< [really] >) Indeed.
 u: (< "what about you" >) I am afraid I have not quite followed the reference.
-u: (<< ["do not understand" "don’t understand" "don't understand"] >>) Which part is unclear?
+u: (<< ["do not understand" "don't understand"] >>) Which part is unclear?
 u: (< ["tell me more" "go on" continue] >) ^gambit($$currenttopic)
 
 topic: ~ref_control system ()

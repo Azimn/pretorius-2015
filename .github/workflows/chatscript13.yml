@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - '.github/workflows/chatscript13.yml'
+      - 'authored/expanded/RAWDATA/**'
   workflow_dispatch:
 jobs:
   legacy:
