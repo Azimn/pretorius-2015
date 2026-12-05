@@ -8,6 +8,7 @@ from threading import Thread
 from time import monotonic
 
 from proposal_semantics import assess
+from visitor_followups import VisitorFollowups
 
 CASE_PATH = Path(__file__).parent / "authored/dialogue/scenes/proposition_cases.json"
 CLOSE = re.compile(r"(?:^|[.!?]\s*)(?:good ?night|goodbye|farewell)(?:\s*,?\s*doctor)?\s*[.!?]*\s*$|\b(?:i must be going|i ought to be going)\b", re.I)
@@ -19,11 +20,17 @@ PIVOT = re.compile(r"\b(?:but first|before that|before we go|by the way|on anoth
 REPAIR = re.compile(r"\b(?:that's not what i meant|that is not what i meant|you misunderstood|you've misunderstood|i meant something else)\b", re.I)
 
 
+_ORDERED = re.compile(r"(?:and )?(?:the )?(former|latter|first|second)(?: one| explanation| possibility)?[?!. ]*$", re.I)
+
+
 class TrialVisit:
     """Bounded story/evidence context. No writes to the native learner or biography."""
 
-    def __init__(self, native, familiarity="visitor", idle_seconds=22):
+    def __init__(self, native, familiarity="visitor", idle_seconds=22, followups=False):
         self.native = native
+        self.followups = VisitorFollowups() if followups else None
+        self.alternatives = ()
+        self.visitor_turn = 0
         self.familiarity = familiarity
         self.cases = json.loads(CASE_PATH.read_text(encoding="utf-8"))
         self.case = None
@@ -45,6 +52,7 @@ class TrialVisit:
                      if any(re.search(r"(?<!\w)"+re.escape(x)+r"(?!\w)", low) for x in v["entry"])), None)
 
     def open(self, key):
+        self.alternatives = ()
         self.case = key
         self.known.add(key)
         self.closed.discard(key)
@@ -56,6 +64,7 @@ class TrialVisit:
     def enter(self, reply):
         for k, case in self.cases.items():
             if any(x.casefold() in reply.casefold() for x in case["native_anchor"]):
+                self.alternatives = ()
                 self.case = k
                 self.known.add(k)
                 self.closed.discard(k)
@@ -83,6 +92,7 @@ class TrialVisit:
     def reply(self, q, now):
         if self.done:
             return "", {"kind": "ended"}
+        self.visitor_turn += 1
         self.quiet_since = now
         self.idle_sent = False
         self.stage += 1
@@ -91,6 +101,9 @@ class TrialVisit:
             self.done = True
             return "Good night. Mind the step.", {"kind": "farewell"}
         if DROP.search(q):
+            self.alternatives = ()
+            if self.followups:
+                self.followups.clear()
             if self.case and not (target and target != self.case):
                 self.closed.add(self.case)
                 self.case = None
@@ -107,9 +120,10 @@ class TrialVisit:
             if RETURN.search(q) and target in self.remembered and target not in self.closed:
                 self.case = target
                 self.last = self.remembered[target]
+                self.alternatives = self.last
                 self.stage = 0
                 self.native_stale = True
-                if not assess(q, self.cases[target]):
+                if not assess(q, self.cases[target], scoped=bool(self.followups)):
                     _, label, notes = self.describe(self.last[0], self.cases[target])
                     return ("We were considering " + label + ". " + " ".join(notes),
                             {"kind": "resumed", "case": target})
@@ -119,17 +133,30 @@ class TrialVisit:
         if self.case and self.stage > 6:
             self.case = None
             self.last = ()
+            self.alternatives = ()
         if self.case and REPAIR.search(q) and self.last:
             self.last = ()
+            self.alternatives = ()
+            if self.followups:
+                self.remembered.pop(self.case, None)
             self.native_stale = True
             return "I beg your pardon. I took that for a proposed explanation. What did you mean?", {"kind": "repair", "case": self.case}
         # Bounded semantic assessment is about the currently disclosed story,
         # not an invitation to inject facts from an undisclosed anecdote.
         if self.case and not PIVOT.search(q):
             case = self.cases[self.case]
-            result = assess(q, case)
+            question = _ORDERED.fullmatch(q.strip()) if self.followups and q.rstrip().endswith("?") else None
+            if question and len(self.alternatives) == 2:
+                index = int(question[1].casefold() in {"latter", "second"})
+                chosen = self.alternatives[index]
+                lead, label, notes = self.describe(chosen, case)
+                self.native_stale = True
+                return (" ".join([f"If you mean {label}: {lead[0].lower()+lead[1:]}", *notes]),
+                        {"kind": "evidence_followup", "case": self.case, "hypothesis": chosen.hypothesis})
+            result = assess(q, case, scoped=bool(self.followups))
             if result:
                 self.last = tuple(result)
+                self.alternatives = self.last
                 self.remembered[self.case] = self.last
                 self.stage = 0
                 self.native_stale = True
@@ -153,6 +180,11 @@ class TrialVisit:
                 self.native_stale = True
                 return (" ".join(notes) or "I've only a guess, not a demonstration.",
                         {"kind": "evidence_followup", "case": self.case})
+        if self.followups:
+            event = self.followups.handle(q, self.visitor_turn)
+            if event:
+                self.native_stale = True
+                return event
         prior = self.case
         reply = self.native(q, self.native_stale)
         self.native_stale = False
@@ -168,7 +200,7 @@ class TrialVisit:
         return self.cases[self.case]["aside"], {"kind": "idle_initiative", "case": self.case}
 
 
-def interactive_foreground(native, out, familiarity, idle_seconds):
+def interactive_foreground(native, out, familiarity, idle_seconds, followups=False):
     """Read one live visitor stream. Optional timed speech runs without a new input."""
     q = Queue()
     def read():
@@ -177,7 +209,7 @@ def interactive_foreground(native, out, familiarity, idle_seconds):
             q.put(line.rstrip("\n"))
         q.put(None)
     Thread(target=read, daemon=True).start()
-    trial = TrialVisit(native, familiarity, idle_seconds)
+    trial = TrialVisit(native, familiarity, idle_seconds, followups)
     start = monotonic()
     with (out / "proposition-visit.jsonl").open("x", encoding="utf-8") as log:
         def emit(text, trace, input_=None):

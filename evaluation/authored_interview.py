@@ -4,6 +4,7 @@ import json
 import shutil
 import subprocess
 import sys
+from uuid import uuid4
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
 sys.path.insert(0,str(ROOT))
@@ -38,6 +39,8 @@ def main():
     p.add_argument("--interactive",action="store_true")
     p.add_argument("--proposition-visit", action="store_true",
                    help="Opt-in proposition and initiative layer; preserves other controls")
+    p.add_argument("--visitor-followups", action="store_true",
+                   help="Opt-in session-local reports, correction, and elliptical follow-ups")
     p.add_argument("--visitor-role", choices=("visitor", "collaborator"), default="visitor")
     p.add_argument("--idle-seconds", type=float, default=22)
     p.add_argument("--port", type=int, default=1025)
@@ -49,6 +52,8 @@ def main():
         p.error("--native-route-trace is for isolated batch evaluation only")
     if a.proposition_visit and not (a.scene_batch and a.interactive):
         p.error("--proposition-visit requires --scene-batch --interactive")
+    if a.visitor_followups and not a.proposition_visit:
+        p.error("--visitor-followups requires --proposition-visit")
     if a.idle_seconds < 0:
         p.error("--idle-seconds may be zero to disable initiative or positive")
     if a.scene_batch: a.donor_batch=True
@@ -139,12 +144,14 @@ def main():
     with (out/"server.log").open("w") as log:
         proc=subprocess.Popen(server_args,cwd=cs,stdin=subprocess.DEVNULL,stdout=log,stderr=subprocess.STDOUT)
         try:
-            wait_server(proc,a.port,"pretoriusref")
+            # Interactive checks must not reopen a persisted synthetic user
+            # from a previous compiler run with different native topics.
+            probe = "health" + uuid4().hex if a.interactive else None
+            wait_server(proc,a.port,"pretoriusref",probe_user=probe)
             if a.diagnostics:
                 from evaluation.native_diagnostics import diagnose
                 diagnose(a.port,out)
             if a.proposition_visit:
-                from uuid import uuid4
                 from proposition_visit import interactive_foreground
                 user = "prop" + uuid4().hex
                 def foreground_native(q, reset):
@@ -155,7 +162,7 @@ def main():
                         user = "prop" + uuid4().hex
                         volley(a.port, user, "pretoriusref", "")
                     return volley(a.port, user, "pretoriusref", q)
-                interactive_foreground(foreground_native, out, a.visitor_role, a.idle_seconds)
+                interactive_foreground(foreground_native, out, a.visitor_role, a.idle_seconds, a.visitor_followups)
                 return
             if a.interactive:
                 user="interactive_visitor"

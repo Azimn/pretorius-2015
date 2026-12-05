@@ -50,6 +50,7 @@ _CONTRACTIONS = {
 _CONTRACTION = re.compile(r"\b(?:" + "|".join(map(re.escape, _CONTRACTIONS)) + r")\b")
 _WORDS = re.compile(r"[a-z0-9]+")
 _CLAUSES = re.compile(r"[.!?;]+|\b(?:or|but|whereas)\b|,\s*(?=(?:perhaps|maybe|instead)\b)")
+_SCOPED_CLAUSES = re.compile(_CLAUSES.pattern + r"|,\s*(?:while|although|and)\s+")
 _TENTATIVE = re.compile(r"\b(?:perhaps|maybe|possibly|probably|suppose|supposing|say|imagine|"
                         r"suspect|think|wonder|reckon|seems?|looks? like|plausible|likely|"
                         r"might|may|could|would|must)\b")
@@ -155,7 +156,7 @@ def _judge(hypothesis: dict, observations: dict, proposition: Proposition,
                       tuple(contradicts), balance, clause)
 
 
-def assess(text: str, case: dict) -> tuple[Assessment, ...]:
+def assess(text: str, case: dict, *, scoped: bool = False) -> tuple[Assessment, ...]:
     """Parse bounded clauses/alternatives, then compare to case observations.
 
     Plain mentions, unknown terms, and explicitly non-claim framing do not
@@ -169,7 +170,7 @@ def assess(text: str, case: dict) -> tuple[Assessment, ...]:
     surface = _surface(text)
     clauses = []
     last = 0
-    for match in _CLAUSES.finditer(surface):
+    for match in (_SCOPED_CLAUSES if scoped else _CLAUSES).finditer(surface):
         clauses.append((surface[last:match.start()], "?" in match[0], match[0].strip()))
         last = match.end()
     clauses.append((surface[last:], False, ""))

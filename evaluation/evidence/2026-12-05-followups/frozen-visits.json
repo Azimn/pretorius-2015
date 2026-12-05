@@ -1,0 +1,34 @@
+{
+  "visits": [
+    {"id":"market", "turns":[
+      ["I borrowed a brass telescope.", "visitor_report"],
+      ["Do you keep bees?", "native"],
+      ["What did I borrow?", "visitor_recall"],
+      ["No, I borrowed a field compass, not a brass telescope.", "visitor_correction"],
+      ["What did I borrow, then?", "visitor_recall"]
+    ]},
+    {"id":"station", "turns":[
+      ["My aunt Nell was a stationmaster.", "visitor_report"],
+      ["What was she?", "visitor_recall"],
+      ["My cousin Maud was a bookbinder.", "visitor_report"],
+      ["What was she?", "visitor_clarification"],
+      ["What was Nell?", "visitor_recall"]
+    ]},
+    {"id":"negative-controls", "turns":[
+      ["What did I borrow?", "native"],
+      ["I might have lost my locker key.", "native"],
+      ["What did I lose?", "native"],
+      ["I never wrote a play.", "native"],
+      ["What did I write?", "native"],
+      ["My neighbor says I bought a ferret.", "native"],
+      ["What did I buy?", "native"]
+    ]},
+    {"id":"dressing-room", "turns":[
+      ["Tell me about the mirror.", "opened"],
+      ["There was no glass, while a second actress stood behind it.", "proposition"],
+      ["And the latter?", "evidence_followup"],
+      ["Leave it alone.", "released"],
+      ["And the latter?", "native"]
+    ]}
+  ]
+}

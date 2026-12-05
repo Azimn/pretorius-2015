@@ -31,11 +31,11 @@ def run_cmd(cmd,cwd,log):
         result=subprocess.run(cmd,cwd=cwd,stdin=subprocess.DEVNULL,stdout=out,stderr=subprocess.STDOUT,timeout=180)
     print(log.read_text(encoding="utf-8",errors="replace")[-10000:],flush=True)
     if result.returncode: raise RuntimeError("ChatScript build failed: "+str(result.returncode))
-def wait_server(proc,port,bot):
+def wait_server(proc,port,bot,probe_user=None):
     for i in range(80):
         if proc.poll() is not None: raise RuntimeError("ChatScript server exited: "+str(proc.returncode))
         try:
-            reply=volley(port,"healthprobe"+bot,bot,"",timeout=2)
+            reply=volley(port,probe_user or "healthprobe"+bot,bot,"",timeout=2)
             if reply: return
         except (OSError,ValueError): pass
         time.sleep(.25)
