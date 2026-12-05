@@ -12,14 +12,14 @@ from lifetime import export,checkpoint
 
 PILOT=Path(__file__).parent/"canon"/"pilot_dialogue.json"
 
-def run(output,frozen=False,limit=20,style_curriculum=False):
+def run(output,frozen=False,limit=20,style_curriculum=False,extended=False):
     output=Path(output)
     output.mkdir(parents=True,exist_ok=True)
     d=Doctor(output/"life.sqlite3",seed=2015,learn=not frozen)
-    source=PILOT.with_name("pilot_style_dialogue.json") if style_curriculum else PILOT
+    source=PILOT.with_name("pilot_extended_dialogue.json") if extended else (PILOT.with_name("pilot_style_dialogue.json") if style_curriculum else PILOT)
     scenes=json.loads(source.read_text(encoding="utf-8"))[:limit]
     events=load_events()[:len(scenes)]
-    profile={"teacher":"authored-pilot-style-v1" if style_curriculum else "authored-pilot-v2","learning":not frozen,"seed":2015,"limit":limit}
+    profile={"teacher":"authored-extended-v1" if extended else ("authored-pilot-style-v1" if style_curriculum else "authored-pilot-v2"),"learning":not frozen,"seed":2015,"limit":limit}
     try:
         if [s["event_id"] for s in scenes]!=[e["event_id"] for e in events]:
             raise ValueError("Pilot does not match the archive prefix")
@@ -48,8 +48,10 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--output",default="historical-pilot")
     p.add_argument("--frozen",action="store_true")
-    p.add_argument("--limit",type=int,default=20,choices=range(1,21))
+    p.add_argument("--limit",type=int,default=20,choices=range(1,36))
     p.add_argument("--style-curriculum",action="store_true",help="Use the alternate period-register curriculum.")
+    p.add_argument("--extended",action="store_true",help="Use the 35-event curriculum.")
     a=p.parse_args()
-    run(a.output,a.frozen,a.limit,a.style_curriculum)
+    if a.limit>20 and not a.extended: p.error("More than 20 events requires --extended.")
+    run(a.output,a.frozen,a.limit,a.style_curriculum,a.extended)
 if __name__=="__main__": main()

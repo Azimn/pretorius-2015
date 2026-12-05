@@ -1,0 +1,48 @@
+name: Selective plasticity and extended historical pilot
+on: [push, pull_request]
+jobs:
+  development:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest -v test_temperament
+      - run: python historical_pilot.py --extended --limit 35 --output extended-active
+      - run: python historical_pilot.py --extended --limit 35 --output extended-frozen --frozen
+      - name: Compare development and preserved dispositions
+        shell: python
+        env:
+          PYTHONPATH: .
+        run: |
+          import json, pathlib
+          from pretorius import Doctor
+          a=json.loads(pathlib.Path('extended-active/report.json').read_text())
+          b=json.loads(pathlib.Path('extended-frozen/report.json').read_text())
+          assert a['completed_events']==b['completed_events']==35
+          d=Doctor('extended-active/life.sqlite3',seed=2015)
+          initial=d.temperament.status()
+          # Separate counterfactual probe: do not contaminate the historical checkpoint.
+          import sqlite3
+          probe=Doctor(':memory:',seed=2015)
+          d.db.backup(probe.db)
+          d.close()
+          for i in range(2):
+              probe.respond("I tried recording every result and it helped by showing error "+str(i),speaker="Test investigator "+str(i),origin="evaluation")
+              probe.respond("I tried a clerical career and it helped by paying bill "+str(i),speaker="Test clerk "+str(i),origin="evaluation")
+          method=probe.respond("How should we keep our experimental records?",origin="evaluation")
+          career=probe.respond("What career do you want?",origin="evaluation")
+          assert 'failures' in method
+          assert 'nature of life' in career
+          result={'active':a,'frozen':b,'probe_before':initial,'probe_after':probe.temperament.status(),'method_reply':method,'career_reply':career}
+          pathlib.Path('extended-comparison.json').write_text(json.dumps(result,indent=2))
+          print(json.dumps(result,indent=2))
+          probe.close()
+      - uses: actions/upload-artifact@v4
+        with:
+          name: extended-development
+          path: |
+            extended-active/
+            extended-frozen/
+            extended-comparison.json

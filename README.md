@@ -82,3 +82,9 @@ The alternate twenty-event style curriculum (`python historical_pilot.py --style
 ## Mature character fidelity
 
 See [FIDELITY.md](FIDELITY.md) for the distinction between film canon, reconstructed developmental history and a mature character evaluation. The non-training interview tool collects original prompts and actual runtime replies without changing the source state. Public development cases are not an independent held-out assessment.
+
+## v0.6: selective plasticity and a longer developmental pilot
+
+Run `python historical_pilot.py --extended --limit 35 --output extended-v06` in a new directory. The alternate authored curriculum spans September 1859 through June 1863. The original archive is unchanged. All added speech is fictional reconstruction; no new childhood scenes, intentional abuse, or forced emotional outcomes are included.
+
+The temperament module separates tentative sourced definitions (two distinct contradictory reporters other than the original source) from two authored dispositional domains: experimental record keeping (two distinct favorable outcome reports) and career ambition (six distinct favorable outcome reports). Mere repeated recommendations do not revise these dispositions. All threshold values and initial career preference are provisional engineering choices. The record-keeping stance begins undecided. Reports are not independently verified observations; distinct speakers are only a proxy for corroboration. The supplied counterfactual test uses invented outcome reports in an isolated copy, not historical experience. No DCC or canonical fidelity score is claimed. The existing mature register seal remains in place; this is not a general personality learning system or ChatScript port.

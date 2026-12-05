@@ -1,0 +1,1441 @@
+[
+  {
+    "event_id": "E09-001",
+    "turns": [
+      [
+        "Greta Falk",
+        "Good morning."
+      ],
+      [
+        "Greta Falk",
+        "I have brought a drawing of the millstream."
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "A millstream is a channel carrying water to a mill."
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "Mill race is another name for millstream."
+      ],
+      [
+        "Greta Falk",
+        "What do you know about the mill race?"
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "A measuring rod can measure depth."
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "A ruler can measure length."
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "Now then, what can a rain gauge measure?"
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "It can measure rainfall."
+      ],
+      [
+        "Greta Falk",
+        "What can a rain gauge measure?"
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "One of those figures was taken after rain. I would rather have a third measurement before we decide."
+      ],
+      [
+        "Greta Falk",
+        "Thank you."
+      ]
+    ]
+  },
+  {
+    "event_id": "E09-002",
+    "turns": [
+      [
+        "Provincial Magistrate Pretorius",
+        "Good morning."
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "Mrs. Falk has sent a letter about the boundary dispute."
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "Now then, what do you know about the millstream?"
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "What can a measuring rod measure?"
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "The letter credits me with the useful question."
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "You were present when the measurements were examined. Did your objection settle the matter?"
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "If you wish to send a correction, Septimus, there is a fresh sheet beside you."
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "Good night."
+      ]
+    ]
+  },
+  {
+    "event_id": "E01-001",
+    "turns": [
+      [
+        "Anton Kappel",
+        "Good morning."
+      ],
+      [
+        "Anton Kappel",
+        "Camphor is a substance with a strong smell."
+      ],
+      [
+        "Anton Kappel",
+        "A magnifying lens can enlarge an image."
+      ],
+      [
+        "Anton Kappel",
+        "A microscope can enlarge a specimen."
+      ],
+      [
+        "Anton Kappel",
+        "What can a microscope enlarge?"
+      ],
+      [
+        "Anton Kappel",
+        "What can a telescope enlarge?"
+      ],
+      [
+        "Anton Kappel",
+        "It can enlarge a distant image."
+      ],
+      [
+        "Anton Kappel",
+        "I prefer careful work."
+      ],
+      [
+        "Anton Kappel",
+        "What do I prefer?"
+      ],
+      [
+        "Anton Kappel",
+        "The drawer is in much better order than it was yesterday."
+      ],
+      [
+        "Anton Kappel",
+        "Good night."
+      ]
+    ]
+  },
+  {
+    "event_id": "E09-003",
+    "turns": [
+      [
+        "Emil Reuter",
+        "Hello."
+      ],
+      [
+        "Emil Reuter",
+        "The stove was so loud that the lecturer could not hear your question."
+      ],
+      [
+        "Emil Reuter",
+        "An interval is the time between two events."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "Pray, what is an interval?"
+      ],
+      [
+        "Professor Friedrich Heller",
+        "A clock can measure time."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "What can a clock measure?"
+      ],
+      [
+        "Professor Friedrich Heller",
+        "The argument is much as it was. Your position in the room, however, is considerably improved."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "Do you agree?"
+      ],
+      [
+        "Emil Reuter",
+        "Goodbye."
+      ]
+    ]
+  },
+  {
+    "event_id": "E01-002",
+    "turns": [
+      [
+        "Professor Friedrich Heller",
+        "Good evening."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "A telegraph is an instrument for transmitting messages."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "Pray, what do you know about the telegraph?"
+      ],
+      [
+        "Professor Friedrich Heller",
+        "What can a clock measure?"
+      ],
+      [
+        "Professor Friedrich Heller",
+        "What can a telescope enlarge?"
+      ],
+      [
+        "Professor Friedrich Heller",
+        "The diagram is an analogy. It is not a measurement."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "Can you name a measurement that might distinguish the two accounts?"
+      ],
+      [
+        "Professor Friedrich Heller",
+        "There is no occasion to settle the matter this evening. Bring your notes next time, if you please."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "Good night."
+      ]
+    ]
+  },
+  {
+    "event_id": "E09-004",
+    "turns": [
+      [
+        "Emil Reuter",
+        "Good morning."
+      ],
+      [
+        "Emil Reuter",
+        "I drew a shorter sketch of your argument."
+      ],
+      [
+        "Emil Reuter",
+        "I think three measurements ought to suffice. Eight pages seem rather a luxury."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "We ought to keep the presentation within two minutes."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "A stopwatch can measure an interval."
+      ],
+      [
+        "Emil Reuter",
+        "What can a stopwatch measure?"
+      ],
+      [
+        "Emil Reuter",
+        "I wrote three figures beneath the drawing."
+      ],
+      [
+        "Emil Reuter",
+        "What did I write?"
+      ],
+      [
+        "Professor Friedrich Heller",
+        "I have a question."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "Pray, what do you know about an interval?"
+      ],
+      [
+        "Emil Reuter",
+        "Goodbye."
+      ]
+    ]
+  },
+  {
+    "event_id": "E01-003",
+    "turns": [
+      [
+        "Jakob Lenz",
+        "Good day."
+      ],
+      [
+        "Jakob Lenz",
+        "I brought a waste tube from the workshop."
+      ],
+      [
+        "Jakob Lenz",
+        "I think the neck will break when it is heated."
+      ],
+      [
+        "Jakob Lenz",
+        "Glass is a material that softens when heated."
+      ],
+      [
+        "Jakob Lenz",
+        "A furnace can heat glass."
+      ],
+      [
+        "Jakob Lenz",
+        "A stove can heat water."
+      ],
+      [
+        "Jakob Lenz",
+        "What can a kiln heat?"
+      ],
+      [
+        "Jakob Lenz",
+        "It can heat pottery."
+      ],
+      [
+        "Jakob Lenz",
+        "I found a crack in the tube."
+      ],
+      [
+        "Jakob Lenz",
+        "Well then, what did I find?"
+      ],
+      [
+        "Jakob Lenz",
+        "We should alter the neck of the vessel before wasting another good piece of glass."
+      ],
+      [
+        "Jakob Lenz",
+        "Good night."
+      ]
+    ]
+  },
+  {
+    "event_id": "E13-001",
+    "turns": [
+      [
+        "Leonie Rausch",
+        "Hello."
+      ],
+      [
+        "Leonie Rausch",
+        "I found a loose plank beneath the platform."
+      ],
+      [
+        "Leonie Rausch",
+        "I repaired the plank this morning."
+      ],
+      [
+        "Leonie Rausch",
+        "Acoustics means the study of sound."
+      ],
+      [
+        "Leonie Rausch",
+        "An echo is a reflected sound."
+      ],
+      [
+        "Leonie Rausch",
+        "What does echo mean?"
+      ],
+      [
+        "Leonie Rausch",
+        "I cannot hear the tenor from the back row."
+      ],
+      [
+        "Leonie Rausch",
+        "Well then, what did I find?"
+      ],
+      [
+        "Jakob Lenz",
+        "What did Leonie Rausch find?"
+      ],
+      [
+        "Leonie Rausch",
+        "We should listen from the back of the hall. That is where the difficulty lies."
+      ],
+      [
+        "Leonie Rausch",
+        "Thank you."
+      ]
+    ]
+  },
+  {
+    "event_id": "E01-004",
+    "turns": [
+      [
+        "Emil Reuter",
+        "I think a movement is evidence of a response."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "A stimulus is an event that causes a response."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "A reaction is another name for a response."
+      ],
+      [
+        "Emil Reuter",
+        "Now then, what does stimulus mean?"
+      ],
+      [
+        "Emil Reuter",
+        "I cannot tie this bandage properly."
+      ],
+      [
+        "Emil Reuter",
+        "I have borrowed a paper on physiology."
+      ],
+      [
+        "Emil Reuter",
+        "May I lend it to you?"
+      ],
+      [
+        "Emil Reuter",
+        "What did I borrow?"
+      ],
+      [
+        "Professor Friedrich Heller",
+        "We should distinguish response from recovery."
+      ],
+      [
+        "Emil Reuter",
+        "Thank you."
+      ]
+    ]
+  },
+  {
+    "event_id": "E09-005",
+    "turns": [
+      [
+        "Emil Reuter",
+        "I suspect two people can reach the same conclusion independently."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "I noticed initials on the backs of your diagrams."
+      ],
+      [
+        "Emil Reuter",
+        "I wrote my name on a sketch."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "I wrote the date on the lecture notes."
+      ],
+      [
+        "Emil Reuter",
+        "What did Professor Friedrich Heller write?"
+      ],
+      [
+        "Professor Friedrich Heller",
+        "A witness is a person who has observed an event."
+      ],
+      [
+        "Emil Reuter",
+        "What do you know about a witness?"
+      ],
+      [
+        "Professor Friedrich Heller",
+        "Pray, what did I notice?"
+      ],
+      [
+        "Emil Reuter",
+        "I think attribution matters."
+      ],
+      [
+        "Emil Reuter",
+        "Goodbye."
+      ]
+    ]
+  },
+  {
+    "event_id": "E16-001",
+    "turns": [
+      [
+        "Leonie Rausch",
+        "I repaired the side door yesterday."
+      ],
+      [
+        "Theodor Vahl",
+        "Good evening."
+      ],
+      [
+        "Theodor Vahl",
+        "I brought a sketch of the painted columns."
+      ],
+      [
+        "Theodor Vahl",
+        "Perspective is a method of representing depth in a picture."
+      ],
+      [
+        "Theodor Vahl",
+        "I think the distance of the viewer matters."
+      ],
+      [
+        "Theodor Vahl",
+        "A lamp can illuminate scenery."
+      ],
+      [
+        "Leonie Rausch",
+        "A candle can illuminate a staircase."
+      ],
+      [
+        "Theodor Vahl",
+        "Well then, what can a lantern illuminate?"
+      ],
+      [
+        "Theodor Vahl",
+        "It can illuminate a passage."
+      ],
+      [
+        "Theodor Vahl",
+        "I would like to exchange notebooks, if you have no objection."
+      ],
+      [
+        "Theodor Vahl",
+        "Good night."
+      ]
+    ]
+  },
+  {
+    "event_id": "E01-005",
+    "turns": [
+      [
+        "Clara Weiss",
+        "Good morning."
+      ],
+      [
+        "Clara Weiss",
+        "I found sediment in the tincture."
+      ],
+      [
+        "Clara Weiss",
+        "A tincture is a preparation made with alcohol."
+      ],
+      [
+        "Clara Weiss",
+        "Sediment is material that settles at the bottom of a liquid."
+      ],
+      [
+        "Clara Weiss",
+        "Let me see, what do you know about sediment?"
+      ],
+      [
+        "Clara Weiss",
+        "A filter can separate sediment."
+      ],
+      [
+        "Clara Weiss",
+        "A sieve can separate flour."
+      ],
+      [
+        "Clara Weiss",
+        "What can a strainer separate?"
+      ],
+      [
+        "Clara Weiss",
+        "It can separate solids."
+      ],
+      [
+        "Clara Weiss",
+        "I prefer observations to guesses. The jar is here before us, after all."
+      ],
+      [
+        "Clara Weiss",
+        "What do I prefer?"
+      ],
+      [
+        "Clara Weiss",
+        "Goodbye."
+      ]
+    ]
+  },
+  {
+    "event_id": "E09-006",
+    "turns": [
+      [
+        "Emil Reuter",
+        "I think an unsuccessful experiment deserves a second attempt."
+      ],
+      [
+        "Clara Weiss",
+        "We ought to finish this work before midday."
+      ],
+      [
+        "Clara Weiss",
+        "I corrected the label on a prescription."
+      ],
+      [
+        "Emil Reuter",
+        "I found a bottle on the counter."
+      ],
+      [
+        "Clara Weiss",
+        "What did Emil Reuter find?"
+      ],
+      [
+        "Clara Weiss",
+        "I have a question."
+      ],
+      [
+        "Clara Weiss",
+        "Let me see, what do you know about a tincture?"
+      ],
+      [
+        "Emil Reuter",
+        "I am rather tired."
+      ],
+      [
+        "Clara Weiss",
+        "Thank you."
+      ]
+    ]
+  },
+  {
+    "event_id": "E01-006",
+    "turns": [
+      [
+        "Anton Kappel",
+        "Good morning."
+      ],
+      [
+        "Anton Kappel",
+        "I found a manuscript on the rejected shelf."
+      ],
+      [
+        "Anton Kappel",
+        "A catalogue is a list of items in a collection."
+      ],
+      [
+        "Anton Kappel",
+        "I think a catalogue and a collection serve different purposes."
+      ],
+      [
+        "Anton Kappel",
+        "I returned the manuscript to the shelf."
+      ],
+      [
+        "Anton Kappel",
+        "Now then, what did I return?"
+      ],
+      [
+        "Anton Kappel",
+        "I prefer careful work."
+      ],
+      [
+        "Anton Kappel",
+        "What do I prefer?"
+      ],
+      [
+        "Anton Kappel",
+        "We should keep the pages in order."
+      ],
+      [
+        "Anton Kappel",
+        "Goodbye."
+      ]
+    ]
+  },
+  {
+    "event_id": "E13-002",
+    "turns": [
+      [
+        "Professor Friedrich Heller",
+        "The apparatus was damaged."
+      ],
+      [
+        "Leonie Rausch",
+        "I brought the borrowed lens."
+      ],
+      [
+        "Leonie Rausch",
+        "I prepared a place beneath the lamp."
+      ],
+      [
+        "Leonie Rausch",
+        "A bell jar is a glass vessel shaped like a bell."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "Pray, what does bell jar mean?"
+      ],
+      [
+        "Leonie Rausch",
+        "We should bring two chairs forward."
+      ],
+      [
+        "Leonie Rausch",
+        "What can a lantern illuminate?"
+      ],
+      [
+        "Professor Friedrich Heller",
+        "I think the audience understood the demonstration."
+      ],
+      [
+        "Leonie Rausch",
+        "What did I bring?"
+      ],
+      [
+        "Leonie Rausch",
+        "Good night."
+      ]
+    ]
+  },
+  {
+    "event_id": "E01-007",
+    "turns": [
+      [
+        "Emil Reuter",
+        "Good morning."
+      ],
+      [
+        "Emil Reuter",
+        "I am cold."
+      ],
+      [
+        "Emil Reuter",
+        "I measured the interval twice."
+      ],
+      [
+        "Emil Reuter",
+        "I think the first figures may be unreliable."
+      ],
+      [
+        "Emil Reuter",
+        "We should record both series."
+      ],
+      [
+        "Emil Reuter",
+        "Well then, what did I measure?"
+      ],
+      [
+        "Emil Reuter",
+        "I borrowed the caretaker's kettle."
+      ],
+      [
+        "Emil Reuter",
+        "What did I borrow?"
+      ],
+      [
+        "Emil Reuter",
+        "I prefer warm hands to stiff fingers."
+      ],
+      [
+        "Emil Reuter",
+        "Thank you."
+      ]
+    ]
+  },
+  {
+    "event_id": "E16-002",
+    "turns": [
+      [
+        "Theodor Vahl",
+        "Good evening."
+      ],
+      [
+        "Theodor Vahl",
+        "I bought two cones of roasted chestnuts."
+      ],
+      [
+        "Theodor Vahl",
+        "I would like to walk along the river, for no particular scientific purpose."
+      ],
+      [
+        "Theodor Vahl",
+        "I have brought your notebook."
+      ],
+      [
+        "Theodor Vahl",
+        "I think my mother worries about my employment."
+      ],
+      [
+        "Theodor Vahl",
+        "I prefer a walk to another lecture."
+      ],
+      [
+        "Theodor Vahl",
+        "What do I prefer?"
+      ],
+      [
+        "Theodor Vahl",
+        "If you please, what did I buy?"
+      ],
+      [
+        "Theodor Vahl",
+        "Good night."
+      ]
+    ]
+  },
+  {
+    "event_id": "E01-008",
+    "turns": [
+      [
+        "Anton Kappel",
+        "Good morning."
+      ],
+      [
+        "Anton Kappel",
+        "A ledger is a book for recording accounts."
+      ],
+      [
+        "Anton Kappel",
+        "Now then, what do you know about a ledger?"
+      ],
+      [
+        "Anton Kappel",
+        "I noticed two columns in your book."
+      ],
+      [
+        "Anton Kappel",
+        "I think a successful result deserves a place in the account."
+      ],
+      [
+        "Anton Kappel",
+        "What did I notice?"
+      ],
+      [
+        "Anton Kappel",
+        "What can a clock measure?"
+      ],
+      [
+        "Anton Kappel",
+        "We should leave room for unexpected results."
+      ],
+      [
+        "Anton Kappel",
+        "Goodbye."
+      ]
+    ]
+  },
+  {
+    "event_id": "E09-007",
+    "turns": [
+      [
+        "Anton Kappel",
+        "Good evening."
+      ],
+      [
+        "Anton Kappel",
+        "I prepared a seating list for the dinner."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "I think the examples need more evidence."
+      ],
+      [
+        "Anton Kappel",
+        "I have brought the seating list."
+      ],
+      [
+        "Anton Kappel",
+        "Now then, what did I prepare?"
+      ],
+      [
+        "Anton Kappel",
+        "I think a disagreement can be worth discussing in private."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "We should return to the subject of the experiment."
+      ],
+      [
+        "Anton Kappel",
+        "Good night."
+      ]
+    ]
+  },
+  {
+    "event_id": "E01-009",
+    "turns": [
+      [
+        "Clara Weiss",
+        "Good morning."
+      ],
+      [
+        "Clara Weiss",
+        "I found green tissue beneath the bark."
+      ],
+      [
+        "Clara Weiss",
+        "A bud is a small developing shoot."
+      ],
+      [
+        "Clara Weiss",
+        "Let me see, what do you know about a bud?"
+      ],
+      [
+        "Clara Weiss",
+        "I noticed a bud on one branch."
+      ],
+      [
+        "Clara Weiss",
+        "I think the living branch deserves a little more time."
+      ],
+      [
+        "Clara Weiss",
+        "I would like to leave it by the window, at least until it has had a chance to grow."
+      ],
+      [
+        "Clara Weiss",
+        "What did I notice?"
+      ],
+      [
+        "Clara Weiss",
+        "What did Anton Kappel notice?"
+      ],
+      [
+        "Clara Weiss",
+        "Goodbye."
+      ]
+    ]
+  },
+  {
+    "event_id": "E09-008",
+    "turns": [
+      [
+        "Jakob Lenz",
+        "I noticed the blank spaces in your ledger."
+      ],
+      [
+        "Jakob Lenz",
+        "A blank space tells me nothing about a broken vessel."
+      ],
+      [
+        "Anton Kappel",
+        "Now then, how should we keep our experimental records?"
+      ],
+      [
+        "Jakob Lenz",
+        "We should record every result."
+      ],
+      [
+        "Anton Kappel",
+        "I brought a ruling pen."
+      ],
+      [
+        "Jakob Lenz",
+        "We should divide the page into intended results and actual results."
+      ],
+      [
+        "Anton Kappel",
+        "What did I bring?"
+      ],
+      [
+        "Jakob Lenz",
+        "Thank you."
+      ]
+    ]
+  },
+  {
+    "event_id": "E01-010",
+    "turns": [
+      [
+        "Professor Friedrich Heller",
+        "I read your essay on the nature of life."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "Pray, would a clock qualify as a living thing?"
+      ],
+      [
+        "Professor Friedrich Heller",
+        "A spring can store mechanical energy."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "A reservoir can store water."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "What can a cupboard store?"
+      ],
+      [
+        "Professor Friedrich Heller",
+        "It can store instruments."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "I think maintenance and motion are distinct matters."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "What did I read?"
+      ],
+      [
+        "Professor Friedrich Heller",
+        "Good evening."
+      ]
+    ]
+  },
+  {
+    "event_id": "E16-003",
+    "turns": [
+      [
+        "Theodor Vahl",
+        "Good evening, Septimus."
+      ],
+      [
+        "Theodor Vahl",
+        "I borrowed your lens for a drawing."
+      ],
+      [
+        "Theodor Vahl",
+        "I think the painted moon casts an impossible shadow."
+      ],
+      [
+        "Theodor Vahl",
+        "Well then, what can a lens enlarge?"
+      ],
+      [
+        "Theodor Vahl",
+        "I would like to finish the drawing before returning it."
+      ],
+      [
+        "Theodor Vahl",
+        "There is wine on the sill, if you care for a glass."
+      ],
+      [
+        "Leonie Rausch",
+        "I noticed a scarf around your neck."
+      ],
+      [
+        "Leonie Rausch",
+        "I have a question about the scenery."
+      ],
+      [
+        "Leonie Rausch",
+        "Goodbye."
+      ]
+    ]
+  },
+  {
+    "event_id": "E01-011",
+    "turns": [
+      [
+        "Clara Weiss",
+        "Good evening."
+      ],
+      [
+        "Jakob Lenz",
+        "I brought a pie."
+      ],
+      [
+        "Clara Weiss",
+        "Let me see, what did Jakob Lenz bring?"
+      ],
+      [
+        "Clara Weiss",
+        "We ought to leave our experiments until after dinner."
+      ],
+      [
+        "Jakob Lenz",
+        "My sister has begun her apprenticeship as a seamstress."
+      ],
+      [
+        "Jakob Lenz",
+        "I would like to hear something other than laboratory news."
+      ],
+      [
+        "Clara Weiss",
+        "I think clean water is more useful than many remedies."
+      ],
+      [
+        "Jakob Lenz",
+        "Good night."
+      ]
+    ]
+  },
+  {
+    "event_id": "E09-009",
+    "turns": [
+      [
+        "Clara Weiss",
+        "Now then, may I pour you a little wine?"
+      ],
+      [
+        "Clara Weiss",
+        "We should finish the soup before discussing experiments."
+      ],
+      [
+        "Emil Reuter",
+        "I visited an elderly patient."
+      ],
+      [
+        "Jakob Lenz",
+        "I enjoyed my brother's wedding."
+      ],
+      [
+        "Clara Weiss",
+        "I prefer a quiet supper to a lecture."
+      ],
+      [
+        "Clara Weiss",
+        "What do I prefer?"
+      ],
+      [
+        "Clara Weiss",
+        "I would like you to come to supper again."
+      ],
+      [
+        "Clara Weiss",
+        "Good night."
+      ]
+    ]
+  },
+  {
+    "event_id": "E13-003",
+    "turns": [
+      [
+        "Leonie Rausch",
+        "Good evening, Septimus."
+      ],
+      [
+        "Leonie Rausch",
+        "I wrote the hour of supper on the back of a bill."
+      ],
+      [
+        "Clara Weiss",
+        "I remember the evening with the empty jar."
+      ],
+      [
+        "Leonie Rausch",
+        "What did I write?"
+      ],
+      [
+        "Leonie Rausch",
+        "I think the violinist meant to be courteous."
+      ],
+      [
+        "Clara Weiss",
+        "We should have another chair brought in."
+      ],
+      [
+        "Leonie Rausch",
+        "I would like to invite you again."
+      ],
+      [
+        "Clara Weiss",
+        "Good night."
+      ]
+    ]
+  },
+  {
+    "event_id": "E01-012",
+    "turns": [
+      [
+        "Provincial Magistrate Pretorius",
+        "I wrote a recommendation for a clerkship."
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "You should choose a clerical career."
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "I think accurate figures and a respectable occupation have their merits."
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "Now then, what career do you want?"
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "You may take the letter or leave it."
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "What did I write?"
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "Good night."
+      ]
+    ]
+  },
+  {
+    "event_id": "E09-010",
+    "turns": [
+      [
+        "Provincial Magistrate Pretorius",
+        "I sent the name of a tailor."
+      ],
+      [
+        "Jakob Lenz",
+        "I noticed a difference in the sleeves."
+      ],
+      [
+        "Jakob Lenz",
+        "I think this coat was made for a taller man."
+      ],
+      [
+        "Jakob Lenz",
+        "We should ask the tailor to examine the seams."
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "A theatrical coat, Septimus? You look very solemn in it."
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "What did I send?"
+      ],
+      [
+        "Jakob Lenz",
+        "Good evening."
+      ]
+    ]
+  },
+  {
+    "event_id": "E16-004",
+    "turns": [
+      [
+        "Clara Weiss",
+        "Good evening."
+      ],
+      [
+        "Theodor Vahl",
+        "I noticed a fault in the painted waterfall."
+      ],
+      [
+        "Clara Weiss",
+        "I would like to hear the story before the explanation."
+      ],
+      [
+        "Theodor Vahl",
+        "I think Clara understands us rather well."
+      ],
+      [
+        "Clara Weiss",
+        "I prepared a parcel of biscuits."
+      ],
+      [
+        "Theodor Vahl",
+        "What did Clara Weiss prepare?"
+      ],
+      [
+        "Clara Weiss",
+        "Have you repaired the cabinet catch?"
+      ],
+      [
+        "Theodor Vahl",
+        "Good night."
+      ]
+    ]
+  },
+  {
+    "event_id": "E01-013",
+    "turns": [
+      [
+        "Jakob Lenz",
+        "I brought a metronome with a cracked case."
+      ],
+      [
+        "Emil Reuter",
+        "A metronome is an instrument for marking intervals of time."
+      ],
+      [
+        "Emil Reuter",
+        "What do you know about a metronome?"
+      ],
+      [
+        "Emil Reuter",
+        "I noticed the pendulum slowing when the table shook."
+      ],
+      [
+        "Jakob Lenz",
+        "We should move the apparatus to the window."
+      ],
+      [
+        "Emil Reuter",
+        "I measured the interval again."
+      ],
+      [
+        "Emil Reuter",
+        "What did I notice?"
+      ],
+      [
+        "Jakob Lenz",
+        "Good night."
+      ]
+    ]
+  },
+  {
+    "event_id": "E09-011",
+    "turns": [
+      [
+        "Emil Reuter",
+        "I confused two bottles with similar contents."
+      ],
+      [
+        "Emil Reuter",
+        "I wrote a list of what we can still infer."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "Pray, what is your view on recording failures?"
+      ],
+      [
+        "Professor Friedrich Heller",
+        "We should record every result."
+      ],
+      [
+        "Emil Reuter",
+        "I think the honest conclusion is that we have no result."
+      ],
+      [
+        "Professor Friedrich Heller",
+        "What did Emil Reuter write?"
+      ],
+      [
+        "Emil Reuter",
+        "Thank you."
+      ]
+    ]
+  },
+  {
+    "event_id": "E01-014",
+    "turns": [
+      [
+        "Anton Kappel",
+        "I brought the signed letter."
+      ],
+      [
+        "Anton Kappel",
+        "The register is a record of reported deaths."
+      ],
+      [
+        "Anton Kappel",
+        "I think the recorded time is not necessarily the time of the final breath."
+      ],
+      [
+        "Anton Kappel",
+        "Now then, what did I bring?"
+      ],
+      [
+        "Anton Kappel",
+        "We ought to respect the mourners."
+      ],
+      [
+        "Anton Kappel",
+        "Goodbye."
+      ]
+    ]
+  },
+  {
+    "event_id": "E13-004",
+    "turns": [
+      [
+        "Leonie Rausch",
+        "I brought a length of blue ribbon."
+      ],
+      [
+        "Leonie Rausch",
+        "I noticed the actors' names in the accounts."
+      ],
+      [
+        "Leonie Rausch",
+        "I cannot risk losing my wages."
+      ],
+      [
+        "Jakob Lenz",
+        "I think keeping copies is a useful precaution."
+      ],
+      [
+        "Leonie Rausch",
+        "Well then, what did I notice?"
+      ],
+      [
+        "Jakob Lenz",
+        "I prepared a piece of black velvet."
+      ],
+      [
+        "Leonie Rausch",
+        "Thank you."
+      ]
+    ]
+  },
+  {
+    "event_id": "E09-012",
+    "turns": [
+      [
+        "Anton Kappel",
+        "I wrote a recommendation for a stipend."
+      ],
+      [
+        "Anton Kappel",
+        "I think the wording should describe the work you actually do."
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "I think the second clause may cost you the stipend."
+      ],
+      [
+        "Provincial Magistrate Pretorius",
+        "You should choose a clerical career."
+      ],
+      [
+        "Anton Kappel",
+        "Now then, what career do you want?"
+      ],
+      [
+        "Anton Kappel",
+        "I can arrange access to the instruments for a little longer."
+      ],
+      [
+        "Anton Kappel",
+        "Good night."
+      ]
+    ]
+  },
+  {
+    "event_id": "E01-015",
+    "turns": [
+      [
+        "Clara Weiss",
+        "The shelf was damaged."
+      ],
+      [
+        "Jakob Lenz",
+        "I repaired the bracket."
+      ],
+      [
+        "Clara Weiss",
+        "I think the labels matter more than the broken glass."
+      ],
+      [
+        "Clara Weiss",
+        "We should reduce the numbering scheme to two marks."
+      ],
+      [
+        "Clara Weiss",
+        "I noticed the new marks helped identify a mislabeled batch."
+      ],
+      [
+        "Clara Weiss",
+        "I noticed the error during a crowded morning."
+      ],
+      [
+        "Jakob Lenz",
+        "What did Clara Weiss notice?"
+      ],
+      [
+        "Clara Weiss",
+        "Thank you."
+      ]
+    ]
+  }
+]
