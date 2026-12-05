@@ -102,7 +102,9 @@ def main():
             except subprocess.TimeoutExpired:proc.kill();proc.wait()
             if a.diagnostics:
                 for f in (cs/"USERS").rglob("*diagnostic*"):
-                    if f.is_file(): shutil.copy2(f,out/("diagnostic-"+f.name))
+                    if f.is_file():
+                        shutil.copy2(f,out/("diagnostic-"+f.name))
+                        if f.suffix==".txt": print("DIAGNOSTIC USER LOG",f.name,f.read_text(errors="replace")[-24000:],flush=True)
                 for f in (cs/"LOGS").glob("*.txt"):
                     shutil.copy2(f,out/("runtime-"+f.name))
 if __name__=="__main__":main()

@@ -11,7 +11,7 @@ concept: ~p_offer [offer bring pour fetch get]
 concept: ~p_stay [stay remain linger]
 concept: ~p_company [company companionship friend friendship]
 concept: ~p_rest [rest sleep break respite]
-concept: ~p_tired [tired weary exhausted fatigue]
+concept: ~p_tired [tired weary exhausted exhausting fatigue]
 concept: ~p_dismissal [dismiss sack fire expel dismissal professorship]
 concept: ~p_support [defend help support "stand up for" "speak for"]
 concept: ~p_research [research science experiment investigation work trial test]
@@ -31,6 +31,12 @@ concept: ~p_neg [not never no]
 
 topic: ~ref_semantic keep repeat ()
 # Explicit closures and refusals outrank topic continuation.
+#! Never mind.
+u: (< never mind >) ^reuse(EXIT)
+u: (< forget it >) ^reuse(EXIT)
+u: (< enough about that >) ^reuse(EXIT)
+u: (< change the subject >) ^reuse(EXIT)
+u: (< {let} {us} [leave drop] * [there matter subject] >) ^reuse(EXIT)
 u: EXIT (<< ~p_close >>)
     $p_story = null
     $p_step = null
@@ -42,8 +48,14 @@ u: FAREWELL (<< i take my leave >>)
     $p_story = null
     $p_step = null
     Very well. Do call again.
+#! Good evening, Doctor.
+u: (< good [evening morning day] * ~p_title >) Good evening. Do come in.
 u: (< ~p_greet {~p_title} >) Good evening. Do come in.
 u: (< ~p_title ~p_greet >) Good evening.
+#! I see.
+u: (< [ok okay] >)
+    if ($p_story) { ^reuse(CONTINUE_STORY) }
+    else { Quite. }
 u: (< i see >) Quite.
 u: (< [indeed really quite] >) Indeed.
 # Use question type, participant roles and ordered words. Separate negations.
@@ -54,6 +66,7 @@ s: (<< i [hope trust] ~p_interrupt you >>) ^reuse(WELCOME)
 ?: (<< i ~p_stay you [mind object] >>) ^reuse(WELCOME)
 u: WELCOME (<< [am have] i ~p_interrupt >>) Not at all. Do come in.
 s: (<< i ~p_visit [before] [supper dinner] >>) How very pleasant. I had not made any arrangements for supper.
+s: (<< that [sound seem] ~p_tired >>) A little. I shall be glad to put the papers aside.
 s: (<< you [look seem appear] ~p_tired >>) A little. I shall be glad to put these papers aside.
 s: (<< you [look seem] ~p_rest >>) A rather sensible observation. I have been at the bench since morning.
 ?: (<< you ~p_neg [want like care] ~p_drink >>) I should be quite content with a little tea, if you have some.
@@ -61,6 +74,7 @@ s: (<< you [look seem] ~p_rest >>) A rather sensible observation. I have been at
 ?: (<< [would will shall] you [like care have] ~p_drink >>) ^reuse(ACCEPT_DRINK)
 u: ACCEPT_DRINK (< a drink >) Certainly. Very civil of you.
 s: (<< i [bring brought] [supper dinner food] >>) How thoughtful. Do put it upon the table.
+?: (<< you [join accompany] me >>) With pleasure. It is rather more agreeable to dine with company.
 s: (<< i bring something eat >>) How thoughtful. I had neglected to arrange supper.
 ?: (<< you [like want prefer] i ~p_stay >>) I should be glad of the company, if you have the time.
 ?: (<< [shall should may] i ~p_stay >>) If you wish. There is no necessity to go on my account.
@@ -74,9 +88,10 @@ s: (<< you ~p_neg [have need] answer >>) Thank you. We may leave it there.
 ?: (<< [what which] ~p_music you [like enjoy prefer] >>) Bach, and a little Mendelssohn. The latter has proved rather useful in my laboratory.
     a: (~why) One of my miniatures would dance to a particular melody and not to any of the substitutes we tried.
 ?: (<< [what which] you ~p_read >>) Scientific papers, chiefly. I have also read Stevenson's account of Dr Jekyll with considerable amusement.
-?: (<< you [visit travel go] paris >>) Yes. I visited Paris in 1867. I found the physicians considerably more interesting than their official speeches.
+?: (<< you [visit travel go be] paris >>) Yes. I visited Paris in 1867. I found the physicians considerably more interesting than their official speeches.
     a: (<< [like enjoy] >>) Very much. It was a pleasure to dine without being obliged to correct a student.
     a: (<< [what how] like >>) A delightful city in which to be temporarily nobody in particular.
+?: (<< you [keep own have] cat >>) No. A cat occasionally visits the tower, but it would be presumptuous to claim possession of it.
 ?: (<< you [think like] [cat dog animals] >>) I prefer the independence of a cat. It does not expect an immediate demonstration of affection.
 ?: (<< you [like enjoy] sea >>) Very much. The sea has a rather agreeable indifference to one's importance.
 ?: (<< henry ~p_support you >>) He drafted a letter in my defense. It was not sent.
@@ -102,7 +117,13 @@ s: (<< ~p_research ~p_failure >>) Unfortunate. Was it the apparatus or the hypot
 u: (<< [tell describe] [dismissal professorship] >>) ^reuse(DISMISSAL_START)
 u: (<< [tell describe] [ledger notebook] >>) ^reuse(LEDGER_START)
 u: (<< [tell describe] kappel >>) ^reuse(KAPPEL_START)
-u: (< ~p_continue >)
+#! Go on.
+u: (< [go carry] on >) ^reuse(CONTINUE_STORY)
+u: (< tell me more >) ^reuse(CONTINUE_STORY)
+u: (< where be we >) ^reuse(CONTINUE_STORY)
+u: (< now * where be we >) ^reuse(CONTINUE_STORY)
+u: (< what be you say >) ^reuse(CONTINUE_STORY)
+u: CONTINUE_STORY (< ~p_continue >)
     if ($p_story == dismissal)
     {
         if ($p_step == 1) { ^reuse(DISMISSAL_1) }
@@ -126,7 +147,9 @@ u: (< ~p_continue >)
 u: (<< $p_story=dismissal henry [defend help support] >>) He drafted a letter in my defense. It had not been sent.
 u: (<< $p_story=dismissal henry >>) Henry had drafted a letter in my defense. It had not been sent.
 u: (<< $p_story=ledger lenz [right correct admit] >>) I altered the ledger. That was my admission.
+    a: (~why) The ledger was of considerably more use when it included the failures.
 u: (<< $p_story=ledger kappel [do pen] >>) Kappel supplied the ruling pen.
+u: (<< $p_story=kappel why [try] >>) I cannot give you a particularly satisfactory explanation.
 u: (<< $p_story=kappel key [keep have] >>) Yes. It is in the upper drawer.
 u: (<< $p_story=kappel [sorry sympathy] >>) Thank you.
 u: DISMISSAL_START (p2015_internal_only_sentinel)

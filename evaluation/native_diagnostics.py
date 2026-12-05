@@ -19,7 +19,8 @@ COMMANDS=[
     ":testpattern (<< i see >>) I see.",
     ":testtopic ~ref_semantic Good evening, Doctor.",
     ":testtopic ~ref_semantic Never mind.",
-    ":testtopic ~ref_semantic Have you ever been to Paris?"
+    ":testtopic ~ref_semantic Have you ever been to Paris?",
+    ":verify pattern ~ref_semantic"
 ]
 def diagnose(port,out):
     rows=[]
