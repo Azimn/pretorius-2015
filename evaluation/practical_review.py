@@ -26,12 +26,19 @@ def run_variant(cs, engine, output, probe, variant):
                    "--chatscript", str(runtime), "--engine", str(engine),
                    "--output", str(output), "--probe-file", str(probe),
                    "--native-route-trace", "--" + variant]
+        if variant == "practical-dialogue":
+            command.append("--pattern-diagnostics")
         with (output/"execution.log").open("w", encoding="utf-8") as log:
             result = subprocess.run(command, stdout=log, stderr=subprocess.STDOUT,
                                     timeout=240, cwd=ROOT)
         if result.returncode:
             print((output/"execution.log").read_text(encoding="utf-8")[-24000:])
             raise RuntimeError(f"{variant} failed with exit code {result.returncode}")
+        if (output/"diagnostics.json").exists():
+            print((output/"diagnostics.json").read_text(encoding="utf-8"), flush=True)
+        for logpath in [output/"build.log"]:
+            lines = logpath.read_text(encoding="utf-8", errors="replace").splitlines()
+            print("\n".join(line for line in lines if "warning" in line.lower() or "error" in line.lower()))
     return json.loads((output/"interviews.json").read_text(encoding="utf-8"))
 
 
@@ -76,6 +83,8 @@ def main():
     variants = ["scene-batch", "general-layer", "practical-dialogue"] if a.compare else ["practical-dialogue"]
     for variant in variants:
         rows = run_variant(cs, engine, out/variant, normalized, variant)
+        for row in rows:
+            print(json.dumps({"variant": variant, **row}, ensure_ascii=False), flush=True)
         result = assess(rows, cases)
         routes = (out/variant/"native-routes.txt").read_text(encoding="utf-8")
         # Includes built-in smoke turns; separately label this denominator.

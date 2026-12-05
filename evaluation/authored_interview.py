@@ -28,6 +28,8 @@ def main():
     p.add_argument("--semantic",action="store_true")
     p.add_argument("--probe-file",type=Path)
     p.add_argument("--diagnostics",action="store_true")
+    p.add_argument("--pattern-diagnostics", action="store_true",
+                   help="Run fixed practical pattern diagnostics in an isolated test server")
     p.add_argument("--native-route-trace", action="store_true",
                    help="Record native rule IDs for a synthetic batch without changing replies")
     p.add_argument("--dialogue-repair",action="store_true")
@@ -142,7 +144,7 @@ def main():
         raise RuntimeError("Compiler did not generate the general-layer topic map")
     shutil.copy2(buildmap,out/"compiled-map.txt")
     server_args=[str(exe),"port="+str(a.port),"interface=127.0.0.1","nodebug"]
-    if a.diagnostics:
+    if a.diagnostics or a.pattern_diagnostics:
         # Disposable CI checkout only. No user-provided command strings.
         (cs/"authorizedIP.txt").write_text("127.0.0.1\n",encoding="ascii")
         server_args=[str(exe),"port="+str(a.port),"interface=127.0.0.1","authorize=127.0.0.1"]
@@ -153,6 +155,18 @@ def main():
             if a.diagnostics:
                 from evaluation.native_diagnostics import diagnose
                 diagnose(a.port,out)
+            if a.pattern_diagnostics:
+                from evaluation import native_diagnostics
+                native_diagnostics.COMMANDS = [
+                    ":prepare I will bring it back tomorrow, I promise.",
+                    ":prepare Never mind.",
+                    ":prepare Do you play?",
+                    ":prepare Must art be useful?",
+                    ":testtopic ~ref_practical_requests I will bring it back tomorrow, I promise.",
+                    ":testtopic ~ref_practical_context Never mind.",
+                    ":testtopic ~ref_practical_ideas Must art be useful?",
+                ]
+                native_diagnostics.diagnose(a.port, out)
             if a.proposition_visit:
                 from uuid import uuid4
                 from proposition_visit import interactive_foreground

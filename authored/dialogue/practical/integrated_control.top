@@ -75,7 +75,6 @@ u: ()
     if (%response == $_response) { nofail(TOPIC ^respond(~ref_scene_leave_taking)) }
     if (%response == $_response AND $p15_thread == vessel) { nofail(TOPIC ^respond(~ref_scene_vessel_claim)) }
     if (%response == $_response) { nofail(TOPIC ^rejoinder()) }
-    if (%response == $_response) { nofail(TOPIC ^respond(~ref_practical_ideas)) }
     if (%response == $_response) { nofail(TOPIC ^respond(~ref_general_state)) }
     if (%response == $_response AND $p15_thread == mirror) { nofail(TOPIC ^respond(~ref_scene_mirror_thread)) }
     if (%response == $_response AND $p15_thread == vessel) { nofail(TOPIC ^respond(~ref_scene_vessel_thread)) }
@@ -91,6 +90,7 @@ u: ()
     if (%response == $_response) { nofail(TOPIC ^respond(~ref_scene_respectability)) }
     if (%response == $_response) { nofail(TOPIC ^respond(~ref_scene_lost_colleague)) }
     if (%response == $_response) { nofail(TOPIC ^respond(~ref_scene_god_and_work)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_practical_ideas)) }
     if (%response == $_response) { nofail(TOPIC ^respond(~ref_preferences)) }
     if (%response == $_response) { nofail(TOPIC ^respond(~ref_scene_starts)) }
     if (%response == $_response) { nofail(TOPIC ^respond(~ref_semantic)) }
@@ -121,6 +121,7 @@ u: ()
     # Do not spend the volley on an unmatched preface when another sentence follows.
     if (%response == $_response) { nofail(TOPIC ^respond(~ref_general_social)) }
     if (%response == $_response) { nofail(TOPIC ^respond(~ref_general)) }
+    if (%response == $_response) { nofail(TOPIC ^respond(~ref_practical_reference_fallback)) }
     # One final fallback only, after all sentences have had a chance to match.
 
 topic: ~ref_general_post system repeat ()

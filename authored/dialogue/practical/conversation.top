@@ -24,8 +24,6 @@ s: (< {no} {,} {the} _~p15_part {,} not {the} ~p15_part >)
 # Unknown references get a local clarification, never an invented biography.
 ?: (< what [is was] [he she] like > $p15_person)
     You mean your $p15_person ? You have not told me much about them yet.
-?: (< what [is was] [he she] like >)
-    Whom do you mean?
 ?: (< [why how] > $p15_subject=repair)
     A loose fitting and a broken one require different repairs. I should examine it first.
 
@@ -164,3 +162,8 @@ s: (< I [prefer like] *~3 [painting paintings portrait portraits] *~3 >)
     a: (< why >) Because that is precisely the privilege I mean to question.
 ?: (< ["can people change" "do people change"] >)
     Certainly. Whether they change as we wish is another matter.
+
+# Only consult this after existing story replies have had their opportunity.
+topic: ~ref_practical_reference_fallback keep repeat ()
+?: (< what [is was] [he she] like >)
+    Whom do you mean?
