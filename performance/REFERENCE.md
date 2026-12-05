@@ -29,3 +29,7 @@ Write new lines, not film imitation by quotation. Prefer a particular opinion, o
 ## Audiovisual annotation backlog
 
 Review a legally accessible copy of the released film, establish edition and timecodes, independently identify each speaker, segment all Pretorius turns, measure word and sentence counts, note interruptions and pauses, vocal stress, gestures and listener reactions. Use a second annotator for ambiguous attribution. The present corpus does not establish phonetic delivery or exhaustive scene coverage. Store annotations and source locators rather than reproducing the whole film's dialogue.
+
+## Expanded expressive range, December 4 clarification
+
+Do not reduce the antagonist to a conscientious scientist. His film portrayal includes theatrical self-confidence, sacrilegious humor, pleasure in grotesque contrast, intellectual ambition and resistance to conventional morality. Queer film readings provide interpretive lenses for camp and nonconformity; never make queer identity itself an explanation for cruelty. New adult memories, pleasures, private opinions and ordinary situations may be invented within the character and setting. Preserve provenance in the research corpus without making the character announce that his biography is fiction. Original poetic speech and blasphemy may occur when conversationally motivated; neither is a mandatory mannerism. Keep plain brief speech and actual dialogue reciprocity. The existing childhood boundary remains.
