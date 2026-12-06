@@ -1,20 +1,20 @@
-name: PACH contextual listening comparison
+name: PACH adaptive visitor qualification
 on:
   push:
     branches:
-      - research/pach-listening-01
+      - research/pach-adaptive-qualification-01
     paths:
       - '.github/workflows/pach-model.yml'
-      - 'pach_listening.py'
-      - 'test_pach_listening.py'
-      - 'evaluation/pach_listening_probes.json'
+      - 'evaluation/pach_adaptive.py'
+      - 'evaluation/pach_adaptive_goals.json'
+      - 'test_pach_adaptive.py'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   compare:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 55
     strategy:
       fail-fast: false
       matrix:
@@ -22,14 +22,25 @@ jobs:
           - model: 'qwen2.5:0.5b-instruct'
             label: qwen
             digest: a8b0c51577010a279d933d14c2a8ab4b268079d44c5c8830c0a93900f1827c67
+            cohort: 1
           - model: 'gemma2:2b'
             label: gemma
             digest: 8ccf136fdd5298f3ffe2d69862750ea7fb56555fa4d5b18c04e3fa4d82ee09d7
+            cohort: 1
+          - model: 'qwen2.5:0.5b-instruct'
+            label: qwen
+            digest: a8b0c51577010a279d933d14c2a8ab4b268079d44c5c8830c0a93900f1827c67
+            cohort: 2
+          - model: 'gemma2:2b'
+            label: gemma
+            digest: 8ccf136fdd5298f3ffe2d69862750ea7fb56555fa4d5b18c04e3fa4d82ee09d7
+            cohort: 2
     env:
       OLLAMA_HOST: '127.0.0.1:11434'
       OLLAMA_NUM_PARALLEL: '1'
       OLLAMA_MAX_LOADED_MODELS: '1'
       MODEL: ${{ matrix.model }}
+      COHORT: ${{ matrix.cohort }}
       EXPECTED_DIGEST: ${{ matrix.digest }}
     steps:
       - uses: actions/checkout@v4
@@ -37,7 +48,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Verify regression tests
-        run: python -m unittest -v test_pach test_pach_composed test_pach_continuity test_pach_character test_pach_moral_voice test_pach_scientist_voice test_pach_listening
+        run: python -m unittest -v test_pach test_pach_composed test_pach_continuity test_pach_character test_pach_moral_voice test_pach_scientist_voice test_pach_listening test_pach_adaptive
       - name: Install pinned CPU inference runtime
         shell: bash
         run: |
@@ -72,27 +83,12 @@ jobs:
           assert actual == os.environ["EXPECTED_DIGEST"], (actual, os.environ["EXPECTED_DIGEST"])
           PY
           lscpu > evidence/cpu.txt
-      - name: Run matched real model trials
+      - name: Run response-contingent visitor trials
         shell: bash
         run: |
           set -euo pipefail
           for mode in hybrid-scientist-voice hybrid-listening; do
-            python evaluation/pach_visit.py --mode "$mode" --model "$MODEL" --cases evaluation/pach_probes.json --output "evidence/$mode.jsonl"
-          done
-          for mode in hybrid-scientist-voice hybrid-listening; do
-            python evaluation/pach_visit.py --mode "$mode" --model "$MODEL" --cases evaluation/pach_composition_holdout.json --output "evidence/holdout-$mode.jsonl"
-          done
-          for mode in hybrid-scientist-voice hybrid-listening; do
-            python evaluation/pach_visit.py --mode "$mode" --model "$MODEL" --cases evaluation/pach_character_probes.json --output "evidence/character-$mode.jsonl"
-          done
-          for mode in hybrid-scientist-voice hybrid-listening; do
-            python evaluation/pach_visit.py --mode "$mode" --model "$MODEL" --cases evaluation/pach_moral_probes.json --output "evidence/moral-$mode.jsonl"
-          done
-          for mode in hybrid-scientist-voice hybrid-listening; do
-            python evaluation/pach_visit.py --mode "$mode" --model "$MODEL" --cases evaluation/pach_scientist_probes.json --output "evidence/scientist-$mode.jsonl"
-          done
-          for mode in hybrid-scientist-voice hybrid-listening; do
-            python evaluation/pach_visit.py --mode "$mode" --model "$MODEL" --cases evaluation/pach_listening_probes.json --output "evidence/listening-$mode.jsonl"
+            python evaluation/pach_adaptive.py --mode "$mode" --model "$MODEL" --cohort "$COHORT" --output "evidence/$mode.jsonl"
           done
           python evaluation/pach_compare_summary.py evidence > evidence/summary.json
           cat evidence/summary.json
@@ -100,6 +96,6 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: pach-listening-${{ matrix.label }}
+          name: pach-adaptive-${{ matrix.label }}-${{ matrix.cohort }}
           path: evidence/
           if-no-files-found: warn
