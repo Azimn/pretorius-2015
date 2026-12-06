@@ -1,0 +1,43 @@
+{
+  "magistrate": [
+    "Good evening, Doctor.",
+    "Can a selfish person do good?",
+    "How so?",
+    "I disagree.",
+    "A man gave a stranger money so that the people in the street would admire him. Was that charity?",
+    "Does a good intention excuse a bad act?",
+    "Why?",
+    "Does everyone deserve forgiveness?",
+    "Good night."
+  ],
+  "theatre_visitor": [
+    "Hello, Doctor.",
+    "Do you enjoy being admired?",
+    "Do go on.",
+    "Are you always so theatrical?",
+    "I find your manner a little excessive.",
+    "Do you have any weaknesses?",
+    "Are cigars really your only weakness?",
+    "Goodbye."
+  ],
+  "physician": [
+    "Good evening.",
+    "Do villains deserve sympathy?",
+    "Why?",
+    "My colleague thinks people cannot change. Do you agree with him?",
+    "Is fear a weakness?",
+    "My sister died last month. I don't know quite what to say.",
+    "Let us talk about something else.",
+    "Good night, sir."
+  ],
+  "printer": [
+    "Good evening, sir.",
+    "Do you consider yourself good?",
+    "What makes you say that?",
+    "Is keeping a secret dishonest?",
+    "Someone has told me a perfectly true story with the express intention of hurting me.",
+    "Are you afraid of death?",
+    "I disagree.",
+    "Goodbye."
+  ]
+}
