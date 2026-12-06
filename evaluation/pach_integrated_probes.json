@@ -1,0 +1,39 @@
+{
+  "music": [
+    "Do you like music?",
+    "Are you really sure?",
+    "Could you repeat that?",
+    "Why?",
+    "I don't care for music.",
+    "Could we change the subject?",
+    "What would you like to discuss?"
+  ],
+  "scientist": [
+    "Are you a villain?",
+    "Why?",
+    "Are you sure?",
+    "Might I ask you something?",
+    "Do you trust an unexplained result?",
+    "Are you really sure?"
+  ],
+  "social": [
+    "Good evening, Doctor.",
+    "My father died recently. I would rather be alone.",
+    "Could we change the subject?",
+    "I prefer tea.",
+    "May I offer you a glass of wine?",
+    "Good night."
+  ],
+  "contrasts": [
+    "Good evening.",
+    "Are you sure?",
+    "Are you a good man?",
+    "Surely kindness is more than a matter of convenience.",
+    "I disagree.",
+    "He said \"I like music.\"",
+    "I like music. My brother is ill.",
+    "I borrowed a copper sieve.",
+    "Can we begin again?",
+    "What did I borrow?"
+  ]
+}

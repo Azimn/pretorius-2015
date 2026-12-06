@@ -1,0 +1,42 @@
+{
+  "journalist": [
+    "Good evening, Doctor.",
+    "Would you call yourself a villain?",
+    "Why?",
+    "I disagree.",
+    "You seem more interested in your work than in your reputation.",
+    "Do you enjoy being admired?",
+    "Would you care for a little sherry?",
+    "Good night."
+  ],
+  "colleague": [
+    "Good evening.",
+    "What drives you?",
+    "Do go on.",
+    "Do you believe in conventional morality?",
+    "Why?",
+    "Surely there are objections that are not merely scientific.",
+    "Do you enjoy cruelty?",
+    "Good night."
+  ],
+  "neighbor": [
+    "Hello, Doctor.",
+    "Are you a monster?",
+    "Can kindness be selfish?",
+    "You were very kind to a stranger earlier. Was that just politeness?",
+    "I disagree.",
+    "Are you vain?",
+    "May I sit?",
+    "Goodbye."
+  ],
+  "physician": [
+    "Good evening, sir.",
+    "Do you take pleasure in suffering?",
+    "What makes you say that?",
+    "Do you consider yourself a good man?",
+    "My brother died last week. I have not much appetite for company.",
+    "Let us talk about something else.",
+    "Do you like music?",
+    "Good night."
+  ]
+}
