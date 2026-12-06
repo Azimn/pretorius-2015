@@ -1,0 +1,24 @@
+{
+  "repeat": [
+    "Good evening, Doctor.",
+    "Would you lend me a hand putting this heavy box back on its stand? While it was down here a violet film formed on a clear glass slide inside it.",
+    "I have checked the labels. A freshly cleaned slide developed the same violet film while I watched, with nothing added.",
+    "There, the box may wait. I don't think that is all we have to talk about.",
+    "Good night, Doctor."
+  ],
+  "correction": [
+    "Good evening, Doctor.",
+    "Would you lend me a hand putting this heavy box back on its stand? While it was down here a violet film formed on a clear glass slide inside it.",
+    "I have checked the labels. The slides were marked the wrong way round. The violet film was there all along; nothing formed on the clear slide.",
+    "There, the box may wait. I don't think that is all we have to talk about.",
+    "Good night, Doctor."
+  ],
+  "closure": [
+    "Good evening, Doctor.",
+    "Would you lend me a hand putting this heavy box back on its stand? While it was down here a violet film formed on a clear glass slide inside it.",
+    "I have checked the labels. A freshly cleaned slide developed the same violet film while I watched, with nothing added.",
+    "I would rather leave the slide alone now. Please leave that subject there.",
+    "If you have another subject in mind, you may choose it.",
+    "Good night, Doctor."
+  ]
+}

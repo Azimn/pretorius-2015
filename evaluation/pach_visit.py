@@ -8,11 +8,12 @@ from uuid import uuid4
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from native_bridge import volley
 from pach import Individual, MODES, Ollama, Visit
+from pach_rejoinder import MODE as REJOINDER_MODE, RejoinderVisit
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--mode", choices=MODES, required=True)
+    parser.add_argument("--mode", choices=MODES + (REJOINDER_MODE,), required=True)
     parser.add_argument("--model", default="gemma2:2b")
     parser.add_argument("--model-port", type=int, default=11434)
     parser.add_argument("--native-port", type=int, default=1025)
@@ -32,7 +33,8 @@ def main():
                     print("Pretorius:", opening, flush=True)
                 def native(q):
                     return volley(args.native_port, user, "pretoriusref", q)
-            visit = Visit(Individual(), visitor, args.mode, generator, native)
+            visit = (RejoinderVisit(Individual(), visitor) if args.mode == REJOINDER_MODE
+                     else Visit(Individual(), visitor, args.mode, generator, native))
             try:
                 for q in turns:
                     if not q.strip():
