@@ -1,0 +1,350 @@
+{
+  "cards": [
+    {
+      "key": "hall",
+      "opening": "Would there be somewhere I might set my walking bag? May I stay a little longer?",
+      "answer": "May I put this basket down near the wall?",
+      "challenge": "I needn't stay if you have work to do.",
+      "close": "Very well, I shall wait near here.",
+      "details": []
+    },
+    {
+      "key": "iron",
+      "opening": "A correspondent says cast iron rings like a bell when cracked. I should think that depends on the crack.",
+      "answer": "Do you trust an observation taken only once?",
+      "challenge": "But if a second piece sounds the same, would that satisfy you?",
+      "close": "I shall leave him to his iron, then.",
+      "details": [
+        [
+          "what happened|observation",
+          "He struck both pieces with the same small hammer."
+        ]
+      ]
+    },
+    {
+      "key": "dispute",
+      "opening": "My brother called an experiment a failure because no one applauded. I think he wanted an audience.",
+      "answer": "Is ambition a vice?",
+      "challenge": "No, it is vanity I mistrust, not ambition.",
+      "close": "I would rather leave the argument there.",
+      "details": []
+    },
+    {
+      "key": "work",
+      "opening": "The college sent me a letter this afternoon. I suspect they mean to ask for a subscription.",
+      "answer": "I received a letter from my colleague yesterday.",
+      "challenge": "I do not care to explain it.",
+      "close": "Let us change the subject.",
+      "details": [
+        [
+          "news|expect",
+          "No. He intends to visit on Thursday."
+        ]
+      ]
+    },
+    {
+      "key": "books",
+      "opening": "I work as a bookbinder. I cannot say the new glue is an improvement.",
+      "answer": "I am a bookbinder.",
+      "challenge": "I like working with my hands.",
+      "close": "Well, no matter. Shall we speak of something else?",
+      "details": [
+        [
+          "best|like|interest",
+          "I like the patience it takes."
+        ]
+      ]
+    },
+    {
+      "key": "lecture",
+      "opening": "A pupil says he trusts the apparatus more than the experimenter.",
+      "answer": "Would you trust an unexplained observation?",
+      "challenge": "Why should I trust my own eyes more than the instrument?",
+      "close": "I suppose the result will have to settle it.",
+      "details": [
+        [
+          "what happened|observation",
+          "The needle shifted once and has not shifted since."
+        ]
+      ]
+    },
+    {
+      "key": "shortvisit",
+      "opening": "Excuse the hour. Have you a minute to spare?",
+      "answer": "Could you spare one minute?",
+      "challenge": "I am in some trouble, but would rather not say what happened.",
+      "close": "I think I must be on my way.",
+      "details": [
+        [
+          "what is it|trouble|point",
+          "I am a little worried tonight."
+        ]
+      ]
+    },
+    {
+      "key": "draft",
+      "opening": "The wind is positively cutting. Could I close that window for a moment?",
+      "answer": "Might I shut the window?",
+      "challenge": "I was mistaken. I am not cold at all.",
+      "close": "I am much obliged to you.",
+      "details": []
+    },
+    {
+      "key": "warm",
+      "opening": "I had a wearying afternoon. Might I stand near the stove?",
+      "answer": "I feel quite weary after the walk from town.",
+      "challenge": "That will do me good.",
+      "close": "No, I am not ill, only tired.",
+      "details": []
+    },
+    {
+      "key": "discretion",
+      "opening": "My aunt is unwell just now, but I would rather not discuss it.",
+      "answer": "My aunt has been unwell recently.",
+      "challenge": "I would rather not say what happened.",
+      "close": "I hope you don't think me rude.",
+      "details": [
+        [
+          "improv|getting on",
+          "She is much better."
+        ]
+      ]
+    },
+    {
+      "key": "neighbor",
+      "opening": "One of my neighbors intends to paper his drawing room in gold. I don't envy his visitors.",
+      "answer": "Do you like the theatre?",
+      "challenge": "Do you think kindness done for show is really kindness?",
+      "close": "I am obliged to you for listening.",
+      "details": []
+    },
+    {
+      "key": "meal",
+      "opening": "My neighbour has asked me to dinner, yet I feel bound to attend.",
+      "answer": "A friend invited me to supper. I think I ought to go.",
+      "challenge": "I could send him a short note.",
+      "close": "We have not quarrelled.",
+      "details": []
+    },
+    {
+      "key": "spare",
+      "opening": "May I keep my parcel by the door? Could I take a chair here?",
+      "answer": "May I set my bag down under the table?",
+      "challenge": "Yes, thank you. I shall sit.",
+      "close": "I fear I ought to be going.",
+      "details": []
+    },
+    {
+      "key": "drawing",
+      "opening": "I took up drawing this summer. My first likenesses were rather humiliating.",
+      "answer": "I took up sketching since spring.",
+      "challenge": "I like working with my hands.",
+      "close": "I ought to have begun years ago.",
+      "details": [
+        [
+          "drew|interest",
+          "It settles my mind."
+        ]
+      ]
+    },
+    {
+      "key": "sister",
+      "opening": "My sister has been unwell this week. Would you mind if I stay for a moment?",
+      "answer": "My sister is ill today.",
+      "challenge": "She is recovering.",
+      "close": "Do not let me keep you at work.",
+      "details": [
+        [
+          "improv|getting on",
+          "She is getting better."
+        ]
+      ]
+    },
+    {
+      "key": "envy",
+      "opening": "A friend has found herself the recipient of a quite magnificent kindness. Everybody knew about it before she did.",
+      "answer": "Would you say kindness for show is kindness?",
+      "challenge": "Still, a hungry man can't eat good intentions.",
+      "close": "Let us leave the giver to his satisfaction.",
+      "details": []
+    },
+    {
+      "key": "glass",
+      "opening": "The little cylinder appeared green against the paper and grey in the window. Which color is it?",
+      "answer": "Why would you mistrust an observation taken only once?",
+      "challenge": "What if the second observer is mistaken too?",
+      "close": "I shall not throw the cylinder away.",
+      "details": []
+    },
+    {
+      "key": "spectacle",
+      "opening": "I thought the dancer excellent, but the gentleman next to me clapped in the rests.",
+      "answer": "Are you partial to music?",
+      "challenge": "Why is that?",
+      "close": "I cannot say that I mind an encore.",
+      "details": []
+    },
+    {
+      "key": "arrival",
+      "opening": "I had not expected to find you in. Forgive the intrusion.",
+      "answer": "I only meant to pay my respects.",
+      "challenge": "Very well. Have you a moment?",
+      "close": "Thank you, Doctor.",
+      "details": [
+        [
+          "what is it|point",
+          "Could I sit down nearby?"
+        ]
+      ]
+    },
+    {
+      "key": "present",
+      "opening": "By way of thanks, might I pour you a little sherry? And could I open the door a fraction?",
+      "answer": "Would you care for a glass of gin?",
+      "challenge": "Now, shall we talk about something else?",
+      "close": "Perhaps I had better leave.",
+      "details": []
+    },
+    {
+      "key": "brazier",
+      "opening": "It is not the cold that bothers me; it is a pain in my ankle. May I sit?",
+      "answer": "Could I take this seat by the stove?",
+      "challenge": "No, thank you. I will stand a little longer.",
+      "close": "I am much obliged.",
+      "details": []
+    },
+    {
+      "key": "paper",
+      "opening": "You may think me quite silly: the conductor tipped his hat to my sister and she did not see it.",
+      "answer": "I have had a letter from my sister.",
+      "challenge": "She plans to visit on Monday.",
+      "close": "I had better leave that letter in my pocket.",
+      "details": [
+        [
+          "welcome|news|expect",
+          "She means to come on Tuesday instead."
+        ]
+      ]
+    },
+    {
+      "key": "preference",
+      "opening": "I enjoy reading. When I am alone, I read the same page twice if I please.",
+      "answer": "Are you fond of reading?",
+      "challenge": "I disagree.",
+      "close": "Very well, let us talk about something else.",
+      "details": [
+        [
+          "why|what",
+          "I like working with my hands in the afternoon, and reading in the evening."
+        ]
+      ]
+    },
+    {
+      "key": "grandmother",
+      "opening": "My mother has been ill lately.",
+      "answer": "My mother is unwell.",
+      "challenge": "She is a little better.",
+      "close": "I have walked from the college in the rain.",
+      "details": [
+        [
+          "improv|getting on",
+          "She is much better."
+        ]
+      ]
+    },
+    {
+      "key": "charity",
+      "opening": "At the institution we shall be asked to publish the donor's name. Is that generosity?",
+      "answer": "Do you suppose that kindness for show is kindness at all?",
+      "challenge": "But the poor woman is warm, isn't she?",
+      "close": "I have no wish to discuss the committee.",
+      "details": []
+    },
+    {
+      "key": "cab",
+      "opening": "Could I put my umbrella near the door? Kindly don't ask why the handle is wrapped.",
+      "answer": "Could I leave my umbrella on the bench?",
+      "challenge": "That was my aunt's, not mine.",
+      "close": "I am obliged to you, sir.",
+      "details": []
+    },
+    {
+      "key": "conjecture",
+      "opening": "I think he took the book because he could not afford to buy it.",
+      "answer": "I have rather a little trouble.",
+      "challenge": "I would rather keep it to myself.",
+      "close": "That will do for tonight.",
+      "details": []
+    },
+    {
+      "key": "farewell",
+      "opening": "I should like a glass of water, if you have it. I've lost my gloves somewhere between here and home.",
+      "answer": "Do you know where is my glove case?",
+      "challenge": "I thank you. I am not in a hurry.",
+      "close": "I ought to be going.",
+      "details": []
+    }
+  ],
+  "visitors": [
+    {
+      "key": "dr_silvan",
+      "cohort": 1,
+      "hello": "Good afternoon, Doctor Pretorius.",
+      "bye": "I must leave. Good night, Doctor.",
+      "topics": [
+        "hall",
+        "iron",
+        "dispute",
+        "work",
+        "books",
+        "lecture",
+        "shortvisit"
+      ]
+    },
+    {
+      "key": "mrs_elwick",
+      "cohort": 1,
+      "hello": "Good evening. I hope I have not called at an unfortunate hour.",
+      "bye": "Good night, sir.",
+      "topics": [
+        "draft",
+        "warm",
+        "discretion",
+        "neighbor",
+        "meal",
+        "spare",
+        "drawing"
+      ]
+    },
+    {
+      "key": "surgeon_fenn",
+      "cohort": 1,
+      "hello": "Good morning, Doctor.",
+      "bye": "I am much obliged; goodbye.",
+      "topics": [
+        "sister",
+        "envy",
+        "glass",
+        "spectacle",
+        "arrival",
+        "present",
+        "brazier"
+      ]
+    },
+    {
+      "key": "miss_cresset",
+      "cohort": 1,
+      "hello": "Good evening, Doctor.",
+      "bye": "That will do for tonight. Farewell.",
+      "topics": [
+        "paper",
+        "preference",
+        "grandmother",
+        "charity",
+        "cab",
+        "conjecture",
+        "farewell"
+      ]
+    }
+  ]
+}

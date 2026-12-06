@@ -73,3 +73,7 @@ Read this file, ETHICS.md, FIDELITY.md, and evaluation/CONVERSATION_FIRST.md bef
 ### 2026-12-06: integrated Dot handoff, ordinary declarations
 
 Reproduced integrated baseline (174 tests, 2,395 zero-call turns, 235/240 adaptive repairs). Added two isolated, offline topic packets. Fixed diagnostic repair count 14 to 6; old adaptive cohorts unchanged at 235/240 repairs, no new packet routes. A live glass-engraver visit missed mixed statements and an indirect pivot. 180 tests, original control outputs unchanged. See [raw exchanges and reproduction](evaluation/evidence/2026-12-06-pach-ordinary/README.md). Keep this experimental; next test partial conversational uptake of compound declarations with clean context release.
+
+### 2026-12-06: donor-inspired ordinary dialogue habits (Dot)
+
+Published an opt-in offline habit route for compounds, hospitality, disclosures, repairs and previous-turn follow-ups. Local regression passed 192 tests; 2,395 earlier five-arm rows remained identical except elapsed time. New response-conditioned development cohort: 55/120 fully responsive vs 14/120; legacy cohorts: 15/240 vs 0/240. Assistant rated, not human or blind; eightfold and film/quality gates remain open. See [the experiment and transcripts](evaluation/evidence/2026-12-06-pach-habits/README.md). Next: follow visitor-provided observations and revisions across compound turns, then test with fresh visitors and never grade route coverage as relevance.
