@@ -1,0 +1,9 @@
+# PACH correction uptake experiment
+
+Source: the actual Ada Merrow adaptive transcript in the original PACH evidence. The visitor complained of repeated questions and explicitly reported that the draught stopped when the door shut. The model asked again whether it stopped entirely. The earlier proposal_semantics.py and proposition_visit.py pilots have useful bounded hypothesis assessment but require a disclosed story and evidence case; this experiment does not silently activate those story facts in an unrelated visit.
+
+Original authored repair: "Quite. I haven't a satisfactory explanation for that yet." This is uncertainty, not a successful substantive answer; score it partial or missed as appropriate. On explicit correction plus direct explanation request, the opt-in continuity arm supplies a correction-aware generation cue and rejects another interrogative in favor of uncertainty. On a successful direct reply it preserves the generated wording. No durable report is installed. Unmarked questions and other control arms retain their existing behavior.
+
+This is a narrow surface constraint, not a general proposition parser or semantic relevance gate. It can reject a useful clarification and cannot identify every wrong declarative statement. Quoted reports and first turns are excluded; unfamiliar corrections may be missed. Existing composition, pilot fixtures, historical files and native engine unchanged. Eight new unit tests use stubs and do not constitute actual model results. The real-model workflow now includes the new mode on both frozen sets. No execution-verified naturalness improvement at commit time.
+
+The previous inference workflow failed in both jobs during checksum parsing; commit 2cdee4c2e6de91880c563c995c6c76bb67014532 replaces the parser with a mandatory verified release-asset digest. Recheck current runs and inspect complete transcripts before claiming progress.
