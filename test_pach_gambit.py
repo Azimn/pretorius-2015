@@ -62,7 +62,7 @@ class GambitTest(unittest.TestCase):
         self.assertEqual(trace["route"], "procedural_memory")
 
     def test_baseline_unchanged(self):
-        control = CharacterVisit(Individual(), "visitor", CHARACTER_MODE)
+        control = CharacterVisit(Individual(), "visitor", CHARACTER_MODE, lambda messages: ("A curious matter.", {}))
         reply, trace = control.turn("Choose a subject.")
         self.assertTrue(reply.startswith("Very much."))
         self.assertEqual(trace["route"], "authored_disposition")
