@@ -1,20 +1,20 @@
-name: PACH scientist-first comparison
+name: PACH contextual listening comparison
 on:
   push:
     branches:
-      - research/pach-scientist-voice-01
+      - research/pach-listening-01
     paths:
       - '.github/workflows/pach-model.yml'
-      - 'pach_scientist_voice.py'
-      - 'test_pach_scientist_voice.py'
-      - 'evaluation/pach_scientist_probes.json'
+      - 'pach_listening.py'
+      - 'test_pach_listening.py'
+      - 'evaluation/pach_listening_probes.json'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   compare:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 45
     strategy:
       fail-fast: false
       matrix:
@@ -37,7 +37,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Verify regression tests
-        run: python -m unittest -v test_pach test_pach_composed test_pach_continuity test_pach_character test_pach_moral_voice test_pach_scientist_voice
+        run: python -m unittest -v test_pach test_pach_composed test_pach_continuity test_pach_character test_pach_moral_voice test_pach_scientist_voice test_pach_listening
       - name: Install pinned CPU inference runtime
         shell: bash
         run: |
@@ -76,20 +76,23 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          for mode in hybrid-moral-voice hybrid-scientist-voice; do
+          for mode in hybrid-scientist-voice hybrid-listening; do
             python evaluation/pach_visit.py --mode "$mode" --model "$MODEL" --cases evaluation/pach_probes.json --output "evidence/$mode.jsonl"
           done
-          for mode in hybrid-moral-voice hybrid-scientist-voice; do
+          for mode in hybrid-scientist-voice hybrid-listening; do
             python evaluation/pach_visit.py --mode "$mode" --model "$MODEL" --cases evaluation/pach_composition_holdout.json --output "evidence/holdout-$mode.jsonl"
           done
-          for mode in hybrid-moral-voice hybrid-scientist-voice; do
+          for mode in hybrid-scientist-voice hybrid-listening; do
             python evaluation/pach_visit.py --mode "$mode" --model "$MODEL" --cases evaluation/pach_character_probes.json --output "evidence/character-$mode.jsonl"
           done
-          for mode in hybrid-moral-voice hybrid-scientist-voice; do
+          for mode in hybrid-scientist-voice hybrid-listening; do
             python evaluation/pach_visit.py --mode "$mode" --model "$MODEL" --cases evaluation/pach_moral_probes.json --output "evidence/moral-$mode.jsonl"
           done
-          for mode in hybrid-moral-voice hybrid-scientist-voice; do
+          for mode in hybrid-scientist-voice hybrid-listening; do
             python evaluation/pach_visit.py --mode "$mode" --model "$MODEL" --cases evaluation/pach_scientist_probes.json --output "evidence/scientist-$mode.jsonl"
+          done
+          for mode in hybrid-scientist-voice hybrid-listening; do
+            python evaluation/pach_visit.py --mode "$mode" --model "$MODEL" --cases evaluation/pach_listening_probes.json --output "evidence/listening-$mode.jsonl"
           done
           python evaluation/pach_compare_summary.py evidence > evidence/summary.json
           cat evidence/summary.json
@@ -97,6 +100,6 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: pach-scientist-voice-${{ matrix.label }}
+          name: pach-listening-${{ matrix.label }}
           path: evidence/
           if-no-files-found: warn
