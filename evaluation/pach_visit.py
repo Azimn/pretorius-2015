@@ -13,11 +13,13 @@ from pach_continuity import CONTINUITY_MODE, ContinuityVisit
 from pach_character import CHARACTER_MODE, CharacterVisit
 from pach_gambit import GAMBIT_MODE, GambitVisit
 from pach_legacy import LEGACY_MODE, LegacyVisit
+from pach_integrated import OFFLINE, IntegratedVisit
+from pach_ordinary import ORDINARY, OrdinaryVisit
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE), required=True)
+    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE, OFFLINE, ORDINARY), required=True)
     parser.add_argument("--model", default="gemma2:2b")
     parser.add_argument("--model-port", type=int, default=11434)
     parser.add_argument("--native-port", type=int, default=1025)
@@ -42,7 +44,9 @@ def main():
                            CharacterVisit if args.mode == CHARACTER_MODE else
                            ContinuityVisit if args.mode == CONTINUITY_MODE else
                            ComposedVisit if args.mode in COMPOSED_MODES else Visit)
-            visit = visit_class(Individual(), visitor, args.mode, generator, native)
+            visit = (OrdinaryVisit(Individual(), visitor) if args.mode == ORDINARY else
+                     IntegratedVisit(Individual(), visitor, OFFLINE) if args.mode == OFFLINE else
+                     visit_class(Individual(), visitor, args.mode, generator, native))
             try:
                 for q in turns:
                     if not q.strip():
