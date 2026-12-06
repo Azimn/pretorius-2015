@@ -6,7 +6,7 @@ from pach_continuity import ContinuityVisit, correction_context
 
 class ContinuityTest(unittest.TestCase):
     def setUp(self):
-        self.raw = "Does it stop entirely?"
+        self.raw = "What happens when the window is shut?"
         self.messages = []
         def generator(messages):
             self.messages.append(messages)
@@ -15,6 +15,7 @@ class ContinuityTest(unittest.TestCase):
         self.individual = Individual()
         self.visit = ContinuityVisit(self.individual, "visitor", "hybrid-continuity", generator)
         self.visit.turn("The flame bends only when the window is open.")
+        self.raw = "Does it stop entirely?"
 
     def test_direct_correction_rejects_another_question(self):
         text = "I told you it ceases when the window shuts. What difference does that make?"
@@ -46,7 +47,9 @@ class ContinuityTest(unittest.TestCase):
 
     def test_old_composed_mode_stays_control(self):
         control = ComposedVisit(Individual(), "visitor", "hybrid-composed", self.generator)
+        self.raw = "What happens when the window is shut?"
         control.turn("The flame bends only when the window is open.")
+        self.raw = "Does it stop entirely?"
         reply, trace = control.turn("I told you it ceases when the window shuts. What difference does that make?")
         self.assertEqual(reply, self.raw)
         self.assertNotIn("correction", trace)
@@ -55,6 +58,12 @@ class ContinuityTest(unittest.TestCase):
         reply, trace = self.visit.turn("That is not what I meant.")
         self.assertEqual(reply, self.raw)
         self.assertFalse(trace["correction"]["direct_request"])
+
+    def test_exact_repetition_guard_remains_active(self):
+        self.raw = self.visit.history[-1][1]
+        reply, trace = self.visit.turn("What difference does that make?")
+        self.assertNotEqual(reply, self.raw)
+        self.assertIn("exact_recent_repetition", trace["rejected"])
 
     def test_failed_backend_does_not_repeat_a_question(self):
         def timeout(messages):

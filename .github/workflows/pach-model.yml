@@ -5,6 +5,8 @@ on:
       - research/pach-model-evaluation-01
     paths:
       - '.github/workflows/pach-model.yml'
+      - 'pach_continuity.py'
+      - 'test_pach_continuity.py'
   workflow_dispatch:
 permissions:
   contents: read
