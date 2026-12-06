@@ -67,6 +67,12 @@ class ListeningTest(unittest.TestCase):
         self.assertEqual(self.visit.history[-1][1], reply)
         self.assertEqual(trace["model_candidate"], self.raw)
 
+    def test_contracted_identity_denial(self):
+        self.raw = "I'm not a scientist."
+        reply, trace = self.visit.turn("What is your view of the situation?")
+        self.assertIn("explicit_self_identity_denial", trace["rejected"])
+        self.assertNotIn("not a scientist", reply)
+
     def test_legitimate_other_person_not_identity_break(self):
         self.raw = "He is not a scientist. I doubt his conclusion."
         reply, trace = self.visit.turn("Is the watchmaker qualified to judge?")

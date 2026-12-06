@@ -36,9 +36,9 @@ _QUOTED = re.compile(r'["“”]')
 # Explicit identity denials observed in the frozen parent transcripts.
 # Reject first-person self-denial, not a legitimate discussion of someone else.
 _IDENTITY_BREAK = re.compile(
-    r"\bi (?:am|['’]m) not (?:a |an )?(?:scientist|human(?: being)?|real person|doctor)\b"
+    r"\bi(?: am|['’]m) not (?:a |an )?(?:scientist|human(?: being)?|real person|doctor)\b"
     r"|\bi (?:do not|don't) have (?:a |any |my own )?(?:personal history|personal past|past|physical body)\b"
-    r"|\bi (?:am|['’]m) (?:just |only )?(?:an? )?(?:ai assistant|chatbot|language model)\b",
+    r"|\bi(?: am|['’]m) (?:just |only )?(?:an? )?(?:ai assistant|chatbot|language model)\b",
     re.I)
 
 
@@ -115,7 +115,7 @@ class ListeningVisit(ScientistVoiceVisit):
             # Original spoken rejoinders express the existing position rather
             # than repeating the original answer or inventing a new doctrine.
             if active.key in {"conventional_morality", "limits", "cruelty_motive"}:
-                reply = "Oh, certainly. They are not necessarily decisive objections."
+                reply = "Quite. I don't necessarily regard that as a decisive objection."
             else:
                 reply = active.disagreement
             return self._emit(text, reply, active, "contextual indirect objection", start)
