@@ -8,11 +8,12 @@ from uuid import uuid4
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from native_bridge import volley
 from pach import Individual, MODES, Ollama, Visit
+from pach_composed import COMPOSED_MODES, ComposedVisit
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--mode", choices=MODES, required=True)
+    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES, required=True)
     parser.add_argument("--model", default="gemma2:2b")
     parser.add_argument("--model-port", type=int, default=11434)
     parser.add_argument("--native-port", type=int, default=1025)
@@ -20,7 +21,7 @@ def main():
     parser.add_argument("--visitor", default="visitor")
     parser.add_argument("--output", required=True, type=Path, help="New raw JSONL file (contains conversation text)")
     args = parser.parse_args()
-    generator = Ollama(args.model, args.model_port) if args.mode in ("model", "retrieval", "hybrid") else None
+    generator = Ollama(args.model, args.model_port) if args.mode in ("model", "retrieval", "hybrid", "hybrid-composed") else None
     cases = json.loads(args.cases.read_text()) if args.cases else {args.visitor: iter(lambda: input("Visitor: "), "/quit")}
     with args.output.open("x", encoding="utf-8") as out:
         for visitor, turns in cases.items():
@@ -32,7 +33,8 @@ def main():
                     print("Pretorius:", opening, flush=True)
                 def native(q):
                     return volley(args.native_port, user, "pretoriusref", q)
-            visit = Visit(Individual(), visitor, args.mode, generator, native)
+            visit_class = ComposedVisit if args.mode in COMPOSED_MODES else Visit
+            visit = visit_class(Individual(), visitor, args.mode, generator, native)
             try:
                 for q in turns:
                     if not q.strip():
