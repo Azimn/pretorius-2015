@@ -26,7 +26,6 @@ jobs:
       OLLAMA_HOST: '127.0.0.1:11434'
       OLLAMA_NUM_PARALLEL: '1'
       OLLAMA_MAX_LOADED_MODELS: '1'
-      OLLAMA_MODELS: ${{ runner.temp }}/pach-models
       MODEL: ${{ matrix.model }}
       EXPECTED_DIGEST: ${{ matrix.digest }}
     steps:
@@ -49,6 +48,7 @@ jobs:
           tar --zstd -xf ollama-linux-amd64.tar.zst
           test -x bin/ollama
           echo "$RUNNER_TEMP/pach-ollama/bin" >> "$GITHUB_PATH"
+          echo "OLLAMA_MODELS=$RUNNER_TEMP/pach-models" >> "$GITHUB_ENV"
       - name: Start runtime and verify model identity
         shell: bash
         run: |
