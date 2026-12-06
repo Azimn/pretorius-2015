@@ -1,20 +1,20 @@
-name: PACH authored character comparison
+name: PACH gambit and sustained response-conditioned comparison
 on:
   push:
     branches:
-      - research/pach-character-01
+      - research/pach-gambit-01
     paths:
       - '.github/workflows/pach-model.yml'
-      - 'pach_character.py'
-      - 'test_pach_character.py'
-      - 'evaluation/pach_character_probes.json'
+      - 'pach_gambit.py'
+      - 'test_pach_gambit.py'
+      - 'evaluation/pach_adaptive_policy.py'
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   compare:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 55
     strategy:
       fail-fast: false
       matrix:
@@ -37,7 +37,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Verify regression tests
-        run: python -m unittest -v test_pach test_pach_composed test_pach_continuity test_pach_character
+        run: python -m unittest -v test_pach test_pach_composed test_pach_continuity test_pach_character test_pach_gambit
       - name: Install pinned CPU inference runtime
         shell: bash
         run: |
@@ -76,14 +76,11 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          for mode in hybrid-continuity hybrid-character; do
-            python evaluation/pach_visit.py --mode "$mode" --model "$MODEL" --cases evaluation/pach_probes.json --output "evidence/$mode.jsonl"
-          done
-          for mode in hybrid-continuity hybrid-character; do
-            python evaluation/pach_visit.py --mode "$mode" --model "$MODEL" --cases evaluation/pach_composition_holdout.json --output "evidence/holdout-$mode.jsonl"
-          done
-          for mode in hybrid-continuity hybrid-character; do
+          for mode in hybrid-character hybrid-gambit; do
             python evaluation/pach_visit.py --mode "$mode" --model "$MODEL" --cases evaluation/pach_character_probes.json --output "evidence/character-$mode.jsonl"
+          done
+          for mode in hybrid-character hybrid-gambit; do
+            python evaluation/pach_adaptive_policy.py --mode "$mode" --model "$MODEL" --output "evidence/adaptive-$mode.jsonl"
           done
           python evaluation/pach_compare_summary.py evidence > evidence/summary.json
           cat evidence/summary.json
@@ -91,6 +88,6 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: pach-character-${{ matrix.label }}
+          name: pach-gambit-${{ matrix.label }}
           path: evidence/
           if-no-files-found: warn
