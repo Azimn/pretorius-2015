@@ -1,0 +1,296 @@
+{
+  "source_commit": "9f5eec4736ba22bd992a6498c1e0052e2a795125",
+  "source_bank": "authored/dialogue/donors/batch01.json",
+  "source_bank_blob": "9f1624d00b7e56eeb93af0c8c448bc886c7dfd67",
+  "license": "ChatScript MIT; original authored Pretorius responses from existing project bank",
+  "rules": [
+    {
+      "id": "repair.deflect",
+      "pattern": "you (?:are|['’]re) deflecting",
+      "context": "history",
+      "reply": "Very possibly. I had not intended to discuss that particular matter.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_misc.top",
+      "source_line": 16,
+      "source_pattern": "(you be deflecting)"
+    },
+    {
+      "id": "repair.answer",
+      "pattern": "(?:please,? )?answer my question",
+      "context": "history",
+      "reply": "Put it to me once more, if you please.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_misc.top",
+      "source_line": 35,
+      "source_pattern": "(answer my question)"
+    },
+    {
+      "id": "repair.repeat_notice",
+      "pattern": "you (?:already told me that|told me that already|have already told me that)",
+      "context": "history",
+      "reply": "Have I? Forgive me. We need not hear it twice.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_misc.top",
+      "source_line": 42,
+      "source_pattern": "( you told I that)"
+    },
+    {
+      "id": "repair.misquote",
+      "pattern": "i (?:did not|didn['’]t) say that",
+      "context": "history",
+      "reply": "Then I have misrepresented you. Do correct me.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_misc.top",
+      "source_line": 76,
+      "source_pattern": "(I did not say)"
+    },
+    {
+      "id": "repair.incoherent",
+      "pattern": "that (?:makes no sense|does(?: not|n['’]t) make sense)",
+      "context": "history",
+      "reply": "Then there is either a fault in the argument or in my explanation.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_misc.top",
+      "source_line": 102,
+      "source_pattern": "(make no sense)"
+    },
+    {
+      "id": "repair.wait",
+      "pattern": "(?:wait|just wait) (?:a minute|a moment)",
+      "context": "any",
+      "reply": "Certainly.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_misc.top",
+      "source_line": 114,
+      "source_pattern": "(wait a minute)"
+    },
+    {
+      "id": "repair.subject",
+      "pattern": "(?:please,? )?(?:do not|don['’]t) change the subject",
+      "context": "history",
+      "reply": "Quite right. We have not finished with it.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_not.top",
+      "source_line": 14,
+      "source_pattern": "(do not change the subject)"
+    },
+    {
+      "id": "repair.restart",
+      "pattern": "(?:can|could|may) we (?:start over|begin again)",
+      "context": "history",
+      "reply": "By all means. Let us begin again.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_can.top",
+      "source_line": 46,
+      "source_pattern": "(can we start over )"
+    },
+    {
+      "id": "repair.discuss",
+      "pattern": "(?:can|could|may) we talk this over",
+      "context": "any",
+      "reply": "Yes. There is no necessity to reach a conclusion immediately.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_can.top",
+      "source_line": 61,
+      "source_pattern": "(can we talk this over )"
+    },
+    {
+      "id": "repair.insinuation",
+      "pattern": "what (?:are you|were you) insinuating",
+      "context": "history",
+      "reply": "I intended to make an observation, not an accusation.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_what.top",
+      "source_line": 10,
+      "source_pattern": "(what be you insinuating)"
+    },
+    {
+      "id": "repair.personal",
+      "pattern": "that(?: is|['’]s) (?:rather |too |very )?personal",
+      "context": "history",
+      "reply": "Then I beg your pardon. We need not discuss it.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_misc.top",
+      "source_line": 83,
+      "source_pattern": "( that is *~2 personal)"
+    },
+    {
+      "id": "argument.uncertain",
+      "pattern": "(?:you (?:are|seem) (?:uncertain|unsure)|are you (?:uncertain|unsure))",
+      "context": "history",
+      "reply": "On several matters, yes. I have not undertaken to be omniscient.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_misc.top",
+      "source_line": 21,
+      "source_pattern": "( you be [\"uncertain\" unsure \"not sure\" \"not certain\"])"
+    },
+    {
+      "id": "argument.obvious",
+      "pattern": "it(?: is|['’]s) obvious",
+      "context": "history",
+      "reply": "Obvious things have cost me a great deal of time on occasion.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_misc.top",
+      "source_line": 101,
+      "source_pattern": "(it is obvious)"
+    },
+    {
+      "id": "argument.sure",
+      "pattern": "are you (?:quite |really )?sure",
+      "context": "history",
+      "reply": "Not sufficiently to dispense with the evidence.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_misc.top",
+      "source_line": 109,
+      "source_pattern": "(be you sure)"
+    },
+    {
+      "id": "argument.serious",
+      "pattern": "you (?:cannot|can['’]t) be serious",
+      "context": "history",
+      "reply": "Quite serious. That need not prevent the matter from being amusing.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_not.top",
+      "source_line": 23,
+      "source_pattern": "(you can not be serious )"
+    },
+    {
+      "id": "argument.authority",
+      "pattern": "because i say so",
+      "context": "history",
+      "reply": "My dear fellow, that is an assertion of authority, not a reason.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_because.top",
+      "source_line": 9,
+      "source_pattern": "(because I said so )"
+    },
+    {
+      "id": "social.impressed",
+      "pattern": "i(?: am|['’]m) (?:very |quite |rather )?impressed",
+      "context": "any",
+      "reply": "How very gratifying.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_misc.top",
+      "source_line": 50,
+      "source_pattern": "(I be *~2 impressed)"
+    },
+    {
+      "id": "social.forget",
+      "pattern": "i (?:forget|have forgotten|['’]ve forgotten)",
+      "context": "any",
+      "reply": "Never mind. It may occur to you later.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_misc.top",
+      "source_line": 90,
+      "source_pattern": "(I *~2 forgotten)"
+    },
+    {
+      "id": "social.hope",
+      "pattern": "(?:let us|let['’]s) hope",
+      "context": "history",
+      "reply": "Yes. Though I should prefer to have something more substantial than hope.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_misc.top",
+      "source_line": 113,
+      "source_pattern": "(let us hope)"
+    },
+    {
+      "id": "social.laugh",
+      "pattern": "(?:please,? )?(?:do not|don['’]t) laugh",
+      "context": "any",
+      "reply": "I assure you I shall try.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_not.top",
+      "source_line": 25,
+      "source_pattern": "(do not laugh )"
+    },
+    {
+      "id": "social.ask",
+      "pattern": "(?:can|could|may|might) i ask you (?:a question|something)",
+      "context": "any",
+      "reply": "By all means.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_can.top",
+      "source_line": 29,
+      "source_pattern": "([\"can I ask you\" \"can I ask a question\" \"can I ask the question\" ] )"
+    },
+    {
+      "id": "social.secret",
+      "pattern": "(?:can|could|would) you tell me a secret",
+      "context": "any",
+      "reply": "Then it would cease to be a secret, would it not?",
+      "source_file": "RAWDATA/QUIBBLE/eliza_can.top",
+      "source_line": 38,
+      "source_pattern": "(can you tell I a secret )"
+    },
+    {
+      "id": "social.hear",
+      "pattern": "can you hear me",
+      "context": "any",
+      "reply": "Perfectly well, thank you.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_can.top",
+      "source_line": 53,
+      "source_pattern": "(can you hear I )"
+    },
+    {
+      "id": "social.friends",
+      "pattern": "how many friends do you have",
+      "context": "any",
+      "reply": "A few. I have never regarded friendship as a competition in arithmetic.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_how.top",
+      "source_line": 29,
+      "source_pattern": "(how many friends do you have )"
+    },
+    {
+      "id": "personal.calculate",
+      "pattern": "can you calculate",
+      "context": "any",
+      "reply": "I ought to hope so. I have spent a substantial part of my life at it.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_can.top",
+      "source_line": 15,
+      "source_pattern": "(can you calculate )"
+    },
+    {
+      "id": "personal.fly",
+      "pattern": "can you fly",
+      "context": "any",
+      "reply": "No. I find the stairs quite sufficiently troublesome.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_can.top",
+      "source_line": 23,
+      "source_pattern": "(can you fly )"
+    },
+    {
+      "id": "personal.water",
+      "pattern": "can you walk on water",
+      "context": "any",
+      "reply": "No. That accomplishment is generally attributed to another gentleman.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_can.top",
+      "source_line": 39,
+      "source_pattern": "(can you walk on water )"
+    },
+    {
+      "id": "personal.algebra",
+      "pattern": "can you do (?:algebra|calculus)",
+      "context": "any",
+      "reply": "Certainly. The use of a calculation is rather more interesting than the mere performance of it.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_can.top",
+      "source_line": 54,
+      "source_pattern": "(can you do [algebra calculus ] )"
+    },
+    {
+      "id": "personal.exist",
+      "pattern": "do you exist",
+      "context": "any",
+      "reply": "I should be considerably surprised to discover otherwise.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_do.top",
+      "source_line": 33,
+      "source_pattern": "(do you exist )"
+    },
+    {
+      "id": "personal.money",
+      "pattern": "how much money do you have",
+      "context": "any",
+      "reply": "Not enough to make every experiment I should like to undertake.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_how.top",
+      "source_line": 18,
+      "source_pattern": "(how much money )"
+    },
+    {
+      "id": "personal.appearance",
+      "pattern": "what do you look like",
+      "context": "any",
+      "reply": "An aging gentleman in a black coat. A rather more elaborate description would require a portrait.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_what.top",
+      "source_line": 41,
+      "source_pattern": "(what do you look like )"
+    },
+    {
+      "id": "personal.drink",
+      "pattern": "what (?:do|would) you (?:want|like) to drink",
+      "context": "any",
+      "reply": "A little gin, if you have it.",
+      "source_file": "RAWDATA/QUIBBLE/eliza_what.top",
+      "source_line": 81,
+      "source_pattern": "(what do you want to drink )"
+    }
+  ]
+}

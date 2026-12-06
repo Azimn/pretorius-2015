@@ -1,13 +1,14 @@
-name: PACH gambit and sustained response-conditioned comparison
+name: PACH reviewed legacy rule comparison
 on:
   push:
     branches:
-      - research/pach-gambit-01
+      - research/pach-legacy-01
     paths:
       - '.github/workflows/pach-model.yml'
-      - 'pach_gambit.py'
-      - 'test_pach_gambit.py'
-      - 'evaluation/pach_adaptive_policy.py'
+      - 'pach_legacy.py'
+      - 'test_pach_legacy.py'
+      - 'authored/dialogue/donors/pach_legacy.json'
+      - 'evaluation/pach_legacy_probes.json'
   workflow_dispatch:
 permissions:
   contents: read
@@ -37,7 +38,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Verify regression tests
-        run: python -m unittest -v test_pach test_pach_composed test_pach_continuity test_pach_character test_pach_gambit
+        run: python -m unittest -v test_pach test_pach_composed test_pach_continuity test_pach_character test_pach_gambit test_pach_legacy
       - name: Install pinned CPU inference runtime
         shell: bash
         run: |
@@ -76,11 +77,11 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          for mode in hybrid-character hybrid-gambit; do
+          for mode in hybrid-gambit hybrid-legacy; do
             python evaluation/pach_visit.py --mode "$mode" --model "$MODEL" --cases evaluation/pach_character_probes.json --output "evidence/character-$mode.jsonl"
           done
-          for mode in hybrid-character hybrid-gambit; do
-            python evaluation/pach_adaptive_policy.py --mode "$mode" --model "$MODEL" --output "evidence/adaptive-$mode.jsonl"
+          for mode in hybrid-gambit hybrid-legacy; do
+            python evaluation/pach_visit.py --mode "$mode" --model "$MODEL" --cases evaluation/pach_legacy_probes.json --output "evidence/legacy-$mode.jsonl"
           done
           python evaluation/pach_compare_summary.py evidence > evidence/summary.json
           cat evidence/summary.json
@@ -88,6 +89,6 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: pach-gambit-${{ matrix.label }}
+          name: pach-legacy-${{ matrix.label }}
           path: evidence/
           if-no-files-found: warn

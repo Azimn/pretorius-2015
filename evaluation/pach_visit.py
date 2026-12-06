@@ -12,11 +12,12 @@ from pach_composed import COMPOSED_MODES, ComposedVisit
 from pach_continuity import CONTINUITY_MODE, ContinuityVisit
 from pach_character import CHARACTER_MODE, CharacterVisit
 from pach_gambit import GAMBIT_MODE, GambitVisit
+from pach_legacy import LEGACY_MODE, LegacyVisit
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE), required=True)
+    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE), required=True)
     parser.add_argument("--model", default="gemma2:2b")
     parser.add_argument("--model-port", type=int, default=11434)
     parser.add_argument("--native-port", type=int, default=1025)
@@ -24,7 +25,7 @@ def main():
     parser.add_argument("--visitor", default="visitor")
     parser.add_argument("--output", required=True, type=Path, help="New raw JSONL file (contains conversation text)")
     args = parser.parse_args()
-    generator = Ollama(args.model, args.model_port) if args.mode in ("model", "retrieval", "hybrid", "hybrid-composed", CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE) else None
+    generator = Ollama(args.model, args.model_port) if args.mode in ("model", "retrieval", "hybrid", "hybrid-composed", CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE) else None
     cases = json.loads(args.cases.read_text()) if args.cases else {args.visitor: iter(lambda: input("Visitor: "), "/quit")}
     with args.output.open("x", encoding="utf-8") as out:
         for visitor, turns in cases.items():
@@ -36,7 +37,8 @@ def main():
                     print("Pretorius:", opening, flush=True)
                 def native(q):
                     return volley(args.native_port, user, "pretoriusref", q)
-            visit_class = (GambitVisit if args.mode == GAMBIT_MODE else
+            visit_class = (LegacyVisit if args.mode == LEGACY_MODE else
+                           GambitVisit if args.mode == GAMBIT_MODE else
                            CharacterVisit if args.mode == CHARACTER_MODE else
                            ContinuityVisit if args.mode == CONTINUITY_MODE else
                            ComposedVisit if args.mode in COMPOSED_MODES else Visit)

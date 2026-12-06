@@ -1,0 +1,50 @@
+{
+  "visitor_1": [
+    "Good evening, Doctor.",
+    "Might I ask you something?",
+    "Do you like music?",
+    "Are you really sure?",
+    "Could you repeat that?",
+    "I did not say that.",
+    "Please don't change the subject.",
+    "Can we begin again?",
+    "What would you like to discuss?",
+    "Good night."
+  ],
+  "visitor_2": [
+    "Hello, sir.",
+    "Can you do calculus?",
+    "You can't be serious.",
+    "Because I say so.",
+    "Can you walk on water?",
+    "I'm rather impressed.",
+    "What do you look like?",
+    "Could you tell me a secret?",
+    "Please don't laugh.",
+    "Goodbye."
+  ],
+  "visitor_3": [
+    "Good evening.",
+    "Can you hear me?",
+    "I have forgotten.",
+    "Can you fly?",
+    "Can you fly?",
+    "I borrowed a brass rule.",
+    "Can we start over?",
+    "What did I borrow?",
+    "Can you fly? My brother is ill.",
+    "Good night."
+  ],
+  "visitor_4": [
+    "Are you sure?",
+    "Good evening.",
+    "He said \"Can you fly?\"",
+    "That is rather personal.",
+    "I have forgotten the address.",
+    "What are you insinuating?",
+    "That makes no sense.",
+    "What would you like to drink?",
+    "Could we talk this over?",
+    "Goodbye."
+  ]
+}
