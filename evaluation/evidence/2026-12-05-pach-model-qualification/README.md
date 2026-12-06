@@ -9,3 +9,6 @@ The new workflow runs actual pinned Qwen and Gemma locally on public standard Li
 Use these traces to inspect each actual reply and separately rate full responsiveness, ownership, voice, initiative and repair. Next implement narrowly grounded correction and repetition handling and repeat same arms, then freeze new unfamiliar dialogue for qualification. Do not treat a fixed replay as an adaptive conversation or a fidelity claim. No new real model results at time of commit; workflow pending. No changes to training, historical archive or identity.
 
 First workflow run 47594598600 failed before any jobs were created. Suspected invalid runner context at job-level environment; moved the temporary model directory assignment into the install step via GITHUB_ENV. This diagnosis and rerun remain unverified.
+
+
+Run 47594638923 created both jobs and passed focused unit tests. Both stopped at the runtime checksum parser (`no properly formatted checksum lines found`), before inference. Use the exact SHA-256 asset digest returned by the GitHub release API for Ollama v0.40.3, https://api.github.com/repos/ollama/ollama/releases/tags/v0.40.3. Keep checksum verification mandatory. New execution pending.

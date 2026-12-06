@@ -43,8 +43,7 @@ jobs:
           cd "$RUNNER_TEMP/pach-ollama"
           base=https://github.com/ollama/ollama/releases/download/v0.40.3
           curl --fail --location --retry 2 "$base/ollama-linux-amd64.tar.zst" -o ollama-linux-amd64.tar.zst
-          curl --fail --location --retry 2 "$base/sha256sum.txt" -o sha256sum.txt
-          grep -E '[ *]ollama-linux-amd64.tar.zst$' sha256sum.txt | sha256sum --check
+          echo "ce6f8b671a699bf1ebafb28d60dbbabf4f37b30b499145fa308a8ba72de021d6  ollama-linux-amd64.tar.zst" | sha256sum --check
           tar --zstd -xf ollama-linux-amd64.tar.zst
           test -x bin/ollama
           echo "$RUNNER_TEMP/pach-ollama/bin" >> "$GITHUB_PATH"
