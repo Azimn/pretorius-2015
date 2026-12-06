@@ -1,0 +1,39 @@
+name: PACH zero inference controls
+on:
+  push:
+    branches:
+      - research/pach-offline-control-01
+    paths:
+      - '.github/workflows/pach-offline.yml'
+      - 'evaluation/pach_offline_control.py'
+      - 'test_pach_offline_control.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Test disabled model paths
+        run: python -m unittest -v test_pach_offline_control test_pach_adaptive
+      - name: Run zero inference cohorts
+        run: |
+          mkdir -p evidence
+          for cohort in 1 2; do
+            for mode in hybrid-offline listening-disabled; do
+              python evaluation/pach_offline_control.py --cohort "$cohort" --mode "$mode" --output "evidence/$mode-$cohort.jsonl"
+            done
+          done
+          python evaluation/pach_compare_summary.py evidence > evidence/summary.json
+          cat evidence/summary.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pach-zero-inference
+          path: evidence/
+          if-no-files-found: warn
