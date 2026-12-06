@@ -1,0 +1,40 @@
+{
+  "organist": [
+    "Good evening, Doctor.",
+    "Would you call yourself partial to music?",
+    "How so?",
+    "I disagree.",
+    "I find a little silence rather uncomfortable.",
+    "If an evening of music is all one has to look forward to, is it such a bad habit?",
+    "Good night."
+  ],
+  "retired_teacher": [
+    "Hello, sir.",
+    "Would you say that obedience is a virtue?",
+    "What makes you say that?",
+    "My best student disagreed with me at every opportunity.",
+    "Do you think ambition is dangerous?",
+    "I am not convinced that an unusual ambition makes its owner interesting.",
+    "Goodbye."
+  ],
+  "bookseller": [
+    "Good evening.",
+    "Are you fond of novels?",
+    "Do go on.",
+    "The author died before he could complete the story.",
+    "What would you like to discuss?",
+    "Let's talk about something else.",
+    "Would you accept a little sherry?",
+    "Good night, sir."
+  ],
+  "colleague": [
+    "Good evening, Doctor.",
+    "Is your reputation important to you?",
+    "Why do you say that?",
+    "I borrowed a mahogany case.",
+    "Can a respectable colleague be right even when you dislike him?",
+    "What was it I borrowed?",
+    "Do you ever get lonely?",
+    "Good night."
+  ]
+}

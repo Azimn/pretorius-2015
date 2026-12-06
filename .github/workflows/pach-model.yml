@@ -1,12 +1,13 @@
-name: PACH real model comparison
+name: PACH authored character comparison
 on:
   push:
     branches:
-      - research/pach-model-evaluation-01
+      - research/pach-character-01
     paths:
       - '.github/workflows/pach-model.yml'
-      - 'pach_continuity.py'
-      - 'test_pach_continuity.py'
+      - 'pach_character.py'
+      - 'test_pach_character.py'
+      - 'evaluation/pach_character_probes.json'
   workflow_dispatch:
 permissions:
   contents: read
@@ -36,7 +37,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Verify regression tests
-        run: python -m unittest -v test_pach test_pach_composed test_pach_continuity
+        run: python -m unittest -v test_pach test_pach_composed test_pach_continuity test_pach_character
       - name: Install pinned CPU inference runtime
         shell: bash
         run: |
@@ -75,11 +76,14 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          for mode in model retrieval hybrid hybrid-composed hybrid-continuity; do
+          for mode in hybrid-continuity hybrid-character; do
             python evaluation/pach_visit.py --mode "$mode" --model "$MODEL" --cases evaluation/pach_probes.json --output "evidence/$mode.jsonl"
           done
-          for mode in hybrid hybrid-composed hybrid-continuity; do
+          for mode in hybrid-continuity hybrid-character; do
             python evaluation/pach_visit.py --mode "$mode" --model "$MODEL" --cases evaluation/pach_composition_holdout.json --output "evidence/holdout-$mode.jsonl"
+          done
+          for mode in hybrid-continuity hybrid-character; do
+            python evaluation/pach_visit.py --mode "$mode" --model "$MODEL" --cases evaluation/pach_character_probes.json --output "evidence/character-$mode.jsonl"
           done
           python evaluation/pach_compare_summary.py evidence > evidence/summary.json
           cat evidence/summary.json
@@ -87,6 +91,6 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: pach-real-model-${{ matrix.label }}
+          name: pach-character-${{ matrix.label }}
           path: evidence/
           if-no-files-found: warn
