@@ -9,3 +9,19 @@ Observed legacy regression: "Do you like music?" -> "Very much. Though I prefer 
 Five actual model-disabled controls compare eight fixed sets and the prior response-contingent two cohorts, four visitors x 30 turns each, 120 per cohort per arm, 1200 adaptive turns planned. All calls asserted zero. Frozen old probes preserved; new integrated probes are author-selected diagnostics, not acceptance. Existing adaptive goals are reused and therefore not fresh independent cohorts. No human quality claims. The workflow runs local Python without downloading Ollama, uploads full traces and summary; unit tests prove routing only. No execution claim before CI completion. Review raw replies rather than counts; score context and character separately. A separate fresh independent acceptance study remains required.
 
 Commands: python -m unittest -v test_pach_integrated; python evaluation/pach_integrated_compare.py --output /tmp/pach-integrated; python evaluation/pach_compare_summary.py /tmp/pach-integrated. Local git DNS failed in current environment; remote connector and CI used instead.
+
+## Verified execution receipt, 2026-12-06
+
+Commit 324dfbeb4d40ef06c44d2112f80062ecd48a132d. CI run https://github.com/Azimn/pretorius-2015/actions/runs/47710759620, job 146275621685, completed successfully: 109 focused tests passed, model-disabled runtime comparison and artifact upload passed. Raw artifact https://github.com/Azimn/pretorius-2015/actions/runs/47710759620/artifacts/16013037521 was downloaded and inspected; ZIP SHA-256 a0a509ceb34d1b95fbd047b3479c9ab3081a3d261624a22d24e91d3bc468e12e. 50 JSONL files, 2395 total runtime turns; 479 per arm, including 240 bounded adaptive turns per arm. All model calls zero. Counts are route=repair only, not semantic success; correction repairs and composed partials are separate.
+
+| Arm | All turns | Generic repairs | Adaptive repairs / 240 |
+|---|---:|---:|---:|
+| Pilot | 479 | 412 | 240 |
+| Legacy | 479 | 344 | 235 |
+| Listening | 479 | 320 | 235 |
+| Standalone dot rejoinder | 479 | 412 | 240 |
+| Integrated | 479 | 287 | 235 |
+
+Integrated diagnostic: 3/29 repairs vs legacy 12/29. Composition holdout: 12/24 repairs for both integrated and legacy. The actual legacy music certainty answer was "Not sufficiently to dispense with the evidence."; integrated "Of my own tastes? Fairly certain." On bereavement with a request for solitude, legacy "Which part do you want my opinion on?"; integrated "I'm sorry. I won't detain you." The candidate answered "Are you a villain?" with "A villain? I should have said a scientist." versus legacy generic repair. It retained recall after reset and actual requested repetition. The new negative preference response and topic release executed. Unrelated compound and quoted cases abstained but did not answer the user's content. This is a useful consolidation, not general conversation competence.
+
+**Failed generalization gate:** 235/240 adaptive turns remained generic repair and the other five were partial composed greetings. A violinist report received "Which part do you want my opinion on?", then "What is it you want to find out?" after a follow-up. Many openings are compound greetings and departures; ordinary reports, social anecdotes, contrast, acknowledgments and implied requests miss narrow whole-turn rules. The adaptive policy itself reacts to failures, so realized prompts diverge. Do not claim 85% responsiveness or measure quality from non-repair counts. Next experiment: author topic-bound responders and limited rejoinders for ordinary declarative reports, with an explicit abstention path, then evaluate on distinct unseen visitor goals. Reuse dot's separate evidence/retraction path for practical/scientific reports. Keep the present 240-turn set as development regression only. Do not add more personality questionnaires. No human ratings or new full-film review. No promotion.
