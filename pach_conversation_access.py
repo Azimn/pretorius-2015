@@ -166,14 +166,14 @@ class ConversationAccessMixin:
             return reply, trace
         recent = {spoken for _, spoken in self.history[-7:-1]}
         hit = choose(raw, old, recent)
-        # The sugar question may follow an actual accepted offer whose
-        # spoken answer omits the noun tea. Never reopen a refused offer.
+        # A preference question can follow an explicit offer of tea even
+        # if the response did not accept it or repeat the subject.
         if hit is None and old in (None, "tea") and re.fullmatch(r"do you take (?:milk|sugar)(?: in it)?", normal(raw)):
             offered = any(r[0] == "tea" and r[2].fullmatch(normal(previous_input)) for r in OPEN)
-            accepted = re.search(r"\b(?:yes|thank you|if you please|agreeable|a little)\b", previous_reply, re.I)
-            refused = re.search(r"\b(?:no|not now|no thank you|rather not|don't|do not|decline)\b", previous_reply, re.I)
-            if offered and accepted and not refused:
-                hit = choose(raw, "tea", recent)
+            if offered:
+                # A question about habitual taste is answerable even if
+                # the earlier offer was declined. No claim of drinking.
+                hit = ("tea_preference", "tea", "Very little sugar, if any. I prefer to taste the tea.")
         # A clarification can follow an earlier unhandled company question,
         # but only its own fully specified wording is sufficient to reopen it.
         if hit is None and not _QUOTED.search(raw) and not inspect_identity(raw):
