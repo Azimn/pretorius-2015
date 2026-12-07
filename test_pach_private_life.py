@@ -36,7 +36,11 @@ class PrivateLifeTests(unittest.TestCase):
 
     def test_earned_disclosure_is_archive_grounded(self):
         self.earn_trust()
-        r,t=self.turn("Are you gay?")
+        _,t=self.turn("Are you gay?")
+        self.assertEqual(t["disclosure"],"guarded")
+        _,t=self.turn("Tell me more.")
+        self.assertEqual(t["disclosure"],"detail")
+        r,t=self.turn("Tell me more.")
         self.assertIn("men",r)
         self.assertEqual(t["disclosure"],"private")
         self.assertIn("E18-003",t["events"])
@@ -70,8 +74,6 @@ class PrivateLifeTests(unittest.TestCase):
         self.assertIsNone(self.v.private_focus)
         self.assertEqual(len(BANK),45)
 
-if __name__ == "__main__":
-    unittest.main()
 
 
 class AssociationTests(unittest.TestCase):
@@ -105,3 +107,6 @@ class AssociationTests(unittest.TestCase):
     def test_quote_does_not_open_association(self):
         _,t=self.v.turn('She said, "I enjoy the theatre."')
         self.assertNotEqual(t["route"],"private_life")
+
+if __name__ == "__main__":
+    unittest.main()

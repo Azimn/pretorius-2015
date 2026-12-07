@@ -181,7 +181,7 @@ class PrivateLifeVisit(OpinionBankVisit):
         associated = False
         if previous and not card and previous.id in ASSOCIATIONS:
             target, cue = ASSOCIATIONS[previous.id]
-            if re.fullmatch(cue, body, re.I) and (previous.id, target) not in self._association_used:
+            if depth > 0 and re.fullmatch(cue, body, re.I) and (previous.id, target) not in self._association_used:
                 self._association_used.add((previous.id, target))
                 card = BANK[target]
                 associated = True
@@ -215,9 +215,16 @@ class PrivateLifeVisit(OpinionBankVisit):
                 return self._speak_private(raw, card, "pressure", "Must we have the same question twice? No.", start)
             layer, pool = "guarded", card.opening
         elif card.gate >= 3 and not associated:
-            # Direct intimate question by an established visitor receives a
-            # relevant admission, not a euphemism that denies the archive.
-            layer, pool = ("private", card.private) if card.private else ("detail", card.detail)
+            # Familiarity alone does not entitle someone to intimate details.
+            # A relevant preceding subject permits a more direct answer; a
+            # cold question opens with discretion even for a familiar visitor.
+            related = previous and (previous.id == card.id or
+                ASSOCIATIONS.get(previous.id, (None,))[0] == card.id or
+                {previous.id, card.id} <= {"love", "orientation", "theodor", "julian", "vienna", "forgotten_affection", "partnership"})
+            if related and depth > 0:
+                layer, pool = ("private", card.private) if card.private else ("detail", card.detail)
+            else:
+                layer, pool = "guarded", card.opening
         else:
             layer, pool = "opening", card.opening
         # An association opens a conversational door; it never jumps straight
