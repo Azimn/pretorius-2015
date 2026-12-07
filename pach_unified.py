@@ -100,7 +100,8 @@ class UnifiedConversationVisit(ErrandReconsiderMixin, EvidenceReturnMixin,
         route=trace.get("route")
         # Never replace substantive or guarded responses. A positive taste
         # response can be augmented, not discarded. Unknown inputs abstain.
-        if route not in {"repair","authored_preference"}:
+        safe_acquaintance = route=="habit" and trace.get("retrieved")==["habit:public_acquaintance"] and not trace.get("unhandled")
+        if route not in {"repair","authored_preference"} and not safe_acquaintance:
             return reply,trace
         move=initiative_candidate(raw,previous,self._initiative_used | self._gambits_used | self._declined,
                                   n-self._initiative_last)
@@ -110,7 +111,7 @@ class UnifiedConversationVisit(ErrandReconsiderMixin, EvidenceReturnMixin,
         if route!="repair":
             if follow or reply.endswith("?"):
                 return reply,trace
-            line=reply+" "+line
+            line=reply+" "+("Tell me, what occupies your time?" if safe_acquaintance else line)
         if line in {s for _,s in self.history[:-1]}:
             return reply,trace
         self.history[-1]=(raw,line)
@@ -118,8 +119,9 @@ class UnifiedConversationVisit(ErrandReconsiderMixin, EvidenceReturnMixin,
         if not follow:
             self._initiative_used.add(key)
             self._initiative_last=n
+        requested=bool(_YIELD_PUBLIC.fullmatch(clean(raw)))
         trace.update(route="initiative_rejoinder" if follow else "authored_initiative",
                      retrieved=["initiative:"+key],superseded_route=route,
                      reason="bounded public conversational opportunity",
-                     covered=[0],unhandled=[],initiative_kind="followup" if follow else "volunteered")
+                     covered=[0],unhandled=[],initiative_kind="followup" if follow else "requested" if requested else "volunteered")
         return line,trace
