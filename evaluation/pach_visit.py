@@ -22,12 +22,12 @@ from pach_individual import INDIVIDUAL, IndividualVisit
 from pach_film_opinions import FILM_OPINIONS, FilmOpinionVisit
 from pach_opinions500 import OPINIONS500, OpinionBankVisit, VERSATILE, VersatileOpinionVisit
 from pach_private_life import PRIVATE_LIFE, PrivateLifeVisit
-from pach_unified import UNIFIED, UnifiedConversationVisit, CONVERSATION_ACCESS, ConversationAccessVisit, INITIATIVE, InitiativeVisit
+from pach_unified import UNIFIED, UnifiedConversationVisit, CONVERSATION_ACCESS, ConversationAccessVisit, INITIATIVE, InitiativeVisit, NARRATIVE, NarrativeVisit
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE, OFFLINE, ORDINARY, HABITS, OBSERVATION, REFERENCE, INDIVIDUAL, FILM_OPINIONS, OPINIONS500, VERSATILE, PRIVATE_LIFE, UNIFIED, CONVERSATION_ACCESS, INITIATIVE), default=CONVERSATION_ACCESS, help="Default: newcomer conversational access candidate; other modes remain research controls.")
+    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE, OFFLINE, ORDINARY, HABITS, OBSERVATION, REFERENCE, INDIVIDUAL, FILM_OPINIONS, OPINIONS500, VERSATILE, PRIVATE_LIFE, UNIFIED, CONVERSATION_ACCESS, INITIATIVE, NARRATIVE), default=CONVERSATION_ACCESS, help="Default: newcomer conversational access candidate; other modes remain research controls.")
     parser.add_argument("--model", default="gemma2:2b")
     parser.add_argument("--model-port", type=int, default=11434)
     parser.add_argument("--native-port", type=int, default=1025)
@@ -52,7 +52,8 @@ def main():
                            CharacterVisit if args.mode == CHARACTER_MODE else
                            ContinuityVisit if args.mode == CONTINUITY_MODE else
                            ComposedVisit if args.mode in COMPOSED_MODES else Visit)
-            visit = (InitiativeVisit(Individual(), visitor) if args.mode == INITIATIVE else
+            visit = (NarrativeVisit(Individual(), visitor) if args.mode == NARRATIVE else
+                     InitiativeVisit(Individual(), visitor) if args.mode == INITIATIVE else
                      ConversationAccessVisit(Individual(), visitor) if args.mode == CONVERSATION_ACCESS else
                      UnifiedConversationVisit(Individual(), visitor) if args.mode == UNIFIED else
                      PrivateLifeVisit(Individual(), visitor) if args.mode == PRIVATE_LIFE else
