@@ -301,6 +301,7 @@ class PrivateLifeVisit(OpinionBankVisit):
         return next((s for s in ordered if s not in recent), ordered[0])
 
     def _speak_private(self, raw, card, layer, line, start, depth=0):
+        self.initiative.clear()
         self.bank_topic = self.film_active = self.habit = self.ordinary_topic = None
         self.reference_focus = self.observations = self.dispute = self._last_gambit = None
         self._quiet_available = False

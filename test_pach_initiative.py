@@ -42,8 +42,20 @@ class InitiativeTests(unittest.TestCase):
         self.assertNotEqual(t["route"],"initiative")
         _,t=self.v.turn('He said, "Choose a subject."')
         self.assertNotEqual(t["route"],"initiative")
+    def test_specific_rejoinders(self):
+        self.v.turn("Choose a subject.")
+        r,t=self.v.turn("What did she use?")
+        self.assertIn("Torn scraps",r)
+        self.assertTrue(t["initiative_act"].startswith("initiative.local."))
+        self.assertEqual(t["calls"],0)
+    def test_story_request_clears_initiative(self):
+        self.v.turn("Choose a subject.")
+        _,t=self.v.turn("Tell me a story.")
+        self.assertIsNone(self.v.initiative.active)
+        self.assertEqual(t["route"],"private_life")
     def test_inventory(self):
         self.assertEqual(inventory()["initiative_openings"],41)
         self.assertEqual(inventory()["initiative_local_branches"],164)
+        self.assertEqual(inventory()["initiative_specific_rejoinders"],56)
 if __name__=="__main__":
     unittest.main()

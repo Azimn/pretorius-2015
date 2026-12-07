@@ -11,6 +11,9 @@ if len(BY_TOPIC)!=len(THREADS):
 if any(not all(isinstance(r[k],str) and r[k].strip() for k in
                ("id","topic","opening","interest","reason","challenge","ending")) for r in THREADS):
     raise ValueError("empty initiative speech")
+LOCAL=tuple((r["id"],r["topic"],re.compile(r["pattern"],re.I),r["reply"]) for r in json.loads((PATH.parent/"initiative_local.json").read_text(encoding="utf-8")))
+if any(topic not in BY_TOPIC for _,topic,_,_ in LOCAL):
+    raise ValueError("unknown initiative local topic")
 INVITE=re.compile(r"(?:choose a subject|you choose|your turn to choose|what (?:would you like|do you want|would you care) to talk about|what shall we discuss|the conversation is yours|i have nothing else to say|i'm at a loss for a subject|tell me something interesting|say something interesting)",re.I)
 CHANGE=re.compile(r"(?:can we change (?:the )?subject|let(?:'s| us) talk about something else|another subject(?: please)?|something else(?: please)?|let(?:'s| us) discuss something else)",re.I)
 INTEREST=re.compile(r"(?:interesting|how interesting|how very interesting|that's interesting|that is interesting|really|go on|do go on|tell me more|what happened next|and then|what else|i see|quite|indeed|i hadn't thought of that)",re.I)
@@ -22,7 +25,7 @@ DECLINE=re.compile(r"(?:i(?:'d| would) rather not(?: discuss (?:that|it))?|not t
 SOFT=re.compile(r"(?:interesting|how interesting|that's interesting|that is interesting|i see|really|indeed)",re.I)
 
 def inventory():
-    return {"initiative_openings":len(THREADS),"initiative_local_branches":len(THREADS)*4}
+    return {"initiative_openings":len(THREADS),"initiative_local_branches":len(THREADS)*4,"initiative_specific_rejoinders":len(LOCAL)}
 
 class Initiative:
     def __init__(self):
@@ -67,6 +70,10 @@ class Initiative:
                 return self.emit(visit,raw,row,"opening",row["opening"],start)
             return self.emit(visit,raw,None,"exhausted","We have covered a remarkable amount of ground. I should be quite content to sit for a little while.",start)
         if old:
+            for ident,topic,pattern,line in LOCAL:
+                if topic==old["topic"] and ident not in self.acts and pattern.fullmatch(body):
+                    self.acts.add(ident)
+                    return self.emit(visit,raw,old,ident,line,start)
             act="interest" if INTEREST.fullmatch(body) else "reason" if WHY.fullmatch(body) else "challenge" if CHALLENGE.fullmatch(body) else None
             if act:
                 if act not in self.acts:
