@@ -92,6 +92,7 @@ FOCUS = (
 from pach_everyday_packets import build, PREVIOUS
 from pach_social_continuations import continuation as social_continuation
 from pach_reviewed_packets import packet_reply
+from pach_turn_followthrough import reading_reply, independent_moves
 
 EXTRA_OPEN, EXTRA_FOLLOW = build(rule)
 COMPANY_CLARIFY = FOLLOW[-1]
@@ -159,6 +160,34 @@ class ConversationAccessMixin:
         previous_reply = self.history[-1][1] if self.history else ""
         previous_input = self.history[-1][0] if self.history else ""
         reply, trace = super().turn(text)
+        # Preserve independent practical requests even when a higher
+        # priority parent handled only another clause. Never modify guarded
+        # or substantive private/evidence routes.
+        route = trace.get("route")
+        if (route in {"habit", "opinion_social", "opinion500", "ordinary_reaction"}
+                and trace.get("calls") == 0 and self.history and self.history[-1] == (raw, reply)):
+            omitted = trace.get("unhandled", [])
+            recent = {s for _, s in self.history[-7:-1]}
+            recovered = independent_moves(raw, omitted, recent)
+            if recovered:
+                spoken = reply
+                # Remove only a known stock disclaimer, and only when all
+                # previously unhandled questions are now covered.
+                covered = set(trace.get("covered", [])) | {i for i, _, _ in recovered}
+                from pach_habits import clauses
+                parts = clauses(raw)
+                remaining = [i for i in range(len(parts)) if i not in covered]
+                if not any(parts[i].endswith("?") for i in remaining):
+                    for suffix in (" As to the other question, I haven't an answer for you.",
+                                   " I can't answer that question as it stands.",
+                                   " I haven't an answer to the other question."):
+                        if spoken.endswith(suffix):
+                            spoken = spoken[:-len(suffix)]
+                            break
+                reply = spoken + " " + " ".join(s for _, _, s in recovered)
+                self.history[-1] = (raw, reply)
+                trace.update(covered=sorted(covered), unhandled=remaining,
+                             composed_public_moves=[k for _, k, _ in recovered])
         if trace.get("route") != "repair" or trace.get("calls") != 0:
             self.access_repairs = 0
             self.access_focus = None
@@ -196,6 +225,26 @@ class ConversationAccessMixin:
             hit = social_continuation(normal(raw), previous_reply, recent)
         if hit is None and not _QUOTED.search(raw) and not inspect_identity(raw):
             hit = packet_reply(raw, previous_input, previous_reply, recent)
+        if hit is None:
+            hit = reading_reply(raw, previous_reply)
+        if hit is None and not inspect_identity(raw) and not _QUOTED.search(raw):
+            from pach_habits import clauses
+            parts = clauses(raw)
+            recovered = independent_moves(raw, range(len(parts)), recent)
+            if recovered:
+                covered = {i for i, _, _ in recovered}
+                remaining = [i for i in range(len(parts)) if i not in covered]
+                line = " ".join(s for _, _, s in recovered)
+                if any(parts[i].endswith("?") for i in remaining):
+                    line += " I haven't an answer to the other question."
+                self.access_focus = None
+                self.access_repairs = 0
+                self.history[-1] = (raw, line)
+                trace.update(route="conversation_access", reason="independent public moves",
+                             retrieved=["access:composed:" + k for _, k, _ in recovered],
+                             covered=sorted(covered), unhandled=remaining,
+                             superseded_route="repair")
+                return line, trace
         if hit and answer_licensed(hit[0], raw, previous_reply):
             key, target, line = hit
             self.access_focus = None if key in {"grief_close", "visitor_departure", "silence_follow"} else target

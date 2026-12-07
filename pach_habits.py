@@ -152,7 +152,7 @@ def recognize(text, last):
         if greeting not in ("good morning","good afternoon","good evening"):
             greeting = "Good evening"
         return m("welcome",greeting.capitalize()+". Do come in.",score=20)
-    if _CLOSER.fullmatch(body):
+    if _CLOSER.fullmatch(body) or re.fullmatch(r"i (?:must|should|ought to|had better|need to) (?:go|leave|be going|be off|get home|head home)(?: before (?:i|it|the|my|we) [a-z' ]{1,70}| now| soon)?", body, re.I):
         return m("parting",*_COURTESY["parting"],score=82)
     if _THANKS.fullmatch(body):
         return m("thanks",*_COURTESY["thanks"],score=35)
