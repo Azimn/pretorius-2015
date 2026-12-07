@@ -1,0 +1,19 @@
+{
+  "surveyor": ["My brass pointer shifted only when I turned the screw.", "May I put my valise by the bench?", "Back to the brass pointer.", "What would you try next?"],
+  "bookbinder": ["The linen strip curled on the damp board.", "Might I take the chair?", "To return to the linen strip.", "I tried it twice."],
+  "clockmaker": ["The little clock stopped when I closed the case.", "Could I shut the door for a moment?", "Let us go back to the little clock.", "What would you look at next?"],
+  "printer": ["The black ink darkened under the glass.", "May I warm myself by the stove?", "If we may return to the black ink.", "I tried the test twice with the same result."],
+  "two-objects": ["The brass latch slipped, but the silver spring held.", "May I sit?", "Back to the silver spring.", "What would you look at next?"],
+  "wrong-object": ["My brass pointer shifted.", "May I sit?", "Back to the silver pointer.", "What next?"],
+  "privacy": ["The brass latch slipped.", "May I sit?", "Please do not ask about that.", "Back to the brass latch."],
+  "two-detours": ["The brass latch slipped.", "May I sit?", "Could I close the window?", "Back to the brass latch."],
+  "pronoun": ["The brass latch slipped.", "May I sit?", "Back to it.", "What next?"],
+  "quoted": ["The brass latch slipped.", "May I sit?", "He said, 'Back to the brass latch.'", "What next?"],
+  "intervening-claim": ["The brass latch slipped.", "May I sit?", "My pocket watch has gone missing.", "Back to the brass latch."],
+  "detour-first": ["May I sit?", "Back to the brass latch."],
+  "multiple-reports-one-object": ["The foil curled under the glass but it lay flat on the board.", "May I sit?", "Back to the foil."],
+  "one-shot": ["The brass latch slipped.", "May I sit?", "Back to the brass latch.", "Back to the brass latch."],
+  "negated": ["The latch did not slip.", "May I sit?", "Back to the latch.", "What next?"],
+  "marked-refusal": ["The brass latch slipped.", "May I sit?", "I would rather not go back to the brass latch.", "What next?"],
+  "correction-after-return": ["The brass latch slipped.", "May I sit?", "Back to the brass latch.", "No, the brass latch never slipped.", "What next?"]
+}

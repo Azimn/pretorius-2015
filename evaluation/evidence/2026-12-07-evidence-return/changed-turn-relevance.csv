@@ -1,0 +1,19 @@
+visitor,turn,visitor_input,baseline_relevance,candidate_relevance,reason
+surveyor,3,Back to the brass pointer.,miss,full,Names the previously reported observation without making it a world fact
+surveyor,4,What would you try next?,miss,full,Uses the named subject or properly distinguishes a repeated trial from a repeated result
+bookbinder,3,To return to the linen strip.,miss,full,Names the previously reported observation without making it a world fact
+bookbinder,4,I tried it twice.,miss,full,Uses the named subject or properly distinguishes a repeated trial from a repeated result
+clockmaker,3,Let us go back to the little clock.,miss,full,Names the previously reported observation without making it a world fact
+clockmaker,4,What would you look at next?,miss,full,Uses the named subject or properly distinguishes a repeated trial from a repeated result
+printer,3,If we may return to the black ink.,miss,full,Names the previously reported observation without making it a world fact
+printer,4,I tried the test twice with the same result.,miss,full,Uses the named subject or properly distinguishes a repeated trial from a repeated result
+two-objects,3,Back to the silver spring.,miss,full,Names the previously reported observation without making it a world fact
+two-objects,4,What would you look at next?,miss,full,Uses the named subject or properly distinguishes a repeated trial from a repeated result
+multiple-reports-one-object,3,Back to the foil.,miss,full,Names the previously reported observation without making it a world fact
+one-shot,3,Back to the brass latch.,miss,full,Names the previously reported observation without making it a world fact
+one-shot,4,Back to the brass latch.,miss,miss,Second bookmark request does not restore the consumed bookmark; generic repair wording differs
+negated,3,Back to the latch.,miss,full,Names the previously reported observation without making it a world fact
+negated,4,What next?,miss,partial,Addresses the negative account but incorrectly says neither for a single report
+correction-after-return,3,Back to the brass latch.,miss,full,Names the previously reported observation without making it a world fact
+correction-after-return,4,"No, the brass latch never slipped.",miss,full,Uses the named subject or properly distinguishes a repeated trial from a repeated result
+correction-after-return,5,What next?,miss,partial,Addresses the negative account but incorrectly says neither for a single report
