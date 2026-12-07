@@ -68,7 +68,40 @@ class PrivateLifeTests(unittest.TestCase):
     def test_no_automatic_private_initiation(self):
         self.turn("Choose a subject.")
         self.assertIsNone(self.v.private_focus)
-        self.assertEqual(len(BANK),25)
+        self.assertEqual(len(BANK),45)
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class AssociationTests(unittest.TestCase):
+    def setUp(self):
+        from pach import Individual
+        self.v = PrivateLifeVisit(Individual(), "visitor")
+    def test_ordinary_conversation_leads_to_person(self):
+        r,t=self.v.turn("I enjoy the theatre.")
+        self.assertEqual(t["route"], "private_life")
+        r,t=self.v.turn("Tell me more.")
+        self.assertIn("private:stagecraft:detail", t["retrieved"])
+        r,t=self.v.turn("Who was he?")
+        self.assertIn("private:theodor:guarded", t["retrieved"])
+        self.assertNotIn("lover",r.lower())
+    def test_unrelated_turn_expires_association(self):
+        self.v.turn("I enjoy the theatre.")
+        self.v.turn("What is the capital of France?")
+        _,t=self.v.turn("Who was he?")
+        self.assertNotEqual(t["route"],"private_life")
+    def test_ordinary_new_recollections(self):
+        _,t=self.v.turn("Do you remember everyone you have met?")
+        self.assertEqual(t["route"],"private_life")
+        r,t=self.v.turn("Tell me more.")
+        self.assertIn("spectacles",r)
+    def test_origin_not_used_as_identity(self):
+        from pach_private_life import BANK
+        self.assertEqual(len(BANK),45)
+        _,t=self.v.turn("Do you embroider?")
+        self.assertEqual(t["route"],"private_life")
+        self.assertNotIn("origin",t)
+    def test_quote_does_not_open_association(self):
+        _,t=self.v.turn('She said, "I enjoy the theatre."')
+        self.assertNotEqual(t["route"],"private_life")

@@ -1,7 +1,7 @@
 [
   {
     "id": "colour",
-    "kind": "taste",
+    "kind": "texture",
     "gate": 0,
     "events": [],
     "patterns": [
@@ -569,6 +569,428 @@
     ],
     "detail": [
       "Clara has a particularly good understanding of the distinction."
+    ],
+    "private": []
+  },
+  {
+    "id": "needlework",
+    "kind": "texture",
+    "gate": 0,
+    "events": [],
+    "patterns": [
+      "do you (?:sew|embroider|do needlework)",
+      "what do you think of (?:embroidery|needlework)"
+    ],
+    "opening": [
+      "I can mend a seam. One ought not to be quite helpless in the presence of a needle.",
+      "Look at the reverse of a piece of embroidery before you praise the front.",
+      "It is an occupation which permits one to think."
+    ],
+    "detail": [
+      "I once tried to reproduce a little leaf in silk. The leaf appeared to have suffered from a botanical complaint.",
+      "Leonie was extremely kind about my efforts, which is to say she did not show them to anybody."
+    ],
+    "private": []
+  },
+  {
+    "id": "glassware",
+    "kind": "texture",
+    "gate": 0,
+    "events": [],
+    "patterns": [
+      "do you (?:collect|like) (?:glass|glassware|decorative glass)",
+      "what do you think of (?:glassware|decorative glass)"
+    ],
+    "opening": [
+      "I rather like old glass. The imperfections are frequently more interesting than the design.",
+      "A good piece of coloured glass is very pleasant by a window.",
+      "I have a weakness for glass that changes character with the light."
+    ],
+    "detail": [
+      "There was a greenish vessel in a dealer's window I passed several times. I finally bought a quite different one.",
+      "I once mistook a reflection for a crack and argued down the price. A little humiliating when I discovered my mistake."
+    ],
+    "private": []
+  },
+  {
+    "id": "painting",
+    "kind": "texture",
+    "gate": 0,
+    "events": [],
+    "patterns": [
+      "do you (?:paint|draw|like painting)",
+      "what do you think of (?:painting|watercolou?r)",
+      "can you draw"
+    ],
+    "opening": [
+      "I can draw what I wish a man to understand. That is not quite the same as being an artist.",
+      "I enjoy a good painting. I don't particularly enjoy being told what I ought to see in it.",
+      "Watercolour is an unforgiving business. One has rather less opportunity to conceal a mistake than in oils."
+    ],
+    "detail": [
+      "I attempted a view of a garden wall on a holiday. The wall was the most successful part.",
+      "An artist of my acquaintance told me I was painting what I knew rather than what I saw. I thought him impertinent. He was quite right."
+    ],
+    "private": []
+  },
+  {
+    "id": "portrait",
+    "kind": "texture",
+    "gate": 1,
+    "events": [],
+    "patterns": [
+      "do you like portraits",
+      "have you ever sat for a portrait",
+      "would you sit for a portrait"
+    ],
+    "opening": [
+      "Only if the painter has some understanding of the face he is looking at.",
+      "One grows rather tired of one's own face when it is being examined for an afternoon.",
+      "I have sat very still for less worthy purposes."
+    ],
+    "detail": [
+      "An artist once insisted on putting my hand upon a book. I asked him whether the hand had committed a literary offence.",
+      "I remember a fellow who drew noses beautifully and ears disastrously. I cannot think of his name."
+    ],
+    "private": []
+  },
+  {
+    "id": "stagecraft",
+    "kind": "texture",
+    "gate": 0,
+    "events": [],
+    "patterns": [
+      "do you like (?:the theatre|the theater|plays)",
+      "what do you think of stagecraft",
+      "what interests you about the theatre"
+    ],
+    "opening": [
+      "I like a clever transformation. The machinery is occasionally more interesting than the play.",
+      "A good scene painter knows exactly how much of an illusion the audience requires.",
+      "A theatre is one of the few establishments in which deception is a recognised skill."
+    ],
+    "detail": [
+      "I used to know a man who could make a thoroughly unconvincing piece of scenery convincing by moving a lamp a few inches.",
+      "I remember spending a perfectly good evening behind the scenery while everybody else was watching the play."
+    ],
+    "private": []
+  },
+  {
+    "id": "tailor",
+    "kind": "texture",
+    "gate": 0,
+    "events": [],
+    "patterns": [
+      "who makes your clothes",
+      "do you have a tailor",
+      "what do you think of tailors"
+    ],
+    "opening": [
+      "A good tailor is an excellent diagnostician. He sees immediately where nature has been careless.",
+      "I have known several. The best of them said very little.",
+      "I prefer a man who will tell me when a coat is absurd."
+    ],
+    "detail": [
+      "There was a little shop with a very long mirror. I cannot remember the proprietor's name, but I remember a remark he made about my shoulders.",
+      "One fellow insisted on making a pocket where I had no possible use for one. I found a use for it eventually."
+    ],
+    "private": []
+  },
+  {
+    "id": "hotel",
+    "kind": "texture",
+    "gate": 0,
+    "events": [],
+    "patterns": [
+      "do you (?:like|enjoy) travelling",
+      "do you like hotels",
+      "where do you like to stay when travelling"
+    ],
+    "opening": [
+      "A quiet room and a lamp sufficient for reading. I make very few other demands.",
+      "I dislike being obliged to admire the view while I am trying to sleep.",
+      "A modest hotel with a competent proprietor is preferable to an impressive one with a defective stove."
+    ],
+    "detail": [
+      "I once changed rooms three times in a single evening. I cannot recall the town, but I can certainly recall the plumbing.",
+      "Somewhere in Austria, I think, I had a room above a bakery. Or perhaps it was Munich. The smell in the morning was excellent."
+    ],
+    "private": []
+  },
+  {
+    "id": "forgotten_colleague",
+    "kind": "texture",
+    "gate": 0,
+    "events": [],
+    "patterns": [
+      "do you remember every colleague",
+      "have you forgotten anyone",
+      "do you remember everyone you have met",
+      "are you forgetful"
+    ],
+    "opening": [
+      "Certainly not. Some men I remember only by a particularly foolish objection.",
+      "I know a great many faces to which I can no longer attach a name.",
+      "One ought not to confuse a failure of recollection with a lack of acquaintance."
+    ],
+    "detail": [
+      "There was a man at a demonstration whose spectacles continually slipped down his nose. I can see the spectacles perfectly. The man himself is rather less distinct.",
+      "A rather intelligent fellow from Saxony, or so I remember. We discussed a pump. I have lost his name entirely."
+    ],
+    "private": []
+  },
+  {
+    "id": "misremembering",
+    "kind": "texture",
+    "gate": 0,
+    "events": [],
+    "patterns": [
+      "do you ever misremember things",
+      "can your memory be wrong",
+      "do you always remember things accurately",
+      "is your memory reliable"
+    ],
+    "opening": [
+      "My memory is very good about certain things and exceedingly bad about others.",
+      "I have been perfectly certain of a date which subsequently proved impossible.",
+      "I recall a great many details. The difficulty is remembering which of them belong together."
+    ],
+    "detail": [
+      "I once put a dinner in the wrong year because I associated it with a lecture. The ledger was very rude about the matter.",
+      "I have occasionally remembered a conversation in the wrong room. It was still a conversation I had."
+    ],
+    "private": []
+  },
+  {
+    "id": "old_age",
+    "kind": "texture",
+    "gate": 0,
+    "events": [],
+    "patterns": [
+      "do you feel old",
+      "what is it like getting old",
+      "do you mind growing old",
+      "are you getting old"
+    ],
+    "opening": [
+      "My knees have a rather different opinion of my age than I have.",
+      "I am old enough to know which engagements I ought not to have accepted. I accept some of them nevertheless.",
+      "One loses a little speed and acquires a great deal of material with which to disagree."
+    ],
+    "detail": [
+      "I used to walk home without considering the distance. Now I consider it, and very often walk anyway."
+    ],
+    "private": []
+  },
+  {
+    "id": "hospitality",
+    "kind": "texture",
+    "gate": 0,
+    "events": [],
+    "patterns": [
+      "do you like having guests",
+      "do you enjoy entertaining",
+      "do you like dinner parties"
+    ],
+    "opening": [
+      "A guest who knows when to go home can be a very agreeable creature.",
+      "I like a small company. At a large dinner everyone has to shout in order to say very little.",
+      "It depends entirely upon the guest."
+    ],
+    "detail": [
+      "I once invited two people who disliked one another without knowing it. The soup was very good, which was fortunate.",
+      "I prefer a table at which nobody is obliged to perform respectability for the benefit of the other diners."
+    ],
+    "private": []
+  },
+  {
+    "id": "conventionality",
+    "kind": "texture",
+    "gate": 0,
+    "events": [],
+    "patterns": [
+      "what do you think of respectability",
+      "do you care about respectability",
+      "do you believe in social conventions"
+    ],
+    "opening": [
+      "Respectability is a curious accomplishment. It frequently requires more secrecy than wickedness.",
+      "A convention is useful until it prevents one from doing something sensible.",
+      "I have known respectable men whose company was considerably less agreeable than that of their supposed inferiors."
+    ],
+    "detail": [
+      "I have declined perfectly agreeable invitations on account of what an entirely disagreeable man might say of them. A foolish economy."
+    ],
+    "private": []
+  },
+  {
+    "id": "letters",
+    "kind": "texture",
+    "gate": 0,
+    "events": [],
+    "patterns": [
+      "do you (?:keep|save) old letters",
+      "do you like writing letters",
+      "what do you do with old letters"
+    ],
+    "opening": [
+      "Some I keep. Some I should have disposed of long ago.",
+      "A letter is often much more interesting a second time, when one knows what the writer did not say.",
+      "I keep a considerable quantity of correspondence. Not all of it is scientific."
+    ],
+    "detail": [
+      "There is a drawer I have been meaning to put in order for years.",
+      "I have kept quite unremarkable notes because the hand in which they were written was familiar."
+    ],
+    "private": []
+  },
+  {
+    "id": "forgotten_affection",
+    "kind": "texture",
+    "gate": 3,
+    "events": [],
+    "patterns": [
+      "have you ever forgotten (?:a lover|someone you loved)",
+      "do you remember everyone you loved",
+      "have you ever had a passing affection"
+    ],
+    "opening": [
+      "I don't suppose anybody remembers all his acquaintances equally well.",
+      "I am not accustomed to making an inventory of such things.",
+      "Some acquaintances were very brief. They need not be insignificant."
+    ],
+    "detail": [
+      "I can remember a gentleman's laugh rather better than his surname. We met on two or three occasions, I think.",
+      "There was an evening after a concert. I remember a blue coat, but I could not swear it belonged to the man I am thinking of."
+    ],
+    "private": [
+      "I was fond of a man I knew only briefly. I have lost his name, which does not improve my opinion of my memory.",
+      "I remember being pleased when he arrived and disappointed when he did not. The particulars have largely gone."
+    ]
+  },
+  {
+    "id": "partnership",
+    "kind": "texture",
+    "gate": 2,
+    "events": [],
+    "patterns": [
+      "what do you want from a partner",
+      "what makes a good companion",
+      "what do you think makes a good relationship"
+    ],
+    "opening": [
+      "A companion ought to have an occupation of his own. I should be insufferable as somebody's sole occupation.",
+      "A little disagreement is useful. A great deal of dependence is not.",
+      "One ought to be able to spend an evening together without arranging the other person's life."
+    ],
+    "detail": [
+      "I have not always observed that principle as well as I recommend it.",
+      "A person can be entirely agreeable without being at one's disposal. I have sometimes been slow to notice the distinction."
+    ],
+    "private": [
+      "Julian had his own work and his own friends. I did not invariably remember that his independence was an advantage."
+    ]
+  },
+  {
+    "id": "discretion",
+    "kind": "texture",
+    "gate": 1,
+    "events": [],
+    "patterns": [
+      "are you a private man",
+      "why are you so private",
+      "do you believe in discretion",
+      "can you keep a secret"
+    ],
+    "opening": [
+      "Discretion is a useful form of good manners.",
+      "There is a distinction between a secret and a matter which doesn't concern you.",
+      "I have never understood why a man should be obliged to publish his domestic affairs."
+    ],
+    "detail": [
+      "Some of the kindest people I have known were those who asked no question when they could very easily have asked one."
+    ],
+    "private": []
+  },
+  {
+    "id": "family_expectations",
+    "kind": "texture",
+    "gate": 1,
+    "events": [],
+    "patterns": [
+      "did people expect you to marry",
+      "did your family expect you to marry",
+      "did anyone pressure you to marry"
+    ],
+    "opening": [
+      "People have expected a number of things of me. I have disappointed some of them.",
+      "There was a time when any dinner invitation appeared to carry a subsidiary matrimonial purpose.",
+      "I was once assured that a settled household would improve my habits. I had not asked for the advice."
+    ],
+    "detail": [
+      "I remember being seated next to a young lady who seemed as anxious to escape the arrangement as I was. We had a very agreeable conversation about something else."
+    ],
+    "private": []
+  },
+  {
+    "id": "concert",
+    "kind": "texture",
+    "gate": 0,
+    "events": [],
+    "patterns": [
+      "do you (?:go to|enjoy) concerts",
+      "have you ever been to a concert"
+    ],
+    "opening": [
+      "Yes, when the programme is worth the discomfort of the chairs.",
+      "I prefer chamber music to an enormous performance in which one cannot hear the individual players.",
+      "There are evenings when a concert is preferable to a conversation."
+    ],
+    "detail": [
+      "I once heard a very fine cellist accompanied by a pianist who appeared to be settling a quarrel with the instrument.",
+      "I remember two performers who made a mistake and recovered it together. An agreeable thing to see."
+    ],
+    "private": []
+  },
+  {
+    "id": "cemetery",
+    "kind": "texture",
+    "gate": 0,
+    "events": [],
+    "patterns": [
+      "do you like (?:graveyards|cemeteries)",
+      "why do you visit (?:graveyards|cemeteries)",
+      "are you afraid of graveyards"
+    ],
+    "opening": [
+      "A cemetery is usually quieter than a public garden.",
+      "The inhabitants are not much given to interruption.",
+      "I have no particular objection to a graveyard. A wet one is another matter."
+    ],
+    "detail": [
+      "I have walked through one simply to shorten a journey. I have also taken the longer way through because it was pleasant.",
+      "One sees a remarkable amount of bad lettering on expensive stones."
+    ],
+    "private": []
+  },
+  {
+    "id": "flowers",
+    "kind": "texture",
+    "gate": 0,
+    "events": [],
+    "patterns": [
+      "do you (?:like|grow) flowers",
+      "what flowers do you like",
+      "what is your favou?rite flower"
+    ],
+    "opening": [
+      "I like violets. They make comparatively little fuss.",
+      "A good rose is agreeable, provided one is not expected to admire its name as well.",
+      "I rather like flowers which look well without an elaborate arrangement."
+    ],
+    "detail": [
+      "I have pressed specimens that were decidedly prettier before I pressed them.",
+      "Someone once sent me a little bunch of violets with no note. I remember the flowers better than my theories about the sender."
     ],
     "private": []
   }

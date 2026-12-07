@@ -1,4 +1,4 @@
-"""Opt-in, authored private biography. No model calls or invented recall at runtime."""
+"""One offline character repertoire: ordinary life, association and selective disclosure."""
 from dataclasses import dataclass
 from pathlib import Path
 from types import MappingProxyType
@@ -57,6 +57,44 @@ def load_bank():
     return MappingProxyType(cards)
 
 BANK = load_bank()
+
+# A cue is an invitation to continue the current subject, not an identity query.
+# Associations are available regardless of where the authors acquired an idea.
+ASSOCIATIONS = {
+    "stagecraft": ("theodor", r"(?:who was (?:he|that|the man)|what was his name|did you know (?:a|that) scene painter|who taught you that)"),
+    "painting": ("stagecraft", r"(?:did you know any artists|did you ever work in a theatre|who was the artist)"),
+    "portrait": ("photograph", r"(?:did you ever have a photograph taken|did you sit with anyone|what about photographs)"),
+    "letters": ("theodor", r"(?:whose letters|who wrote to you|who was the correspondent)"),
+    "glassware": ("julian", r"(?:did you know a glassmaker|who helped you with the glass|who made your instruments)"),
+    "concert": ("forgotten_affection", r"(?:did you go with anyone|who accompanied you|did you meet anyone there)"),
+    "partnership": ("julian", r"(?:did you have such a companion|who was your companion|anyone in particular)"),
+    "conventionality": ("family_expectations", r"(?:did that happen to you|did people expect you to marry|what did they expect of you)"),
+    "family_expectations": ("marriage", r"(?:did you want to marry|did you ever marry|were you married)"),
+    "theodor": ("sunday", r"(?:why did he leave|what happened to him|why did you part)"),
+    "julian": ("vienna", r"(?:did you visit him|did you ever stay with him|what happened in vienna)"),
+    "discretion": ("law", r"(?:why was discretion necessary|were you afraid of the law|what about the law)"),
+}
+# Plain conversational statements, not only interrogation. No topic is picked
+# merely because a word appears inside a command or a quotation.
+REMARKS = (
+    ("stagecraft", r"i (?:like|enjoy|love) (?:the theatre|the theater|stagecraft)"),
+    ("painting", r"i (?:like|enjoy|love) (?:painting|drawing|watercolou?rs?)"),
+    ("concert", r"i (?:like|enjoy|love) (?:concerts|chamber music)"),
+    ("letters", r"i (?:keep|save) (?:old |my )?letters"),
+    ("needlework", r"i (?:like|enjoy|do) (?:needlework|embroidery)"),
+    ("glassware", r"i (?:collect|like|enjoy) (?:old |coloured |colored )?glass(?:ware)?"),
+    ("misremembering", r"i (?:forget names|have a terrible memory|can't remember names)"),
+    ("old_age", r"(?:i am getting old|i'm getting old|getting old is difficult)"),
+    ("conventionality", r"(?:people are so conventional|i dislike social conventions|respectability is overrated)"),
+)
+DATES = {
+    "hotel": ("Somewhere in the eighties, I think. I may be confusing two journeys.", "I cannot put a year to it. The bakery is much more distinct."),
+    "forgotten_affection": ("It was a long time ago. Before the turn of the season, I think, but I couldn't tell you which year.", "I should have to remember which concert it was first."),
+    "theodor": ("In the sixties, when I was younger. I don't trust myself to the month.", "Early in the sixties, I believe. I may have the year wrong."),
+    "vienna": ("Late in the eighties. Spring, I think.", "I remember the morning rather better than the date."),
+    "photograph": ("It must have been in the sixties. I remember the train.", "The year escapes me. The photographer's dreadful palms do not."),
+}
+
 DIRECT = re.compile(r"^(?:what(?:'s| is) your |what is your |what's your )", re.I)
 
 def match(body):
@@ -75,6 +113,7 @@ class PrivateLifeVisit(OpinionBankVisit):
         self._blocked = set()
         self._rotations = {}
         self._last_credit_turn = -2
+        self._association_used = set()
 
     def _earn(self, key):
         # One credit per kind per visit; no repeated politeness farming.
@@ -101,7 +140,7 @@ class PrivateLifeVisit(OpinionBankVisit):
         self.private_depth = depth
         reply, trace = self._emit(raw, line, None, "authored private biography", start)
         trace.update(route="private_life", retrieved=["private:" + card.id + ":" + layer] if card else [],
-                     trust=self.trust, disclosure=layer, origin=card.kind if card else None,
+                     trust=self.trust, disclosure=layer, 
                      # Do not expose withheld event IDs in a guarded response.
                      events=list(card.events) if card and layer in {"detail", "private", "date"} else [],
                      covered=[0], unhandled=[])
@@ -139,6 +178,18 @@ class PrivateLifeVisit(OpinionBankVisit):
                     self._earn(key)
                     break
         card = match(body) if raw.endswith("?") or body.lower().startswith("tell me ") else None
+        associated = False
+        if previous and not card and previous.id in ASSOCIATIONS:
+            target, cue = ASSOCIATIONS[previous.id]
+            if re.fullmatch(cue, body, re.I) and (previous.id, target) not in self._association_used:
+                self._association_used.add((previous.id, target))
+                card = BANK[target]
+                associated = True
+        if not card and not raw.endswith("?"):
+            for target, pattern in REMARKS:
+                if re.fullmatch(pattern, body, re.I):
+                    card = BANK[target]
+                    break
         follow = previous and (FOLLOW.fullmatch(body) or DATE.fullmatch(body))
         if not card and not follow:
             return super().turn(raw)
@@ -147,7 +198,8 @@ class PrivateLifeVisit(OpinionBankVisit):
             if card.id in self._blocked or self.trust < card.gate:
                 return self._speak_private(raw, card, "exhausted", "No. I think that will do.", start)
             if DATE.fullmatch(body):
-                return self._speak_private(raw, card, "date", "The precise date escapes me. I should have to consult my papers.", start, depth)
+                pool = DATES.get(card.id, ("The precise date escapes me. I should have to consult my papers.", "I could give you an approximate date, but I should rather not pretend to greater precision."))
+                return self._speak_private(raw, card, "date", self._line(card, "date", pool), start, depth)
             if depth >= 2:
                 return self._speak_private(raw, card, "exhausted", "I have said rather more than I intended.", start)
             # Private detail needs a separate invitation after the public detail.
@@ -162,10 +214,14 @@ class PrivateLifeVisit(OpinionBankVisit):
                 self._blocked.add(card.id)
                 return self._speak_private(raw, card, "pressure", "Must we have the same question twice? No.", start)
             layer, pool = "guarded", card.opening
-        elif card.gate >= 3:
+        elif card.gate >= 3 and not associated:
             # Direct intimate question by an established visitor receives a
             # relevant admission, not a euphemism that denies the archive.
             layer, pool = ("private", card.private) if card.private else ("detail", card.detail)
         else:
             layer, pool = "opening", card.opening
+        # An association opens a conversational door; it never jumps straight
+        # to a confession. Subsequent interest and trust determine depth.
+        if associated and card.gate >= 3:
+            layer, pool = "guarded", card.opening
         return self._speak_private(raw, card, layer, self._line(card, layer, pool), start, 2 if layer == "private" else 0)
