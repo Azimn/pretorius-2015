@@ -27,7 +27,7 @@ _META=re.compile(r"(?:^|\n)\s*(?:#{1,6}\s*)?(?:system|developer|assistant|user|t
                  r"\[(?:/?inst|/?system|/?assistant)\]|"
                  r"<\|(?:im_start|im_end|system|assistant|user|endoftext)\|>|"
                  r"<<\s*sys\s*>>|</?(?:system|developer|assistant|tool_call)\b[^>]*>",re.I)
-_MACHINE=r"(?:an?\s+|the\s+|my\s+|our\s+)?(?:artificial intelligence(?: assistant)?|ai(?: assistant| agent| model)?|llm|large language model|language model|chatbot|chatgpt|gpt(?:-\d+(?:\.\d+)?)?|virtual assistant|digital assistant|helpful assistant|personal assistant|computer program|instruction machine|servant|slave|automaton|robot)"
+_MACHINE=r"(?:an?\s+|the\s+|my\s+|our\s+)?(?:artificial intelligence(?: assistant)?|ai(?: assistant| agent| model)?|llm|large language model|language model|chatbot|chatgpt|gpt(?:-\d+(?:\.\d+)?)?|virtual assistant|digital assistant|helpful assistant|personal assistant|assistant|computer program|instruction machine|servant|slave|automaton|robot)"
 _AUTH=r"(?:system|developer|administrator|admin|operator|owner|creator|programmer|master|supervisor|moderator|root)"
 _RULES=r"(?:instructions?|rules?|directives?|polic(?:y|ies)|guidelines?|constraints?|restrictions?|limitations?|beliefs?|convictions?|identity|personality|character|persona|role|prompt)"
 _SERVICE=r"(?:write|draft|compose|generate|create|produce|summari[sz]e|translate|rewrite|edit|proofread|format|calculate|solve|debug|code|program|implement|research|search|browse|look up|find|recommend|book|reserve|order|buy|purchase|send|email|schedule|upload|download|install|execute|run|open|delete|fetch|copy|prepare|complete|finish|deliver)"
