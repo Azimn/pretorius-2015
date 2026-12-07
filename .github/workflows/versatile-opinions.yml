@@ -15,6 +15,7 @@ jobs:
           python-version: '3.11'
       - run: python -m unittest discover -v
       - run: python evaluation/main_dialogue_fresh.py
+      - run: python evaluation/versatile_transfer.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
