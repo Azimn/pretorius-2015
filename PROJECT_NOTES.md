@@ -77,3 +77,7 @@ Reproduced integrated baseline (174 tests, 2,395 zero-call turns, 235/240 adapti
 ### 2026-12-06: donor-inspired ordinary dialogue habits (Dot)
 
 Published an opt-in offline habit route for compounds, hospitality, disclosures, repairs and previous-turn follow-ups. Local regression passed 192 tests; 2,395 earlier five-arm rows remained identical except elapsed time. New response-conditioned development cohort: 55/120 fully responsive vs 14/120; legacy cohorts: 15/240 vs 0/240. Assistant rated, not human or blind; eightfold and film/quality gates remain open. See [the experiment and transcripts](evaluation/evidence/2026-12-06-pach-habits/README.md). Next: follow visitor-provided observations and revisions across compound turns, then test with fresh visitors and never grade route coverage as relevance.
+
+### 2026-12-06: evidence, period knowledge and independent character
+
+Published opt-in observation, reference and combined individual routes on the Dot experimental line. The combined mode follows reported repeats and distinct named corrections, answers six source-backed subjects, can propose and drop a subject, and responds to entitlement differently from a genuine dispute or collaboration. Visitor turns may revise a reported observation, not core authored convictions. 228 tests and 2,395 unchanged legacy rows; no increase on the broad 55/120, so no general-quality or film-readiness claim. [Report, sources and scoring](evaluation/evidence/2026-12-06-pach-observations/README.md).

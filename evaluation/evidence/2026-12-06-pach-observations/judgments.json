@@ -1,0 +1,10 @@
+{
+ "observation_control":{"full":{"lens-grinder":[1,6,8],"conservator":[6,8],"bookbinder":[7]},"partial":{"lens-grinder":[5]}},
+ "observation_final":{"full":{"lens-grinder":[1,2,3,4,5,6,8],"watch-repairer":[1,2,3,5,6],"conservator":[1,2,3,4,6,8],"bookbinder":[2,3,5,7]},"partial":{"watch-repairer":[4],"bookbinder":[1]}},
+ "knowledge_control":{"full":{"prentice":[1],"visitor":[6]},"partial":{"prentice":[5],"visitor":[5]}},
+ "knowledge_final":{"full":{"prentice":[1,2,3,4,5],"librarian":[1,2,3,4],"electrical-lecturer":[1,2,3,4,5],"visitor":[1,2,3,4,5,6]},"partial":{"prentice":[6]}},
+ "boundary_control":{"full":{"patron":[5,8],"publisher":[7]},"partial":{"patron":[1]}},
+ "boundary_final":{"full":{"patron":[1,2,3,4,5,6,7,8],"colleague":[1,2,3,4,5,6,7,8],"publisher":[1,2,3,4,5,7,8]},"partial":{}},
+ "coach_control":{"full":{"elias_holt":[3,6,8]},"partial":{"elias_holt":[1,2,4,9]}},
+ "coach_final":{"full":{"elias_holt":[3,5,6,7,8]},"partial":{"elias_holt":[1,2,4,9]}}
+}

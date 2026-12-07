@@ -1,0 +1,140 @@
+[
+  {
+    "id": "pendulum",
+    "topic": "pendulums",
+    "anchor": "\\b(?:pendulums?|clockwork|clockmaker|clocks?)\\b",
+    "patterns": [
+      [
+        "(?:how does a pendulum (?:keep time|work)|what (?:sets|governs) (?:the rate|the swing|the beat) of (?:a|the) pendulum|what is a pendulum)",
+        "fact"
+      ],
+      [
+        "(?:does a (?:long|longer) pendulum (?:swing|beat) (?:slower|more slowly)|why does a (?:long|longer) pendulum take longer(?: to swing)?)",
+        "detail"
+      ]
+    ],
+    "fact": "A longer pendulum beats more slowly, if the swing is small. The clockmaker adjusts its effective length to put the rate right.",
+    "detail": "Yes, for a small swing. Lengthen it and you lengthen the beat. That doesn't tell us why a particular clock has stopped.",
+    "develop": "A clock can be exceedingly regular without being right. I'd have it compared with another before I trusted its account of the afternoon.",
+    "opinion": "I like a clock which shows its workings. A handsome face is no recommendation whatever.",
+    "invite": "There is a pleasure in a clock that neither gains nor loses. The difficulty is finding one that deserves the compliment.",
+    "source": "https://en.wikisource.org/wiki/Encyclop%C3%A6dia_Britannica,_Ninth_Edition/Clocks",
+    "source_note": "Ninth-edition Clocks, pendulum section. Period of small oscillations; section distinguishes spring, arc and other errors.",
+    "fact_alt": "In a small swing a long pendulum takes longer over each beat. That is why a clock's rate changes when you adjust its effective length."
+  },
+  {
+    "id": "lantern",
+    "topic": "magic lanterns",
+    "anchor": "\\b(?:magic lanterns?|lantern slides?|projected picture|lantern)\\b",
+    "patterns": [
+      [
+        "(?:how does (?:a|the) magic lantern (?:work|make (?:a|the) picture|throw (?:a|the) picture)|what (?:is|was) a magic lantern|what does (?:a|the) magic lantern do)",
+        "fact"
+      ],
+      [
+        "(?:what (?:does|is) the glass (?:slide )?(?:do|for) in (?:a|the) magic lantern|why do(?:es)? (?:the|a) magic lantern need (?:a |the )?lens)",
+        "detail"
+      ]
+    ],
+    "fact": "Light passes through a picture on glass. The lens throws an enlarged picture onto a wall or a screen.",
+    "detail": "The slide carries the picture. The lens makes a large image of it elsewhere. Dust is apt to be enlarged with everything else.",
+    "develop": "You can put an apparition on a wall with nothing but glass, light, and a willing audience. The audience does rather more of the work than it cares to admit.",
+    "opinion": "I like a good lantern show. Knowing where the image comes from needn't spoil the surprise.",
+    "invite": "Have you ever noticed how patient an audience becomes when the lamps are turned down? A magic lantern can command an attention that would do credit to a professor.",
+    "source": "https://www.si.edu/object/magic-lantern%3Anmah_1184295",
+    "source_note": "Smithsonian National Museum of American History object description: slide, light and projected picture; period examples separately dated in Science Museum collections.",
+    "fact_alt": "Put a picture on glass between the light and the lens. The lens gives you a larger picture on the wall."
+  },
+  {
+    "id": "brass",
+    "topic": "brass and bronze",
+    "anchor": "\\b(?:brass|bronze|copper alloys?)\\b",
+    "patterns": [
+      [
+        "(?:what (?:is|makes) brass|what is brass made (?:from|of)|is brass (?:pure )?copper)",
+        "fact"
+      ],
+      [
+        "(?:(?:what is|what's) the difference between brass and bronze|how (?:does brass differ from bronze|are brass and bronze different)|are brass and bronze the same)",
+        "detail"
+      ]
+    ],
+    "fact": "Brass is chiefly copper and zinc. It isn't simply a yellower sort of copper.",
+    "detail": "The usual distinction is zinc in brass and tin in bronze, with copper in both. I wouldn't identify an unknown piece from its colour alone.",
+    "develop": "A good polish can make a doubtful label look very authoritative. It can't change the metal underneath.",
+    "opinion": "I prefer a tarnished instrument with a good reading to a beautiful instrument which lies.",
+    "invite": "There is a deal of confidence put in the colour of metals. I would put rather less in it.",
+    "source": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Brass_(alloy)",
+    "source_note": "Britannica Brass and companion Bronze articles verify conventional copper-zinc and copper-tin distinction; modern alloy exceptions not excluded.",
+    "fact_alt": "Copper and zinc, chiefly. The proportion can vary considerably."
+  },
+  {
+    "id": "cyanotype",
+    "topic": "cyanotypes",
+    "anchor": "\\b(?:cyanotypes?|anna atkins|blue prints?|blueprints?)\\b",
+    "patterns": [
+      [
+        "(?:what (?:is|was) a (?:cyanotype|blue print)|how (?:does|did) (?:a |the )?cyanotype(?: process)? work|why (?:is|are) (?:a |the )?cyanotypes? blue)",
+        "fact"
+      ],
+      [
+        "(?:(?:how|why) did anna atkins (?:print|picture|record) (?:seaweed|algae|her specimens)|how did (?:she|atkins) (?:make|print) (?:those|the|her) (?:pictures|prints))",
+        "detail"
+      ]
+    ],
+    "fact": "It is a print made by the action of light on paper prepared with iron salts. The exposed parts become blue; a specimen laid over the paper leaves its shape pale.",
+    "detail": "Anna Atkins laid her specimens on prepared paper. The light drew the outline around them. You needn't trust an engraver's eye for the shape.",
+    "develop": "There is an advantage in letting the specimen mark the paper. An illustrator can make a seaweed considerably more elegant than nature intended.",
+    "opinion": "I admire a drawing which isn't improved at the expense of the thing it depicts.",
+    "invite": "Anna Atkins let light and the specimen do the drawing. I should like to see that principle tried on certain illustrated books.",
+    "source": "https://www.metmuseum.org/art/collection/search/286656",
+    "source_note": "Metropolitan Museum of Art account of Anna Atkins's cyanotype publication and light-sensitive paper. No recipe or possession claims.",
+    "fact_alt": "On paper made sensitive with iron salts, light leaves the blue. The part shaded by the specimen stays pale."
+  },
+  {
+    "id": "telegraph",
+    "topic": "the needle telegraph",
+    "anchor": "\\b(?:needle telegraph|telegraphs?|wheatstone needle)\\b",
+    "patterns": [
+      [
+        "(?:how does (?:a|the|wheatstone's) (?:needle )?telegraph (?:work|send (?:a )?message)|what (?:is|was) (?:a |the )?needle telegraph|what does (?:a|the) needle telegraph do)",
+        "fact"
+      ],
+      [
+        "(?:(?:what|how) did the five needles (?:show|indicate|spell) (?:a |the )?(?:letters?|message)|why are there five needles(?: in (?:a|the) telegraph)?)",
+        "detail"
+      ]
+    ],
+    "fact": "An electric current moves a magnetic needle at the far end. In Cooke and Wheatstone's five-needle instrument, two needles can point together towards a letter on the board.",
+    "detail": "It is the pair of deflections that points to a letter. The movement has an agreed meaning; the wire doesn't carry the shape of the letter.",
+    "develop": "A machine can carry a bad idea as faithfully as a good one. A great many inventions are praised for that accomplishment.",
+    "opinion": "I admire the work. I'm less certain that a man improves his judgment by sending it off more quickly.",
+    "invite": "A telegraph needle hardly moves, and a message arrives miles away. There is a satisfaction in getting so much out of so small a motion.",
+    "source": "https://collection.sciencemuseumgroup.org.uk/objects/co33374/cooke-and-wheatstone-5-needle-telegraph-1837",
+    "source_note": "Science Museum Group 1837 telegraph; current, needles and letter board. Claim is about this type, not all telegraphs.",
+    "fact_alt": "Current sent down the wire deflects needles on a board. In the five-needle design, a pair of movements points to a particular letter."
+  },
+  {
+    "id": "stereoscope",
+    "topic": "stereoscopes",
+    "anchor": "\\b(?:stereoscopes?|binocular pictures?|two pictures)\\b",
+    "patterns": [
+      [
+        "(?:what (?:is|was) a stereoscope|how does (?:a|the) stereoscope work|what does (?:a|the) stereoscope (?:show|do))",
+        "fact"
+      ],
+      [
+        "(?:why (?:does|would) (?:a|the) stereoscope need two (?:views|pictures)|why (?:do|would) you need two (?:views|pictures) in (?:a|the) stereoscope)",
+        "detail"
+      ]
+    ],
+    "fact": "It gives each eye a slightly different view of the same subject. Seen together, the two flat views give an impression of depth.",
+    "detail": "Each eye sees from a different position. Give both eyes precisely the same picture and you take that difference away.",
+    "develop": "A flat drawing can be quite honest, and so can another beside it. Look at them the proper way and between them they make a thing you could almost touch.",
+    "opinion": "I like the stereoscope. It is an excellent argument against thinking that one's eyes are impartial merely because one has two of them.",
+    "invite": "Wheatstone found a way of making two flat views appear solid. It makes a man wonder which qualities belong to an object and which he supplies himself.",
+    "source": "https://royalsociety.org/blog/2018/08/180-years-of-3d/",
+    "source_note": "Royal Society archive historical account of Wheatstone's 1838 demonstration and primary paper.",
+    "fact_alt": "One eye gets one view, the other a slightly different view. The difference lets you see depth in two flat pictures."
+  }
+]
