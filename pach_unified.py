@@ -37,3 +37,11 @@ NARRATIVE = "hybrid-integrated-conversation-narrative-offline"
 
 class NarrativeVisit(NarrativeMixin, InitiativeVisit):
     """Visitor narrative candidate; all earlier conversation modes remain available."""
+
+
+from pach_recollection import RecollectionMixin
+
+RECOLLECTION = "hybrid-integrated-conversation-recollection-offline"
+
+class RecollectionVisit(RecollectionMixin, NarrativeVisit):
+    """Existing public biography recalled during visitor-led conversation."""
