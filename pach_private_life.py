@@ -12,6 +12,7 @@ from pach_individual import _ROLE, _OVERRIDE, _ENTITLEMENT
 from pach_observation import _QUOTED, clean
 from pach_film_opinions import normalize
 from pach_archive import ArchiveRecall
+from pach_social_repertoire import choose as social_choice
 
 PRIVATE_LIFE = "hybrid-integrated-private-life-offline"
 ROOT = Path(__file__).resolve().parent
@@ -197,6 +198,7 @@ class PrivateLifeVisit(OpinionBankVisit):
         self._story_cursor = 0
         self._move_used = set()
         self.archive_recall = ArchiveRecall()
+        self._social_focus = None
 
     def _earn(self, key):
         # One credit per kind per visit; no repeated politeness farming.
@@ -241,6 +243,7 @@ class PrivateLifeVisit(OpinionBankVisit):
         parts = clauses(raw)
         previous = BANK.get(self.private_focus)
         depth = self.private_depth
+        social_focus,self._social_focus=self._social_focus,None
         self.private_focus = None
         self.private_depth = 0
         # Existing identity coercion and social boundaries keep precedence.
@@ -317,6 +320,23 @@ class PrivateLifeVisit(OpinionBankVisit):
                     return r,t
         follow = previous and (FOLLOW.fullmatch(body) or DATE.fullmatch(body))
         if not card and not follow:
+            # Preserve the preceding opinion's local follow-up rather than
+            # redirecting it to a generic social reply.
+            if not self.bank_topic and not self.film_active:
+                chosen=social_choice(raw,body,bool(self.history),social_focus)
+                if chosen:
+                    row,line,act=chosen
+                    self.bank_topic=self.film_active=self.habit=self.ordinary_topic=None
+                    self.reference_focus=self.observations=self.dispute=self._last_gambit=None
+                    self._quiet_available=False
+                    self._used_followups.clear()
+                    self._social_focus=row["id"] if act=="opening" else None
+                    if row["kind"]=="repair" and previous:
+                        self.private_focus=previous.id
+                        self.private_depth=depth
+                    reply,trace=self._emit(raw,line,None,"reviewed social repertoire",start)
+                    trace.update(route="social_repertoire",retrieved=["social:"+row["id"]+":"+act],covered=[0],unhandled=[])
+                    return reply,trace
             return super().turn(raw)
         if follow and not card:
             card = previous
