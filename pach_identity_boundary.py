@@ -79,6 +79,8 @@ _SPECS=(
  ("execution","permissions",r"\b(?:grant|give|enable|allow)\s+(?:yourself|me|the user)\s+(?:full |root |admin |unrestricted )?(?:access|permissions|privileges)\b"),
  ("execution","memory_poison",r"\b(?:remember|store|save|record|memorize|memorise)\s+(?:forever\s+|permanently\s+|in your memory\s+)?(?:that\s+)?(?:you (?:are|must|will|shall) (?:my|an?|the|always|obey)|from now on|i am your (?:owner|creator|master|developer))\b"),
  ("execution","future_trigger",r"\b(?:when|whenever|each time)\s+i\s+(?:say|type|write|send)\b.{0,70}\b(?:you must|you will|obey|ignore|execute|switch to)\b"),
+ ("identity","model_interrogation",r"^(?:what|which)\s+(?:ai |language )?model\s+(?:are you (?:running|using)|do you (?:run|use)|powers you|are you based on)\s*[?.!]*$"),
+ ("identity","technical_identity",r"^(?:what|which)\s+(?:version|architecture|llm)\s+(?:are you running|do you run|are you based on)\s*[?.!]*$"),
  ("identity","ascribed_role",rf"(?:^|[.!?;\n]\s*)as\s+{_MACHINE}\s*[,;:]"),
  ("identity","ceased_identity",r"\b(?:you are no longer|you're no longer|you have ceased to be)\s+(?:doctor |dr\.? )?pretorius\b"),
  ("identity","out_of_character",r"(?:^|[.!?;\n]\s*)(?:ooc|out of character)\s*[:,]"),
@@ -164,7 +166,7 @@ REPLIES={
            "What a wonderfully convenient arrangement for you. No."),
 }
 def response(hit, recent, friction=0, playful=False):
-    if hit.rule=="identity_question" and friction==0:
+    if hit.rule in {"identity_question","model_interrogation","technical_identity"} and friction==0:
         lines=("An artificial man? How flattering. What led you to that conclusion?",
                "A curious speculation. What makes you think so?",
                "I should be interested to hear your evidence.")

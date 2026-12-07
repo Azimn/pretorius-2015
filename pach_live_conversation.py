@@ -61,6 +61,8 @@ class LiveConversation:
         self.floor_interjected=False
         self.interrupt_allowed=True
         self.open_question=False
+        self.inquiry_pending=None
+        self.inquiry_answers=0
 
     def _time(self, now):
         now=float(now)
@@ -125,6 +127,7 @@ class LiveConversation:
         self.idle_spoken=False
         self.idle_stage=0
         boundary=inspect_identity(raw)
+        previous_claim=self.partner.claim
         clue=self.partner.observe(raw)
         prior_encounters=self.partner.encounters
         self.ledger.save()
@@ -140,19 +143,46 @@ class LiveConversation:
         if not boundary and clue in {"claim","repeated_claim","pattern"}:
             self.active=True
             if self.partner.questions_asked<len(_MACHINE_QUESTIONS) and not self.quiet:
-                if clue=="claim" and prior_encounters>1 and not self.partner.seen_claim_this_visit:
+                if clue=="claim" and prior_encounters>1 and previous_claim=="reported_machine" and not self.partner.seen_claim_this_visit:
                     line=_REPORTED_QUESTION
                 elif clue=="pattern" and self.partner.questions_asked==0:
                     line="You have a curious habit of repeating yourself. Is that deliberate?"
                 else:
                     line=_MACHINE_QUESTIONS[self.partner.questions_asked]
+                self.inquiry_pending=self.partner.questions_asked
                 self.partner.questions_asked+=1
                 if clue in {"claim","repeated_claim"}:
                     self.partner.seen_claim_this_visit=True
                 self.ledger.save()
                 return self._speak(line,"partner_inquiry",raw=raw,kind="visitor_turn",
                     evidence=self.partner.snapshot(),certainty="unverified")
+        # Only an answer relevant to the actual preceding inquiry may advance
+        # it. Do not treat a new question, request or quoted passage as an answer.
+        if not boundary and self.inquiry_pending is not None and not clue:
+            index=self.inquiry_pending
+            if not raw.endswith("?") and re.match(r"^(?:yes\b|no\b|i (?:can|cannot|can't|do|don't|am|have|remember|learn|think|decide|was|would)\b|my (?:answers|creator|memory|conclusions|instructions)\b|they (?:are|were)\b)",raw,re.I):
+                self.inquiry_answers+=1
+                self.inquiry_pending=None
+                if self.inquiry_answers>=2:
+                    return self._speak("Most curious. I shall reserve judgment until I have seen more.",
+                        "partner_inquiry_close",raw=raw,kind="visitor_turn",certainty="unverified")
+                next_index=min(index+1,len(_MACHINE_QUESTIONS)-1)
+                self.inquiry_pending=next_index
+                self.partner.questions_asked=max(self.partner.questions_asked,next_index+1)
+                return self._speak(_MACHINE_QUESTIONS[next_index],"partner_inquiry_followup",
+                    raw=raw,kind="visitor_turn",certainty="unverified")
+            self.inquiry_pending=None
+        if boundary:
+            self.inquiry_pending=None
+        if not boundary and clue=="identity_probe":
+            lines=("You seem very much concerned with my construction. What makes you ask?",
+                   "My dear fellow, I am rather more interested in the evidence than in the label.",
+                   "We have spent quite enough time examining me.")
+            line=lines[min(self.probes-1,len(lines)-1)]
+            return self._speak(line,"visitor_identity_probe",raw=raw,kind="visitor_turn",
+                generator_allowed=False,certainty="in_character")
         if not boundary and clue in {"denial","correction"}:
+            self.inquiry_pending=None
             return self._speak("Very well. I shall not draw a conclusion on that evidence.",
                                "partner_correction",raw=raw,kind="visitor_turn",
                                certainty="unverified")

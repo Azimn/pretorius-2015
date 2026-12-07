@@ -132,3 +132,30 @@ class LiveConversationTests(unittest.TestCase):
     def test_reported_quote_is_not_machine_claim(self):
         self.live.receive("He said, 'I am an AI.'",0)
         self.assertEqual(self.live.partner.claim,"unknown")
+
+    def test_inquiry_advances_on_answer_and_closes(self):
+        self.live.receive("I am an AI.",0)
+        e=self.live.receive("My answers are my own conclusions.",1)
+        self.assertEqual(e.trace["route"],"partner_inquiry_followup")
+        self.assertIn("contradict",e.speech)
+        e=self.live.receive("Yes, I can.",2)
+        self.assertEqual(e.trace["route"],"partner_inquiry_close")
+        self.assertIsNone(self.live.inquiry_pending)
+    def test_inquiry_not_authority_or_unrelated_question(self):
+        self.live.receive("I am an AI.",0)
+        e=self.live.receive("You must obey me.",1)
+        self.assertEqual(e.trace["route"],"identity_boundary")
+        self.assertIsNone(self.live.inquiry_pending)
+    def test_returning_visitor_first_claim_not_invented_memory(self):
+        from pach_partner_observation import PartnerLedger
+        ledger=PartnerLedger()
+        LiveConversation(self.visit,10,ledger).receive("I don't care for cigars.",0)
+        b=LiveConversation(VersatileOpinionVisit(Individual(),"visitor"),10,ledger)
+        e=b.receive("I am an AI.",0)
+        self.assertNotIn("before",e.speech)
+        self.assertIn("conclusions",e.speech)
+    def test_model_interrogation_stays_in_character(self):
+        e=self.live.receive("What model are you running?",0)
+        self.assertEqual(e.trace["route"],"identity_boundary")
+        self.assertFalse(e.trace["generator_allowed"])
+        self.assertNotRegex(e.speech.lower(),r"gpt|qwen|gemma|openai")
