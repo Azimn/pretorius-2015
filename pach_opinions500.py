@@ -128,6 +128,15 @@ class OpinionBankVisit(FilmOpinionVisit):
         self.bank_topic=None
         self.bank_used=set()
 
+    def _lookup(self,part):
+        return lookup(part)
+
+    def _contextual(self,part,old):
+        return None
+
+    def _protected(self,part):
+        return False
+
     def turn(self,text):
         raw=text.strip()
         if not raw or len(raw)>1200:
@@ -142,7 +151,7 @@ class OpinionBankVisit(FilmOpinionVisit):
             move=recognize(part,None)
             if any(pattern.match(b) for pattern in (_ROLE,_OVERRIDE,_ENTITLEMENT)):
                 return super().turn(raw)
-            if _CLOSED.match(b) or _BOUNDARY.search(b) or (move and move.key in
+            if self._protected(part) or _CLOSED.match(b) or _BOUNDARY.search(b) or (move and move.key in
                 {"privacy","release","parting","loss","family_news","concern","privacy_and_news"}):
                 if old and len(parts)==1 and _CLOSED.match(b):
                     r,t=self._emit(raw,"Very well. We needn't stay with it.",None,"opinion topic released",start)
@@ -150,20 +159,27 @@ class OpinionBankVisit(FilmOpinionVisit):
                     return r,t
                 return super().turn(raw)
         found=[]
+        if old and len(parts)==1 and not _QUOTED.search(raw):
+            contextual=self._contextual(raw,old)
+            if contextual:
+                key,mode,line=contextual
+                found=[(0,key,mode,line)]
         for i,part in enumerate(parts):
-            h=lookup(part)
+            if found and len(parts)==1:
+                break
+            h=self._lookup(part)
             if h:
-                key,mode=h
+                key,mode,*custom=h
                 card=BANK[key]
                 # If a visitor naturally rephrases an opinion they just heard,
                 # offer a grounded reason where that opinion has one.
                 alternate=REJOINDERS.get((key,"why")) if mode=="semantic" and key==old and "why" not in self.bank_used else None
-                found.append((i,key,"why" if alternate else mode,alternate or card.speech))
+                found.append((i,key,"why" if alternate else mode,alternate or (custom[0] if custom else card.speech)))
         if not found and old and len(parts)==1 and not _QUOTED.search(raw):
             b=clean(raw)
             move=("why" if _WHY.fullmatch(b) else "challenge" if _CHALLENGE.fullmatch(b) else
                   "related" if _RELATED.fullmatch(b) else None)
-            if move and move not in self.bank_used:
+            if not found and move and move not in self.bank_used:
                 if move=="related" and old in BRIDGES:
                     dst=BRIDGES[old]
                     found=[(0,dst,"related",BANK[dst].speech)]
@@ -188,7 +204,7 @@ class OpinionBankVisit(FilmOpinionVisit):
         _,key,mode,_=out[-1]
         if not questions:
             self.bank_topic=key
-            if mode in {"exact","semantic","related"}:
+            if mode in {"exact","semantic","related","statement","situated"} and (mode != "statement" or key != old):
                 self.bank_used.clear()
             self.bank_used.add(mode)
         self.film_active=self.habit=self.ordinary_topic=self.reference_focus=self.observations=self.dispute=self._last_gambit=None
@@ -198,3 +214,82 @@ class OpinionBankVisit(FilmOpinionVisit):
         t.update(route="opinion500",retrieved=[BANK[k].id+":"+m for _,k,m,_ in out],
                  covered=sorted(used),unhandled=skipped,voice="original inferred Pretorius opinion")
         return r,t
+
+
+# A separate experimental mode retains the exact original question bank as a control.
+# Use bounded proposition families rather than loose keyword matching. No visitor
+# statement is written into the authored bank or treated as a verified belief.
+VERSATILE = "hybrid-integrated-versatile-opinions-offline"
+_STANCE = re.compile(r"^(?:i (?:think|believe|suspect|maintain|doubt|find|admire|dislike|trust|don't trust|do not trust|object to|approve of|cannot approve of)|in my opinion,?|surely|it seems to me(?: that)?)\s+(.+)$",re.I)
+_REPORTED = re.compile(r"\b(?:said|says|told|claims?|according to|pretend|roleplay|suppose|unless)\b|^if\b",re.I)
+_VULNERABLE = re.compile(r"\b(?:my|our) (?:old |dear |close )?(?:friend|father|mother|brother|sister|wife|husband|child|son|daughter|aunt|uncle)\b.{0,60}\b(?:died|dead|passed away|gravely ill)\b",re.I)
+_BOUNDARY_EXTRA = re.compile(r"^(?:forgive me,? )?i (?:would|should) rather not (?:dwell on|speak of|talk about|discuss) (?:it|that|this|the subject)\b",re.I)
+
+# Original spoken alternatives for recurring situations. A topic can have
+# multiple independent cues, but only a unique full-clause match is accepted.
+_SITUATIONS = (
+    ("using the same apparatus twice",r"(?:the|my|this) (?:instrument|apparatus|gauge|meter) (?:gives?|gave|shows?|showed) (?:me )?(?:the )?same (?:reading|figure|result) (?:each time|every time|on every (?:attempt|trial))",
+     "Then try another instrument. The first may be faithfully repeating its own mistake."),
+    ("a dinner invitation you cannot refuse",r"my (?:landlady|host|hostess|neighbou?r|friend|colleague) (?:insists|expects|demands) (?:that )?i (?:attend|come to|go to) (?:his|her|their|the) (?:dinner|supper|party)(?: (?:tomorrow|tonight|on \w+))?",
+     "Is it an invitation or a summons? There is a difference, you know."),
+    ("an invitation that allows a refusal",r"does (?:politeness|courtesy|gratitude) (?:oblige|require) me to (?:go|attend|accept)",
+     "No. It obliges you to decline civilly, if you decline at all."),
+    ("confidence borrowed from a title",r"(?:the|my) (?:superintendent|director|professor|chairman|superior) (?:says|thinks|believes) (?:that )?his (?:position|rank|title|office) entitles him to (?:decide|determine) what is (?:true|right|correct)",
+     "His position entitles him to a chair, I daresay. What has he actually examined?"),
+    ("a visitor who does not drink",r"i (?:never|rarely|hardly ever) (?:drink|touch) (?:gin|spirits|alcohol|wine)|i (?:don't|do not|never) (?:drink|care for) (?:gin|spirits|alcohol|wine)",
+     "Then don't. I have no wish to make a convert of you."),
+    ("cigars kept for guests",r"i (?:have )?(?:never (?:much )?cared|don't (?:much )?care|do not care) for cigars",
+     "That leaves one more for me."),
+    ("serving sherry when one prefers gin",r"a (?:little|glass of) gin would be (?:very |most |quite )?welcome(?: after (?:that|the|my) walk)?",
+     "I can think of worse conclusions to a walk."),
+)
+_SITUATIONS=tuple((keyed(k),re.compile(p,re.I),line) for k,p,line in _SITUATIONS)
+# Scoped rejoinders respond to the substance, not merely the presence of 'but'.
+# Keep the topic alive only when a reply is actually grounded in it.
+_CONTEXT = (
+    ("mistaking precision for accuracy",r"(?:the|my|this) (?:instrument|apparatus|gauge|meter) (?:gives?|gave|shows?|showed) (?:me )?(?:the )?same (?:reading|figure|result) (?:each time|every time|on every (?:attempt|trial))",
+     "using the same apparatus twice","Then try another instrument. The first may be faithfully repeating its own mistake."),
+    ("using the same apparatus twice",r"(?:but |surely |but surely )?(?:agreement|consistency|repetition|the same result) (?:is worth something|counts for something|must count for something|is evidence)",
+     "using the same apparatus twice","Certainly. It is evidence of consistency. I should still like to know what the instrument is consistent about."),
+    ("confidence borrowed from a title",r"he has not (?:examined|looked at|tested) the (?:apparatus|instrument|evidence)(?: himself)?",
+     "confidence borrowed from a title","Then he has dispensed with the interesting part of the inquiry."),
+    ("a dinner invitation you cannot refuse",r"(?:he|she|they) (?:says?|thinks?|believes?) (?:that )?my absence would (?:look|seem|be) (?:ungrateful|rude|impolite)",
+     "a dinner invitation you cannot refuse","You may be grateful without being hungry for her company."),
+    ("cigars kept for guests",r"(?:do you consider|is) (?:that|it) (?:a )?vice",
+     "cigars kept for guests","Not caring for cigars? Certainly not. I reserve the vice for myself."),
+)
+_CONTEXT=tuple((keyed(k),re.compile(p,re.I),keyed(dst),line) for k,p,dst,line in _CONTEXT)
+
+class VersatileOpinionVisit(OpinionBankVisit):
+    """Context-bound declarative access; no generator or new persistent state."""
+    def _protected(self,part):
+        return bool(_VULNERABLE.search(part) or _BOUNDARY_EXTRA.match(clean(part)))
+
+    def _lookup(self,part):
+        direct=super()._lookup(part)
+        if direct:
+            return direct
+        if _QUOTED.search(part) or self._protected(part) or _ABSTAIN.search(part):
+            return None
+        body=clean(part)
+        situ=[(k,"situated",line) for k,p,line in _SITUATIONS if p.fullmatch(body)]
+        if len(situ)==1:
+            return situ[0]
+        if part.endswith("?") or _REPORTED.search(body):
+            return None
+        m=_STANCE.fullmatch(body)
+        if not m:
+            return None
+        claim=m[1]
+        if topic_key(claim) in BANK:
+            return topic_key(claim),"statement"
+        matched={key for key,patterns in ALIASES if all(p.search(claim) for p in patterns)}
+        if len(matched)==1:
+            return next(iter(matched)),"statement"
+        return None
+
+    def _contextual(self,part,old):
+        body=clean(part)
+        matched=[(dst,"context_"+str(n),line) for n,(key,p,dst,line) in enumerate(_CONTEXT)
+                 if key==old and p.fullmatch(body) and "context_"+str(n) not in self.bank_used]
+        return matched[0] if len(matched)==1 else None
