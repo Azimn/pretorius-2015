@@ -61,6 +61,14 @@ BANK = load_bank()
 # A cue is an invitation to continue the current subject, not an identity query.
 # Associations are available regardless of where the authors acquired an idea.
 ASSOCIATIONS = {
+    "press_story": ("jolivet", r"(?:who was (?:he|the reporter|the journalist)|what was his name|who interviewed you)"),
+    "paris_supper": ("press_story", r"(?:what were you doing there|why were you in paris|what happened after that)"),
+    "beautiful_creatures": ("queen_shelter", r"(?:what about the queen|what happened with the queen|how did she respond)"),
+    "perfection": ("queen_shelter", r"(?:what did she do|what happened with the queen|tell me about the shelter)"),
+    "beauty": ("wrong_chart", r"(?:what was wrong with it|what about the diagram|which diagram)"),
+    "jolivet": ("press_story", r"(?:what did he write|what was in the article|why did you resent him)"),
+    "dorian_gray": ("pygmalion", r"(?:what about pygmalion|do you know the story of pygmalion)"),
+
     "stagecraft": ("theodor", r"(?:who was (?:he|that|the man)|what was his name|did you know (?:a|that) scene painter|who taught you that)"),
     "painting": ("stagecraft", r"(?:did you know any artists|did you ever work in a theatre|who was the artist)"),
     "portrait": ("photograph", r"(?:did you ever have a photograph taken|did you sit with anyone|what about photographs)"),
@@ -77,6 +85,13 @@ ASSOCIATIONS = {
 # Plain conversational statements, not only interrogation. No topic is picked
 # merely because a word appears inside a command or a quotation.
 REMARKS = (
+    ("press_story", r"(?:i (?:distrust|dislike) (?:reporters|journalists|the press)|(?:reporters|journalists|the press) (?:are|can be) (?:terrible|dishonest|untrustworthy))"),
+    ("beautiful_creatures", r"(?:your (?:miniatures|creatures|homunculi) (?:are|look) (?:beautiful|lovely|perfect|very human)|i think your (?:creatures|miniatures) are beautiful)"),
+    ("beauty", r"(?:beauty (?:matters|is important)|i (?:value|appreciate) beauty)"),
+    ("perfection", r"(?:nothing is perfect|i am a perfectionist|i'm a perfectionist)"),
+    ("dorian_gray", r"i (?:read|have read|like|enjoy) (?:the picture of )?dorian gray"),
+    ("paris_supper", r"(?:i (?:like|love|visited|have visited) paris|i have been to paris)"),
+
     ("stagecraft", r"i (?:like|enjoy|love) (?:the theatre|the theater|stagecraft)"),
     ("painting", r"i (?:like|enjoy|love) (?:painting|drawing|watercolou?rs?)"),
     ("concert", r"i (?:like|enjoy|love) (?:concerts|chamber music)"),
@@ -95,6 +110,10 @@ DATES = {
     "photograph": ("It must have been in the sixties. I remember the train.", "The year escapes me. The photographer's dreadful palms do not."),
 }
 
+STORIES = frozenset(["theodor","julian","love","orientation","needlework","glassware","painting","portrait","stagecraft","tailor","hotel","forgotten_colleague","misremembering","hospitality","letters","forgotten_affection","partnership","concert","cemetery","flowers","jolivet","press_story","beautiful_creatures","beauty","perfection","queen_shelter","ballerina_story","devil_story","dorian_gray","pygmalion","hoffmann","wrong_chart","gallery_story","cup_story","offprint_story","wilde_paper","scarf_story","nettles_story","widow_story","paris_supper","appearance"])
+HEARD = re.compile(r"(?:you(?:'ve| have) told me (?:that|this|that story|this story)(?: before| already)?|i(?:'ve| have) heard (?:that|this|that story|this story)(?: before)?|you already told me(?: that| this)?|not that story again)", re.I)
+AGAIN = re.compile(r"(?:tell (?:me )?(?:that|the|this) story again|tell me again|do tell it again|i(?:'d| would) like to hear it again)", re.I)
+STORY_REQUEST = re.compile(r"(?:tell me (?:a|an|one of your) (?:story|anecdote|stories)|tell me (?:something that happened to you|about your past)|do you have (?:a|any) (?:story|anecdote|stories))", re.I)
 DIRECT = re.compile(r"^(?:what(?:'s| is) your |what is your |what's your )", re.I)
 
 def match(body):
@@ -114,6 +133,9 @@ class PrivateLifeVisit(OpinionBankVisit):
         self._rotations = {}
         self._last_credit_turn = -2
         self._association_used = set()
+        self._story_tellings = {}
+        self._last_story = None
+        self._story_cursor = 0
 
     def _earn(self, key):
         # One credit per kind per visit; no repeated politeness farming.
@@ -138,11 +160,15 @@ class PrivateLifeVisit(OpinionBankVisit):
         self._used_followups.clear()
         self.private_focus = card.id if card and layer not in {"release", "pressure", "exhausted"} else None
         self.private_depth = depth
+        if card and card.id in STORIES and layer in {"detail", "private", "retelling"}:
+            self._last_story = card.id
+            self._story_tellings[card.id] = self._story_tellings.get(card.id, 0) + 1
         reply, trace = self._emit(raw, line, None, "authored private biography", start)
         trace.update(route="private_life", retrieved=["private:" + card.id + ":" + layer] if card else [],
                      trust=self.trust, disclosure=layer, 
                      # Do not expose withheld event IDs in a guarded response.
-                     events=list(card.events) if card and layer in {"detail", "private", "date"} else [],
+                     events=list(card.events) if card and layer in {"detail", "private", "date", "retelling"} else [],
+                     story_tellings=self._story_tellings.get(card.id, 0) if card else 0,
                      covered=[0], unhandled=[])
         return reply, trace
 
@@ -168,6 +194,21 @@ class PrivateLifeVisit(OpinionBankVisit):
                 self._earn("privacy")
                 return self._speak_private(raw, previous, "release", "Quite. Let us leave it there.", start)
             return super().turn(raw)
+        if HEARD.fullmatch(body) and previous and previous.id == self._last_story and self._story_tellings.get(previous.id):
+            line = ("Have I? How tedious of me. Never mind." if self._story_tellings[previous.id] % 2 else
+                    "Quite right. I am becoming an intolerable old bore.")
+            return self._speak_private(raw, previous, "release", line, start)
+        if AGAIN.fullmatch(body) and self._last_story and (previous is None or previous.id == self._last_story):
+            card = BANK[self._last_story]
+            if card.id not in self._blocked and self.trust >= card.gate:
+                return self._speak_private(raw, card, "retelling", self._line(card, "detail", card.detail), start, 1)
+        if STORY_REQUEST.fullmatch(body):
+            public = tuple(c for c in BANK.values() if c.id in STORIES and c.gate == 0 and c.id not in self._blocked)
+            if public:
+                # Familiar anecdotes recur rather than drawing an endless stream of novelty.
+                card = public[self._story_cursor % len(public)]
+                self._story_cursor += 1
+                return self._speak_private(raw, card, "detail", self._line(card, "detail", card.detail), start, 1)
         if previous and PRESS.match(body):
             self.trust = max(0, self.trust - 2)
             self._blocked.add(previous.id)

@@ -72,7 +72,7 @@ class PrivateLifeTests(unittest.TestCase):
     def test_no_automatic_private_initiation(self):
         self.turn("Choose a subject.")
         self.assertIsNone(self.v.private_focus)
-        self.assertEqual(len(BANK),45)
+        self.assertEqual(len(BANK),66)
 
 
 
@@ -100,13 +100,49 @@ class AssociationTests(unittest.TestCase):
         self.assertIn("spectacles",r)
     def test_origin_not_used_as_identity(self):
         from pach_private_life import BANK
-        self.assertEqual(len(BANK),45)
+        self.assertEqual(len(BANK),66)
         _,t=self.v.turn("Do you embroider?")
         self.assertEqual(t["route"],"private_life")
         self.assertNotIn("origin",t)
     def test_quote_does_not_open_association(self):
         _,t=self.v.turn('She said, "I enjoy the theatre."')
         self.assertNotEqual(t["route"],"private_life")
+
+class StoryTests(unittest.TestCase):
+    def setUp(self):
+        self.v=PrivateLifeVisit(Individual(),"visitor")
+    def test_beautiful_creatures_natural_statement(self):
+        r,t=self.v.turn("Your miniatures are beautiful.")
+        self.assertIn("private:beautiful_creatures:opening",t["retrieved"])
+        self.assertEqual(t["calls"],0)
+    def test_repeat_story_with_alternate_details(self):
+        self.v.turn("Tell me about your newspaper interview.")
+        r,t=self.v.turn("Tell me more.")
+        self.assertEqual(t["story_tellings"],1)
+        r2,t2=self.v.turn("Tell me that story again.")
+        self.assertNotEqual(r,r2)
+        self.assertEqual(t2["story_tellings"],2)
+        r,t=self.v.turn("You've told me that before.")
+        self.assertEqual(t["disclosure"],"release")
+        self.assertIsNone(self.v.private_focus)
+    def test_no_false_heard_acknowledgement(self):
+        self.v.turn("What do you think of beauty?")
+        _,t=self.v.turn("You've told me that before.")
+        self.assertNotEqual(t["route"],"private_life")
+    def test_story_request_no_private_selection(self):
+        for _ in range(60):
+            _,t=self.v.turn("Tell me a story.")
+            self.assertEqual(t["calls"],0)
+            self.assertEqual(t["disclosure"],"detail")
+            key=t["retrieved"][0].split(":")[1]
+            self.assertEqual(BANK[key].gate,0)
+    def test_jolivet_guarded(self):
+        _,t=self.v.turn("Who was Jolivet?")
+        self.assertEqual(t["disclosure"],"guarded")
+        self.assertEqual(t["events"],[])
+    def test_wilde_is_period_appropriate(self):
+        _,t=self.v.turn("Have you read Dorian Gray?")
+        self.assertIn("private:dorian_gray:opening",t["retrieved"])
 
 if __name__ == "__main__":
     unittest.main()
