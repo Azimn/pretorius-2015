@@ -3,7 +3,9 @@
 No generator, new authoring language, or cognitive subsystem.
 The separate original classes remain available as controls.
 """
-from pach_errand_reconsider import ErrandReconsiderMixin
+from pach_errand_reconsider import ErrandReconsiderMixin, _REQUEST
+from pach_habits import clauses
+from pach_observation import clean, _QUOTED
 from pach_evidence_return import EvidenceReturnMixin
 from pach_private_life import PrivateLifeVisit
 from pach_opinions500 import VersatileOpinionVisit
@@ -50,7 +52,17 @@ class UnifiedConversationVisit(PublicInitiativeMixin, ErrandReconsiderMixin, Evi
             self.graphs.clear(True)
             self._initiative_focus=None
             self._refused_room_item=None
-            return VersatileOpinionVisit.turn(self,raw)
+            reply,trace=VersatileOpinionVisit.turn(self,raw)
+            # A narrow, ordinary room favor may be reconsidered when the
+            # visitor later provides a genuine reason; no action is executed.
+            parts=clauses(raw)
+            if (len(parts)==1 and not _QUOTED.search(raw)
+                    and trace.get("boundary_family")=="errand"
+                    and trace.get("retrieved")==["boundary:polite_service"]):
+                match=_REQUEST.fullmatch(clean(parts[0]))
+                if match:
+                    self._refused_room_item=match["object"].lower()
+            return reply,trace
         before=self.trust
         reply,trace=super().turn(text)
         if self.trust>before+1:
