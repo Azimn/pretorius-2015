@@ -42,6 +42,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "Both shelters were left in place. Marta suggested it.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "I constructed a shelter. The Queen constructed a preference. Mine was a considerably more expensive undertaking.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -50,6 +56,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "One can supply shelter without requiring its inhabitant to admire one's taste.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "Observe where she goes when I cease arranging the choice for her. I cannot demand the evidence favour my design.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -58,6 +70,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "I hope nobody obliges me to exhibit the paper house as my work.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "Quite right. It is her comfort we were discussing, not my architectural reputation.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -65,6 +83,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "I had attended more to the chamber than its inhabitant.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "Yes. I had rather fancied that she would be grateful.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "Marta's suggestion allowed us to discover the preference without depriving her of either shelter.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "If she returns to the little chamber of her own accord, I shall be delighted, and not before.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "I shall leave the joke with the architect and the house with the Queen.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "It was a small disappointment which supplied a rather large question.",
           "to": "closed"
         }
       ]
@@ -113,6 +169,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "Anna's catalogue of their capacities is much more useful than mine in certain inquiries.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "The point is not that appearance supplies a measure of worth. It supplies a measure of appearance.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -121,6 +183,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "I concede that a person's reception can tell us more about the observer than the face.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "Compare the survival and preferences of the handsome specimens with those of the less handsome ones.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -129,6 +197,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "I would be glad of a dressmaker who could solve them.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "I had not intended to compare a living creature to a piece of cloth.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -136,6 +210,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "I am not indifferent to the pleasure of knowing the arrangement was mine.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "It is easier to admit a technical preference than to admit vanity.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "Anna and I had made two catalogues answering quite different questions.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "An advantage in one column need not confer an advantage in another.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "A dressmaker has a customer. I must remember that I have inhabitants.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "I can retain the pleasure of beauty without claiming it as evidence of every virtue.",
           "to": "closed"
         }
       ]
@@ -184,6 +296,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "I cannot claim she was willing merely because she performed the first time.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "The difference is between presenting music and insisting upon an obedient response to it.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -192,6 +310,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "I had made a poor distinction between the visitor's wishes and hers.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "See whether the Ballerina returns to dancing when there is no visitor to impress.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -200,6 +324,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "The guest remembered her refusal better than my demonstration.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "No. I was making rather light of a very real inconvenience to her.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -207,6 +337,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "Clara was more interested in her fatigue than my embarrassment.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "Rather. I had counted upon her performance to improve my own.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "I should have allowed the first refusal to conclude the entertainment.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "I have a particularly useful witness in Clara, who cares rather less about the spectacle.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "I would do better to attend to the creature than the audience's amusement.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "It was not one of my most admirable performances.",
           "to": "closed"
         }
       ]
@@ -255,6 +423,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "One should examine the temperature before attributing a philosophy to him.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "I saw a refusal. I supplied a motive before I had examined the circumstances.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -263,6 +437,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "A comparison is not a measurement of his motives.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "I should compare his behaviour in warm and cold conditions without requiring him to perform.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -271,6 +451,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "He need not return a compliment merely because I constructed him.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "Forgive me. I am rather too inclined to make a drawing room entertainment of him.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -278,6 +464,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "A convenient arrangement for blaming the party who made no promise.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "I had been displeased with him for failing to keep my engagement.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "When we examined the chamber, we found an ordinary difficulty which explained considerably more than my conjecture.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "One does not prove his opinion of mirrors by restoring the temperature.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "The little gentleman was uncomfortable. That is what we had to attend to.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "It took a little effort to discover which of us had made the mistake.",
           "to": "closed"
         }
       ]
@@ -326,6 +550,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "The corrected curve was less handsome. It was the one I used.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "The figures were genuine readings of a preparation in unsuitable conditions.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -334,6 +564,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "I would wish to know how the fault was discovered and corrected.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "Repeat the readings with a thermometer at the vessel and an arrangement which does not warm it.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -342,6 +578,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "I did not invite the journal to publish the warning as an observation.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "It was certainly not amusing to have lost a considerable amount of work.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -349,6 +591,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "It is disagreeable to find one's elegance concealing one's ignorance.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "I had spent an afternoon making the wrong thing look exceedingly fine.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "It is the conclusion that must change when we discover what the apparatus was actually measuring.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "I would be particularly interested if the corrected curve still resembled the first.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "Clara did not have to regard the error as charming to put it right.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "I have learned to be a little suspicious of that particular pleasure.",
           "to": "closed"
         }
       ]
@@ -397,6 +677,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "I could object to his arrangement of my words, but not call it invention.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "A quotation can be exact and its surrounding account can lead the reader to another conclusion.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -405,6 +691,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "It is possible to resent a man for doing precisely what he was entitled to do.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "Read the complete account alongside the notes and see where the impression arises.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -413,6 +705,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "One tolerates publicity until it ceases to flatter.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "Very well. My little celebrity did not entitle me to make light of the damage.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -420,6 +718,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "Was I correcting a scientific misunderstanding or recovering a more agreeable opinion of myself?",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "I was obliged to recognise how much I had enjoyed being admired.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "The difficulty in this instance was that I had furnished the material for both conclusions.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "I cannot ask you to find a fabricated sentence merely because it would be useful to me.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "I was fortunate that the scientific questions could be examined independently.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "The copy remained in my papers long after my proposed correction ceased to be useful.",
           "to": "closed"
         }
       ]
@@ -468,6 +804,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "I should dislike acquiring a collection of chips to justify the observation.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "I was not consciously selecting a damaged cup. My hand had formed a preference without consulting my explanation.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -476,6 +818,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "I would not deduce his politics from the angle of his teacup.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "Put the cups where I usually take them, and observe my choice without first asking for a theory.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -484,6 +832,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "Fortunately neither has published a complete account of me.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "I meant no unkindness toward Clara or Voss. They had observed me exceedingly well.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -491,6 +845,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "A great many ordinary evenings were quite sufficient to make it agreeable.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "An extraordinarily trivial fact can become uncomfortable when one has insisted it is impossible.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "Clara noticed the regularity before I did. That was the interesting part.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "One might also discover that I take the nearest cup. We should be equally pleased to find that out.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "The experiment was a rather agreeable interruption of the afternoon.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "Fortunately the remedy consisted in accepting a cup of tea.",
           "to": "closed"
         }
       ]
@@ -539,6 +931,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "It was my explanation that failed to survive.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "My theory concerned the leaves. The relevant difficulty was beneath the ground.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -547,6 +945,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "Clara noticed something I had not examined. No necessary quarrel with science.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "Compare the condition of the plant before and after removing the obstruction.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -555,6 +959,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "It was better suited to the immediate difficulty than my explanations.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "You are right. Clara's work was practical and deserved to be taken seriously.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -562,6 +972,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "She put it less elaborately, of course.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "A little. I had arrived with considerably more confidence than information.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "The stone and the roots were there to be examined. Clara did so.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "The garden supplies no guarantee that the explanation I happen to prefer is correct.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "I was the fellow making a spectacle of himself, not the gardener.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "I brought her the drawing of the roots afterward. She had no need of it.",
           "to": "closed"
         }
       ]
@@ -610,6 +1058,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "Everything beneath the coat need not be equally well arranged.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "One can prepare the outward arrangement of a lecture while retaining considerable uncertainty about its reception.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -618,6 +1072,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "The quality of my delivery should not determine my assessment of the result.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "Examine the argument apart from the man delivering it. Then examine how he responds to an objection.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -626,6 +1086,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "I have occasionally envied him that.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "I did not mean to belittle the considerable difficulty of addressing an audience.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -633,6 +1099,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "I learned rather more from such moments than from applause.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "It was rather disagreeable to find that being applauded could increase my anxiety.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "I am not claiming a confident manner as evidence that the lecture was sound.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "A nervous speaker may have the better observation.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "A performance is occasionally the only means a nervous man has of making his work audible.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "The applause created an expectation I had not necessarily earned.",
           "to": "closed"
         }
       ]
@@ -681,6 +1185,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "Those wishes can inhabit a remarkably uncomfortable room together.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "I wanted Henry to succeed. I also wanted the success to contain some conspicuous evidence of my assistance.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -689,6 +1199,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "His conduct in its presence matters more to the pupil.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "Look at how I treated his work after he had produced something I had not predicted.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -697,6 +1213,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "I am not giving him a certificate of superiority in all the others.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "I intended the joke at my own expense, not his.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -704,6 +1226,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "A compliment given with difficulty can nevertheless be sincere.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "I am not entirely free of the desire to be considered necessary.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "It is the latter wish which I had rather better reason to examine.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "His judgment is not obliged to coincide with mine merely to demonstrate that he was a good pupil.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "A man should be able to admire an excellent pupil without requiring the pupil to admire him in return.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "Henry's work has occasionally made that desire exceedingly inconvenient.",
           "to": "closed"
         }
       ]
@@ -752,6 +1312,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "I have been slower to recognise a good objection than the work deserved.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "I may dislike the way a correction arrives and still recognise the correction.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -760,6 +1326,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "I would prefer to correct the work without a ceremony of my virtues.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "Show me the observation and the point at which my account fails.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -768,6 +1340,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "I have not invariably judged which sort I was conducting.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "I have occasionally made an argument rather more amusing for myself than for the other man.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -775,6 +1353,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "I remember the criticism better than the occasion on which I conceded it.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "One wants to be thought capable of discovering one's own mistakes.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "The work is not obliged to share my opinion of the man who corrected it.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "If the objection survives examination, I shall have to alter the account, however disagreeable it is.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "I should have attended to his objection before amusing myself with his delivery.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "That is a very poor reason for overlooking another man's discovery of them.",
           "to": "closed"
         }
       ]
@@ -823,6 +1439,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "Paying for a question is not purchasing its answer.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "I can undertake to investigate a question. I cannot undertake to obtain a particular observation for a fee.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -831,6 +1453,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "It would be dishonest to offer certainty in exchange for a larger sum.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "Write down what would count as success and what would count as failure before the patron pays.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -839,6 +1467,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "A very unpleasantly accurate fellow would be worth having.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "No. The difficulty of paying one's bills is quite serious.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -846,6 +1480,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "Not always an entirely sensible arrangement.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "I have not always been sensible in arranging my expenses.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "A useful report may contain an unwelcome result.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "Then the account can be judged without inventing a new condition afterward.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "An accountant with an accurate ledger deserves more respect than my little joke afforded him.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "An attractive instrument can exert a rather unreasonable influence upon my judgment of the month's necessities.",
           "to": "closed"
         }
       ]
@@ -894,6 +1566,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "I merely prefer the convenience of my own margins.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "The book contained two arguments, the author's and mine. The margin preserved both.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -902,6 +1580,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "I take more care with a volume of unusual rarity.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "Read the printed passage and my objection separately. See whether either actually assists the other.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -910,6 +1594,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "Nobody else upon whom to place the blame.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "Forgive me. I would not make a joke of someone's desire to preserve a book.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -917,6 +1607,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "The incident was more instructive than the argument.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "It is an uncomfortable sensation to discover one has been very pleased with a former mistake.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "I had forgotten supplying the second argument and could therefore examine it almost impartially.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "The handwriting should not determine which argument you prefer.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "Your own copy is yours to preserve in whatever condition you please.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "I was obliged to allow my younger self the same scrutiny I give a stranger.",
           "to": "closed"
         }
       ]
@@ -965,6 +1693,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "The change is part of the inquiry, not its complete answer.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "The doctor made an arrangement under which another disposition could act. The question is what he knew and permitted.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -973,6 +1707,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "At which point did the doctor think his obligation ceased?",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "Consider the occasions on which he chose to make the transformation and what he had learned from the preceding occasions.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -981,6 +1721,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "He would probably find another doctor.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "You are right. The novel concerns people who were injured, not merely a clever arrangement.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -988,6 +1734,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "I have not always been entirely free of that convenience.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "It is rather easy to explain one's actions in terms which make them seem less one's own.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "The name given to the other disposition does not by itself answer that question.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "A different account might be warranted if his knowledge or ability to refuse had been different.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "I should not let the ingenuity of its premise distract me from its consequences.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "The book is interesting partly because the doctor's explanation is so convenient to him.",
           "to": "closed"
         }
       ]
@@ -1036,6 +1820,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "A description can suggest an observation without establishing it.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "The poet describes something noticed. The scientist can use that description to decide what to investigate.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -1044,6 +1834,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "Examine the particular poem before condemning the occupation.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "Show me a passage which makes an unfamiliar feature of an ordinary experience perceptible.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -1052,6 +1848,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "There are already forms of writing in which my vanity exceeds my competence.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "I intended no disrespect to poets. They have supplied a considerable number of my agreeable evenings.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -1059,6 +1861,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "One can be very sincere at an age at which one is not particularly competent.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "I was rather vain about a few lines of very indifferent verse.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "The poem is not being asked to prove the result.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "Then ask whether it has suggested a question an observer could examine.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "I would be a poor critic if I judged every poem by my notebook.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "I have since learned that sincerity and accomplishment are not identical.",
           "to": "closed"
         }
       ]
@@ -1107,6 +1947,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "What is absent may be important to the occasion.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "The apparatus may accurately register the light which reaches it. It cannot record what the operator left outside the frame.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -1115,6 +1961,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "I would use both accounts and ask what each establishes.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "Take another photograph from a different position or obtain an independent account.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -1123,6 +1975,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "My objections to the apparatus will not improve my complexion.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "The appearance of age is not a defect in the photographer's work.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -1130,6 +1988,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "Furniture can acquire importance because of what was said in the room.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "Some pictures have acquired associations which have nothing to do with the expression on the face.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "A truthful fragment is not necessarily a complete account of an event.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "If the two pictures appear to contradict one another, the positions may explain the difference.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "I have considerably more reason to examine my vanity than his plate.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "I have not always cared to explain those associations to a visitor.",
           "to": "closed"
         }
       ]
@@ -1178,6 +2074,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "I decline to regard every interval as an emergency.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "I am distinguishing the absence of words from the absence of interest in the person beside one.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -1186,6 +2088,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "I would not prescribe a single means of making oneself agreeable.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "See whether two people who have fallen quiet remain comfortable in one another's company.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -1194,6 +2102,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "Let us leave it pleasantly unproved.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "Forgive me. I did not mean to suggest your company had exhausted my patience.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -1201,6 +2115,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "That is different from wishing every step accompanied by a question.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "Occasionally one would very much like to hear a particular person's voice.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "Silence is not necessarily a judgment passed upon a companion.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "If either man is waiting anxiously for the other to speak, that is a different silence.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "There is room for conversation without requiring it at every moment.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "That does not entail wanting a great many words from everybody who visits.",
           "to": "closed"
         }
       ]
@@ -1249,6 +2201,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "I would neither dismiss an absurd dream nor adopt an agreeable explanation merely for its elegance.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "A dream is an experience of something. It does not arrive with a reliable explanation of itself.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -1257,6 +2215,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "What would oblige me to abandon the one I favour?",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "Record the recollection before choosing the interpretation. Compare other dreams and waking experiences.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -1265,6 +2229,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "A troublesome collaborator on an instrument.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "You are quite right. Some dreams are exceedingly disagreeable.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -1272,6 +2242,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "I do not always find my imagination agreeable company.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "I dislike waking with the conviction that something has happened when I can recall no satisfactory event.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "One should distinguish the details remembered from the account subsequently imposed upon them.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "If no observation could alter the interpretation, I should hesitate to call it an inquiry.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "Their peculiarities need not become a drawing room amusement.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "It is one of the difficulties of being obliged to inhabit one's own mind.",
           "to": "closed"
         }
       ]
@@ -1320,6 +2328,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "I prefer correction to a wrong detail acquiring authority through repetition.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "A man can recall a real occasion and attach the wrong particular to it.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -1328,6 +2342,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "An error does not make all accounts equally unreliable.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "Find a letter, a notebook or another person's independent recollection.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -1336,6 +2356,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "A rather unflattering arrangement from his standpoint.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "There is nothing very amusing about forgetting a person one had hoped to remember.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -1343,6 +2369,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "No respectable rule determines which detail will remain.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "I dislike losing the name of someone who was once important to me.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "I should distinguish the part I can corroborate from the part I merely remember vividly.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "Where they differ, preserve the difference instead of selecting the handsomer story.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "The spectacles were merely an example of the peculiarity.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "It is a little humiliating to find that a trifling object has outlasted a whole acquaintance in one's memory.",
           "to": "closed"
         }
       ]
@@ -1391,6 +2455,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "I prefer hearing the claim to giving a general verdict on my reputation.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "The claim and its circulation are two different things to investigate.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -1399,6 +2469,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "A man's conduct may warrant criticism even if the story does not.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "Find the first person who actually observed the event and ask what he saw.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -1407,6 +2483,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "The account would probably be more lucrative than my memoirs.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "No. Having one's conduct discussed inaccurately is not a particularly agreeable entertainment.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -1414,6 +2496,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "The attention which pleases one can become exceedingly inconvenient.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "I have enjoyed some of the attention which I have subsequently resented.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "A very popular account can still have originated in a very small misunderstanding.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "Ten repetitions of his report are not ten independent witnesses.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "I ought not to make light of the consequences merely because I dislike the account.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "That is not a particularly flattering discovery about oneself.",
           "to": "closed"
         }
       ]
@@ -1462,6 +2582,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "A general remark is not a notice to quit the premises.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "I may find your company agreeable and still have another occupation which sometimes requires my attention.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -1470,6 +2596,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "An invitation is worth more when it is sincere.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "See whether the man actually asks you to stay, and whether he is attentive while you are there.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -1478,6 +2610,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "We can improve the chair without settling my character.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "Forgive me. I ought not to make a visitor feel that accepting my invitation was an offence.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -1485,6 +2623,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "An agreeable evening needn't invariably produce a scientific observation.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "There are evenings when company is a welcome interruption and evenings when I have a great deal of work.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "A general wish for privacy need not be a personal rejection.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "One can be a civil host without making every hour of one's life an invitation.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "Do sit down if you wish to remain.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "I should prefer to tell you which it is rather than make you discover it by my bad manners.",
           "to": "closed"
         }
       ]
@@ -1533,6 +2709,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "A picture of a hand does not settle the nature of the soul.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "The new rays have disclosed an arrangement of matter. I am not entitled to assign every invisible phenomenon to that arrangement.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -1541,6 +2723,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "The limits of an instrument needn't prohibit its improvement.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "Specify what the proposed soul would do to the plate which another arrangement of matter would not.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -1549,6 +2737,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "We must first agree upon the object of the photograph.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "I ought not to make an amusement of a matter which is important to you.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -1556,6 +2750,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "I should not spoil a means of looking by giving it an answer it hasn't supplied.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "I have spent a substantial part of my life studying the difference between a living arrangement and an inert one.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "The instrument has a particular operation which must be understood before its pictures are interpreted.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "Then we should have a question which could be examined instead of a preference between explanations.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "The question deserves a more careful examination than my little joke provided.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "I should dislike to declare the investigation finished merely because a new instrument has been made.",
           "to": "closed"
         }
       ]
@@ -1604,6 +2836,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "A face with a history need not be ugly.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "A scar can be both aesthetically disagreeable and an accurate feature of the person.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -1612,6 +2850,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "Beauty and interest are not interchangeable.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "Compare the painting with the sitter and decide what the altered detail contributes to the intended work.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -1620,6 +2864,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "I hope he provides an honest account of the coat.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "My apologies. A person's face is not an invitation to make him an object of amusement.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -1627,6 +2877,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "There are less visible marks a portrait cannot preserve.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "There are features of oneself one is rather glad to have somebody else overlook.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "The painter must decide whether he is making a flattering picture or a likeness which preserves that feature.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "For a portrait made to preserve a record, the omission may matter considerably.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "The painter has a duty to be attentive to the person who has sat for him.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "That does not necessarily make the improved picture a more satisfactory account.",
           "to": "closed"
         }
       ]
@@ -1675,6 +2963,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "Steadiness mistaken for accuracy supplies an orderly account of the wrong hour.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "A mechanism can repeat a movement very exactly while its reading remains wrong.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -1683,6 +2977,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "Inspect the arrangement before congratulating the machine upon impartiality.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "Compare the clock with a reliable reference at several intervals.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -1691,6 +2991,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "I did eventually attend to the mechanism.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "It was not a particularly amusing inconvenience when I actually wished to catch a train.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -1698,6 +3004,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "I have useful reasons to treat that satisfaction cautiously.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "I have trusted things because of the care I took over their appearance.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "Consistency describes the repetitions. Accuracy describes their relation to something else.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "A correction should improve the agreement with the reference, not merely the appearance of the dial.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "I should not call a fault charming in an instrument upon which someone depends.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "The apparatus has occasionally been good enough to correct that vanity.",
           "to": "closed"
         }
       ]
@@ -1746,6 +3090,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "Consider the occasion and the person at whose expense the amusement is obtained.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "A joke can coexist with attention to the difficulty, but it cannot substitute for it.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -1754,6 +3104,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "I have not always been as careful about that distinction as I ought.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "Notice what the speaker does after his remark. Has he attended to the person who was hurt?",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -1762,6 +3118,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "I did not oblige the mourners to participate.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "Quite right. Forgive me for having made the occasion more agreeable to myself at another person's expense.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -1769,6 +3131,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "Cleverness does not make it less unkind.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "I have occasionally valued the remark more than the person who had to receive it.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "Its effect upon the other person is a matter quite distinct from its cleverness.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "A willingness to laugh at one's own conduct is more useful than a demand that others laugh at theirs.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "I would rather not add an elaborate defence to a remark which was unnecessary.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "I ought to have been more attentive to the difference.",
           "to": "closed"
         }
       ]
@@ -1817,6 +3217,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "She has interests and judgments of her own, several inconvenient to me.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "Clara has provided advice, assistance and company. None of those things makes her a piece of my apparatus.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -1825,6 +3231,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "One can appreciate the result and neglect the person who made it possible.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "Consider an afternoon on which I visited her without requiring anything from the laboratory.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -1833,6 +3245,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "I prefer not to give her ideas.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "No. Her patience is not something I am entitled to calculate as a resource.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -1840,6 +3258,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "There is comfort in being known by someone uninterested in preserving one's performance.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "It is disagreeable to discover that one has been grateful chiefly for the convenience another person supplied.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "It would be rather poor gratitude to regard her entire existence as an adjunct to mine.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "That is a rather more useful account of our acquaintance than an inventory of the services she performed.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "I should remember the person before making a joke of her obligations.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "Clara has been quite capable of informing me of the distinction.",
           "to": "closed"
         }
       ]
@@ -1888,6 +3344,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "I remember attraction and an interview. I will not manufacture a relationship.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "The interview was professional. My interest in the man was not entirely explained by the profession.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -1896,6 +3358,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "Intellectual sympathy can be a convenient name for more than one pleasure.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "Read what he wrote and what I actually said. Those are matters one can examine.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -1904,6 +3372,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "I was more irritated with myself than I would admit.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "Forgive me. It was a much less simple experience than the little joke suggested.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -1911,6 +3385,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "I remember his hand and the pencil mark on his cuff.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "I had been rather more pleased to be understood than I was willing to acknowledge.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "I should not manufacture a mutual attachment from an occasion upon which I found him attractive.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "His courtesy does not by itself establish a motive, either affectionate or otherwise.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "I was principally making an amusement of my own vanity, not claiming to know his intentions.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "The objection I raised afterward was not entirely concerned with the accuracy of the paper.",
           "to": "closed"
         }
       ]
@@ -1959,6 +3471,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "It was easier to discuss his prospects than ask him to remain.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "He asked whether he should remain. I discussed the appointment as though that were his only question.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -1967,6 +3485,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "One cannot reconstruct an entire life by changing one reply.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "One would have to know what he wanted, and not merely what I might have persuaded him to do.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -1975,6 +3499,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "Winning an argument with one's younger self is less satisfying than anticipated.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "Yes. His departure was not a subject upon which I was entitled to make an amusing little performance.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -1982,6 +3512,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "I remember the borrowed lens and ordinary walks more clearly than several triumphs.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "It is easier to discuss the reasons I had than to admit how much I wished he had remained.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "I had not given him a satisfactory account of what I wished.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "Regretting my answer does not entitle me to invent an answer on his behalf.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "I was laughing at the inelegance of my own conduct, not at him.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "I cannot recover that afternoon by making a better speech about it now.",
           "to": "closed"
         }
       ]
@@ -2030,6 +3598,12 @@
           "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
           "reply": "One may value another's company and be poor at allowing the freedom one values.",
           "to": "closed"
+        },
+        {
+          "id": "further_clarification",
+          "cue": "(?:i(?:'m| am) still not sure what you mean|i still don't understand)",
+          "reply": "I preferred his company. I did not always make a satisfactory distinction between preferring it and possessing a claim to it.",
+          "to": "repair_deep"
         }
       ],
       "concession": [
@@ -2038,6 +3612,12 @@
           "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
           "reply": "The liberty I insist upon is a property other men wish to possess.",
           "to": "closed"
+        },
+        {
+          "id": "counterargument",
+          "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
+          "reply": "Observe whether I could tolerate his pursuing an interest which did not include me.",
+          "to": "conflict_deep"
         }
       ],
       "humor_after": [
@@ -2046,6 +3626,12 @@
           "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
           "reply": "I should not regard it as a complete explanation of my conduct.",
           "to": "closed"
+        },
+        {
+          "id": "humor_repair",
+          "cue": "(?:that isn't funny|that is not funny|i don't find that funny|i do not find that funny)",
+          "reply": "No. I should dislike to make his independence into a little joke about my collection.",
+          "to": "humor_deep"
         }
       ],
       "revelation_after": [
@@ -2053,6 +3639,44 @@
           "id": "revelation_follow",
           "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
           "reply": "I remember a path with nettles I had cut back. The nettles returned.",
+          "to": "closed"
+        },
+        {
+          "id": "vulnerability",
+          "cue": "(?:was it hard to admit|was that difficult to admit|is it hard to admit that)",
+          "reply": "I had sometimes found the prospect of his departure more compelling than the question of what he wanted.",
+          "to": "reveal_deep"
+        }
+      ],
+      "repair_deep": [
+        {
+          "id": "understood",
+          "cue": "(?:now i understand|now i see|that makes sense now)",
+          "reply": "His wish for a life of his own was not evidence of an offence against me.",
+          "to": "closed"
+        }
+      ],
+      "conflict_deep": [
+        {
+          "id": "evidence",
+          "cue": "(?:what would convince you|how would you test that|what would count as evidence)",
+          "reply": "A declaration of affection is not evidence that one has provided the liberty one declares oneself willing to grant.",
+          "to": "closed"
+        }
+      ],
+      "humor_deep": [
+        {
+          "id": "humor_reconciled",
+          "cue": "(?:thank you|i appreciate that|very well then)",
+          "reply": "It was an unpleasant comparison because it exposed a difficulty in my conduct.",
+          "to": "closed"
+        }
+      ],
+      "reveal_deep": [
+        {
+          "id": "acknowledged",
+          "cue": "(?:i appreciate your honesty|thank you for being honest|i respect that)",
+          "reply": "He was quite capable of recognising that I had done so.",
           "to": "closed"
         }
       ]

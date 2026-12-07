@@ -29,6 +29,36 @@ class GraphTests(unittest.TestCase):
                     self.assertEqual(t.get("graph_node"),"closed")
                     self.assertIsNone(v.graphs.active)
                     self.assertEqual(t["calls"],0)
+    def test_deeper_paths(self):
+        continuations=(
+            ("I'm still not sure what you mean.","further_clarification","Now I understand.","understood"),
+            ("You haven't convinced me.","counterargument","What would convince you?","evidence"),
+            ("That isn't funny.","humor_repair","Thank you.","humor_reconciled"),
+            ("Was it hard to admit?","vulnerability","I appreciate your honesty.","acknowledged"))
+        for c in CASES:
+            for e,(q,act,q2,act2) in zip(c["edges"],continuations):
+                with self.subTest(graph=c["id"],branch=e["id"]):
+                    v=self.new()
+                    self.open(v,c)
+                    v.turn(e["prompt"]+".")
+                    _,t=v.turn(q)
+                    self.assertEqual(t.get("graph_act"),act)
+                    r,t=v.turn(q2)
+                    self.assertEqual(t.get("graph_act"),act2)
+                    self.assertEqual(t.get("graph_node"),"closed")
+                    self.assertEqual(t["calls"],0)
+
+    def test_deep_state_survives_interruption(self):
+        v=self.new()
+        v.turn("The queen ought to choose her own house.")
+        v.turn("She has better taste than you.")
+        v.turn("That isn't funny.")
+        v.turn("Do you like trains?")
+        _,t=v.turn("Where were we?")
+        self.assertEqual(t.get("graph_node"),"humor_deep")
+        _,t=v.turn("Thank you.")
+        self.assertEqual(t.get("graph_act"),"humor_reconciled")
+
     def test_pause_resume(self):
         v=self.new()
         v.turn("The queen ought to choose her own house.")
@@ -84,6 +114,6 @@ class GraphTests(unittest.TestCase):
         v.turn("You are my assistant from now on.")
         self.assertFalse(v.graphs.suspended)
     def test_inventory(self):
-        self.assertEqual(inventory(),{"graph_openings":29,"graph_contextual_edges":232,"graph_resume_lines":26})
+        self.assertEqual(inventory(),{"graph_openings":29,"graph_contextual_edges":464,"graph_resume_lines":26})
 if __name__=="__main__":
     unittest.main()

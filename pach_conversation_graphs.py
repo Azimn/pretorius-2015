@@ -45,6 +45,7 @@ class ConversationGraphs:
         self.active=None
         self.suspended=[]
         self.closed=set()
+        self.ever=False
     def clear(self,all_threads=False):
         self.active=None
         if all_threads:
@@ -110,7 +111,7 @@ class ConversationGraphs:
                 g=GRAPHS[b.graph]
                 self.active=(g["id"],b.node)
                 return self.emit(v,raw,g,"resume",g["resume"],start,b.node)
-            if generic and (self.suspended or self.closed or self.active is None):
+            if generic and self.ever:
                 return self.emit(v,raw,None,"no_bookmark","I cannot think of an unfinished matter which we have agreed to return to.",start)
             return None
         if self.active:
@@ -134,6 +135,8 @@ class ConversationGraphs:
                 self.pause(now)
                 return self.emit(v,raw,None,"guarded","I should rather not pursue that particular line of inquiry.",start)
             self.pause(now)
+            self.suspended=[b for b in self.suspended if b.graph!=g["id"]]
+            self.ever=True
             self.active=(g["id"],"root")
             return self.emit(v,raw,g,"opening",g["opening"],start,"root")
         self.pause(now)
