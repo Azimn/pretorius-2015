@@ -1,0 +1,15 @@
+"""One candidate using existing offline authored conversational rules.
+
+No generator, new authoring language, or cognitive subsystem.
+The separate original classes remain available as controls.
+"""
+from pach_errand_reconsider import ErrandReconsiderMixin
+from pach_evidence_return import EvidenceReturnMixin
+from pach_private_life import PrivateLifeVisit
+from pach_opinions500 import VersatileOpinionVisit
+
+UNIFIED = "hybrid-integrated-unified-dialogue-offline"
+
+class UnifiedConversationVisit(ErrandReconsiderMixin, EvidenceReturnMixin,
+                               PrivateLifeVisit, VersatileOpinionVisit):
+    """Combine existing cooperative rule layers in one visit."""
