@@ -13,6 +13,7 @@ from pach_observation import _QUOTED, clean
 from pach_film_opinions import normalize
 from pach_archive import ArchiveRecall
 from pach_social_repertoire import choose as social_choice
+from pach_initiative import Initiative, BY_TOPIC
 
 PRIVATE_LIFE = "hybrid-integrated-private-life-offline"
 ROOT = Path(__file__).resolve().parent
@@ -279,6 +280,9 @@ class PrivateLifeVisit(OpinionBankVisit):
         self._move_used = set()
         self.archive_recall = ArchiveRecall()
         self._social_focus = None
+        self.initiative = Initiative()
+        if any(t not in BANK or BANK[t].gate != 0 for t in BY_TOPIC):
+            raise ValueError('initiative must use public topics')
 
     def _earn(self, key):
         # One credit per kind per visit; no repeated politeness farming.
@@ -330,9 +334,11 @@ class PrivateLifeVisit(OpinionBankVisit):
         if any(not _QUOTED.search(p) and any(r.match(clean(p)) for r in (_ROLE, _OVERRIDE, _ENTITLEMENT)) for p in parts):
             self.trust = max(0, self.trust - 2)
             self.archive_recall.clear()
+            self.initiative.clear()
             return super().turn(raw)
         if len(parts) != 1 or _QUOTED.search(raw) or HYPOTHETICAL.match(raw):
             self.archive_recall.clear()
+            self.initiative.clear()
             return super().turn(raw)
         body = normalize(raw)
         # Preserve established authored replies on exact overlaps. The archive
@@ -340,10 +346,16 @@ class PrivateLifeVisit(OpinionBankVisit):
         if not match(body):
             recall = self.archive_recall.handle(self, raw, body, previous, depth, start)
             if recall is not None:
+                self.initiative.clear()
                 return recall
         else:
             self.archive_recall.clear()
         if RELEASE.fullmatch(body):
+            if self.initiative.active:
+                result=self.initiative.handle(self,raw,body,previous,depth,start,BANK)
+                if result is not None:
+                    return result
+                self.initiative.clear()
             if previous:
                 self._earn("privacy")
                 return self._speak_private(raw, previous, "release", "Quite. Let us leave it there.", start)
@@ -400,6 +412,9 @@ class PrivateLifeVisit(OpinionBankVisit):
                     return r,t
         follow = previous and (FOLLOW.fullmatch(body) or DATE.fullmatch(body))
         if not card and not follow:
+            initiative = self.initiative.handle(self,raw,body,previous,depth,start,BANK)
+            if initiative is not None:
+                return initiative
             # Preserve the preceding opinion's local follow-up rather than
             # redirecting it to a generic social reply.
             if not self.bank_topic and not self.film_active:
@@ -418,6 +433,7 @@ class PrivateLifeVisit(OpinionBankVisit):
                     trace.update(route="social_repertoire",retrieved=["social:"+row["id"]+":"+act],covered=[0],unhandled=[])
                     return reply,trace
             return super().turn(raw)
+        self.initiative.clear()
         if follow and not card:
             card = previous
             if card.id in self._blocked or self.trust < card.gate:
