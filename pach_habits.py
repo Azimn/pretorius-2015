@@ -18,9 +18,23 @@ _CLOSER = re.compile(
     r"|i (?:fear|think) i (?:must|ought to|had better|should) (?:be going|go|leave|be on my way)"
     r"|that will do for (?:now|tonight))(?:,? (?:sir|doctor))?", re.I)
 _GREETING = re.compile(r"(?:good (?:morning|afternoon|evening)|hello)(?:,? (?:sir|doctor|doctor pretorius))?", re.I)
+# "Good evening" can bid someone farewell, but only a visit underway and
+# an explicit present departure cue license reading it that way here.
+_EVENING = re.compile(r"good evening(?:,? (?:sir|doctor|doctor pretorius))?", re.I)
+_EXIT_CUE = re.compile(
+    r"i (?:must|should|ought to|had better|have to) "
+    r"(?:(?:go|leave|be going|be off|be on my way|(?:be|get|head) (?:back|home))"
+    r"(?: (?:now|(?:before|while|or else) [a-z][a-z ,'’\-]{0,95}))?"
+    r"|lock up before [a-z][a-z ,'’\-]{0,95})"
+    r"|i(?:'ll| will| shall| won't| shall not| will not) "
+    r"[a-z][a-z ,'’\-]{0,70} on (?:my|the) way home", re.I,
+)
+
 _BARE_OK = re.compile(r"(?:yes|certainly|quite|of course|i see|very well|that will do|as you say)", re.I)
 _OFFICE = r"(?:(?:my|our) (?:aunt|uncle|father|mother|sister|brother|cousin|daughter|son|niece|nephew|friend|neighbour|neighbor|colleague))"
 _ASK = r"(?:(?:might|could|may|can) i|should you mind if i)"
+_ROOM_OBJECTS = r"(?:valise|bag|parcel|basket|case|coat|umbrella)"
+_ROOM_PLACES = r"(?:wall|table|chair|door|peg|bench)"
 _THANKS = re.compile(r"(?:(?:i )?thank you|many thanks|much obliged|i (?:am|'m) (?:much )?obliged(?: to you)?)(?: for (?:hearing me out|listening|receiving me))?(?:,? (?:sir|doctor))?", re.I)
 _STOP = re.compile(
     r"(?:i (?:would|should) rather (?:not (?:say(?: what happened)?|tell you(?: about it)?|explain(?: it)?|discuss it|speak of it|talk of it)|keep it to myself)"
@@ -58,8 +72,12 @@ _DIRECT = (
     (_ASK + r" (?:warm myself|sit a little|stand) (?:by|near) (?:the )?(?:fire|stove|hearth)",
      m("warm","Do come nearer the fire.","Certainly. Warm yourself first.",topic="warm",score=90)),
     (_ASK + r" (?P<op>open|close|shut) (?:the|this|that) (?:window|door)(?: (?:a (?:little|fraction|crack)|for a moment))?(?:,? please)?", None),
-    (_ASK + r" (?:set|put|leave|keep) (?:down )?(?:this|my|the|a) (?:valise|bag|parcel|basket|case|coat|umbrella)(?: down)?(?: (?:by|near|against|under|on|beside) (?:the|your|that) (?:wall|table|chair|door|peg|bench))?",
+    (_ASK + r" (?:set|put|leave|keep) (?:down )?(?:this|my|the|a) " + _ROOM_OBJECTS
+       + r"(?: down)?(?: (?:by|near|against|under|on|beside) (?:the|your|that) " + _ROOM_PLACES
+       + r")?(?: for (?:a moment|a minute|a little while))?(?:,? too)?",
      m("set_down","By all means. It needn't stay in your hands.","Certainly. Put it down.",score=90)),
+    (r"(?:would|do) you mind if i (?:sit|sat)(?: a little)? (?:near|nearer|by|beside) (?:the )?(?:fire|stove|hearth)",
+     m("warm","Do come nearer the fire.","Certainly. Warm yourself first.",topic="warm",score=90)),
     (r"(?:have you|do you have|could you spare|might i have) (?:a|one) (?:moment|minute)(?: to spare)?",
      m("time","A moment, certainly. What is it?","Come to the point. I have a moment.",topic="offer_time",score=90)),
     (r"(?:(?:do|would) you mind if i stay|(?:might|may|could) i stay)(?: (?:a (?:while|little longer)|for a moment))?",
@@ -132,6 +150,38 @@ def clauses(text):
         return [x for x in parts+[text[position:].strip()] if x]
     return [part.strip() for part in _SPLIT.split(text) if part.strip()]
 
+# An incidental reason and an explicit request can be one sentence. Do
+# not teach global clause splitting about "so"; only room permissions may
+# claim this tail, and the preceding reason remains unhandled.
+_ROOM_CONNECTOR = re.compile(r", +so +(?=(?:(?:could|might|may|can) i|would you mind if i)\b)", re.I)
+_ROOM_GUARD = re.compile(r"\b(?:if|unless|suppose|supposing|imagine|wonder whether|asked whether)\b", re.I)
+_NAMED_ROOM_OBJECT = re.compile(rf"(?:only |just )?(?:the|my|this) (?P<object>{_ROOM_OBJECTS})(?:,? if you please)?", re.I)
+_POINTED_ROOM_ASK = re.compile(
+    rf"(?P<prefix>{_ASK} (?:set|put|leave) (?:down )?)it"
+    rf"(?P<tail>(?: down)? (?:by|near|against|under|on|beside) (?:the|your|that) {_ROOM_PLACES}"
+    r"(?: for (?:a moment|a minute|a little while))?(?:,? too)?[?])", re.I,
+)
+
+
+def room_segments(pieces, raw):
+    if _QUOTE.search(raw):
+        return pieces, False
+    out = []
+    changed = False
+    for part in pieces:
+        match = _ROOM_CONNECTOR.search(part)
+        head = part[:match.start()] if match else part
+        if match and not _ROOM_GUARD.search(head) and part.endswith("?"):
+            tail = part[match.end():]
+            move = recognize(tail, None)
+            if move and move.key in {"seat", "warm", "set_down", "air_open", "air_shut"}:
+                out.extend((head, tail))
+                changed = True
+                continue
+        out.append(part)
+    return out, changed
+
+
 def recognize(text, last):
     if _QUOTE.search(text):
         return None
@@ -167,7 +217,8 @@ def recognize(text, last):
     permission = re.fullmatch(r"(?:(?:i had better|i should like to) sit(?: down)?,? if i may|"
                               r"(?:do|would) you mind if i (?:sit(?: down)?|stay(?: (?:a (?:while|little longer)|for a moment))?))",
                               body,re.I)
-    if _GUARD.search(body) and not permission:
+    indirect_warm = re.fullmatch(r"(?:would|do) you mind if i (?:sit|sat)(?: a little)? (?:near|nearer|by|beside) (?:the )?(?:fire|stove|hearth)", body, re.I)
+    if _GUARD.search(body) and not (permission or indirect_warm):
         return None
     if stopped == "loss":
         return m("loss","I'm sorry. There is no need to say any more than you wish.","I'm very sorry to hear it.",score=92)
@@ -245,7 +296,7 @@ class HabitVisit(OrdinaryVisit):
         if not raw or len(raw)>1200:
             raise ValueError("visitor turn must be 1 to 1200 characters")
         start = perf_counter()
-        pieces=clauses(raw.replace("’","'"))
+        pieces, room_split=room_segments(clauses(raw.replace("’","'")), raw)
         last,self.habit=self.habit,None
         proposed=[]
         covered=set()
@@ -267,9 +318,28 @@ class HabitVisit(OrdinaryVisit):
                 proposed.append((i,m("material_change",f"{item.capitalize()}, then. That is a different proposition.",score=78),(i,i+1)))
                 i+=2
                 continue
+            # Only the last salutation is eligible. "Good evening" followed by
+            # a new request, an arrival, or a returning visitor remains a welcome.
+            previous = pieces[i-1] if i else ""
+            if (self.history and i == len(pieces)-1 and i
+                    and _EVENING.fullmatch(part.rstrip(" ,.?!"))
+                    and not part.endswith("?") and not previous.endswith("?")
+                    and not _QUOTE.search(part) and not _QUOTE.search(previous)
+                    and _EXIT_CUE.fullmatch(previous.rstrip(" ,.!"))):
+                proposed.append((i-1,m("parting",*_COURTESY["parting"],score=82),(i-1,i)))
+                i+=1
+                continue
             move=recognize(part,last)
             if move:
                 proposed.append((i,move,(i,)))
+            elif i and not _QUOTE.search(raw):
+                name = _NAMED_ROOM_OBJECT.fullmatch(pieces[i-1].rstrip(".!"))
+                point = _POINTED_ROOM_ASK.fullmatch(part)
+                if name and point:
+                    named = point["prefix"] + "the " + name["object"] + point["tail"]
+                    move = recognize(named, None)
+                    if move and move.key == "set_down":
+                        proposed.append((i, move, (i-1,i)))
             i+=1
         # Privacy and a new focal question must win over any previous slot.
         veto = any(x[1].key in {"privacy","release","parting"} for x in proposed)
@@ -303,6 +373,11 @@ class HabitVisit(OrdinaryVisit):
             lines=move.lines
             n=self.counts.get(move.key,0)
             line=next((lines[(n+j)%len(lines)] for j in range(len(lines)) if lines[(n+j)%len(lines)] not in recent),None)
+            if (line is None and move.key in {"seat","warm","set_down","air_open","air_shut"}
+                    and self.history and self.history[-1][0].casefold() != raw.casefold()):
+                # A second object or a fresh room request is not unanswered
+                # merely because both short permission phrasings were heard.
+                line = lines[n % len(lines)]
             if line:
                 chosen.append((seq,move,line))
                 covered.update(span)
@@ -329,4 +404,6 @@ class HabitVisit(OrdinaryVisit):
         trace.update(route="habit",retrieved=["habit:"+x[1].key for x in chosen],
                      covered=sorted(covered),unhandled=[j for j in range(len(pieces)) if j not in covered],
                      active_habit=self.habit)
+        if room_split:
+            trace["segment_basis"] = "room-permission clauses"
         return reply,trace
