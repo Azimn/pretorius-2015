@@ -9,6 +9,7 @@ from dataclasses import dataclass
 from pach_conversation_access import normal
 from pach_identity_boundary import inspect as inspect_identity
 from pach_observation import _QUOTED
+from pach_narrative_reactions import specific_reaction
 
 PERSON = r"(?:my (?:old |former |young )?(?:friend|neighbou?r|brother|sister|father|mother|uncle|aunt|cousin|colleague|teacher|employer|landlord|wife|husband|son|daughter|doctor)|a (?:friend|neighbou?r|colleague|teacher|doctor|bookseller|merchant|gentleman|lady) (?:of mine|i know)|one of my (?:friends|colleagues|neighbou?rs|customers|relatives))"
 PLACE = r"(?:the (?:station|market|theatre|theater|shop|library|church|inn|hotel|museum|hospital|university|village|garden|post office|concert|exhibition)|a (?:station|market|theatre|shop|library|church|hotel|museum|concert|exhibition))"
@@ -118,7 +119,9 @@ def recognize_story(raw, pending, recent):
         return None
     body = normal(raw)
     if pending and pending.continuation.fullmatch(body):
-        line = next((s for s in pending.followups if s not in recent), None)
+        reaction = specific_reaction(pending.key, body)
+        pool = reaction.lines if reaction else pending.followups
+        line = next((s for s in pool if s not in recent), None)
         return (pending, line, 2) if line else None
     matches = [f for f in FRAMES if f.pattern.fullmatch(body)]
     if len(matches) != 1:
@@ -150,9 +153,12 @@ class NarrativeMixin:
         self.access_focus = None
         if stage == 1:
             self.narrative_pending = selected
+        reaction = specific_reaction(selected.key, normal(raw)) if stage == 2 else None
         trace.update(route="visitor_narrative", superseded_route="repair",
                      reason="bounded visitor-reported narrative frame",
                      retrieved=["narrative:" + selected.key],
                      narrative_stage=stage, narrative_provenance="visitor report",
                      narrative_unverified=True)
+        if reaction:
+            trace["narrative_reaction"] = reaction.key
         return spoken, trace
