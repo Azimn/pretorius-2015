@@ -1,0 +1,140 @@
+"""Stateful authored conversation graphs with bounded public thread resumption."""
+from pathlib import Path
+from dataclasses import dataclass
+import json
+import re
+
+def rx(p):
+    return re.compile(p,re.I)
+GRAPHS={r["id"]:r for r in json.loads((Path(__file__).resolve().parent/"authored"/"conversation_graphs.json").read_text(encoding="utf-8"))}
+ENTRY=[]
+EDGES={}
+for ident,g in GRAPHS.items():
+    assert g["gate"] in (0,4) and g["opening"] and g["resume"]
+    for p in g["entry"]:
+        ENTRY.append((rx(p),ident))
+    seen=set()
+    for node,edges in g["nodes"].items():
+        EDGES[ident,node]=[]
+        for e in edges:
+            assert e["id"] not in seen and e["reply"] and (e["to"]=="closed" or e["to"] in g["nodes"])
+            seen.add(e["id"])
+            EDGES[ident,node].append((rx(e["cue"]),e))
+assert len({p.pattern for p,_ in ENTRY})==len(ENTRY)
+RESUME=rx(r"(?:where were we|what were we talking about|what were you saying|as you were saying|back to what we were discussing|can we go back to what we were discussing|let(?:'s| us) return to (?:the earlier subject|what we were discussing)|back to (?:the previous subject|our earlier conversation))")
+NAMED=rx(r"(?:back to|let(?:'s| us) (?:return|go back) to|can we (?:return|go back) to) (?P<label>.+)")
+PAUSE=rx(r"(?:hold that thought|hold on a moment|one moment|just a moment|we can come back to that|let(?:'s| us) come back to that later|can we come back to that later)")
+CLOSE=rx(r"(?:never mind|(?:please )?(?:leave|drop) (?:it|that|the subject)|let(?:'s| us) (?:leave|drop) (?:it|that|the subject)|i(?:'d| would) rather not (?:talk|discuss|hear) (?:about )?(?:it|that)|i(?:'m| am) not interested(?: in (?:it|that))?|you needn't tell me|you don't have to tell me|i respect your privacy|you(?:'ve| have) told me that before)")
+SHIFT=rx(r"(?:can we change (?:the )?subject|let(?:'s| us) talk about something else|another subject(?: please)?|something else(?: please)?|let(?:'s| us) discuss something else)")
+PRESS=rx(r"(?:i insist|admit it|tell me now|you owe me an answer|you must tell me|stop evading|don't evade|answer me at once)")
+FAREWELL=rx(r"(?:goodbye|good night|goodnight|i must be going|i should go|i ought to go|farewell|i must be off|i had better be going)")
+
+def inventory():
+    return {"graph_openings":len(GRAPHS),"graph_contextual_edges":sum(len(x) for x in EDGES.values()),"graph_resume_lines":sum(not g["gate"] for g in GRAPHS.values())}
+
+@dataclass(frozen=True)
+class Bookmark:
+    graph:str
+    node:str
+    turn:int
+
+class ConversationGraphs:
+    MAX_AGE=12
+    MAX_SUSPENDED=4
+    def __init__(self):
+        self.active=None
+        self.suspended=[]
+        self.closed=set()
+    def clear(self,all_threads=False):
+        self.active=None
+        if all_threads:
+            self.suspended.clear()
+    def pause(self,turn):
+        if self.active:
+            g,n=self.active
+            if not GRAPHS[g]["gate"]:
+                self.suspended=[b for b in self.suspended if b.graph!=g]
+                self.suspended.append(Bookmark(g,n,turn))
+                self.suspended=self.suspended[-self.MAX_SUSPENDED:]
+            self.active=None
+    def close(self):
+        if self.active:
+            g,_=self.active
+            self.closed.add(g)
+            self.suspended=[b for b in self.suspended if b.graph!=g]
+        self.active=None
+    def emit(self,v,raw,g,act,line,start,node=None):
+        v.bank_topic=v.film_active=v.habit=v.ordinary_topic=None
+        v.reference_focus=v.observations=v.dispute=v._last_gambit=None
+        v.private_focus=None
+        v.private_depth=0
+        v._social_focus=None
+        v.initiative.clear()
+        v.archive_recall.clear()
+        v._quiet_available=False
+        v._used_followups.clear()
+        r,t=v._emit(raw,line,None,"stateful conversation graph",start)
+        t.update(route="conversation_graph",graph_act=act,graph_node=node,
+                 retrieved=["graph:"+g["id"]+":"+act] if g else [],
+                 suspended_threads=len(self.suspended),covered=[0],unhandled=[])
+        return r,t
+    def handle(self,v,raw,body,previous,depth,start,bank):
+        now=len(v.history)
+        self.suspended=[b for b in self.suspended if now-b.turn<=self.MAX_AGE and b.graph not in self.closed and GRAPHS[b.graph]["topic"] not in v._blocked]
+        if FAREWELL.fullmatch(body):
+            self.clear(True)
+            return None
+        if self.active and (CLOSE.fullmatch(body) or PRESS.fullmatch(body)):
+            g=GRAPHS[self.active[0]]
+            self.close()
+            if PRESS.fullmatch(body):
+                v.trust=max(0,v.trust-2)
+                v._blocked.add(g["topic"])
+                return self.emit(v,raw,g,"pressure","No. I have said as much as I intend upon that matter.",start)
+            return self.emit(v,raw,g,"closed","Very well. We needn't discuss it further.",start)
+        if self.active and SHIFT.fullmatch(body):
+            self.pause(now)
+            return None
+        if self.active and PAUSE.fullmatch(body):
+            g=GRAPHS[self.active[0]]
+            self.pause(now)
+            return self.emit(v,raw,g,"paused","Certainly. We need not finish the matter this instant.",start)
+        named=NAMED.fullmatch(body)
+        generic=bool(RESUME.fullmatch(body))
+        if generic or named:
+            hits=[b for b in self.suspended if generic or GRAPHS[b.graph]["label"]==named["label"]]
+            if hits:
+                b=hits[-1]
+                self.suspended=[x for x in self.suspended if x.graph!=b.graph]
+                self.pause(now)
+                g=GRAPHS[b.graph]
+                self.active=(g["id"],b.node)
+                return self.emit(v,raw,g,"resume",g["resume"],start,b.node)
+            if generic and (self.suspended or self.closed or self.active is None):
+                return self.emit(v,raw,None,"no_bookmark","I cannot think of an unfinished matter which we have agreed to return to.",start)
+            return None
+        if self.active:
+            gid,node=self.active
+            g=GRAPHS[gid]
+            if g["topic"] in v._blocked or v.trust<g["gate"]:
+                self.close()
+                return None
+            found=[e for p,e in EDGES[gid,node] if p.fullmatch(body)]
+            if len(found)==1:
+                e=found[0]
+                if e["to"]=="closed":
+                    self.close()
+                else:
+                    self.active=(gid,e["to"])
+                return self.emit(v,raw,g,e["id"],e["reply"],start,e["to"])
+        found=[GRAPHS[i] for p,i in ENTRY if p.fullmatch(body) and i not in self.closed]
+        if len(found)==1:
+            g=found[0]
+            if g["topic"] in v._blocked or (g["gate"] and (v.trust<g["gate"] or not previous or previous.id!=g["topic"] or depth<1)):
+                self.pause(now)
+                return self.emit(v,raw,None,"guarded","I should rather not pursue that particular line of inquiry.",start)
+            self.pause(now)
+            self.active=(g["id"],"root")
+            return self.emit(v,raw,g,"opening",g["opening"],start,"root")
+        self.pause(now)
+        return None

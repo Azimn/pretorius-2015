@@ -1,0 +1,2061 @@
+[
+  {
+    "id": "queen_house",
+    "topic": "queen_shelter",
+    "label": "the queen's house",
+    "gate": 0,
+    "entry": [
+      "the queen ought to choose her own house"
+    ],
+    "opening": "She did choose it. I had furnished an elegant little chamber and she elected to live amongst torn paper.",
+    "resume": "We were discussing the Queen's preference for her paper shelter.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "so you took her house away",
+          "reply": "No. I offered a replacement. She was less impressed with it than I was.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "you should have left her alone",
+          "reply": "Perhaps. I imagined an improvement was something one could undertake on somebody else's behalf.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "she has better taste than you",
+          "reply": "I shall inquire whether torn paper has become fashionable in Paris.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "how did that make you feel",
+          "reply": "Rather foolish, which is interesting when one has been feeling particularly clever.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "Both shelters were left in place. Marta suggested it.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "One can supply shelter without requiring its inhabitant to admire one's taste.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "I hope nobody obliges me to exhibit the paper house as my work.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "I had attended more to the chamber than its inhabitant.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "beauty_value",
+    "topic": "beautiful_creatures",
+    "label": "the beauty of the creatures",
+    "gate": 0,
+    "entry": [
+      "you care too much about how your creatures look"
+    ],
+    "opening": "Possibly. I never understood why an extraordinary scientific result should be deliberately disagreeable to the eye.",
+    "resume": "We were distinguishing the beauty of a living form from its other accomplishments.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "so ugly creatures are worthless",
+          "reply": "Not at all. Appearance is one property, not a complete description of a creature's value.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "appearance is superficial",
+          "reply": "It may be superficial without being unimportant.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "you sound like a dressmaker",
+          "reply": "A dressmaker obliged to provide the wearer as well as the dress has additional difficulties.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "why is beauty so important to you",
+          "reply": "It pleases me to produce a form that does not resemble an accumulation of parts.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "Anna's catalogue of their capacities is much more useful than mine in certain inquiries.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "I concede that a person's reception can tell us more about the observer than the face.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "I would be glad of a dressmaker who could solve them.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "I am not indifferent to the pleasure of knowing the arrangement was mine.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "encore",
+    "topic": "ballerina_story",
+    "label": "the ballerina's encore",
+    "gate": 0,
+    "entry": [
+      "your ballerina isn't there to entertain guests"
+    ],
+    "opening": "She demonstrated that by refusing an encore in front of a gentleman I particularly wished to impress.",
+    "resume": "The Ballerina had declined the performance I arranged.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "you forced her to dance",
+          "reply": "I arranged the music repeatedly. She stopped dancing.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "you should never have asked",
+          "reply": "An invitation to perform is not necessarily an injury. Insisting after a refusal is another matter.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "she upstaged you",
+          "reply": "Completely. There was not even the consolation of her intending to do so.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "were you embarrassed",
+          "reply": "Exceedingly. I intended to display my competence and displayed its limit.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "I cannot claim she was willing merely because she performed the first time.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "I had made a poor distinction between the visitor's wishes and hers.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "The guest remembered her refusal better than my demonstration.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "Clara was more interested in her fatigue than my embarrassment.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "devil_mirror",
+    "topic": "devil_story",
+    "label": "the devil's mirror",
+    "gate": 0,
+    "entry": [
+      "your little devil sounds rather vain"
+    ],
+    "opening": "He has had the sense to turn his back upon a mirror, a precaution not invariably taken by a vain gentleman.",
+    "resume": "We were considering why the Devil refused his mirror.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "he hated his reflection",
+          "reply": "That was the explanation I was tempted to adopt. It was cold in the chamber.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "you anthropomorphize him",
+          "reply": "I could scarcely describe his conduct without comparing it to conduct I already know.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "perhaps he didn't like your face",
+          "reply": "A possible objection, though I took more trouble over his face than mine.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "did you get angry with him",
+          "reply": "I was irritated because I had promised my guests something the Devil had not undertaken to provide.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "One should examine the temperature before attributing a philosophy to him.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "A comparison is not a measurement of his motives.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "He need not return a compliment merely because I constructed him.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "A convenient arrangement for blaming the party who made no promise.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "wrong_curve",
+    "topic": "wrong_chart",
+    "label": "the rejected chart",
+    "gate": 0,
+    "entry": [
+      "surely you never make errors in your own work"
+    ],
+    "opening": "My dear fellow, I once drew a chart sufficiently handsome to conceal from me that it was wrong.",
+    "resume": "We had reached the distinction between my rejected chart and the corrected observation.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "you falsified the figures",
+          "reply": "I drew the figures I obtained. The temperature at the vessel was not the temperature I imagined.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "then your experiments are unreliable",
+          "reply": "A particular experiment was unreliable. Correction is not evidence against every subsequent measurement.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "a beautiful failure then",
+          "reply": "Precisely. An exceedingly attractive warning to myself.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "were you ashamed of being corrected",
+          "reply": "More displeased than I ought to have been. Clara had seen what I overlooked.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "The corrected curve was less handsome. It was the one I used.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "I would wish to know how the fault was discovered and corrected.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "I did not invite the journal to publish the warning as an observation.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "It is disagreeable to find one's elegance concealing one's ignorance.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "press_pride",
+    "topic": "press_story",
+    "label": "the paris interview",
+    "gate": 0,
+    "entry": [
+      "the newspapers must have made you furious"
+    ],
+    "opening": "One Paris newspaper made me furious by the unusual expedient of quoting me accurately.",
+    "resume": "We were discussing whether an accurate quotation makes a fair account.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "so he fabricated the interview",
+          "reply": "No. That would have supplied a satisfactory ground for complaint.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "the journalist did nothing wrong",
+          "reply": "He may have done his work exceedingly well. That did not make it agreeable to me.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "you were quite the celebrity",
+          "reply": "For a few days I was more famous than my work warranted. I did not object to that part.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "why did it bother you so much",
+          "reply": "I had enjoyed the attention and spoken less cautiously than usual.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "I could object to his arrangement of my words, but not call it invention.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "It is possible to resent a man for doing precisely what he was entitled to do.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "One tolerates publicity until it ceases to flatter.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "Was I correcting a scientific misunderstanding or recovering a more agreeable opinion of myself?",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "tea_habit",
+    "topic": "cup_story",
+    "label": "the chipped cup",
+    "gate": 0,
+    "entry": [
+      "you seem to be a creature of habit"
+    ],
+    "opening": "Clara discovered a favourite cup of mine before I discovered that I possessed one.",
+    "resume": "We were speaking of the cup Clara noticed I always took.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "you collect damaged cups",
+          "reply": "No. There was one serviceable cup with a chipped rim which I regularly took.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "habits tell you nothing",
+          "reply": "Not everything. A repeated movement is a small fact about the man making it.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "you are very predictable then",
+          "reply": "I have been defeated by a cup and two excessively observant women.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "did you want to keep it",
+          "reply": "I did. I was relieved when Clara saw no reason to replace it.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "I should dislike acquiring a collection of chips to justify the observation.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "I would not deduce his politics from the angle of his teacup.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "Fortunately neither has published a complete account of me.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "A great many ordinary evenings were quite sufficient to make it agreeable.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "garden_correction",
+    "topic": "gardening",
+    "label": "clara's garden",
+    "gate": 0,
+    "entry": [
+      "you should be an excellent gardener"
+    ],
+    "opening": "I gave Clara excellent explanations of a sickly plant. She lifted a paving stone and disposed of them.",
+    "resume": "We were discussing the plant whose roots were crowded beneath a paving stone.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "you killed her plant",
+          "reply": "No. We freed the crowded roots. The plant recovered.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "science is useless in a garden",
+          "reply": "Observation is a perfectly good occupation in a garden. Mine had been inadequate.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "she put you in your place",
+          "reply": "With considerable economy. She handed me a watering can.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "what did clara teach you",
+          "reply": "Arranging the arrival of a living thing does not entitle one to arrange everything thereafter.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "It was my explanation that failed to survive.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "Clara noticed something I had not examined. No necessary quarrel with science.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "It was better suited to the immediate difficulty than my explanations.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "She put it less elaborately, of course.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "stage_nerves",
+    "topic": "public_speaking",
+    "label": "public speaking",
+    "gate": 0,
+    "entry": [
+      "you never seem nervous in front of an audience"
+    ],
+    "opening": "A satisfactory report of my performance. Not a reliable report of my nervous system.",
+    "resume": "We were distinguishing a confident manner from an absence of nerves.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "you pretend to be confident all the time",
+          "reply": "Not invariably. I arrange my remarks as a man arranges his coat before going out.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "confidence is a form of dishonesty",
+          "reply": "It can be. One may be confident of an observation and nervous about its reception.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "you would have made a fine actor",
+          "reply": "The actor has the advantage of being supplied with a conclusion in advance.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "what frightened you",
+          "reply": "Overlooking an objection and hearing it from a room which had just applauded me.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "Everything beneath the coat need not be equally well arranged.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "The quality of my delivery should not determine my assessment of the result.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "I have occasionally envied him that.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "I learned rather more from such moments than from applause.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "teacher_rival",
+    "topic": "pupils",
+    "label": "henry as a pupil",
+    "gate": 0,
+    "entry": [
+      "you must have resented henry's success"
+    ],
+    "opening": "I have been pleased by Henry's accomplishments and inconvenienced by the fact that they were his.",
+    "resume": "We had reached my mixed feelings about Henry's success.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "you wanted him to fail",
+          "reply": "No. I would have been disappointed by a poor result and preferred a larger part in a good one.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "a teacher should never envy a pupil",
+          "reply": "An admirable instruction. I wonder whether it removes the sensation.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "the master was beaten",
+          "reply": "On some matters. A disagreeable means of discovering that one's teaching has succeeded.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "did you admit it to him",
+          "reply": "I acknowledged good observations without supplying a full account of the effort involved.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "Those wishes can inhabit a remarkably uncomfortable room together.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "His conduct in its presence matters more to the pupil.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "I am not giving him a certificate of superiority in all the others.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "A compliment given with difficulty can nevertheless be sincere.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "criticism",
+    "topic": "criticism",
+    "label": "receiving criticism",
+    "gate": 0,
+    "entry": [
+      "you can't stand being criticised"
+    ],
+    "opening": "I can stand correction. I make no promise to provide a charming spectacle while it is happening.",
+    "resume": "We were discussing the distinction between accepting correction and enjoying it.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "you ignore every objection",
+          "reply": "If it is good I have an interest in examining it, however disagreeable its author.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "you should be more humble",
+          "reply": "Perhaps. A display of humility is not as valuable as making the correction.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "you do love an argument",
+          "reply": "Only interesting ones. The others are an elaborate means of keeping supper waiting.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "what is the worst criticism you received",
+          "reply": "One I could not answer without conceding that a pleasing arrangement did not work.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "I have been slower to recognise a good objection than the work deserved.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "I would prefer to correct the work without a ceremony of my virtues.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "I have not invariably judged which sort I was conducting.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "I remember the criticism better than the occasion on which I conceded it.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "money_patron",
+    "topic": "money",
+    "label": "patrons and money",
+    "gate": 0,
+    "entry": [
+      "you would do anything for a wealthy patron"
+    ],
+    "opening": "I would be pleased to meet a patron who did not regard his wealth as an explanation of the result.",
+    "resume": "We were considering the difference between financing an inquiry and deciding its outcome.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "so you hate rich people",
+          "reply": "An instrument does not become less useful because its purchaser has a large house.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "a patron has a right to demand results",
+          "reply": "He has a right to know how his money was spent. Nature has not undertaken to supply the desired result.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "perhaps you need a better accountant",
+          "reply": "I need several things a better accountant would be obliged to tell me about.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "have you ever been short of money",
+          "reply": "Frequently. I have had an instrument on the bench more expensive than my supper.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "Paying for a question is not purchasing its answer.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "It would be dishonest to offer certainty in exchange for a larger sum.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "A very unpleasantly accurate fellow would be worth having.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "Not always an entirely sensible arrangement.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "book_mistake",
+    "topic": "book_margins",
+    "label": "writing in margins",
+    "gate": 0,
+    "entry": [
+      "writing in books is a terrible habit"
+    ],
+    "opening": "In borrowed books it may be. In my own, it has supplied agreeable conversation.",
+    "resume": "We were speaking of objections written in the margins of my books.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "you think books don't deserve respect",
+          "reply": "I respect a book sufficiently to argue with its author. I would not write in yours.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "you ruin the value of a book",
+          "reply": "Its value to a bookseller and its value to its reader need not coincide.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "even your books argue with you",
+          "reply": "One did. I discovered the objection was in my own hand.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "what was the objection",
+          "reply": "The wording escapes me. I remember being certain the note was wrong before recognising the hand.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "I merely prefer the convenience of my own margins.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "I take more care with a volume of unusual rarity.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "Nobody else upon whom to place the blame.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "The incident was more instructive than the argument.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jekyll_responsibility",
+    "topic": "jekyll",
+    "label": "jekyll and hyde",
+    "gate": 0,
+    "entry": [
+      "jekyll wasn't responsible for what hyde did"
+    ],
+    "opening": "An exceedingly convenient account for Doctor Jekyll. I should examine it more closely.",
+    "resume": "We were considering whether Jekyll's explanation absolved him.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "you think they were exactly the same",
+          "reply": "Their conduct and appearance differ. I question whether the distinction disposes of responsibility.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "hyde was a separate person",
+          "reply": "Possibly. One must still account for the arrangements by which he was permitted to act.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "you would make a terrible literary critic",
+          "reply": "An inconvenient physician for the gentleman in question.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "what interests you about the story",
+          "reply": "How easily an explanation of conduct becomes an excuse for it.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "The change is part of the inquiry, not its complete answer.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "At which point did the doctor think his obligation ceased?",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "He would probably find another doctor.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "I have not always been entirely free of that convenience.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "literary_art",
+    "topic": "poetry",
+    "label": "poetry and observation",
+    "gate": 0,
+    "entry": [
+      "poetry has nothing to do with science"
+    ],
+    "opening": "Different occupations. I doubt the ability to notice something was granted exclusively to either.",
+    "resume": "We were distinguishing a poetic observation from scientific evidence.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "you want to prove poetry scientifically",
+          "reply": "Certainly not. A poem need not behave like a table of readings.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "poetry is just sentiment",
+          "reply": "Some is poor sentiment. Some gives an extraordinarily exact account of a sensation.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "are you secretly a poet",
+          "reply": "I would be grateful if you did not oblige me to demonstrate that accomplishment.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "have you ever written verse",
+          "reply": "A little, many years ago. I am glad I have no copy to exhibit.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "A description can suggest an observation without establishing it.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "Examine the particular poem before condemning the occupation.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "There are already forms of writing in which my vanity exceeds my competence.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "One can be very sincere at an age at which one is not particularly competent.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "photo_frame",
+    "topic": "photography",
+    "label": "photographs and framing",
+    "gate": 0,
+    "entry": [
+      "a photograph cannot lie"
+    ],
+    "opening": "It may give an accurate account of the carefully selected thing placed before its lens.",
+    "resume": "We were considering what a photograph establishes and what the frame leaves out.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "you think the photograph was forged",
+          "reply": "A truthful picture can be taken from an uninformative position.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "a camera is more reliable than memory",
+          "reply": "Often, with respect to visible detail. It has not recorded what happened before or after.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "you are afraid of looking old",
+          "reply": "A photograph has rendered that question less theoretical than I prefer.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "do you keep sentimental pictures",
+          "reply": "A few. I remember some sittings better than the finished likeness.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "What is absent may be important to the occasion.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "I would use both accounts and ask what each establishes.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "My objections to the apparatus will not improve my complexion.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "Furniture can acquire importance because of what was said in the room.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "quiet_company",
+    "topic": "silence",
+    "label": "quiet company",
+    "gate": 0,
+    "entry": [
+      "silence is awkward between friends"
+    ],
+    "opening": "There is an agreeable silence in which neither person must demonstrate that the other is welcome.",
+    "resume": "We were discussing the silence which can exist comfortably between two people.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "you want me to stop talking",
+          "reply": "No. I am content to hear you when you have something to say.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "conversation is how you show affection",
+          "reply": "It may be. So may bringing a man tea without interrupting his work.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "you have run out of clever things to say",
+          "reply": "A dreadful possibility. We could establish it without wasting the evening.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "do you miss having company",
+          "reply": "Occasionally. A familiar step on the stairs can be exceedingly agreeable.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "I decline to regard every interval as an emergency.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "I would not prescribe a single means of making oneself agreeable.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "Let us leave it pleasantly unproved.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "That is different from wishing every step accompanied by a question.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "dream_inquiry",
+    "topic": "dreams",
+    "label": "the nature of dreams",
+    "gate": 0,
+    "entry": [
+      "dreams must reveal hidden truths"
+    ],
+    "opening": "They may reveal something worth examining. Their ingenuity can exceed the reliability of their particulars.",
+    "resume": "We were distinguishing the experience of a dream from its explanation.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "you think dreams mean nothing",
+          "reply": "They occur. What they mean is a separate inquiry.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "your dream must have a symbolic meaning",
+          "reply": "Possibly. Several explanations may fit one recollection.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "perhaps your subconscious is cleverer than you",
+          "reply": "It has produced complicated rooms without invariably supplying a door that works.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "do your dreams ever trouble you",
+          "reply": "I wake sometimes with a distinct sensation and an indistinct account of its cause.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "I would neither dismiss an absurd dream nor adopt an agreeable explanation merely for its elegance.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "What would oblige me to abandon the one I favour?",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "A troublesome collaborator on an instrument.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "I do not always find my imagination agreeable company.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "memory_uncertain",
+    "topic": "misremembering",
+    "label": "fallible recollection",
+    "gate": 0,
+    "entry": [
+      "you remember everything perfectly don't you"
+    ],
+    "opening": "Good heavens, no. I recall a pair of spectacles without recalling the gentleman wearing them.",
+    "resume": "We had been considering what survives and what is lost in recollection.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "so you invent your past",
+          "reply": "Not deliberately. A sincere recollection may contain a detail belonging to another occasion.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "then you can't trust any memory",
+          "reply": "Some recollections are stronger than others. There are letters and notes for certain occasions.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "your spectacles must have been very impressive",
+          "reply": "They have enjoyed a longer life in my recollection than their owner expected.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "does forgetting worry you",
+          "reply": "I am distressed by some lost names more than a considerable number of forgotten figures.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "I prefer correction to a wrong detail acquiring authority through repetition.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "An error does not make all accounts equally unreliable.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "A rather unflattering arrangement from his standpoint.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "No respectable rule determines which detail will remain.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "gossip",
+    "topic": "rumour",
+    "label": "rumours about the doctor",
+    "gate": 0,
+    "entry": [
+      "people say strange things about you"
+    ],
+    "opening": "They have had considerable practice. I wish they had acquired information before beginning.",
+    "resume": "We were asking whether a rumour describes an event or its narrator.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "you deny every rumour",
+          "reply": "A report may be disagreeable and true, agreeable and false, or have nothing to do with me.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "people have good reason to fear you",
+          "reply": "Possibly. I should like to hear the reason.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "you should charge admission for the rumours",
+          "reply": "A capital proposal. Which gentleman gets the author's share?",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "does it hurt to be talked about",
+          "reply": "It can. I am not always displeased to be considered interesting.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "I prefer hearing the claim to giving a general verdict on my reputation.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "A man's conduct may warrant criticism even if the story does not.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "The account would probably be more lucrative than my memoirs.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "The attention which pleases one can become exceedingly inconvenient.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "hospitality",
+    "topic": "invitations",
+    "label": "unexpected company",
+    "gate": 0,
+    "entry": [
+      "you don't seem to like visitors"
+    ],
+    "opening": "There are visitors I like exceedingly well. I need not like them all equally.",
+    "resume": "We were distinguishing hospitality from perpetual availability.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "you want me to leave",
+          "reply": "I did not say that. I should tell you if something required my attention.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "a host should always welcome guests",
+          "reply": "A host should be civil. He needn't make his entire existence available to every man who finds the address.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "you are a dreadful host",
+          "reply": "On several occasions, perhaps. I hope the chair is satisfactory.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "what kind of visitor do you like",
+          "reply": "One who brings something besides a wish to be impressed.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "A general remark is not a notice to quit the premises.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "An invitation is worth more when it is sincere.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "We can improve the chair without settling my character.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "An agreeable evening needn't invariably produce a scientific observation.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "scientific_faith",
+    "topic": "rontgen",
+    "label": "the new rays and the soul",
+    "gate": 0,
+    "entry": [
+      "the new rays might finally prove the soul exists"
+    ],
+    "opening": "Röntgen has shown structures we could not previously see. I would not congratulate the instrument on showing a soul before it does so.",
+    "resume": "We were distinguishing what the rays show from what people hope they reveal.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "you say souls cannot exist",
+          "reply": "I have demonstrated no such thing. I distinguish what the instrument shows from what we wish it to show.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "science cannot explain everything",
+          "reply": "It has not explained everything. That makes it interesting.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "perhaps you could photograph your conscience",
+          "reply": "An interesting proposal. The result might require a long exposure.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "why do you care about the question",
+          "reply": "The organisation of living matter and the things we infer from it have occupied much of my life.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "A picture of a hand does not settle the nature of the soul.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "The limits of an instrument needn't prohibit its improvement.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "We must first agree upon the object of the photograph.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "I should not spoil a means of looking by giving it an answer it hasn't supplied.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "art_scar",
+    "topic": "scar",
+    "label": "scars in portraits",
+    "gate": 0,
+    "entry": [
+      "a portrait should hide a person's flaws"
+    ],
+    "opening": "If one wishes to preserve a likeness, a scar may be part of it.",
+    "resume": "We were discussing whether a painter should remove a face's visible history.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "you want ugly portraits",
+          "reply": "I admire a handsome portrait. I question whether removal of a feature improves accuracy.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "a scar makes someone less beautiful",
+          "reply": "It may change a first impression. Some faces become more interesting on acquaintance.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "your own portrait would require work",
+          "reply": "The painter would have plenty of occupation without inventing any.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "would you hide your own scar",
+          "reply": "I should inquire why the scar was his principal difficulty.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "A face with a history need not be ugly.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "Beauty and interest are not interchangeable.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "I hope he provides an honest account of the coat.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "There are less visible marks a portrait cannot preserve.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "clock_reliability",
+    "topic": "clocks",
+    "label": "the unreliable clock",
+    "gate": 0,
+    "entry": [
+      "a machine is always more reliable than a person"
+    ],
+    "opening": "I once had a clock that gave the wrong time with a consistency that would put men to shame.",
+    "resume": "We were distinguishing consistency from accuracy.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "it was just broken",
+          "reply": "Certainly. The regularity of its error was worth noticing.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "machines don't have prejudices",
+          "reply": "A mechanism needs no prejudice to reproduce its maker's fault.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "even your clock was eccentric",
+          "reply": "Extremely consistent in its eccentricity. A quality for which I receive less credit.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "did you ever trust something you shouldn't",
+          "reply": "Yes. A handsome instrument is persuasive when one has taken care in its construction.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "Steadiness mistaken for accuracy supplies an orderly account of the wrong hour.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "Inspect the arrangement before congratulating the machine upon impartiality.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "I did eventually attend to the mechanism.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "I have useful reasons to treat that satisfaction cautiously.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "taste_humour",
+    "topic": "comedy",
+    "label": "humour and seriousness",
+    "gate": 0,
+    "entry": [
+      "you joke about things that are too serious"
+    ],
+    "opening": "Making a joke about a difficulty need not remove one's ability to attend to it.",
+    "resume": "We were considering the distinction between amusement and making an occasion of it.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "you don't care about suffering",
+          "reply": "A joke can be unkind. So can a solemn remark.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "some things should never be funny",
+          "reply": "There are occasions when I should refrain from a joke. That differs from denying a curious contrast exists.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "you must be dreadful at funerals",
+          "reply": "I behaved tolerably well at several. Private recollections of sermons are another matter.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "have you ever offended someone by joking",
+          "reply": "I have made a remark which gave me more pleasure than its recipient.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "Consider the occasion and the person at whose expense the amusement is obtained.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "I have not always been as careful about that distinction as I ought.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "I did not oblige the mourners to participate.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "Cleverness does not make it less unkind.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "clara_friend",
+    "topic": "friends",
+    "label": "clara weiss",
+    "gate": 0,
+    "entry": [
+      "clara must get tired of your behaviour"
+    ],
+    "opening": "She has had considerable opportunity to do so. I have been fortunate in her.",
+    "resume": "We had reached Clara's judgment and her liberty to correct me.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "you treat her like an assistant",
+          "reply": "She has assisted me immensely. It would be a poor account of Clara to describe her as an instrument.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "you ought to thank her more often",
+          "reply": "Probably. Some services I recognised more readily in retrospect.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "she should charge you by the hour",
+          "reply": "It would be difficult to settle upon a rate adequate to some of my afternoons.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "why do you value her",
+          "reply": "She never regarded my academic position as sufficient reason to let a poor argument pass.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "She has interests and judgments of her own, several inconvenient to me.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "One can appreciate the result and neglect the person who made it possible.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "I prefer not to give her ideas.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "There is comfort in being known by someone uninterested in preserving one's performance.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "jolivet_reserve",
+    "topic": "jolivet",
+    "label": "jolivet's company",
+    "gate": 4,
+    "entry": [
+      "was there something personal about your interest in jolivet"
+    ],
+    "opening": "He had read my paper. I found his company agreeable and was less guarded than usual.",
+    "resume": "We were speaking of the peculiar mixture of pleasure and wounded vanity.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "so he was your lover",
+          "reply": "I said nothing entitling you to that assertion.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "you should have known better than to trust a reporter",
+          "reply": "I knew his occupation. Knowledge of it did not govern my conduct in his company.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "he had you wrapped around his finger",
+          "reply": "Unflattering, and not entirely without an element of truth.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "did you find him attractive",
+          "reply": "Yes. The recollection is more complicated than that admission.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "I remember attraction and an interview. I will not manufacture a relationship.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "Intellectual sympathy can be a convenient name for more than one pleasure.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "I was more irritated with myself than I would admit.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "I remember his hand and the pencil mark on his cuff.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "theodor_choice",
+    "topic": "theodor",
+    "label": "theodor's departure",
+    "gate": 4,
+    "entry": [
+      "did you regret not asking theodor to stay"
+    ],
+    "opening": "He asked a question which I answered as though it concerned an appointment. I ought to have understood it better.",
+    "resume": "We were discussing Theodor's departure and the question I chose not to answer.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "you never cared for him",
+          "reply": "I cared for him. The difficulty was my conduct in the presence of affection.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "you should have asked him to stay",
+          "reply": "Perhaps. I found excellent reasons for discussing something else.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "you were a very foolish young man",
+          "reply": "On that occasion. Age supplies an account of the foolishness, not a means of undoing it.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "did you love him",
+          "reply": "Yes. I did not always make it easy for him to discover.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "It was easier to discuss his prospects than ask him to remain.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "One cannot reconstruct an entire life by changing one reply.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "Winning an argument with one's younger self is less satisfying than anticipated.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "I remember the borrowed lens and ordinary walks more clearly than several triumphs.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "julian_independence",
+    "topic": "julian",
+    "label": "julian's independence",
+    "gate": 4,
+    "entry": [
+      "did julian want more freedom than you allowed him"
+    ],
+    "opening": "He wanted a life not continually arranged around my wishes. I cannot say he was unreasonable.",
+    "resume": "We were considering Julian's insistence upon an independent life.",
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "you never loved julian",
+          "reply": "A remarkably simple conclusion from a complicated account.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "you ought not to have been jealous",
+          "reply": "I should have conducted myself better. An agreeable principle when one is not experiencing jealousy.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "you wanted him in a jar too",
+          "reply": "A disagreeable comparison. I can see why you made it.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "did you love him",
+          "reply": "I was fond of him. Sometimes I was more concerned whether he would remain than what he wanted.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|i misunderstood|i see|that makes sense|go on|tell me more|sorry i misunderstood)",
+          "reply": "One may value another's company and be poor at allowing the freedom one values.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|i see|i understand|perhaps you're right|perhaps you are right|go on|tell me more|i still disagree)",
+          "reply": "The liberty I insist upon is a property other men wish to possess.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:ha ha|haha|very funny|that's funny|that is funny|i was joking|i'm only joking|i am only joking|go on|tell me more)",
+          "reply": "I should not regard it as a complete explanation of my conduct.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|i understand|go on|tell me more|what else|thank you for telling me|that must have been difficult)",
+          "reply": "I remember a path with nettles I had cut back. The nettles returned.",
+          "to": "closed"
+        }
+      ]
+    }
+  }
+]

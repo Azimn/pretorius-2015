@@ -14,6 +14,7 @@ from pach_film_opinions import normalize
 from pach_archive import ArchiveRecall
 from pach_social_repertoire import choose as social_choice
 from pach_initiative import Initiative, BY_TOPIC
+from pach_conversation_graphs import ConversationGraphs, GRAPHS
 
 PRIVATE_LIFE = "hybrid-integrated-private-life-offline"
 ROOT = Path(__file__).resolve().parent
@@ -281,6 +282,9 @@ class PrivateLifeVisit(OpinionBankVisit):
         self.archive_recall = ArchiveRecall()
         self._social_focus = None
         self.initiative = Initiative()
+        self.graphs = ConversationGraphs()
+        if any(g['topic'] not in BANK for g in GRAPHS.values()):
+            raise ValueError('unknown conversation graph topic')
         if any(t not in BANK or BANK[t].gate != 0 for t in BY_TOPIC):
             raise ValueError('initiative must use public topics')
 
@@ -336,12 +340,17 @@ class PrivateLifeVisit(OpinionBankVisit):
             self.trust = max(0, self.trust - 2)
             self.archive_recall.clear()
             self.initiative.clear()
+            self.graphs.clear(True)
             return super().turn(raw)
         if len(parts) != 1 or _QUOTED.search(raw) or HYPOTHETICAL.match(raw):
             self.archive_recall.clear()
             self.initiative.clear()
+            self.graphs.pause(len(self.history))
             return super().turn(raw)
         body = normalize(raw)
+        graph=self.graphs.handle(self,raw,body,previous,depth,start,BANK)
+        if graph is not None:
+            return graph
         # Preserve established authored replies on exact overlaps. The archive
         # is a complementary recall route, not an overriding identity.
         if not match(body):

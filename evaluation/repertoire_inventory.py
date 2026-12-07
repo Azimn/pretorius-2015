@@ -28,6 +28,7 @@ def count():
     from pach_archive import count_rules as archive_rules
     from pach_social_repertoire import inventory as social_inventory
     from pach_initiative import inventory as initiative_inventory
+    from pach_conversation_graphs import inventory as graph_inventory
     result = {
         "default_python": {
             "opinion_cards": sum(len([s for s in lines(str(p.relative_to(ROOT))) if "|" in s]) for p in (ROOT/"authored/opinions500").glob("0*.txt")),
@@ -52,6 +53,7 @@ def count():
         "archive_recall":archive_rules(),
         "social_repertoire":social_inventory(),
         "initiative":initiative_inventory(),
+        "conversation_graphs":graph_inventory(),
         "alternate_or_staged_not_additive": {
             "portable_rivescript_trigger_lines":sum(s.lstrip().startswith("+ ") for s in lines("authored/portable/pretorius.rive")),
             "expanded_chatscript_dialogue_rule_lines":sum(sum(bool(pattern.match(s)) for s in lines(cs+p)) for p in ("topics.top","preferences.top","semantic.top")),
@@ -67,7 +69,7 @@ def count():
     p = result["opt_in_extension"]
     a = result["archive_recall"]
     authored = sum(d[k] for k in ("opinion_cards","opinion_rejoinders","opinion_bridges","film_topics","legacy_rules","period_topics")) + sum(p[k] for k in ("personal_topics","topic_associations","local_rejoinder_rules"))
-    authored += sum(result["social_repertoire"].values()) + sum(result["initiative"].values())
+    authored += sum(result["social_repertoire"].values()) + sum(result["initiative"].values()) + sum(result["conversation_graphs"].values())
     narrative = a["event_opening_routes"] + a["event_continuation_routes"]
     metadata = a["event_date_routes"] + a["event_people_routes"] + a["event_place_routes"]
     result["target_10000"] = {"target":10000,"audited_authored_rule_units":authored,"data_conditioned_narrative_routes":narrative,"data_conditioned_metadata_routes":metadata,"combined_inventory_not_qualification":authored+narrative+metadata,"remaining_inventory_units":max(0,10000-authored-narrative-metadata),"note":"Distinct inventoried actions only; inherited Python rules not yet audited are excluded. Metadata routes share generic wording. No claim of independently validated coverage."}
