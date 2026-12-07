@@ -168,12 +168,13 @@ class ConversationAccessMixin:
         hit = choose(raw, old, recent)
         # A preference question can follow an explicit offer of tea even
         # if the response did not accept it or repeat the subject.
-        if hit is None and old in (None, "tea") and re.fullmatch(r"do you take (?:milk|sugar)(?: in it)?", normal(raw)):
+        if hit is None and re.fullmatch(r"do you take (?:milk|sugar)(?: in it)?", normal(raw)):
             offered = any(r[0] == "tea" and r[2].fullmatch(normal(previous_input)) for r in OPEN)
             if offered:
                 # A question about habitual taste is answerable even if
                 # the earlier offer was declined. No claim of drinking.
-                hit = ("tea_preference", "tea", "Very little sugar, if any. I prefer to taste the tea.")
+                ingredient = "sugar" if "sugar" in normal(raw) else "milk"
+                hit = ("tea_preference", "tea", f"Very little {ingredient}, if any. I prefer to taste the tea.")
         # A clarification can follow an earlier unhandled company question,
         # but only its own fully specified wording is sufficient to reopen it.
         if hit is None and not _QUOTED.search(raw) and not inspect_identity(raw):
