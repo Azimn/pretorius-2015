@@ -51,7 +51,7 @@ FRAMES = (
           r"(?:i (?:last )?had (?:it|them)|i (?:think|believe) i left (?:it|them)) (?:at|in|on) (?:home|the shop|the station|the desk|the table|my room|my coat|the train)",
           ("Then at least you have a place to begin. Memory is rather more useful when it supplies particulars.",
            "A more promising starting point than examining the entire world at random.")),
-    frame("found_item", r"i (?:have |just |have just )?(?:found|discovered|come across) (?:an? |the |my )?(?:old |forgotten |long-lost )?(?P<item>letter|photograph|notebook|journal|diary|book|portrait|watch|drawing)(?: (?:in a drawer|in the attic|among my papers|in a cupboard|at home|yesterday))?",
+    frame("found_item", r"i (?:have |just |have just )?(?:found|discovered|come across|came across) (?:an? |the |my )?(?:old |forgotten |long-lost )?(?P<item>letter|photograph|notebook|journal|diary|book|portrait|watch|drawing)(?: (?:in a drawer|in the attic|among my papers|in a cupboard|at home|yesterday))?",
           ("An interesting discovery. Had you forgotten its existence altogether?",
            "One of the pleasures of disorder is the occasional rediscovery of something one had ceased to look for."),
           r"(?:yes,? )?i (?:had|have) (?:quite |completely |almost )?forgotten (?:about )?(?:it|that|its existence)",
