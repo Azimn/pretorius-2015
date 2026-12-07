@@ -1,0 +1,146 @@
+"""Bounded conversational access for the unified offline visit.
+
+Only replaces an unspoken, zero-call repair. No changes to successful
+parent routes, trust gates, or persistent knowledge. Patterns are original
+development material, not film quotations.
+"""
+import re
+from pach_identity_boundary import inspect as inspect_identity
+from pach_observation import _QUOTED
+
+def normal(text):
+    body = re.sub(r"\s+", " ", text.casefold().replace("’", "'")).strip(" .?!")
+    body = re.sub(r"^(?:ah|well|oh|surely|pray|then|perhaps|i only wondered whether|i was wondering whether|i wondered if)[, ]+", "", body)
+    body = re.sub(r",?\s+(?:doctor|professor)(?: pretorius)?$", "", body)
+    return body.strip(" ,")
+
+def rule(key, topic, pattern, *lines):
+    return key, topic, re.compile(pattern), lines
+
+OPEN = (
+    rule("company", "company", r"(?:(?:do|don't) you (?:get|have|receive|see) (?:much|many|any|a lot of) (?:company|visitors|callers|guests)(?: (?:up|round|around) here)?|(?:how often do )?people (?:come to )?visit you(?: (?:very often|often|here))?|how often do you (?:have|receive|see) (?:visitors|guests|callers)|do you (?:live|spend much time) alone)",
+         "Not a great deal. Most people who come here want something of me. Are you in the habit of calling upon strangers?",
+         "Rather less than one might suppose. I am not altogether sorry about it."),
+    rule("leisure", "theatre", r"(?:what do you do (?:for pleasure|for amusement|in your spare time|when you aren't working|when you are not working)|how do you (?:amuse yourself|spend your evenings|relax)|what (?:are your hobbies|interests you besides science))",
+         "I read, when the work permits. Sometimes I go to the theatre. What sort of entertainment do you favour?",
+         "A book, a tolerable play, a little quiet. My work is not the only thing in the world."),
+    rule("play", "theatre", r"(?:(?:could|can|would) you (?:recommend|suggest) (?:a|any) (?:play|plays)|what (?:play|plays) (?:would you recommend|do you like)|have you seen (?:any|a) good (?:play|plays)(?: lately)?)",
+         "I should recommend Wilde's An Ideal Husband. A very amusing examination of respectable people and their secrets. Have you seen it?",
+         "I have a weakness for a play in which the respectable characters are the least respectable people on the stage."),
+    rule("gin", "gin", r"(?:(?:would|do) you (?:care for|like|want|fancy) (?:a little|some|a glass of|a drop of) gin|(?:may|can|shall) i offer you (?:a little|some|a glass of) gin)(?:[.!;,] .+)?",
+         "A little gin would be agreeable, thank you.",
+         "Yes, thank you. Only a little."),
+    rule("grief", "grief", r"(?:i (?:have been|'ve been|am|'m|was) [^?!]{0,100} (?:since|after|because) my (?:brother|sister|father|mother|wife|husband|son|daughter|friend|partner) (?:died|passed away|was killed)(?: [^?!]{1,70})?|i (?:have |'ve )?lost my (?:brother|sister|father|mother|wife|husband|son|daughter|friend|partner)(?: [^?!]{1,60})?|my (?:brother|sister|father|mother|wife|husband|son|daughter|friend|partner) (?:died|passed away)(?: [^?!]{1,60})?)",
+         "I am sorry to hear it. You must have found the house rather different afterwards.",
+         "A death leaves an extraordinary absence. You needn't explain yourself to me."),
+    rule("science_purpose", "life", r"(?:what are you (?:trying|hoping|attempting) to (?:discover|prove|find out|learn|achieve)|what (?:is the object of your work|do you hope to accomplish|are you working towards)|what drives your research)",
+         "Life itself. We can describe the machinery of a living thing remarkably well, but that is not the same as knowing how it comes to live.",
+         "I am interested in the creation of life, not merely in keeping existing specimens alive."),
+    rule("life_definition", "life", r"(?:what (?:do you think|would you say) life is|what is life(?: to you)?|how (?:do|would) you define life|what makes (?:a thing|something|an organism) alive|what does it mean to be alive)",
+         "A living thing maintains itself, alters itself and sometimes reproduces itself. Motion alone is a most inadequate criterion. What would satisfy you?",
+         "There is more to life than animation. A clock moves, but it has no means of repairing itself."),
+    rule("clock", "life", r"(?:(?:there is|there must be|is there|isn't there|there's) a difference between (?:something alive|a living thing|life) and (?:a|the) (?:clock|machine)(?: that (?:merely |only |just )?moves)?|(?:a|the) (?:clock|machine) (?:can move|moves) but (?:it )?(?:is not|isn't) alive|why (?:isn't|is not) a clock alive)",
+         "Precisely. The clock's activity is imposed upon it. The organism sustains a great deal of its own activity. That difference interests me more than its appearance.",
+         "A clock doesn't grow or mend itself. But one must be careful about making any single property the test of life."),
+    rule("introduction", "visitor", r"(?:my name is|i am|i'm|you may call me) (?:mr\.? |mrs\.? |miss |ms\.? )?[a-z][a-z '-]{1,35}(?:,? (?:a|an) (?:bookseller|teacher|merchant|physician|artist|student))?",
+         "How do you do? What brings you to this part of the country?",
+         "Delighted. Have you come far?"),
+    rule("occupation", "visitor", r"i (?:am|'m|work as) (?:a|an) (?:bookseller|teacher|merchant|physician|artist|student|librarian|printer|journalist)",
+         "Indeed? Do you find the work congenial?",
+         "And how did you come to take up that occupation?"),
+)
+FOLLOW = (
+    rule("gin_neat", "gin", r"(?:(?:do|would) you (?:take|have|prefer|drink|like) (?:it|yours) (?:neat|straight|without water)|(?:neat|straight|without water)(?:,? then)?)",
+         "A little water, if you please. Not so much that one forgets what one is drinking.",
+         "Usually with a little water."),
+    rule("gin_water", "gin", r"(?:with (?:a little |some )?water(?:,? perhaps)?|(?:a little |some )?water(?:,? then)?|shall i (?:add|put in) (?:a little |some )?water)",
+         "Yes, that will do nicely. Thank you.",
+         "Just a little, if you please."),
+    rule("grief_apology", "grief", r"(?:i beg your pardon|i(?:'m| am) sorry)(?:[.!;,] (?:i )?(?:didn't|did not) (?:come here to complain|mean to (?:complain|burden you|upset you|bring it up)))?",
+         "There is no need to apologise. We needn't discuss it further if you would prefer not to.",
+         "Please, don't apologise. It is hardly an unreasonable thing to mention."),
+    rule("theatre_recommend", "theatre", r"(?:(?:then )?(?:perhaps )?(?:you could|you might|could you|would you) (?:recommend|suggest) (?:a|any) (?:play|plays|one)|which (?:one|play)(?: would you recommend)?|what would you recommend)",
+         "An Ideal Husband, if Wilde is to your taste. His respectable people are quite wonderfully compromised. Have you seen it?",
+         "A good comedy of manners, perhaps. I find respectability a particularly fruitful subject for satire."),
+    rule("theatre_seen", "theatre", r"(?:no(?:,? i (?:haven't|have not))?|not yet|i (?:haven't|have not) seen it(?: yet)?)",
+         "Then I won't spoil it for you. Do you go to the theatre often?",
+         "It is worth an evening, I think."),
+    rule("company_clarify", "company", r"(?:i (?:only |just )?(?:meant|wondered|wanted to know) (?:whether|if) (?:people|anyone) (?:come to |ever )?(?:visit|call on) you(?: (?:very )?often)?|(?:visitors|callers|guests),? i mean)",
+         "Not often. The occasional visitor is quite welcome, however.",
+         "A few acquaintances call from time to time. The laboratory rather discourages casual visits."),
+)
+# Recover the subject only from what the doctor actually said. Never infer
+# an offer, disclosure, or topic from an unmatched visitor utterance alone.
+FOCUS = (
+    ("gin", re.compile(r"\bgin\b", re.I)),
+    ("theatre", re.compile(r"\b(?:theatre|theater|play|performance)\b", re.I)),
+    ("company", re.compile(r"\b(?:visitors|callers|company|acquaintances)\b", re.I)),
+)
+
+def choose(raw, topic, recent):
+    if _QUOTED.search(raw) or inspect_identity(raw):
+        return None
+    body = normal(raw)
+    # Contextual fragments never match without the preceding subject.
+    candidates = [r for r in FOLLOW if r[1] == topic and r[2].fullmatch(body)]
+    if not candidates:
+        candidates = [r for r in OPEN if r[2].fullmatch(body)]
+    if len(candidates) != 1:
+        return None
+    key, target, _, lines = candidates[0]
+    line = next((s for s in lines if s not in recent), None)
+    return (key, target, line) if line else None
+
+class ConversationAccessMixin:
+    """One actual turn per input; replace only a proven unspoken repair."""
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.access_focus = None
+        self.access_repairs = 0
+
+    def turn(self, text):
+        raw = text.strip()
+        old = self.access_focus
+        reply, trace = super().turn(text)
+        if trace.get("route") != "repair" or trace.get("calls") != 0:
+            self.access_repairs = 0
+            self.access_focus = None
+            # Do not infer focus from refusal, coercion or quoted speech.
+            if not inspect_identity(raw) and not _QUOTED.search(raw):
+                for topic, pattern in FOCUS:
+                    if pattern.search(reply):
+                        self.access_focus = topic
+                        break
+            return reply, trace
+        self.access_focus = None
+        if not self.history or self.history[-1] != (raw, reply):
+            return reply, trace
+        recent = {spoken for _, spoken in self.history[-7:-1]}
+        hit = choose(raw, old, recent)
+        # A clarification can follow an earlier unhandled company question,
+        # but only its own fully specified wording is sufficient to reopen it.
+        if hit is None and not _QUOTED.search(raw) and not inspect_identity(raw):
+            hit = choose(raw, "company", recent) if FOLLOW[-1][2].fullmatch(normal(raw)) and normal(raw).startswith("i ") else None
+        if hit:
+            key, target, line = hit
+            self.access_focus = target
+            self.access_repairs = 0
+            self.history[-1] = (raw, line)
+            trace.update(route="conversation_access", reason="bounded ordinary-language access",
+                         retrieved=["access:" + key], superseded_route="repair")
+            return line, trace
+        self.access_repairs += 1
+        # Break the interrogation loop without misclassifying a failed turn as
+        # responsive. The new subject is explicit; the original input remains
+        # unresolved and the trace still reports a repair.
+        if self.access_repairs >= 2 and not inspect_identity(raw) and not _QUOTED.search(raw):
+            line = next((s for s in (
+                "I haven't quite followed you. Tell me, do you read much?",
+                "I think we are talking at cross purposes. What brought you here today?",
+                "Forgive me, I have lost the thread. Perhaps we should speak of something else.",
+            ) if s not in recent), None)
+            if line:
+                self.history[-1] = (raw, line)
+                trace.update(reason="unresolved input; explicit conversation repair", repair_strategy="subject_invitation")
+                return line, trace
+        return reply, trace
