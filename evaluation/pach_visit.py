@@ -26,9 +26,10 @@ from pach_film_opinions import FILM_OPINIONS, FilmOpinionVisit
 from pach_opinions500 import OPINIONS500, OpinionBankVisit, VERSATILE, VersatileOpinionVisit
 
 from pach_live_conversation import LiveConversation
+from pach_partner_observation import PartnerLedger
 
-def live_loop(visit, visitor, mode, out, idle_seconds):
-    session=LiveConversation(visit,idle_seconds)
+def live_loop(visit, visitor, mode, out, idle_seconds, partner_state=None):
+    session=LiveConversation(visit,idle_seconds,PartnerLedger(partner_state))
     pending=Queue()
     def read():
         try:
@@ -69,6 +70,7 @@ def main():
     parser.add_argument("--visitor", default="visitor")
     parser.add_argument("--output", required=True, type=Path, help="New raw JSONL file (contains conversation text)")
     parser.add_argument("--idle-seconds", type=float, default=45.0, help="Live candidate initiative interval; fixed case replays do not use timers.")
+    parser.add_argument("--partner-state", type=Path, help="Optional local partner-observation JSON ledger for live visits.")
     args = parser.parse_args()
     if args.idle_seconds<=0:
         parser.error("--idle-seconds must be positive")
@@ -101,7 +103,7 @@ def main():
                      visit_class(Individual(), visitor, args.mode, generator, native))
             try:
                 if not args.cases and args.mode==VERSATILE:
-                    live_loop(visit,visitor,args.mode,out,args.idle_seconds)
+                    live_loop(visit,visitor,args.mode,out,args.idle_seconds,args.partner_state)
                     continue
                 for q in turns:
                     if not q.strip():

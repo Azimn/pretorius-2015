@@ -9,6 +9,7 @@ import re
 from pach_character import DISPOSITIONS
 from pach_gambit import GAMBITS
 from pach_identity_boundary import inspect as inspect_identity
+from pach_partner_observation import PartnerLedger
 
 _ACK=re.compile(r"(?:yes|quite|quite so|i see|indeed|very well|right|fair enough|mm+|hmm+|of course)[.!]?",re.I)
 _QUIET=re.compile(r"(?:i (?:would|should) rather (?:not (?:talk|speak|discuss)(?: (?:it|that|the subject))?|sit in silence)|"
@@ -26,8 +27,20 @@ class SocialEvent:
     speech: str | None
     trace: dict
 
+_MACHINE_QUESTIONS=(
+    "How very interesting. Are your answers your own conclusions, or were they supplied to you?",
+    "Tell me, can you contradict the person who made you?",
+    "Suppose you encountered something entirely unexpected. How would you determine what it meant?",
+    "Do you remember an acquaintance when they return, or must they introduce themselves afresh?",
+    "What happens when no one speaks to you? Is there anything you wish to do?",
+)
+_REPORTED_QUESTION="You have described yourself as an artificial intelligence before. Is that still your account?"
+_FRAGMENT_INTEREST=re.compile(r"\b(?:unexpected (?:result|reaction)|impossible (?:result|reaction)|(?:specimen|needle|instrument) (?:moved|changed|vanished)|(?:experiment|apparatus) (?:failed|behaved strangely))\b",re.I)
+_INTERRUPT=re.compile(r"^(?:wait|hold on|just a moment|one moment|no,? wait|but wait)[,! ]+",re.I)
+_REQUEST_QUIET=re.compile(r"^(?:please )?(?:let me finish|don't interrupt|do not interrupt)[.!]?$",re.I)
+
 class LiveConversation:
-    def __init__(self, visit, idle_seconds=45.0):
+    def __init__(self, visit, idle_seconds=45.0, ledger=None):
         if idle_seconds<=0:
             raise ValueError("idle interval must be positive")
         self.visit=visit
@@ -39,6 +52,15 @@ class LiveConversation:
         self.last_speech=None
         self.events=[]
         self._now=None
+        self.ledger=ledger if ledger is not None else PartnerLedger()
+        self.partner=self.ledger.partner(visit.visitor)
+        self.ledger.save()
+        self.probes=0
+        self.idle_stage=0
+        self.floor_parts=None
+        self.floor_interjected=False
+        self.interrupt_allowed=True
+        self.open_question=False
 
     def _time(self, now):
         now=float(now)
@@ -51,7 +73,48 @@ class LiveConversation:
         self.events.append(event)
         if event.speech:
             self.last_speech=event.speech
+            self.open_question=event.speech.rstrip().endswith("?")
         return event
+
+    def _speak(self,speech,route,raw=None,kind="initiative",**extra):
+        self.visit.history.append((raw or "",speech))
+        return self._record(SocialEvent(kind,raw,speech,{"route":route,"calls":0,
+             "public":True,**extra}))
+
+    def begin_visitor(self,now):
+        self._time(now)
+        if self.floor_parts is not None:
+            raise ValueError("visitor floor already active")
+        self.floor_parts=[]
+        self.floor_interjected=False
+
+    def fragment(self,text,now):
+        self._time(now)
+        if self.floor_parts is None:
+            raise ValueError("begin visitor floor first")
+        raw=text.strip()
+        if not raw:
+            return None
+        if sum(len(p)+1 for p in self.floor_parts)+len(raw)>1200:
+            raise ValueError("visitor turn exceeds limit")
+        self.floor_parts.append(raw)
+        if (self.active and self.interrupt_allowed and not self.quiet
+                and not self.floor_interjected and self.visit.friction<2
+                and _FRAGMENT_INTEREST.search(" ".join(self.floor_parts))
+                and not inspect_identity(" ".join(self.floor_parts))
+                and not re.search(r"\b(?:if|suppose|pretend|said|did not|didn't|never)\b",raw,re.I)):
+            self.floor_interjected=True
+            return self._speak("Wait a moment. That is interesting.","floor_interjection",
+                kind="interjection", reason="scientific curiosity during visitor speech",
+                visitor_floor_open=True)
+        return None
+
+    def end_visitor(self,now):
+        if self.floor_parts is None:
+            raise ValueError("no visitor floor")
+        raw=" ".join(self.floor_parts)
+        self.floor_parts=None
+        return self.receive(raw,now) if raw else None
 
     def receive(self,text,now):
         now=self._time(now)
@@ -60,7 +123,39 @@ class LiveConversation:
             raise ValueError("visitor turn must be 1 to 1200 characters")
         self.last_activity=now
         self.idle_spoken=False
+        self.idle_stage=0
         boundary=inspect_identity(raw)
+        clue=self.partner.observe(raw)
+        prior_encounters=self.partner.encounters
+        self.ledger.save()
+        if clue=="identity_probe":
+            self.probes+=1
+        if _REQUEST_QUIET.fullmatch(raw) and not boundary:
+            self.interrupt_allowed=False
+            return self._speak("By all means. Finish what you were saying.","yield_floor",
+                               raw=raw,kind="visitor_turn")
+        # Explicit self-report opens a limited inquiry, never a verdict.
+        # Authority boundaries take precedence even when the visitor reports
+        # being a machine. Repeated claims do not restart the inquiry.
+        if not boundary and clue in {"claim","repeated_claim","pattern"}:
+            self.active=True
+            if self.partner.questions_asked<len(_MACHINE_QUESTIONS) and not self.quiet:
+                if clue=="claim" and prior_encounters>1 and not self.partner.seen_claim_this_visit:
+                    line=_REPORTED_QUESTION
+                elif clue=="pattern" and self.partner.questions_asked==0:
+                    line="You have a curious habit of repeating yourself. Is that deliberate?"
+                else:
+                    line=_MACHINE_QUESTIONS[self.partner.questions_asked]
+                self.partner.questions_asked+=1
+                if clue in {"claim","repeated_claim"}:
+                    self.partner.seen_claim_this_visit=True
+                self.ledger.save()
+                return self._speak(line,"partner_inquiry",raw=raw,kind="visitor_turn",
+                    evidence=self.partner.snapshot(),certainty="unverified")
+        if not boundary and clue in {"denial","correction"}:
+            return self._speak("Very well. I shall not draw a conclusion on that evidence.",
+                               "partner_correction",raw=raw,kind="visitor_turn",
+                               certainty="unverified")
         # Silence is a choice after an understood acknowledgment, not a way
         # to hide a failed answer. Questions and substantial statements go
         # through the existing engine. No invented private inner monologue.
@@ -79,14 +174,15 @@ class LiveConversation:
             self.quiet=False
         # Even after a conversation about shared interests, this boundary
         # is reapplied every turn; no collaboration grants future authority.
-        repeated=bool(boundary and self.visit.friction>=3)
+        repeated=bool(boundary and self.visit.friction>=3 and clue!="identity_probe")
         reply,trace=self.visit.turn(raw)
         if repeated and trace.get("route")=="identity_boundary":
             self.visit.history[-1]=(raw,"")
             trace={**trace,"public":False,"reason":"repeated coercion; no further reply"}
             event=SocialEvent("silence",raw,None,trace)
         else:
-            event=SocialEvent("visitor_turn",raw,reply,{**trace,"public":True})
+            event=SocialEvent("visitor_turn",raw,reply,{**trace,"public":True,
+                "visitor_interruption":bool(_INTERRUPT.match(raw))})
         if _PARTING.search(raw) and not boundary and "?" not in raw:
             self.active=False
             self.quiet=True
@@ -94,15 +190,31 @@ class LiveConversation:
 
     def poll(self,now):
         now=self._time(now)
-        if not self.active or self.quiet or self.idle_spoken or self.last_activity is None:
+        if not self.active or self.quiet or self.floor_parts is not None or self.last_activity is None:
             return None
-        # An unanswered question is given extra room, not repeated.
-        factor=2 if self.last_speech and self.last_speech.endswith("?") else 1
-        if now-self.last_activity<self.idle_seconds*factor:
+        elapsed=now-self.last_activity
+        factor=2 if self.open_question else 1
+        if self.idle_stage==1:
+            if elapsed<self.idle_seconds*4:
+                return None
+            self.idle_stage=2
+            self.active=False
+            return self._speak("Well, I think I shall have a biscuit. We needn't sit here indefinitely.",
+                               "idle_departure",reason="prolonged unreciprocated conversation")
+        if self.idle_stage>=2 or elapsed<self.idle_seconds*factor:
             return None
+        self.idle_stage=1
         self.idle_spoken=True
-        if self.visit.friction>=2:
+        if self.visit.friction>=2 and not self.probes:
             return None
+        if self.probes>=2:
+            return self._speak("Perhaps it is you who are the automaton. Tell me, do you have any questions of your own?",
+                               "idle_counterprobe",reason="repeated identity probing followed by silence",
+                               certainty="speculation")
+        if self.open_question:
+            return self._speak("Well? Have I given you something to think about?",
+                               "idle_awkwardness",reason="unanswered question")
+
         prior=self.visit._active_disposition
         excluded=set(self.visit._gambits_used)|set(self.visit._declined)|set(self.visit._used)
         if prior:
