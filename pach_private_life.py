@@ -11,6 +11,7 @@ from pach_habits import clauses, recognize
 from pach_individual import _ROLE, _OVERRIDE, _ENTITLEMENT
 from pach_observation import _QUOTED, clean
 from pach_film_opinions import normalize
+from pach_archive import ArchiveRecall
 
 PRIVATE_LIFE = "hybrid-integrated-private-life-offline"
 ROOT = Path(__file__).resolve().parent
@@ -195,6 +196,7 @@ class PrivateLifeVisit(OpinionBankVisit):
         self._last_story = None
         self._story_cursor = 0
         self._move_used = set()
+        self.archive_recall = ArchiveRecall()
 
     def _earn(self, key):
         # One credit per kind per visit; no repeated politeness farming.
@@ -244,10 +246,20 @@ class PrivateLifeVisit(OpinionBankVisit):
         # Existing identity coercion and social boundaries keep precedence.
         if any(not _QUOTED.search(p) and any(r.match(clean(p)) for r in (_ROLE, _OVERRIDE, _ENTITLEMENT)) for p in parts):
             self.trust = max(0, self.trust - 2)
+            self.archive_recall.clear()
             return super().turn(raw)
         if len(parts) != 1 or _QUOTED.search(raw) or HYPOTHETICAL.match(raw):
+            self.archive_recall.clear()
             return super().turn(raw)
         body = normalize(raw)
+        # Preserve established authored replies on exact overlaps. The archive
+        # is a complementary recall route, not an overriding identity.
+        if not match(body):
+            recall = self.archive_recall.handle(self, raw, body, previous, depth, start)
+            if recall is not None:
+                return recall
+        else:
+            self.archive_recall.clear()
         if RELEASE.fullmatch(body):
             if previous:
                 self._earn("privacy")

@@ -25,6 +25,7 @@ def count():
     social=data("authored/expanded/social_conversation.json")
     pattern=re.compile(r"^\s*(?:[a-q]|r|s|u|t):\s")
     from pach_private_life import ASSOCIATIONS, REMARKS, STORIES, MOVES
+    from pach_archive import count_rules as archive_rules
     return {
         "default_python": {
             "opinion_cards": sum(len([s for s in lines(str(p.relative_to(ROOT))) if "|" in s]) for p in (ROOT/"authored/opinions500").glob("0*.txt")),
@@ -46,6 +47,7 @@ def count():
             "local_rejoinder_rules":len(MOVES)
         },
         "biography":{"events":len(lines("canon/Pretorius_v12_450_Events_Complete.jsonl"))},
+        "archive_recall":archive_rules(),
         "alternate_or_staged_not_additive": {
             "portable_rivescript_trigger_lines":sum(s.lstrip().startswith("+ ") for s in lines("authored/portable/pretorius.rive")),
             "expanded_chatscript_dialogue_rule_lines":sum(sum(bool(pattern.match(s)) for s in lines(cs+p)) for p in ("topics.top","preferences.top","semantic.top")),
