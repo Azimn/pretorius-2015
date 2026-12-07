@@ -61,6 +61,32 @@ BANK = load_bank()
 # A cue is an invitation to continue the current subject, not an identity query.
 # Associations are available regardless of where the authors acquired an idea.
 ASSOCIATIONS = {
+    "cats": ("dogs", r"(?:what about dogs|do you prefer dogs)"),
+    "dogs": ("cats", r"(?:what about cats|do you prefer cats)"),
+    "sea": ("trains", r"(?:how did you travel|did you travel by train)"),
+    "trains": ("clocks", r"(?:were the trains punctual|what about punctuality)"),
+    "books": ("book_margins", r"(?:do you mark them|do you write notes in them)"),
+    "book_margins": ("criticism", r"(?:did you ever disagree with yourself|was it your own note)"),
+    "libraries": ("books", r"(?:what did you read|what books did you find)"),
+    "goethe": ("jekyll", r"(?:what about stevenson|what about jekyll and hyde)"),
+    "huysmans": ("beauty", r"(?:does beauty matter then|what about beauty)"),
+    "jekyll": ("dreams", r"(?:what about dreams|do dreams reveal anything)"),
+    "newspapers": ("press_story", r"(?:have they written about you|did you ever speak to a reporter)"),
+    "rumour": ("press_story", r"(?:was that in the papers|did a reporter hear about it)"),
+    "rivals": ("professional_envy", r"(?:did you envy them|were you jealous of them)"),
+    "dismissal": ("rivals", r"(?:did your rivals have anything to do with it|who opposed you)"),
+    "pupils": ("gallery_story", r"(?:what were you like as a student|were you a good student)"),
+    "money": ("supper", r"(?:what did you eat|did you have supper)"),
+    "cold": ("devil_story", r"(?:what happened to him|did the devil recover)"),
+    "sleep": ("dreams", r"(?:what did you dream|do you remember the dream)"),
+    "tea": ("cup_story", r"(?:which cup was it|what about the cup)"),
+    "coffee": ("press_story", r"(?:who was the interviewer|what was the interview about)"),
+    "gardening": ("nettles_story", r"(?:what happened to the path|why did you clear it)"),
+    "photography": ("photograph", r"(?:who was with you|did anyone sit with you)"),
+    "debate": ("criticism", r"(?:how do you take criticism|were you wrong)"),
+    "criticism": ("wrong_chart", r"(?:what had you got wrong|can you give an example)"),
+    "complements": ("offprint_story", r"(?:whose autograph|what did you sign)"),
+    "silence": ("loneliness", r"(?:do you ever get lonely|is silence lonely)"),
     "press_story": ("jolivet", r"(?:who was (?:he|the reporter|the journalist)|what was his name|who interviewed you)"),
     "paris_supper": ("press_story", r"(?:what were you doing there|why were you in paris|what happened after that)"),
     "beautiful_creatures": ("queen_shelter", r"(?:what about the queen|what happened with the queen|how did she respond)"),
@@ -85,6 +111,36 @@ ASSOCIATIONS = {
 # Plain conversational statements, not only interrogation. No topic is picked
 # merely because a word appears inside a command or a quotation.
 REMARKS = (
+    ("cats", r"i (?:like|love|prefer) cats"),
+    ("dogs", r"i (?:like|love|prefer) dogs"),
+    ("sea", r"i (?:miss|love|like) the sea"),
+    ("trains", r"i (?:like|enjoy|love) (?:trains|rail travel)"),
+    ("clocks", r"i (?:like|collect|repair) clocks"),
+    ("books", r"i (?:like|love|collect|enjoy reading) books"),
+    ("book_margins", r"i (?:write|make notes) in (?:my )?books"),
+    ("libraries", r"i (?:like|love|enjoy) libraries"),
+    ("goethe", r"i (?:like|read|have read|enjoy) (?:goethe|faust)"),
+    ("huysmans", r"i (?:like|read|have read|enjoy) (?:huysmans|against nature|against the grain)"),
+    ("jekyll", r"i (?:like|read|have read|enjoy) (?:jekyll and hyde|dr jekyll and mr hyde)"),
+    ("newspapers", r"i (?:read|like|dislike) newspapers"),
+    ("rumour", r"i (?:hate|dislike|enjoy) (?:gossip|rumou?rs)"),
+    ("rivals", r"i (?:have|had) (?:a rival|rivals)"),
+    ("professional_envy", r"i (?:envy|am jealous of) my colleagues"),
+    ("dismissal", r"i (?:was|have been) dismissed from (?:my job|a position)"),
+    ("pupils", r"i (?:teach|used to teach|enjoy teaching)"),
+    ("money", r"i (?:worry about|need more) money"),
+    ("cold", r"i (?:feel|am) cold"),
+    ("sleep", r"i (?:sleep badly|cannot sleep|can't sleep|stay up late)"),
+    ("dreams", r"i (?:had|have had) a strange dream"),
+    ("tea", r"i (?:like|love|drink|enjoy) tea"),
+    ("coffee", r"i (?:like|love|drink|enjoy) coffee"),
+    ("supper", r"i (?:like|love|enjoy) cooking"),
+    ("gardening", r"i (?:like|love|enjoy) gardening"),
+    ("photography", r"i (?:like|love|enjoy) photography"),
+    ("debate", r"i (?:like|enjoy) (?:arguing|a good debate)"),
+    ("criticism", r"i (?:hate|dislike|welcome) criticism"),
+    ("complements", r"i (?:like|dislike|hate) compliments"),
+    ("silence", r"i (?:like|prefer|enjoy) silence"),
     ("press_story", r"(?:i (?:distrust|dislike) (?:reporters|journalists|the press)|(?:reporters|journalists|the press) (?:are|can be) (?:terrible|dishonest|untrustworthy))"),
     ("beautiful_creatures", r"(?:your (?:miniatures|creatures|homunculi) (?:are|look) (?:beautiful|lovely|perfect|very human)|i think your (?:creatures|miniatures) are beautiful)"),
     ("beauty", r"(?:beauty (?:matters|is important)|i (?:value|appreciate) beauty)"),
@@ -110,10 +166,12 @@ DATES = {
     "photograph": ("It must have been in the sixties. I remember the train.", "The year escapes me. The photographer's dreadful palms do not."),
 }
 
-STORIES = frozenset(["theodor","julian","love","orientation","needlework","glassware","painting","portrait","stagecraft","tailor","hotel","forgotten_colleague","misremembering","hospitality","letters","forgotten_affection","partnership","concert","cemetery","flowers","jolivet","press_story","beautiful_creatures","beauty","perfection","queen_shelter","ballerina_story","devil_story","dorian_gray","pygmalion","hoffmann","wrong_chart","gallery_story","cup_story","offprint_story","wilde_paper","scarf_story","nettles_story","widow_story","paris_supper","appearance"])
+STORIES = frozenset(["theodor","julian","love","orientation","needlework","glassware","painting","portrait","stagecraft","tailor","hotel","forgotten_colleague","misremembering","hospitality","letters","forgotten_affection","partnership","concert","cemetery","flowers","jolivet","press_story","beautiful_creatures","beauty","perfection","queen_shelter","ballerina_story","devil_story","dorian_gray","pygmalion","hoffmann","wrong_chart","gallery_story","cup_story","offprint_story","wilde_paper","scarf_story","nettles_story","widow_story","paris_supper","appearance","cats","dogs","sea","trains","clocks","books","book_margins","libraries","goethe","huysmans","jekyll","newspapers","rumour","rivals","professional_envy","dismissal","pupils","money","cold","sleep","dreams","tea","coffee","supper","gardening","photography","debate","criticism","complements","silence"])
 HEARD = re.compile(r"(?:you(?:'ve| have) told me (?:that|this|that story|this story)(?: before| already)?|i(?:'ve| have) heard (?:that|this|that story|this story)(?: before)?|you already told me(?: that| this)?|not that story again)", re.I)
 AGAIN = re.compile(r"(?:tell (?:me )?(?:that|the|this) story again|tell me again|do tell it again|i(?:'d| would) like to hear it again)", re.I)
 STORY_REQUEST = re.compile(r"(?:tell me (?:a|an|one of your) (?:story|anecdote|stories)|tell me (?:something that happened to you|about your past)|do you have (?:a|any) (?:story|anecdote|stories))", re.I)
+MOVES = tuple((r["id"], r["topic"], r["act"], re.compile(r["pattern"], re.I), r["reply"])
+              for r in json.loads((ROOT / "authored" / "contextual_moves.json").read_text(encoding="utf-8")))
 DIRECT = re.compile(r"^(?:what(?:'s| is) your |what is your |what's your )", re.I)
 
 def match(body):
@@ -136,6 +194,7 @@ class PrivateLifeVisit(OpinionBankVisit):
         self._story_tellings = {}
         self._last_story = None
         self._story_cursor = 0
+        self._move_used = set()
 
     def _earn(self, key):
         # One credit per kind per visit; no repeated politeness farming.
@@ -231,6 +290,19 @@ class PrivateLifeVisit(OpinionBankVisit):
                 if re.fullmatch(pattern, body, re.I):
                     card = BANK[target]
                     break
+        # Local rejoinders are contingent on what he actually said, and lose
+        # precedence to explicit new subjects. They cannot bypass intimacy.
+        if previous and not card and previous.id not in self._blocked and self.trust >= previous.gate:
+            for ident, topic, act, pattern, line in MOVES:
+                if topic == previous.id and ident not in self._move_used and pattern.fullmatch(body):
+                    # Person-specific question requires a relevant elaboration.
+                    if act == "question" and depth == 0:
+                        continue
+                    self._move_used.add(ident)
+                    r,t=self._speak_private(raw, previous, "rejoinder", line, start, depth)
+                    t["move_id"]=ident
+                    t["move_act"]=act
+                    return r,t
         follow = previous and (FOLLOW.fullmatch(body) or DATE.fullmatch(body))
         if not card and not follow:
             return super().turn(raw)

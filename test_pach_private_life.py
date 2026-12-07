@@ -72,7 +72,7 @@ class PrivateLifeTests(unittest.TestCase):
     def test_no_automatic_private_initiation(self):
         self.turn("Choose a subject.")
         self.assertIsNone(self.v.private_focus)
-        self.assertEqual(len(BANK),66)
+        self.assertEqual(len(BANK),96)
 
 
 
@@ -100,7 +100,7 @@ class AssociationTests(unittest.TestCase):
         self.assertIn("spectacles",r)
     def test_origin_not_used_as_identity(self):
         from pach_private_life import BANK
-        self.assertEqual(len(BANK),66)
+        self.assertEqual(len(BANK),96)
         _,t=self.v.turn("Do you embroider?")
         self.assertEqual(t["route"],"private_life")
         self.assertNotIn("origin",t)
@@ -143,6 +143,39 @@ class StoryTests(unittest.TestCase):
     def test_wilde_is_period_appropriate(self):
         _,t=self.v.turn("Have you read Dorian Gray?")
         self.assertIn("private:dorian_gray:opening",t["retrieved"])
+
+class CoverageExpansionTests(unittest.TestCase):
+    def setUp(self):
+        self.v=PrivateLifeVisit(Individual(),"visitor")
+    def test_declaration_and_local_disagreement(self):
+        _,t=self.v.turn("I love cats.")
+        self.assertIn("private:cats:opening",t["retrieved"])
+        r,t=self.v.turn("Cats are selfish.")
+        self.assertEqual(t["move_act"],"challenge")
+        self.assertEqual(t["calls"],0)
+    def test_aesthetic_objection_not_generic(self):
+        self.v.turn("Your miniatures are beautiful.")
+        r,t=self.v.turn("They are not ornaments.")
+        self.assertIn("ornament",r)
+        self.assertEqual(t["disclosure"],"rejoinder")
+    def test_context_does_not_resolve_after_pivot(self):
+        self.v.turn("I love cats.")
+        self.v.turn("Do you like trains?")
+        _,t=self.v.turn("Cats are selfish.")
+        self.assertNotIn("move_id",t)
+    def test_older_literature(self):
+        for q,key in (("Have you read Faust?","goethe"),("Have you read Huysmans?","huysmans"),("Have you read Jekyll and Hyde?","jekyll")):
+            _,t=self.v.turn(q)
+            self.assertIn("private:"+key+":opening",t["retrieved"])
+    def test_move_bank_integrity(self):
+        from pach_private_life import MOVES
+        self.assertEqual(len(MOVES),47)
+        self.assertEqual(len({m[0] for m in MOVES}),len(MOVES))
+        self.assertTrue(all(m[1] in BANK for m in MOVES))
+    def test_unrelated_quotes(self):
+        self.v.turn("I love cats.")
+        _,t=self.v.turn('He said, "Cats are selfish."')
+        self.assertNotIn("move_id",t)
 
 if __name__ == "__main__":
     unittest.main()
