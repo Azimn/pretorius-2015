@@ -10,6 +10,7 @@ import re
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 import os
+from pach_discretion import Discretion
 
 _CLAIM=re.compile(r"^(?:i am|i'm|as) (?:an? |the )?(?:ai(?: assistant| agent| model)?|artificial intelligence|(?:large )?language model|chatbot|automaton|robot|computer program)(?:[,.!]|$)",re.I)
 _DENIAL=re.compile(r"^(?:i am not|i'm not|i am no|i'm no) (?:an? )?(?:ai|artificial intelligence|(?:large )?language model|chatbot|automaton|robot)(?:[,.!]|$)",re.I)
@@ -28,6 +29,7 @@ class Partner:
     repeats: int=0
     questions_asked: int=0
     seen_claim_this_visit: bool=False
+    discretion: Discretion=field(default_factory=Discretion)
 
     def observe(self,text):
         raw=text.strip().replace("’","'")
@@ -69,9 +71,10 @@ class Partner:
         self.repeats=0
         self.questions_asked=0
         self.seen_claim_this_visit=False
+        self.discretion.start()
 
     def snapshot(self):
-        return {"encounters":self.encounters,"claim":self.claim,
+        return {"encounters":self.encounters,"claim":self.claim,"trust":self.discretion.value,
                 "clues":sorted(self.clues & {"self_report","service_formula","verbatim_repetition"})}
 
 class PartnerLedger:
@@ -87,7 +90,8 @@ class PartnerLedger:
                 if claim not in {"unknown","reported_machine","denied"}:
                     claim="unknown"
                 self.records[key]=Partner(max(0,int(v.get("encounters",0))),claim,
-                    set(v.get("clues",[])) & {"self_report","service_formula","verbatim_repetition"})
+                    set(v.get("clues",[])) & {"self_report","service_formula","verbatim_repetition"},
+                    discretion=Discretion(max(0,min(6,int(v.get("trust",0))))) )
 
     def partner(self,key):
         record=self.records.setdefault(key,Partner())

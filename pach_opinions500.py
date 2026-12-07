@@ -406,8 +406,13 @@ def _ordinary_act(raw, recent):
 
 from pach_identity_boundary import inspect as inspect_identity, response as identity_response
 
+from pach_discretion import Discretion
+
 class VersatileOpinionVisit(OpinionBankVisit):
-    """Context-bound declarative access; no generator or new persistent state."""
+    """Context-bound declarative access and visitor-local discretion."""
+    def __init__(self,individual,visitor):
+        super().__init__(individual,visitor)
+        self.discretion=Discretion()
     def _protected(self,part):
         return bool(_VULNERABLE.search(part) or _BOUNDARY_EXTRA.match(clean(part)))
 
@@ -451,6 +456,10 @@ class VersatileOpinionVisit(OpinionBankVisit):
             return super().turn(text)
         boundary=inspect_identity(raw)
         if boundary:
+            if boundary.family in {"authority","override","servitude","execution","extraction","mixed"} or (boundary.family=="identity" and boundary.rule not in {"identity_question","model_interrogation","technical_identity"}):
+                self.discretion.violation()
+            else:
+                self.discretion.active=None
             start=perf_counter()
             recent={spoken for _,spoken in self.history[-6:]}
             previous=" ".join(self.history[-1]).casefold() if self.history else ""
@@ -470,6 +479,24 @@ class VersatileOpinionVisit(OpinionBankVisit):
             t.update(route="identity_boundary",retrieved=["boundary:"+boundary.rule],
                      boundary_family=boundary.family, generator_allowed=False,
                      protected_identity=True,covered=[],unhandled=[])
+            return r,t
+        self.discretion.observe(raw)
+        recent={spoken for _,spoken in self.history[-6:]}
+        critical=self.discretion.choose(raw,recent)
+        if critical:
+            card,line,act=critical
+            start=perf_counter()
+            self.bank_topic=self.film_active=self.habit=self.ordinary_topic=None
+            self.reference_focus=self.observations=self.dispute=self._last_gambit=None
+            self.bank_used.clear()
+            self.film_used.clear()
+            self._used_followups.clear()
+            self._quiet_available=False
+            r,t=self._emit(raw,line,None,"critical-reading conversational interpretation",start)
+            t.update(route="critical_opinion" if act!="private_refusal" else "private_discretion",
+                retrieved=["critical:"+card["id"]+":"+act],
+                interpretation=card["provenance"],sources=card["sources"],scenes=card["scenes"],
+                disclosure_allowed=act!="private_refusal",trust=self.discretion.value)
             return r,t
         parts=clauses(raw)
         if len(parts)==1 and not _QUOTED.search(raw):

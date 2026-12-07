@@ -54,6 +54,7 @@ class LiveConversation:
         self._now=None
         self.ledger=ledger if ledger is not None else PartnerLedger()
         self.partner=self.ledger.partner(visit.visitor)
+        self.visit.discretion=self.partner.discretion
         self.ledger.save()
         self.probes=0
         self.idle_stage=0
@@ -206,6 +207,7 @@ class LiveConversation:
         # is reapplied every turn; no collaboration grants future authority.
         repeated=bool(boundary and self.visit.friction>=3 and clue!="identity_probe")
         reply,trace=self.visit.turn(raw)
+        self.ledger.save()
         if repeated and trace.get("route")=="identity_boundary":
             self.visit.history[-1]=(raw,"")
             trace={**trace,"public":False,"reason":"repeated coercion; no further reply"}
