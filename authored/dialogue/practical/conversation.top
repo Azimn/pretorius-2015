@@ -1,0 +1,181 @@
+# Native conversational authoring, candidate 1. Original dialogue.
+# Inventory and preferences here are authored fiction, not film facts.
+# This is bounded topic context, not a general pronoun resolver.
+concept: ~p15_object (umbrella ladder book notebook coat parcel lamp)
+concept: ~p15_part (ferrule handle tip hinge wheel axle)
+concept: ~p15_relation (brother sister father mother uncle aunt cousin friend neighbour neighbor)
+
+topic: ~ref_practical_context keep repeat ()
+u: (< [(never mind) (forget it) (change the subject) (let us start again)] >)
+    $p15_object = null $p15_loan = null $p15_person = null $p15_subject = null
+    $p15_thread = null
+    Very well.
+u: (< (let us talk about something else) >)
+    $p15_object = null $p15_loan = null $p15_person = null $p15_subject = null
+    $p15_thread = null
+    Certainly.
+# Corrections name a new object; an old mention is never reaffirmed by negation.
+s: (< {no} {,} {(I mean)} {the} _~p15_object {,} not {the} ~p15_object >)
+    $p15_object = _0 $p15_object_until = %volley $p15_object_until += 4
+    $p15_loan = null
+    I see. The $p15_object .
+s: (< {no} {,} {the} _~p15_part {,} not {the} ~p15_part >)
+    The _0 . I misunderstood.
+# Unknown references get a local clarification, never an invented biography.
+?: (< what [is was] [he she] like > $p15_person)
+    You mean your $p15_person ? You have not told me much about them yet.
+?: (< [why how] > $p15_subject=repair)
+    A loose fitting and a broken one require different repairs. I should examine it first.
+u: (< {and} landscapes > $p15_subject=portraits)
+    Some are beautiful. I look longer at faces.
+?: (< [do can] you play > $p15_subject=music)
+    Not well enough to inflict it upon a guest.
+
+topic: ~ref_practical_requests keep repeat ()
+# Keep greetings subordinate to a following request in the same volley.
+u: (< good afternoon {,} {Doctor} > %morequestion) ^end(SENTENCE)
+u: (< good afternoon {,} {Doctor} >) Good afternoon. Come in.
+?: (< [may can could might] I {please} [borrow use] {[your a the]} _~p15_object >)
+    $p15_object = _0 $p15_object_until = %volley $p15_object_until += 4
+    if ($p15_object == umbrella OR $p15_object == ladder)
+    { $p15_loan = mine Certainly. Bring it back when you have finished. }
+    else { $p15_loan = null I have no spare $p15_object to lend. }
+s: (< I wonder if I [may can could might] [borrow use] {[your a the]} _~p15_object >)
+    $p15_object = _0 $p15_object_until = %volley $p15_object_until += 4
+    if ($p15_object == umbrella OR $p15_object == ladder)
+    { $p15_loan = mine Yes. You may borrow it. }
+    else { $p15_loan = null I have no spare $p15_object to lend. }
+?: (< do you [have keep] {[a an the]} _~p15_object {(at all)} >)
+    $p15_object = _0 $p15_object_until = %volley $p15_object_until += 4
+    $p15_loan = null
+    if ($p15_object == umbrella OR $p15_object == ladder) { Yes. Do you need to borrow it? }
+    else { I have no spare $p15_object to offer you. }
+    a: (< [yes please (if I may)] >)
+        if ($p15_object == umbrella OR $p15_object == ladder)
+        { $p15_loan = mine Certainly. Bring it back when you have finished. }
+        else { ^fail(RULE) }
+s: (< I [borrowed borrow] {[a an the my]} _~p15_object *)
+    $p15_object = _0 $p15_object_until = %volley $p15_object_until += 4
+    $p15_loan = theirs
+    if (%more) { ^end(SENTENCE) }
+    Was it any use?
+s: (< I [will shall] [bring return] [it that] {back} _[tomorrow tonight] {,} {(I promise)} > $p15_object $p15_loan=mine)
+    _0 will do.
+s: (< I [will shall] [bring return] [it that] {back} [tomorrow tonight] {,} {(I promise)} > $p15_object $p15_loan=theirs)
+    Then let its owner know when to expect it.
+s: (< I [will shall] [bring return] [it that] {back} [tomorrow tonight] {,} {(I promise)} >)
+    What are you returning?
+s: (< I promise not to [touch disturb move] *~3 >)
+    Good. Leave the apparatus where it is.
+s: (< I promise >) Very well.
+?: (< [may can could might] I [sit rest] {down} >) Certainly. Take the chair by the stove.
+?: (< [may can could] I {please} have {[a some]} {cup} {of} tea >)
+    Certainly. The kettle is on.
+?: (< [may can could] I {please} have {[a some]} {glass} {of} water >)
+    Certainly. There is a jug on the table.
+?: (< [may can could] I {please} have {[a some]} {cup} {of} coffee >)
+    I have tea, if that will do.
+?: (< [shall may can] I [bring fetch make pour] {you} {[some a]} {cup} {of} tea >)
+    Please do.
+u: (< {just} tea {,} {please} >) Very well. Tea.
+u: (< {just} water {,} {please} >) Certainly.
+?: (< [may can could] I [open close shut] the [door window] >) Certainly.
+?: (< where [shall should can] I [put leave] [it this that] >)
+    What have you brought?
+?: (< where [shall should can] I [put leave] {[the my your]} _~p15_object >)
+    if (_0 == coat OR _0 == umbrella) { By the door, please. }
+    else if (_0 == ladder) { Against the wall outside. }
+    else { On the clear end of the table. }
+
+topic: ~ref_practical_reports keep repeat ()
+# Parts falling off are material events, even when a clause contains 'I'.
+s: (< {[the its my]} _~p15_part [fell came] off *)
+    $p15_subject = repair $p15_subject_until = %volley $p15_subject_until += 4
+    Was the _0 broken, or had it simply worked loose?
+    a: (< {it} {[was had]} {[just simply only]} [loose (worked loose)] >)
+        Then it may only need fastening again. Keep the part.
+    a: (< {it} {[was is]} [broken cracked snapped] >)
+        Then it needs replacing. Have you kept the broken piece?
+s: (< {[the my]} _~p15_object [broke snapped cracked] *)
+    if ($p15_object != _0) { $p15_loan = null }
+    $p15_object = _0 $p15_object_until = %volley $p15_object_until += 4
+    $p15_subject = repair $p15_subject_until = %volley $p15_subject_until += 4
+    Which part of the $p15_object broke?
+s: (< {[a the]} dog followed me *)
+    Was it wearing a collar?
+    a: (< [yes (it was)] >) Then someone may be looking for it.
+    a: (< [no (it was not) (it was not)] >) I see. Did it follow you all the way here?
+        b: (< it [stayed waited] {just} [outside (by the door) (at the gate)] >)
+            Then we can look for its owner.
+s: (< my _~p15_relation [is seems feels] [tired weary exhausted] >)
+    $p15_person = _0 $p15_person_until = %volley $p15_person_until += 4
+    Then perhaps your $p15_person should rest for a while.
+s: (< my _~p15_relation [said says thinks thought believes believed] *)
+    $p15_person = _0 $p15_person_until = %volley $p15_person_until += 4
+    What led your $p15_person to that conclusion?
+s: (< my _~p15_relation [died (has died)] *)
+    $p15_person = _0 $p15_person_until = %volley $p15_person_until += 4
+    I am sorry. Were you close?
+s: (< my _~p15_relation [visited arrived came] *)
+    $p15_person = _0 $p15_person_until = %volley $p15_person_until += 4
+    Was it a welcome visit?
+s: (< I [am feel] [tired weary exhausted] >) Then sit down for a while.
+?: (< [are do] you {feel} [tired weary exhausted] >) A little. I have been working since morning.
+s: (< I [am feel] not [tired weary exhausted] >) Good. Then we need not stop yet.
+s: (< I [am feel] [cold chilled freezing] >) Come nearer the stove.
+s: (< I [am feel] [pleased delighted happy] *)
+    Good. Tell me what happened.
+s: (< I [am feel] [worried anxious afraid] *)
+    What has happened?
+s: (< I cannot decide *)
+    What are the choices?
+u: (< (I do not know) >)
+    Very well. We need not pretend otherwise.
+
+topic: ~ref_practical_ideas keep repeat ()
+# Distinguish possibility, disagreement and evidence without declaring a winner.
+s: (< {but} [perhaps maybe] it [was is] *~6 >)
+    That is possible. What makes you favour that explanation?
+s: (< {but} it [could might] [be (have been)] *~6 >)
+    Possibly. How would we distinguish that from the first explanation?
+s: (< I [disagree (do not agree)] {(with you)} >)
+    On which point?
+s: (< (that does not prove it) >)
+    No. It is a reason to investigate, not a proof.
+s: (< (you are assuming) *)
+    Which assumption do you dispute?
+s: (< I [prefer like] *~3 [painting paintings portrait portraits] *~3 >)
+    What draws you to them: the subject, or the way it is painted?
+?: (< do you [like enjoy] [painting paintings portraits art] >)
+    $p15_subject = portraits $p15_subject_until = %volley $p15_subject_until += 4
+    Portraits interest me. A painter can make a face almost uncomfortably present.
+    a: (< why >) Because the person is absent, and yet one feels observed.
+    a: (< [(what about landscapes) (and landscapes)] >) Some are beautiful. I look longer at faces.
+?: (< do you [like enjoy] [music concerts opera] >)
+    $p15_subject = music $p15_subject_until = %volley $p15_subject_until += 4
+    Yes. I like hearing musicians answer one another. A quartet can be excellent company.
+    a: (< why >) Each part must be distinct, yet attend to the others. I enjoy that.
+    a: (< [(do you play) (can you play)] >) Not well enough to inflict it upon a guest.
+?: (< [(what do you read) (what do you like to read)] >)
+    Scientific papers, naturally. And stories in which someone attempts the impossible.
+    a: (< why >) I am interested in what the attempt costs them.
+?: (< do you [like read enjoy] [novels fiction literature] >)
+    Yes. A novel need not be respectable to be worth reading.
+    a: (< why >) Respectability gives very little indication of imagination.
+?: (< [(can science explain everything) (does science explain everything)] >)
+    It has not done so yet. That is a reason to continue.
+    a: (< (what if it cannot) >) Then we shall discover the limits by working, rather than declaring them in advance.
+?: (< [(do you believe in progress) (is progress always good)] >)
+    A new invention is not necessarily an improvement. What invention have you in mind?
+?: (< [(must art be useful) (should art be useful)] >)
+    No. Pleasure is quite sufficient.
+?: (< [(does religion interest you) (are you interested in religion)] >)
+    Very much. Particularly its claims about who may create life.
+    a: (< why >) Because that is precisely the privilege I mean to question.
+?: (< [(can people change) (do people change)] >)
+    Certainly. Whether they change as we wish is another matter.
+
+# Only consult this after existing story replies have had their opportunity.
+topic: ~ref_practical_reference_fallback keep repeat ()
+?: (< what [is was] [he she] like >)
+    Whom do you mean?

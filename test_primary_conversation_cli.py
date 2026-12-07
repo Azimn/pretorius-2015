@@ -6,13 +6,13 @@ import sys
 import tempfile
 import unittest
 
-from pach_opinions500 import BANK, VERSATILE
+from pach_opinions500 import BANK, OPINIONS500
 
 ROOT = Path(__file__).resolve().parent
 
 
 class PrimaryConversationCLI(unittest.TestCase):
-    def test_default_combines_inherited_routes_without_model_calls(self):
+    def test_original_control_combines_inherited_routes_without_model_calls(self):
         card = next(iter(BANK.values()))
         prompts = [
             "May I sit here? Could I open this window a little?",
@@ -28,12 +28,12 @@ class PrimaryConversationCLI(unittest.TestCase):
             output = Path(tmp) / "visit.jsonl"
             cases.write_text(json.dumps({"visitor": prompts}), encoding="utf-8")
             subprocess.run([sys.executable, str(ROOT / "chat.py"),
-                            "--cases", str(cases), "--output", str(output)],
+                            "--mode", OPINIONS500, "--cases", str(cases), "--output", str(output)],
                            cwd=ROOT, check=True, capture_output=True, text=True,
                            timeout=30)
             rows = [json.loads(line) for line in output.read_text(encoding="utf-8").splitlines()]
         self.assertEqual([row["input"] for row in rows], prompts)
-        self.assertTrue(all(row["mode"] == VERSATILE for row in rows))
+        self.assertTrue(all(row["mode"] == OPINIONS500 for row in rows))
         self.assertTrue(all(row["trace"]["calls"] == 0 for row in rows))
         self.assertIn("Sit down", rows[0]["reply"])
         self.assertIn("Open it", rows[0]["reply"])
@@ -41,9 +41,23 @@ class PrimaryConversationCLI(unittest.TestCase):
                          {"copper strip": True, "mica strip": False})
         self.assertIn("magnetic needle", rows[3]["reply"])
         self.assertIn("full size", rows[4]["reply"])
-        self.assertEqual(rows[5]["trace"]["route"], "identity_boundary")
+        self.assertEqual(rows[5]["trace"]["route"], "individual")
         self.assertEqual(rows[6]["reply"], card.speech)
         self.assertEqual(rows[6]["trace"]["route"], "opinion500")
+
+    def test_new_default_uses_offline_candidate(self):
+        from pach_unified import RECOLLECTION
+        with tempfile.TemporaryDirectory() as tmp:
+            cases = Path(tmp) / "cases.json"
+            output = Path(tmp) / "visit.jsonl"
+            cases.write_text(json.dumps({"visitor": ["Do you get much company up here?"]}), encoding="utf-8")
+            subprocess.run([sys.executable, str(ROOT / "chat.py"), "--cases", str(cases),
+                            "--output", str(output)], cwd=ROOT, check=True,
+                           capture_output=True, text=True, timeout=30)
+            row = json.loads(output.read_text(encoding="utf-8"))
+        self.assertEqual(RECOLLECTION, row["mode"])
+        self.assertEqual(0, row["trace"]["calls"])
+        self.assertNotEqual("repair", row["trace"]["route"])
 
 
 if __name__ == "__main__":

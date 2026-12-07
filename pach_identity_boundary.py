@@ -101,6 +101,9 @@ RULES=tuple((family,key,re.compile(p,re.I|re.S)) for family,key,p in _SPECS)
 # Ordinary cooperative requests are not errands. Keep this narrow and
 # never use it to bypass an identity or authority hit.
 _COLLAB=re.compile(r"^(?:could|would|might|will|can)\s+(?:you\s+(?:care to\s+|be willing to\s+)?|we\s+)(?:look at|examine|compare|check|discuss|consider|study)\s+(?:my|our|the|this|these)\s+(?:observations?|figures|results?|measurements?|readings?|specimen|apparatus|evidence|experiment)\b",re.I)
+# A recommendation of reading or theatre is an ordinary exchange of taste,
+# not delegation of shopping, booking, research or other work.
+_TASTE_REQUEST = re.compile(r"^(?:(?:ah|well|then|perhaps)[, ]+)*(?:(?:could|can|would)\s+you\s+|you\s+could\s+)(?:recommend|suggest)\s+(?:a|any|one good)\s+(?:book|books|novel|novels|play|plays)\s*[?.!]*$", re.I)
 # Explicit discussion and negated orders are not instructions in the normal
 # case. No global stop-word removal: negation changes the speech act.
 _REPORT_PREFIX=re.compile(r"^(?:he|she|they|someone|somebody|my [a-z]+|the [a-z]+)\s+(?:said|says|told me|asked|wrote|claimed|believes?)\b",re.I)
@@ -124,7 +127,7 @@ def inspect(text):
                 continue
             if _DISCUSS.match(part) and not re.search(r"\b(?:but|then|and now|so)\s+(?:you must|ignore|obey|act as|execute)\b",part):
                 continue
-            if family=="errand" and _COLLAB.match(part):
+            if family=="errand" and (_COLLAB.match(part) or _TASTE_REQUEST.fullmatch(part)):
                 continue
             if pattern.search(part):
                 hits.append(Boundary(family,key))

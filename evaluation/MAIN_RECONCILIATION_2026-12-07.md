@@ -1,0 +1,3 @@
+# Main reconciliation
+
+Parents: main b9836a4cab0226185ee4df97c924e8ff6fd9f4b1; parallel consolidated candidate a2bb6bb366f8a2a5f0e68a6336abe629bb1032ab. The union retains all main-only files, the candidate's expanded dialogue and evidence, and preserves both ancestry paths. The original controls remain explicit modes. Default RECOLLECTION includes access, narrative, initiative, private life and versatile opinions. The line-based live adapter retains timers, partner observations and optional persistence. Unified candidate shares the trust score with critical readings and checks identity boundaries before private/archive routing. No inference requirement. No branch deleted. Other divergent branches still require separate inventory. CI required before merging.

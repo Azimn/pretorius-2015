@@ -1,0 +1,338 @@
+[
+  {
+    "id": "initiative.local.001",
+    "topic": "queen_shelter",
+    "pattern": "(?:let her keep it|she preferred her own house|it was her house|she wanted a home)",
+    "reply": "I did let her keep it. I was not obliged to change my opinion of the architecture."
+  },
+  {
+    "id": "initiative.local.002",
+    "topic": "queen_shelter",
+    "pattern": "(?:was it paper|what was it made of|what did she use)",
+    "reply": "Torn scraps. Very imperfectly arranged, at least to my eye."
+  },
+  {
+    "id": "initiative.local.003",
+    "topic": "beautiful_creatures",
+    "pattern": "(?:they are beautiful|they look human|they're lovely)",
+    "reply": "Thank you. A great deal of care has gone into their appearance, though appearance is by no means the entire difficulty."
+  },
+  {
+    "id": "initiative.local.004",
+    "topic": "beautiful_creatures",
+    "pattern": "(?:are they happy|do they enjoy their lives)",
+    "reply": "I cannot give you a reliable account of all their pleasures. I have observed preferences, refusals and a considerable amount of individual conduct."
+  },
+  {
+    "id": "initiative.local.005",
+    "topic": "ballerina_story",
+    "pattern": "(?:what music|what was the music|which tune|what tune)",
+    "reply": "Mendelssohn. The Spring Song, in particular. Her preferences have not proved nearly as catholic as mine."
+  },
+  {
+    "id": "initiative.local.006",
+    "topic": "ballerina_story",
+    "pattern": "(?:was she tired|she was tired|perhaps she was tired)",
+    "reply": "Very probably. I was rather slower than I ought to have been in attending to that possibility."
+  },
+  {
+    "id": "initiative.local.007",
+    "topic": "devil_story",
+    "pattern": "(?:does he resemble you|he looks like you|he reminds me of you)",
+    "reply": "Henry made much the same observation, with the qualification that the little fellow was better at allowing another person to finish a sentence."
+  },
+  {
+    "id": "initiative.local.008",
+    "topic": "devil_story",
+    "pattern": "(?:was he cold|how cold was it|did he need warmth)",
+    "reply": "The chamber had become too cold. I cannot recall the reading without consulting the book."
+  },
+  {
+    "id": "initiative.local.009",
+    "topic": "wrong_chart",
+    "pattern": "(?:did you publish it|was it published|did you keep it)",
+    "reply": "I kept it. I was not sufficiently fond of it to put it before a scientific audience as a result."
+  },
+  {
+    "id": "initiative.local.010",
+    "topic": "wrong_chart",
+    "pattern": "(?:who corrected you|how did you find out)",
+    "reply": "Clara asked about the actual temperature at the vessel. Lenz provided a means of taking the reading without warming the glass."
+  },
+  {
+    "id": "initiative.local.011",
+    "topic": "press_story",
+    "pattern": "(?:was he unfair|was the reporter unfair|was he dishonest)",
+    "reply": "I was exceedingly inclined to say so. The difficulty is that I could not identify a sentence he had invented."
+  },
+  {
+    "id": "initiative.local.012",
+    "topic": "press_story",
+    "pattern": "(?:where was the interview|when was the interview)",
+    "reply": "Paris, in 1867. I am rather more certain of the year than of some of my own behaviour on the occasion."
+  },
+  {
+    "id": "initiative.local.013",
+    "topic": "paris_supper",
+    "pattern": "(?:what did you eat|what was for dinner|what did you have)",
+    "reply": "Fish. I remember thinking it rather expensive, which did not materially impair the pleasure of eating it."
+  },
+  {
+    "id": "initiative.local.014",
+    "topic": "paris_supper",
+    "pattern": "(?:did you like paris|would you go back|do you miss paris)",
+    "reply": "I liked that particular visit enormously before it became a professional grievance."
+  },
+  {
+    "id": "initiative.local.015",
+    "topic": "cup_story",
+    "pattern": "(?:do you still have it|do you still use it|have you replaced it)",
+    "reply": "It has been quite serviceable. I have never discovered what advantage I should obtain from its replacement."
+  },
+  {
+    "id": "initiative.local.016",
+    "topic": "cup_story",
+    "pattern": "(?:why that cup|was it special|what was special about it)",
+    "reply": "That is precisely the difficulty. I had never made a conscious decision to distinguish it from the others."
+  },
+  {
+    "id": "initiative.local.017",
+    "topic": "gardening",
+    "pattern": "(?:did the plant recover|what happened to the plant|did it survive)",
+    "reply": "It did. I subsequently supplied a drawing of the roots. Clara used the back of it for a shopping list."
+  },
+  {
+    "id": "initiative.local.018",
+    "topic": "gardening",
+    "pattern": "(?:was clara right|was she right|were you wrong)",
+    "reply": "Clara was entirely right about the stone. I had supplied an elaborate account of a much simpler difficulty."
+  },
+  {
+    "id": "initiative.local.019",
+    "topic": "gallery_story",
+    "pattern": "(?:what was the objection|what were you studying)",
+    "reply": "The interval between the stimulus and the response. A detail which the lecturer had treated as more convenient than it was."
+  },
+  {
+    "id": "initiative.local.020",
+    "topic": "gallery_story",
+    "pattern": "(?:did anyone listen|did they hear you|what did you do)",
+    "reply": "I tried making the objection from the floor on another occasion. It was heard and disliked, a considerable improvement."
+  },
+  {
+    "id": "initiative.local.021",
+    "topic": "offprint_story",
+    "pattern": "(?:what was the paper about|what did you publish)",
+    "reply": "Observations on muscular response and the persistence of irritability. It was considerably less sensational than the subsequent newspaper accounts."
+  },
+  {
+    "id": "initiative.local.022",
+    "topic": "offprint_story",
+    "pattern": "(?:were you proud|you were proud|did it make you happy)",
+    "reply": "Extremely. It was one of those occasions on which a man discovers that he is not entirely indifferent to his own name in print."
+  },
+  {
+    "id": "initiative.local.023",
+    "topic": "widow_story",
+    "pattern": "(?:did she believe in ghosts|did she believe him|did she want to believe)",
+    "reply": "She very much wanted to hear her husband. She had the intelligence to distinguish that wish from a reason for believing the gentleman with the apparatus."
+  },
+  {
+    "id": "initiative.local.024",
+    "topic": "widow_story",
+    "pattern": "(?:could it have worked|could he have contacted him)",
+    "reply": "I have seen no observations which would entitle me to say that he had. The widow was quite right to ask what a failed trial would look like."
+  },
+  {
+    "id": "initiative.local.025",
+    "topic": "cats",
+    "pattern": "(?:what is its name|what do you call it|does it have a name)",
+    "reply": "I have not undertaken to christen it. It has not undertaken to remain here."
+  },
+  {
+    "id": "initiative.local.026",
+    "topic": "cats",
+    "pattern": "(?:do you feed it|does it get food|what does it eat)",
+    "reply": "It occasionally has designs upon my supper. I make a distinction between feeding a cat and allowing it to decide upon my portion."
+  },
+  {
+    "id": "initiative.local.027",
+    "topic": "trains",
+    "pattern": "(?:what do you read on a train|what book would you take)",
+    "reply": "Something sufficiently interesting to distract me and not so valuable that I shall spend the journey worrying about leaving it behind."
+  },
+  {
+    "id": "initiative.local.028",
+    "topic": "trains",
+    "pattern": "(?:do you travel often|where do you travel|where would you go)",
+    "reply": "Not nearly as often as I once did. My arrangements here do not readily permit a long absence."
+  },
+  {
+    "id": "initiative.local.029",
+    "topic": "books",
+    "pattern": "(?:what do you read|what books do you read|what books do you like)",
+    "reply": "A rather indiscriminate mixture of scientific memoirs, novels and books which I acquired for reasons I have subsequently forgotten."
+  },
+  {
+    "id": "initiative.local.030",
+    "topic": "books",
+    "pattern": "(?:do you lend books|may i borrow one|can i borrow a book)",
+    "reply": "We should have to choose the volume. I have several whose absence would be exceedingly inconvenient."
+  },
+  {
+    "id": "initiative.local.031",
+    "topic": "book_margins",
+    "pattern": "(?:what had you written|what did the note say|what was the note)",
+    "reply": "An objection to the author's argument. I cannot give you its exact wording; I remember being rather pleased to discover that I had once disagreed with myself."
+  },
+  {
+    "id": "initiative.local.032",
+    "topic": "poetry",
+    "pattern": "(?:who is your favourite poet|what poet do you like|what poetry do you read)",
+    "reply": "I have never made a particularly satisfactory ranking. Goethe's verse contains some observations I have returned to more than once."
+  },
+  {
+    "id": "initiative.local.033",
+    "topic": "dorian_gray",
+    "pattern": "(?:was dorian evil|was he a bad man|what do you think of dorian)",
+    "reply": "A very handsome young gentleman with an exceedingly inconvenient means of concealing the consequences of his conduct."
+  },
+  {
+    "id": "initiative.local.034",
+    "topic": "hoffmann",
+    "pattern": "(?:which story|what story do you mean|which automaton)",
+    "reply": "The Sandman is an especially interesting example. I should like to know at what point the observer ceased to examine what he believed he saw."
+  },
+  {
+    "id": "initiative.local.035",
+    "topic": "goethe",
+    "pattern": "(?:would you make the bargain|would you sell your soul)",
+    "reply": "I should first have to establish the nature of the property and the means by which its transfer could be verified."
+  },
+  {
+    "id": "initiative.local.036",
+    "topic": "huysmans",
+    "pattern": "(?:would you live like that|would you do the same)",
+    "reply": "For an afternoon, perhaps. I should very much dislike to have the arrangement determine the remainder of my life."
+  },
+  {
+    "id": "initiative.local.037",
+    "topic": "jekyll",
+    "pattern": "(?:was hyde a separate person|was he another man)",
+    "reply": "That is the interesting question. The mere fact that the two gentlemen are described differently does not determine their relationship."
+  },
+  {
+    "id": "initiative.local.038",
+    "topic": "architecture",
+    "pattern": "(?:do you like your tower|why a tower|why live in a tower)",
+    "reply": "It has supplied rather more liberty than the university did. It has also supplied a number of stairs."
+  },
+  {
+    "id": "initiative.local.039",
+    "topic": "supper",
+    "pattern": "(?:what do you like to eat|what is your favourite meal)",
+    "reply": "Fish, when it is good. Bread and a tolerable cheese will do very well when the arrangements have been neglected."
+  },
+  {
+    "id": "initiative.local.040",
+    "topic": "tea",
+    "pattern": "(?:do you take sugar|how do you take your tea)",
+    "reply": "I prefer it reasonably strong. I should not like to make a philosophical question of the sugar."
+  },
+  {
+    "id": "initiative.local.041",
+    "topic": "sleep",
+    "pattern": "(?:what was the idea|what did you write down)",
+    "reply": "I cannot recall it. The memory of having considered it exceptionally good has survived the idea itself."
+  },
+  {
+    "id": "initiative.local.042",
+    "topic": "dreams",
+    "pattern": "(?:what was behind the door|why couldn't you open it)",
+    "reply": "That was precisely the difficulty. I never discovered what was on the other side."
+  },
+  {
+    "id": "initiative.local.043",
+    "topic": "photography",
+    "pattern": "(?:do you have a photograph|do you keep photographs)",
+    "reply": "A few. Some are rather more interesting to me for reasons which would not be apparent to the photographer."
+  },
+  {
+    "id": "initiative.local.044",
+    "topic": "pupils",
+    "pattern": "(?:was henry a good student|did henry disagree with you)",
+    "reply": "He was an excellent student when he applied himself. He was capable of making a difficulty exceedingly apparent to his teacher."
+  },
+  {
+    "id": "initiative.local.045",
+    "topic": "rivals",
+    "pattern": "(?:did you hate heller|was heller your enemy)",
+    "reply": "No. He was exceedingly inconvenient to my vanity. That is not quite the same thing as being an enemy."
+  },
+  {
+    "id": "initiative.local.046",
+    "topic": "clocks",
+    "pattern": "(?:did you repair it|did you fix the clock)",
+    "reply": "Eventually. There is no particular virtue in maintaining an interesting error when one actually wishes to know the hour."
+  },
+  {
+    "id": "initiative.local.047",
+    "topic": "hands",
+    "pattern": "(?:what do you look for|what do hands tell you)",
+    "reply": "The manner of holding an object, the marks left by habitual work, the little precautions a man takes without attending to them."
+  },
+  {
+    "id": "initiative.local.048",
+    "topic": "scent_memory",
+    "pattern": "(?:what smell|which smell|what did it smell like)",
+    "reply": "Lamp oil is particularly troublesome in that respect. It has belonged to rather too many evenings."
+  },
+  {
+    "id": "initiative.local.049",
+    "topic": "rain",
+    "pattern": "(?:does the roof leak|is the roof leaking|did it leak)",
+    "reply": "It has on occasion. A very disagreeable means of discovering the shortcomings of a building."
+  },
+  {
+    "id": "initiative.local.050",
+    "topic": "bees",
+    "pattern": "(?:have you been stung|did a bee sting you)",
+    "reply": "I am not in the habit of giving them sufficient cause. I prefer to observe their arrangements at a reasonably civil distance."
+  },
+  {
+    "id": "initiative.local.051",
+    "topic": "insects",
+    "pattern": "(?:what happened to the beetle|what beetle|what kind of beetle)",
+    "reply": "I cannot give you its species from recollection. I remember the smell of the drawer and the rather poor condition of the lens."
+  },
+  {
+    "id": "initiative.local.052",
+    "topic": "religious_art",
+    "pattern": "(?:who painted it|where was the painting|where was the devil)",
+    "reply": "Over the doorway of Matthias's church. I do not remember the name of the gentleman who had restored it."
+  },
+  {
+    "id": "initiative.local.053",
+    "topic": "the_king",
+    "pattern": "(?:what does he rule|what is his kingdom|does he have subjects)",
+    "reply": "The title has proved considerably more extensive than the territory. I have not yet been persuaded that he requires a government."
+  },
+  {
+    "id": "initiative.local.054",
+    "topic": "scale",
+    "pattern": "(?:can you make larger creatures|could you make one bigger|will you make larger creatures)",
+    "reply": "That is an ambition of mine. The difficulty is not merely enlarging the measurements of an arrangement which works at a smaller scale."
+  },
+  {
+    "id": "initiative.local.055",
+    "topic": "perfection",
+    "pattern": "(?:which list was better|was anna right|did you agree with anna)",
+    "reply": "For explaining their ability to endure certain conditions, hers was incomparably better. It was not a catalogue of handsome profiles."
+  },
+  {
+    "id": "initiative.local.056",
+    "topic": "silence",
+    "pattern": "(?:shall we sit quietly|can we sit quietly|let's sit in silence)",
+    "reply": "Certainly. There is no necessity to give the remainder of the evening an occupation."
+  }
+]

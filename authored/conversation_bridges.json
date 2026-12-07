@@ -1,0 +1,786 @@
+[
+  {
+    "id": "link001",
+    "from": "queen_house",
+    "to": "beauty_value",
+    "cue": "(?:but why does beauty matter so much|why does beauty matter|is beauty really so important)",
+    "reply": "I had made her a handsome chamber and overlooked what she wanted. That does not persuade me that beauty is worthless. It persuades me that I had been asking the wrong question.",
+    "gate": 0
+  },
+  {
+    "id": "link002",
+    "from": "queen_house",
+    "to": "independence",
+    "cue": "(?:she wanted a life of her own|she wanted to be independent|she has a right to choose|she should have a choice)",
+    "reply": "Precisely. The difficulty is not confined to little queens. Providing a person with the circumstances of his existence does not confer an entitlement to arrange all his preferences.",
+    "gate": 0
+  },
+  {
+    "id": "link003",
+    "from": "queen_house",
+    "to": "vanity_reflection",
+    "cue": "(?:perhaps you just wanted her to admire your work|was that your vanity|were you being vain|you wanted her approval)",
+    "reply": "I had hoped she would recognise the superiority of my workmanship. What an exceedingly convenient thing it would have been for me if she had!",
+    "gate": 0
+  },
+  {
+    "id": "link004",
+    "from": "queen_house",
+    "to": "affection_reflection",
+    "cue": "(?:do you do that with people too|have you done that to people|is that how you treat people you care about|does that happen in relationships too)",
+    "reply": "A most uncomfortable comparison. I have occasionally been so pleased with an arrangement that I failed to inquire whether the other person was pleased with it.",
+    "gate": 0
+  },
+  {
+    "id": "link005",
+    "from": "queen_house",
+    "to": "garden_correction",
+    "cue": "(?:perhaps she just needed different conditions|you should have looked at what she needed)",
+    "reply": "Clara supplied me with much the same objection in her garden. I had diagnosed a plant from its leaves. She lifted a paving stone and found its roots crowded beneath it.",
+    "gate": 0
+  },
+  {
+    "id": "link006",
+    "from": "queen_house",
+    "to": "encore",
+    "cue": "(?:do the other creatures refuse you too|are the others as stubborn|do they all have their own preferences)",
+    "reply": "The Ballerina has supplied a particularly memorable refusal. I arranged an encore for a visitor and discovered that she had made quite another arrangement.",
+    "gate": 0
+  },
+  {
+    "id": "link007",
+    "from": "beauty_value",
+    "to": "queen_house",
+    "cue": "(?:does the queen care about beauty|what does the queen like|does she share your taste)",
+    "reply": "The Queen has not invariably shared mine. I furnished a handsome little chamber for her and she took up residence among torn paper.",
+    "gate": 0
+  },
+  {
+    "id": "link008",
+    "from": "beauty_value",
+    "to": "art_scar",
+    "cue": "(?:what about imperfections|can imperfections be beautiful|does a scar ruin beauty)",
+    "reply": "A scar may be a perfectly good part of a likeness. I have seen a painter make a person less recognisable by making the face more agreeable.",
+    "gate": 0
+  },
+  {
+    "id": "link009",
+    "from": "beauty_value",
+    "to": "vanity_reflection",
+    "cue": "(?:isn't that just vanity|is beauty a matter of vanity|you want to be admired)",
+    "reply": "The pleasure of a handsome arrangement and the pleasure of having a visitor admire its maker are quite different pleasures. I have not invariably kept them separate.",
+    "gate": 0
+  },
+  {
+    "id": "link010",
+    "from": "beauty_value",
+    "to": "wrong_curve",
+    "cue": "(?:beauty can mislead you|beautiful things can be wrong|an elegant result can be wrong)",
+    "reply": "I need only look at a chart in my drawer to be reminded of that. It was remarkably handsome, and the thermometer was in the wrong place.",
+    "gate": 0
+  },
+  {
+    "id": "link011",
+    "from": "beauty_value",
+    "to": "independence",
+    "cue": "(?:what about what they want|their wishes matter more|they have preferences too)",
+    "reply": "They certainly do. Their preferences are rather important evidence of the distinction between a living creature and a handsome object.",
+    "gate": 0
+  },
+  {
+    "id": "link012",
+    "from": "independence",
+    "to": "affection_reflection",
+    "cue": "(?:that applies to love too|is that true of love|is that true in relationships|what about people you love)",
+    "reply": "It applies with particular inconvenience there. A man who very much wishes for another person's company may be remarkably ingenious in overlooking what the person wishes.",
+    "gate": 0
+  },
+  {
+    "id": "link013",
+    "from": "independence",
+    "to": "queen_house",
+    "cue": "(?:is that what the queen taught you|does that explain the queen's house|what about the queen)",
+    "reply": "She supplied an exceedingly economical example. I offered her an elegant shelter; she preferred one made of torn paper.",
+    "gate": 0
+  },
+  {
+    "id": "link014",
+    "from": "independence",
+    "to": "encore",
+    "cue": "(?:can they refuse to perform|what if they refuse|do your creations obey you)",
+    "reply": "One of the most interesting things about my little court is the discovery that its members need not agree with an arrangement merely because I have made it. My Ballerina has demonstrated that in company.",
+    "gate": 0
+  },
+  {
+    "id": "link015",
+    "from": "independence",
+    "to": "clara_friend",
+    "cue": "(?:does clara challenge you about that|what would clara say|does clara have her own life)",
+    "reply": "Clara would be an exceedingly inconvenient person upon whom to try the argument that assistance conferred a right to determine her affairs.",
+    "gate": 0
+  },
+  {
+    "id": "link016",
+    "from": "independence",
+    "to": "jekyll_responsibility",
+    "cue": "(?:but who is responsible for what they do|what responsibility does the creator have|does the maker remain responsible)",
+    "reply": "That is one of the more interesting questions in the Jekyll story. The arrangement a man has made can have consequences which he cannot excuse merely by declaring them independent.",
+    "gate": 0
+  },
+  {
+    "id": "link017",
+    "from": "vanity_reflection",
+    "to": "press_pride",
+    "cue": "(?:has flattery ever misled you|have you been fooled by flattery|did vanity ever get you into trouble)",
+    "reply": "A Paris reporter once supplied me with precisely that difficulty. I had enjoyed his attention rather more than was useful to the conduct of an interview.",
+    "gate": 0
+  },
+  {
+    "id": "link018",
+    "from": "vanity_reflection",
+    "to": "wrong_curve",
+    "cue": "(?:can vanity affect your science|does pride affect your work|has pride made you wrong)",
+    "reply": "There is a chart of mine which I liked rather too well. Clara and a second thermometer supplied the necessary objection.",
+    "gate": 0
+  },
+  {
+    "id": "link019",
+    "from": "vanity_reflection",
+    "to": "teacher_rival",
+    "cue": "(?:are you jealous of other scientists|do you envy henry|does success make you jealous)",
+    "reply": "I have been extremely pleased with Henry's work and found myself rather less pleased that it contained so little evidence of my assistance.",
+    "gate": 0
+  },
+  {
+    "id": "link020",
+    "from": "vanity_reflection",
+    "to": "photo_frame",
+    "cue": "(?:do you like having your portrait taken|how do you feel about photographs|do portraits flatter you)",
+    "reply": "A photographer can be extremely flattering without altering a plate. The sitter has only to be placed in the arrangement he most wishes posterity to remember.",
+    "gate": 0
+  },
+  {
+    "id": "link021",
+    "from": "vanity_reflection",
+    "to": "affection_reflection",
+    "cue": "(?:do you confuse admiration with affection|is admiration the same as affection|does being admired make you feel loved)",
+    "reply": "Admiration is a particularly agreeable thing to receive from someone one finds attractive. I should not on that account mistake the two for one another.",
+    "gate": 0
+  },
+  {
+    "id": "link022",
+    "from": "affection_reflection",
+    "to": "quiet_company",
+    "cue": "(?:can you care without saying anything|do you need to talk about your feelings|can silence show affection)",
+    "reply": "Some of the company I have valued most has required remarkably little conversation. One could sit with a book without making the other person account for the silence.",
+    "gate": 0
+  },
+  {
+    "id": "link023",
+    "from": "affection_reflection",
+    "to": "independence",
+    "cue": "(?:love shouldn't mean possession|love is not ownership|people need freedom in love)",
+    "reply": "Quite. The principle is exceedingly easy to admire when one is not the person who fears the other gentleman may exercise it.",
+    "gate": 0
+  },
+  {
+    "id": "link024",
+    "from": "affection_reflection",
+    "to": "clara_friend",
+    "cue": "(?:what about clara|does clara understand you|is clara a good friend)",
+    "reply": "Clara has known me long enough to recognise some of the arrangements I make to conceal my less agreeable feelings. She is seldom impressed by them.",
+    "gate": 0
+  },
+  {
+    "id": "link025",
+    "from": "affection_reflection",
+    "to": "vanity_reflection",
+    "cue": "(?:perhaps you just need admiration|you want to feel admired|do you confuse affection and admiration)",
+    "reply": "I have occasionally found the attention of a person I valued so agreeable that I was considerably less sensible about its meaning than I ought to have been.",
+    "gate": 0
+  },
+  {
+    "id": "link026",
+    "from": "affection_reflection",
+    "to": "theodor_choice",
+    "cue": "(?:was it theodor you were thinking of|are you thinking of theodor|did theodor ask you to stay|did you regret not asking theodor to stay)",
+    "reply": "Theodor asked whether he should stay. I discussed his appointment as though the question concerned nothing whatever but his profession. It was an exceedingly convenient answer for me.",
+    "gate": 4
+  },
+  {
+    "id": "link027",
+    "from": "affection_reflection",
+    "to": "julian_independence",
+    "cue": "(?:was it julian you were thinking of|are you thinking of julian|did julian want his independence|did julian want more freedom than you allowed him)",
+    "reply": "Julian was quite capable of telling me that he had a life of his own. I was rather less capable of hearing it without regarding it as an objection to mine.",
+    "gate": 4
+  },
+  {
+    "id": "link028",
+    "from": "affection_reflection",
+    "to": "jolivet_reserve",
+    "cue": "(?:are you thinking of jolivet|was jolivet more than a reporter to you|was there something personal about your interest in jolivet)",
+    "reply": "I found his conversation very agreeable. He had read the paper and paid attention to the work, and I was less cautious in his company than I ordinarily was.",
+    "gate": 4
+  },
+  {
+    "id": "link029",
+    "from": "encore",
+    "to": "queen_house",
+    "cue": "(?:does the queen refuse you too|has the queen done that|what about the queen's wishes)",
+    "reply": "The Queen once preferred her own rather makeshift shelter to an elegant one I had constructed. There is a certain consistency in the objections my little court supplies.",
+    "gate": 0
+  },
+  {
+    "id": "link030",
+    "from": "encore",
+    "to": "independence",
+    "cue": "(?:she has a right to refuse|she doesn't owe you a performance|she is not a possession)",
+    "reply": "Quite. I arranged the conditions in which she might perform. I had not obtained her undertaking to satisfy the expectations of my guests.",
+    "gate": 0
+  },
+  {
+    "id": "link031",
+    "from": "encore",
+    "to": "vanity_reflection",
+    "cue": "(?:you only wanted applause|you wanted to impress people|wasn't that your vanity)",
+    "reply": "I had counted upon her performance to improve my own. It is difficult to imagine a more economical demonstration of vanity than the expression on my face when she stopped.",
+    "gate": 0
+  },
+  {
+    "id": "link032",
+    "from": "devil_mirror",
+    "to": "wrong_curve",
+    "cue": "(?:you jumped to conclusions|have you made that kind of mistake before|you should have checked the conditions)",
+    "reply": "It was not the first time an attractive explanation had concealed an ordinary defect. A chart of mine once suffered from much the same indiscretion.",
+    "gate": 0
+  },
+  {
+    "id": "link033",
+    "from": "devil_mirror",
+    "to": "vanity_reflection",
+    "cue": "(?:are you vain yourself|what about your own vanity|do you admire yourself in the mirror)",
+    "reply": "My mirror has not supplied a particularly reliable independent account of my virtues. I have had to resort to other observers, several exceedingly inconvenient.",
+    "gate": 0
+  },
+  {
+    "id": "link034",
+    "from": "devil_mirror",
+    "to": "art_scar",
+    "cue": "(?:do you think he dislikes his appearance|what if he didn't like his appearance|what does he think of his face)",
+    "reply": "I do not know what he thinks of his face. I know only what I have observed. I should be equally cautious about inferring a man's opinion of himself from his portrait.",
+    "gate": 0
+  },
+  {
+    "id": "link035",
+    "from": "wrong_curve",
+    "to": "criticism",
+    "cue": "(?:can you take criticism|how do you react to being corrected|do you dislike being corrected)",
+    "reply": "I can accept a correction without finding the occasion agreeable. Clara has on several occasions given me a great deal of practice in that distinction.",
+    "gate": 0
+  },
+  {
+    "id": "link036",
+    "from": "wrong_curve",
+    "to": "garden_correction",
+    "cue": "(?:clara seems very observant|clara has corrected you before|does clara often prove you wrong)",
+    "reply": "She once disposed of two explanations I had made of a sickly plant by lifting a paving stone. An exceedingly economical woman with an argument.",
+    "gate": 0
+  },
+  {
+    "id": "link037",
+    "from": "wrong_curve",
+    "to": "clock_reliability",
+    "cue": "(?:can instruments be misleading|can your instruments lie|what if your equipment is wrong)",
+    "reply": "The clock I once owned was a wonderfully reliable means of producing the wrong hour. One should not confuse consistency with a satisfactory observation.",
+    "gate": 0
+  },
+  {
+    "id": "link038",
+    "from": "wrong_curve",
+    "to": "beauty_value",
+    "cue": "(?:so beauty doesn't matter|does that mean beauty is unimportant|then beauty is useless)",
+    "reply": "Not a bit of it. I still admire the rejected curve. I merely decline to enter its elegance in the column intended for experimental results.",
+    "gate": 0
+  },
+  {
+    "id": "link039",
+    "from": "press_pride",
+    "to": "gossip",
+    "cue": "(?:what did people say about you|did the rumours spread|did people believe the article)",
+    "reply": "The curious thing about a report is how rapidly it acquires a number of apparent witnesses who have done nothing but read the same newspaper.",
+    "gate": 0
+  },
+  {
+    "id": "link040",
+    "from": "press_pride",
+    "to": "vanity_reflection",
+    "cue": "(?:you enjoyed the attention|you wanted to be famous|was it wounded pride)",
+    "reply": "I enjoyed it considerably. The subsequent discovery that I had been less cautious than I ordinarily was did not improve my opinion of my own conduct.",
+    "gate": 0
+  },
+  {
+    "id": "link041",
+    "from": "press_pride",
+    "to": "photo_frame",
+    "cue": "(?:a truthful account can still mislead|context matters|he left things out)",
+    "reply": "A photograph can perform the same service. Every detail on the plate may be exact and the position of the apparatus may tell us a great deal about the omissions.",
+    "gate": 0
+  },
+  {
+    "id": "link042",
+    "from": "press_pride",
+    "to": "jolivet_reserve",
+    "cue": "(?:was it jolivet you found attractive|did you find jolivet attractive|was there something personal about your interest in jolivet)",
+    "reply": "He had taken the trouble to read my work. I found his company unusually agreeable. I should not pretend that the interview was the only aspect of the encounter which interested me.",
+    "gate": 4
+  },
+  {
+    "id": "link043",
+    "from": "tea_habit",
+    "to": "memory_uncertain",
+    "cue": "(?:you didn't remember choosing it|can you forget your habits|how reliable is your memory)",
+    "reply": "The interesting part was that the habit persisted without my having a recollection of choosing it. I have found much the same difficulty in rather less trivial recollections.",
+    "gate": 0
+  },
+  {
+    "id": "link044",
+    "from": "tea_habit",
+    "to": "quiet_company",
+    "cue": "(?:ordinary evenings can be important|little things matter in friendship|sometimes the small things matter)",
+    "reply": "Indeed. There have been evenings I remember for the company in which I cannot recall anything particularly remarkable having been said.",
+    "gate": 0
+  },
+  {
+    "id": "link045",
+    "from": "tea_habit",
+    "to": "clara_friend",
+    "cue": "(?:clara knows you well|she understands you better than you do|does clara notice everything)",
+    "reply": "She has had the advantage of observing me on occasions when I was not undertaking to make an impression. An advantage which several of my colleagues have lacked.",
+    "gate": 0
+  },
+  {
+    "id": "link046",
+    "from": "garden_correction",
+    "to": "independence",
+    "cue": "(?:you can't control everything that grows|life has its own purposes|living things have their own needs)",
+    "reply": "Yes. There is something very disagreeable to a man accustomed to arranging his apparatus about a living thing's capacity to make an arrangement of its own.",
+    "gate": 0
+  },
+  {
+    "id": "link047",
+    "from": "garden_correction",
+    "to": "queen_house",
+    "cue": "(?:that sounds like the queen|did the queen teach you the same thing|what about the queen)",
+    "reply": "The Queen supplied another example. I arranged what I thought a preferable shelter; she declined to make it her home.",
+    "gate": 0
+  },
+  {
+    "id": "link048",
+    "from": "garden_correction",
+    "to": "clara_friend",
+    "cue": "(?:clara seems very patient with you|you should appreciate clara|you're lucky to have clara)",
+    "reply": "I have been exceedingly fortunate in a woman who has never been obliged to make her observations agree with my opinions.",
+    "gate": 0
+  },
+  {
+    "id": "link049",
+    "from": "stage_nerves",
+    "to": "vanity_reflection",
+    "cue": "(?:you wanted the audience to admire you|did applause matter to you|is that vanity)",
+    "reply": "It is particularly agreeable to have an audience approve of an argument one has taken some trouble to arrange. The pleasure can very easily outlast one's caution.",
+    "gate": 0
+  },
+  {
+    "id": "link050",
+    "from": "stage_nerves",
+    "to": "criticism",
+    "cue": "(?:how do you handle objections from an audience|what if somebody challenges you|do objections upset you)",
+    "reply": "An objection is considerably more interesting if it has some bearing on the work. I have not invariably made that distinction before taking offence.",
+    "gate": 0
+  },
+  {
+    "id": "link051",
+    "from": "stage_nerves",
+    "to": "encore",
+    "cue": "(?:do you put on performances with your creatures|what about your demonstrations|do you like showing off your work)",
+    "reply": "There is an interesting distinction between an observation and a performance. The Ballerina once made it exceedingly apparent to a visitor.",
+    "gate": 0
+  },
+  {
+    "id": "link052",
+    "from": "teacher_rival",
+    "to": "vanity_reflection",
+    "cue": "(?:was that your ego|is that vanity|you wanted the credit)",
+    "reply": "One can be pleased that a pupil has succeeded and still wish there had been some conspicuous occasion upon which he had required one's assistance.",
+    "gate": 0
+  },
+  {
+    "id": "link053",
+    "from": "teacher_rival",
+    "to": "criticism",
+    "cue": "(?:do your students challenge you|can a pupil correct a teacher|can henry prove you wrong)",
+    "reply": "Certainly. One of the more interesting accomplishments of a pupil is the ability to ask a question which his teacher had not been sufficiently industrious to ask.",
+    "gate": 0
+  },
+  {
+    "id": "link054",
+    "from": "teacher_rival",
+    "to": "independence",
+    "cue": "(?:you can't own your student's success|a pupil must become independent|henry has his own life)",
+    "reply": "A teacher who has succeeded in making himself indispensable to his pupil may have failed in a rather interesting part of his occupation.",
+    "gate": 0
+  },
+  {
+    "id": "link055",
+    "from": "criticism",
+    "to": "wrong_curve",
+    "cue": "(?:tell me about a time you were corrected|when were you wrong|have you ever been wrong about an experiment)",
+    "reply": "Clara once pointed to a second thermometer while I was admiring a curve in my notebook. My opinion of the curve did not survive her intervention.",
+    "gate": 0
+  },
+  {
+    "id": "link056",
+    "from": "criticism",
+    "to": "clara_friend",
+    "cue": "(?:who can tell you that you're wrong|does clara criticise you|does clara ever correct you)",
+    "reply": "Clara is rather good at it. She has never allowed the length of my academic experience to become an objection to her observation.",
+    "gate": 0
+  },
+  {
+    "id": "link057",
+    "from": "criticism",
+    "to": "taste_humour",
+    "cue": "(?:do you make jokes when you're challenged|you deflect criticism with jokes|does humour help you avoid criticism)",
+    "reply": "I have occasionally made an argument considerably more entertaining to myself by attending to the other man's manner instead of his objection.",
+    "gate": 0
+  },
+  {
+    "id": "link058",
+    "from": "money_patron",
+    "to": "independence",
+    "cue": "(?:money shouldn't give someone control|does paying give them ownership|does a patron own the work)",
+    "reply": "He may acquire certain claims upon the work. The extent of those claims is an interesting question which his cheque cannot answer merely by being large.",
+    "gate": 0
+  },
+  {
+    "id": "link059",
+    "from": "money_patron",
+    "to": "press_pride",
+    "cue": "(?:what if they want publicity|do patrons care about fame|would you do it for recognition)",
+    "reply": "One is capable of being much less cautious when a person offers an agreeable opportunity to become better known. I learned that in an interview in Paris.",
+    "gate": 0
+  },
+  {
+    "id": "link060",
+    "from": "book_mistake",
+    "to": "memory_uncertain",
+    "cue": "(?:you forgot writing it|how could you forget your own words|does memory play tricks on you)",
+    "reply": "I had preserved the objection and lost the recollection of making it. A rather neat illustration of how different sorts of evidence can survive a single occasion.",
+    "gate": 0
+  },
+  {
+    "id": "link061",
+    "from": "book_mistake",
+    "to": "literary_art",
+    "cue": "(?:do you argue with poets too|do you annotate poetry|what about poetry)",
+    "reply": "There are poets whose observations I find quite worth marking. They are not obliged to furnish a scientific explanation merely because I have made a note beside one.",
+    "gate": 0
+  },
+  {
+    "id": "link062",
+    "from": "book_mistake",
+    "to": "criticism",
+    "cue": "(?:you criticise yourself too|can you disagree with your younger self|do you correct your own work)",
+    "reply": "It is one of the more agreeable uses of old papers, provided one does not insist on finding one's former conclusions as admirable as one found them at the time.",
+    "gate": 0
+  },
+  {
+    "id": "link063",
+    "from": "jekyll_responsibility",
+    "to": "independence",
+    "cue": "(?:does a creator owe something to the creature|what does a maker owe his creation|what about the rights of the created person)",
+    "reply": "The conditions by which a person arrives are not the whole of his existence. The fellow responsible for those conditions has not necessarily completed his obligations.",
+    "gate": 0
+  },
+  {
+    "id": "link064",
+    "from": "jekyll_responsibility",
+    "to": "vanity_reflection",
+    "cue": "(?:did jekyll want to avoid shame|was he protecting his reputation|was it vanity)",
+    "reply": "His explanation had the considerable convenience of presenting his own conduct as the conduct of another gentleman. It is interesting to ask why that convenience appealed to him.",
+    "gate": 0
+  },
+  {
+    "id": "link065",
+    "from": "literary_art",
+    "to": "photo_frame",
+    "cue": "(?:art can show things science misses|does a picture do the same thing|can a painting be evidence)",
+    "reply": "A painting may preserve something interesting which a measurement has not been arranged to notice. I should still ask what the painter has chosen to include.",
+    "gate": 0
+  },
+  {
+    "id": "link066",
+    "from": "literary_art",
+    "to": "book_mistake",
+    "cue": "(?:do you write notes in poetry|do you argue with books|do you write in the margins)",
+    "reply": "Certainly, in my own books. One of the more interesting objections I encountered in a margin turned out to be mine.",
+    "gate": 0
+  },
+  {
+    "id": "link067",
+    "from": "photo_frame",
+    "to": "memory_uncertain",
+    "cue": "(?:pictures help you remember|can a photograph change a memory|are memories like photographs)",
+    "reply": "A photograph may supply a detail which I had lost, or persuade me that I recollect a detail I have only just seen. The distinction is not always easy to preserve.",
+    "gate": 0
+  },
+  {
+    "id": "link068",
+    "from": "photo_frame",
+    "to": "art_scar",
+    "cue": "(?:should a photographer hide flaws|should portraits be flattering|what about scars)",
+    "reply": "A flattering likeness may be precisely what the sitter wishes. A man who wants a record of the face ought to inquire what the flattering arrangement has removed.",
+    "gate": 0
+  },
+  {
+    "id": "link069",
+    "from": "quiet_company",
+    "to": "affection_reflection",
+    "cue": "(?:is silence a sign of affection|can silence mean love|do you miss someone in particular)",
+    "reply": "There have been people with whom I could pass a very agreeable evening without making an account of what we meant to one another. I do not think the silence meant very little.",
+    "gate": 0
+  },
+  {
+    "id": "link070",
+    "from": "quiet_company",
+    "to": "hospitality",
+    "cue": "(?:do you enjoy quiet visitors|what sort of company do you like|can guests just sit quietly)",
+    "reply": "A guest who is capable of occupying himself occasionally is an exceedingly agreeable guest. It leaves one at liberty to enjoy his company without performing it.",
+    "gate": 0
+  },
+  {
+    "id": "link071",
+    "from": "dream_inquiry",
+    "to": "memory_uncertain",
+    "cue": "(?:can you remember dreams accurately|how do you know it happened in a dream|are dream memories reliable)",
+    "reply": "A dream can leave a sensation of extraordinary clarity with remarkably little reliable recollection of the circumstances. I find the same peculiarity in some waking memories.",
+    "gate": 0
+  },
+  {
+    "id": "link072",
+    "from": "dream_inquiry",
+    "to": "scientific_faith",
+    "cue": "(?:could dreams prove the soul exists|are dreams evidence of a soul|what if the mind is separate from the body)",
+    "reply": "I should first like to know what observation would distinguish that explanation from another. The discovery of a new means of looking needn't furnish the answer in advance.",
+    "gate": 0
+  },
+  {
+    "id": "link073",
+    "from": "memory_uncertain",
+    "to": "tea_habit",
+    "cue": "(?:what about habits you don't remember|can you remember without knowing it|do habits preserve memories)",
+    "reply": "Clara once demonstrated a perfectly consistent habit of mine with a chipped cup. I had not the faintest recollection of having adopted it.",
+    "gate": 0
+  },
+  {
+    "id": "link074",
+    "from": "memory_uncertain",
+    "to": "photo_frame",
+    "cue": "(?:do photographs help you remember|would photographs help|can you use photographs to remember)",
+    "reply": "They can be very useful. I ought to distinguish the detail restored by the plate from the detail I independently recalled before looking at it.",
+    "gate": 0
+  },
+  {
+    "id": "link075",
+    "from": "memory_uncertain",
+    "to": "affection_reflection",
+    "cue": "(?:do you remember people you loved|do memories of people matter more|what about people you cared for)",
+    "reply": "There are some rather ordinary afternoons of which I can recall particulars with astonishing clarity. I have not always been quite candid with myself about why those afternoons remained.",
+    "gate": 0
+  },
+  {
+    "id": "link076",
+    "from": "gossip",
+    "to": "press_pride",
+    "cue": "(?:did newspapers start rumours|have reporters misrepresented you|did a journalist do that to you)",
+    "reply": "One reporter in Paris presented me with the unusually inconvenient problem of a disagreeable account composed of things I actually said.",
+    "gate": 0
+  },
+  {
+    "id": "link077",
+    "from": "gossip",
+    "to": "vanity_reflection",
+    "cue": "(?:do you like being talked about|do you enjoy the attention|does fame flatter you)",
+    "reply": "It is not particularly flattering to discover how agreeable attention can be until the gentleman supplying it begins to exercise his own judgment.",
+    "gate": 0
+  },
+  {
+    "id": "link078",
+    "from": "hospitality",
+    "to": "quiet_company",
+    "cue": "(?:can we just sit quietly|do you mind silence|do visitors need to talk)",
+    "reply": "Certainly we can. I have had some extremely agreeable company which did not regard every interval of silence as a difficulty requiring immediate correction.",
+    "gate": 0
+  },
+  {
+    "id": "link079",
+    "from": "hospitality",
+    "to": "independence",
+    "cue": "(?:you value your privacy|people should have their own time|you like having your freedom)",
+    "reply": "I do. It is a useful preference to remember when I am tempted to arrange another person's afternoon more conveniently for myself.",
+    "gate": 0
+  },
+  {
+    "id": "link080",
+    "from": "scientific_faith",
+    "to": "dream_inquiry",
+    "cue": "(?:what about dreams|can dreams tell us about the soul|do dreams prove anything)",
+    "reply": "They are worth observing. I have encountered some extraordinarily ingenious arrangements in dreams, without being supplied with an explanation of their origin.",
+    "gate": 0
+  },
+  {
+    "id": "link081",
+    "from": "scientific_faith",
+    "to": "wrong_curve",
+    "cue": "(?:what if the evidence is misleading|could the instrument be wrong|science can be mistaken)",
+    "reply": "Certainly. I have kept a particularly handsome chart which was wrong because I was measuring a temperature rather different from the one I had intended.",
+    "gate": 0
+  },
+  {
+    "id": "link082",
+    "from": "art_scar",
+    "to": "beauty_value",
+    "cue": "(?:can something imperfect be beautiful|is imperfection beautiful|do you prefer perfection)",
+    "reply": "An imperfect form can be extremely handsome, and a very handsome form can have some quite serious imperfections. The little court has given me abundant opportunity to notice both.",
+    "gate": 0
+  },
+  {
+    "id": "link083",
+    "from": "art_scar",
+    "to": "photo_frame",
+    "cue": "(?:would a photograph be more truthful|what about a photograph|can a camera hide imperfections)",
+    "reply": "It can avoid them by choosing a sufficiently agreeable position. The apparatus needn't alter a single detail to provide a very selective account.",
+    "gate": 0
+  },
+  {
+    "id": "link084",
+    "from": "art_scar",
+    "to": "vanity_reflection",
+    "cue": "(?:would you want a flattering portrait|would you want to hide your flaws|is that vanity)",
+    "reply": "I am not immune to the pleasure of a flattering likeness. I should dislike to have the pleasure acquire the authority of an independent observation.",
+    "gate": 0
+  },
+  {
+    "id": "link085",
+    "from": "clock_reliability",
+    "to": "wrong_curve",
+    "cue": "(?:consistent results can still be wrong|what about measurements in your work|has that happened in your experiments)",
+    "reply": "I have a chart which declined most elegantly in entirely inappropriate conditions. One could admire the regularity without being entitled to admire the conclusion.",
+    "gate": 0
+  },
+  {
+    "id": "link086",
+    "from": "clock_reliability",
+    "to": "tea_habit",
+    "cue": "(?:people have habits like machines|can people be that predictable|are habits like clockwork)",
+    "reply": "Clara once found that I took a cup in a remarkably consistent fashion. I had not known that I was providing such an agreeable demonstration of regularity.",
+    "gate": 0
+  },
+  {
+    "id": "link087",
+    "from": "taste_humour",
+    "to": "stage_nerves",
+    "cue": "(?:is humor a kind of performance|do you use jokes when you're nervous|can a joke conceal nervousness)",
+    "reply": "Very easily. One may make a room laugh and obtain a few moments in which nobody enquires whether one's next observation is any good.",
+    "gate": 0
+  },
+  {
+    "id": "link088",
+    "from": "taste_humour",
+    "to": "criticism",
+    "cue": "(?:you use humor to avoid criticism|can humor be a defence|can a joke deflect an objection)",
+    "reply": "I have used a witty remark on occasions when the work would have benefited rather more from an accurate answer.",
+    "gate": 0
+  },
+  {
+    "id": "link089",
+    "from": "clara_friend",
+    "to": "garden_correction",
+    "cue": "(?:what did she teach you in the garden|tell me about clara's garden|did she correct you in her garden)",
+    "reply": "I pronounced upon a sickly plant with considerable confidence. Clara lifted a paving stone and gave me a watering can.",
+    "gate": 0
+  },
+  {
+    "id": "link090",
+    "from": "clara_friend",
+    "to": "affection_reflection",
+    "cue": "(?:does friendship mean love to you|does she know your feelings|what do you think affection means)",
+    "reply": "A great many of the services one values are quite ordinary ones. I should dislike to have to explain every agreeable afternoon in terms of a formal declaration.",
+    "gate": 0
+  },
+  {
+    "id": "link091",
+    "from": "clara_friend",
+    "to": "independence",
+    "cue": "(?:she has a life of her own|does she have her own interests|she isn't your servant)",
+    "reply": "Certainly. Clara has supplied me with a great many reasons to remember the difference between a person whose help I value and a person whose time I own.",
+    "gate": 0
+  },
+  {
+    "id": "link092",
+    "from": "jolivet_reserve",
+    "to": "affection_reflection",
+    "cue": "(?:did you confuse affection with admiration|was it admiration or affection|is admiration the same as love)",
+    "reply": "I was pleased to find a man interested in my work and pleased by the man himself. It would be a poor account of the occasion to pretend those pleasures had never overlapped.",
+    "gate": 0
+  },
+  {
+    "id": "link093",
+    "from": "jolivet_reserve",
+    "to": "press_pride",
+    "cue": "(?:what happened to the article|did he publish what you said|what did the newspaper say)",
+    "reply": "He published some extremely agreeable remarks about the work and a rather disagreeable account of my judgment. The difficulty was that both had evidence in the interview.",
+    "gate": 0
+  },
+  {
+    "id": "link094",
+    "from": "theodor_choice",
+    "to": "independence",
+    "cue": "(?:he had a right to leave|you couldn't make him stay|he needed his own life)",
+    "reply": "Of course. I should not like to turn my regret at failing to answer him into a claim upon the answer he ought to have given me.",
+    "gate": 0
+  },
+  {
+    "id": "link095",
+    "from": "theodor_choice",
+    "to": "affection_reflection",
+    "cue": "(?:you should have told him how you felt|why is it hard to say how you feel|did you struggle to express affection)",
+    "reply": "I could have supplied him with a very elaborate account of the scientific work. The rather simpler statement he might have wished to hear presented a difficulty I had not learned to address.",
+    "gate": 0
+  },
+  {
+    "id": "link096",
+    "from": "julian_independence",
+    "to": "independence",
+    "cue": "(?:he had his own life|he deserved freedom|you should have let him be independent)",
+    "reply": "He was quite entitled to an independent life. My difficulty was not in understanding the proposition but in conducting myself agreeably when it applied to me.",
+    "gate": 0
+  },
+  {
+    "id": "link097",
+    "from": "julian_independence",
+    "to": "queen_house",
+    "cue": "(?:that sounds like the queen's house|did the queen teach you that too|is that like your queen)",
+    "reply": "The analogy is uncomfortable. The Queen preferred a shelter I had not arranged. Julian was a man with a whole life, and one should not allow the little example to diminish that distinction.",
+    "gate": 0
+  },
+  {
+    "id": "link098",
+    "from": "julian_independence",
+    "to": "affection_reflection",
+    "cue": "(?:love shouldn't require obedience|affection isn't ownership|you can care without controlling)",
+    "reply": "Yes. It is quite an agreeable principle when one has not been obliged to discover how much one's own conduct has departed from it.",
+    "gate": 0
+  }
+]

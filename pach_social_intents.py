@@ -1,0 +1,205 @@
+"""Ordinary social intents identified by bounded compositional patterns.
+
+A repair-only extension addressing generalized categories found missing in
+the fresh visitor run. No scoring credit for partial keyword matches.
+No learned facts, broad sentiment assumptions, or new private memories.
+"""
+import re
+from dataclasses import dataclass
+
+@dataclass(frozen=True)
+class Intent:
+    key: str
+    topic: str
+    pattern: re.Pattern
+    lines: tuple
+    prior: object = None
+
+def I(key, topic, pattern, *lines, prior=None):
+    return Intent(key, topic, re.compile(pattern), lines,
+                  re.compile(prior, re.I) if prior else None)
+
+HEDGE = r"(?:(?:i (?:hope|trust|suppose|think|imagine)|i(?:'m| am) afraid)(?: that)? )?"
+DEGREE = r"(?:rather |quite |very |a little |somewhat |particularly )?"
+KIN = r"(?:wife|husband|partner|father|mother|brother|sister|family|parents)"
+ROLE = r"(?:book trade|printing trade|medical profession|teaching profession|law|business|trade)"
+DURATION = r"(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|many|several|a few)"
+INTENTS = (
+    I("social_interruption", "company",
+      r"(?:i (?:hope|trust)(?: that)? i (?:haven't|have not|am not) (?:interrupted|interrupting|disturbed|disturbing) (?:you|anything(?: important)?|your work)|(?:am i|have i been) interrupting(?: you| your work)?|(?:is this|have i chosen) (?:a bad|an inconvenient) time)",
+      "Nothing that cannot wait a moment. Come in.",
+      "No, not at present. I should tell you if you were."),
+    I("social_path", "journey",
+      rf"(?:the (?:path|road|track|lane|walk)(?: (?:up|down|out) here| to (?:your house|the house|the village))? (?:is|was) {DEGREE}(?:rough|steep|muddy|slippery|uneven|difficult)(?: underfoot)?|i found the (?:path|road|track) {DEGREE}(?:rough|steep|muddy|slippery|uneven))",
+      "Yes, the approach is rather less civilized than one might wish. I hope you have kept your footing.",
+      "One arrives with rather more appreciation of a chair after a walk of that sort."),
+    I("social_quiet_room", "company",
+      rf"(?:it is|it's) {DEGREE}(?:pleasantly |remarkably |surprisingly )?quiet (?:in|up|around) here",
+      "One of the advantages of the situation. I can generally hear myself think.",
+      "A quiet room is a rather agreeable luxury."),
+    I("social_household_noise", "company",
+      r"(?:my|our) (?:house|home|household) (?:is never|is seldom|is hardly ever|is rarely) quiet(?: (?:before|until|after) (?:midnight|nightfall|dinner|supper|bedtime|the children go to bed))?",
+      "Then a quiet half-hour must be a rather different proposition in your household.",
+      "There is a considerable difference between solitude and the opportunity to hear oneself think."),
+    I("social_work_home", "work",
+      rf"(?:my {KIN}|the family) (?:says?|complains?|thinks?) (?:that )?i (?:bring|take) my work home(?: with me)?",
+      "Work has a curious habit of acquiring a place at the supper table, whether or not it was invited.",
+      "I imagine the objection is not entirely to the work, but to the time and attention it requires."),
+    I("social_work_time", "work",
+      rf"(?:my {KIN}|the family) (?:says?|complains?|insists?|thinks?) (?:that )?i (?:spend|am spending) too much time (?:at|in|on|with) (?:the |my )?(?:shop|office|laboratory|work|business|books|experiments|studies|garden)",
+      "People are occasionally very fond of one's occupation until it begins to compete with their own arrangements.",
+      "There are two claims on your attention, apparently. I should not assume that either is entirely unreasonable."),
+    I("social_holiday", "work",
+      r"(?:i (?:ought|need|want|should like) to|i should|i might|perhaps i ought to) (?:take|have|go on) (?:a|another) (?:holiday|vacation|break|rest)",
+      "A change of scene can be very agreeable. One needn't spend it in the company of people one would otherwise avoid.",
+      "The difficulty, I find, is leaving one's occupation behind rather than merely leaving the room in which it is conducted."),
+    I("social_trade_duration", "visitor",
+      rf"i (?:have been|was|am) (?:in|engaged in) (?:the )?{ROLE} for {DURATION} years",
+      "Then you have had ample opportunity to observe the peculiarities of your profession. Do you still find it congenial?",
+      "A considerable acquaintance with an occupation. I should be interested to know what has kept you in it."),
+    I("social_reading_answer", "books",
+      r"(?:mostly|chiefly|principally|generally) (?:novels|fiction|poetry|history|biographies|scientific books|travel books|travel journals)(?:,? (?:though|although|but) i (?:have a weakness for|also like|particularly enjoy|am fond of|prefer) (?:old |good |a little )?(?:novels|fiction|poetry|history|biographies|scientific books|travel books|travel journals|plays|essays))?",
+      "I find it rather interesting to discover what people read when nobody is advising them.",
+      "A good book can make an evening very agreeable. I rather like discovering another person's peculiarities in print.",
+      prior=r"(?:do you read|what (?:do you|sort of books do you) (?:read|like|enjoy|prefer))"),
+    I("social_curiosity", "science",
+      r"i (?:am not|have never been|was never) (?:particularly |very |terribly )?(?:learned|educated|scientific|well educated),? but i (?:have always been|am|have been) (?:rather |quite |very )?curious",
+      "Curiosity is an excellent qualification. An education which extinguishes it is rather an unfortunate education.",
+      "I should rather have an intelligent question from a curious man than a dull answer from a professor."),
+    I("social_admitting_error", "science",
+      r"(?:i find it|it is|it's) (?:rather |quite |very )?(?:embarrassing|humiliating|difficult|awkward) to (?:change my mind|admit (?:a mistake|i was wrong|that i was wrong)|acknowledge a mistake)(?: (?:in front of people|in public|before my colleagues|to others))?",
+      "It is disagreeable to be observed in the act of being wrong. It is rather more disagreeable to persist in it.",
+      "I am not entirely immune to that difficulty. One must occasionally sacrifice a little dignity to the evidence."),
+    I("social_parent_expectations", "family",
+      rf"my (?:father|mother|parents) (?:had|have|has) {DEGREE}(?:peculiar|particular|definite|strong|different) ideas about what i (?:ought to|should|was to) (?:become|do|study|be)",
+      "Parents have occasionally mistaken their children's prospects for their own unfinished business.",
+      "And were their ideas at all in agreement with yours?"),
+    I("social_privacy_courtesy", "company",
+      r"i (?:hope|trust)(?: that)? i (?:haven't|have not|am not) (?:become|been|being|got) too (?:personal|inquisitive|impertinent|intrusive)",
+      "If you had, I should have told you. There is no need to apologize.",
+      "Not at present. I reserve the privilege of changing the subject."),
+    I("social_next_visit", "company",
+      r"(?:if i (?:come|pass|am) (?:this way|here|in the village|in the neighbourhood) again,? (?:may|might|could) i (?:call|visit|come in)(?: again)?|(?:may|might|could) i (?:call|visit|come by|come again)(?: another (?:day|evening)| sometime| again)?)",
+      "By all means, provided I am not in the middle of an experiment.",
+      "You may call. I cannot promise that the laboratory will observe social hours."),
+    I("social_departure_time", "departure",
+      r"(?:(?:good heavens|good lord|dear me),? )?look at the time|(?:it is|it's) (?:getting|grown) (?:rather |quite |very )?late|i (?:must|ought to|should) be (?:getting|going|heading|on my way) home(?: before (?:dark|the rain starts|it gets dark))?",
+      "Time has rather little consideration for conversation. I shall not detain you.",
+      "Then you had better be on your way before the evening becomes an inconvenience."),
+    I("social_pleasure_visit", "departure",
+      r"(?:it (?:has been|was|is) (?:a|an) (?:great |real |quite a )?(?:pleasure|delight) (?:making your acquaintance|to meet you|to make your acquaintance|talking (?:to|with) you)|i (?:have )?enjoyed (?:this|the|our) (?:evening|conversation|visit|talk)(?: {0,1}(?:rather |much |a great deal )?more than i (?:anticipated|expected))?)",
+      "The pleasure was mutual. An agreeable conversation is not quite an everyday occurrence.",
+      "I am glad of it. Good evening."),
+)
+
+# Transfer families address failure classes, not unrestricted keyword retrieval.
+INTENTS += (
+    I("social_arrival_doubt", "company",
+      r"i (?:nearly|almost) (?:turned back|went home|changed my mind)(?: at the (?:gate|door)| on the way (?:here|up))?(?:,? (?:as a matter of fact|to tell the truth))?",
+      "Indeed? What persuaded you to come on after all?",
+      "You appear to have overcome the objection, whatever it was."),
+    I("social_unexpected_room", "company",
+      r"(?:your|these) (?:rooms?|house|laboratory|study) (?:is|are) (?:not at all|rather different from|nothing like|not quite) what i (?:had )?(?:expected|imagined|anticipated)",
+      "And what extraordinary establishment had you imagined?",
+      "I should be interested to know what sort of place you had expected."),
+    I("social_interruptions_work", "work",
+      r"i (?:sometimes |often )?wonder how (?:one|anyone|i) manages? to get anything done",
+      "One learns to be rather particular about interruptions. Unfortunately, some of them are more interesting than one's work.",
+      "There are occasions when the greatest accomplishment of an afternoon is obtaining an uninterrupted quarter of an hour."),
+    I("social_uncertain_leisure", "work",
+      r"i (?:don't suppose|do not suppose|doubt|don't think|do not think) i (?:should|would) know what to do with myself",
+      "One needn't arrange an occupation for every unoccupied moment.",
+      "I should begin by dispensing with the obligation to accomplish something.",
+      prior=r"(?:holiday|rest|leisure|change of scene|leaving one's occupation)"),
+    I("social_customer_story", "books",
+      r"(?:a (?:gentleman|lady|man|woman|customer)|one of my customers) (?:came|walked|called) into (?:my|the) (?:shop|bookshop|store)(?: last (?:week|month)| yesterday| this morning)? and asked for (?:something|a book) (?:improving|educational|instructive|respectable|edifying)",
+      "Improving in what respect, I wonder. What did you offer?",
+      "An admirable intention, perhaps. Did the customer specify what required improvement?"),
+    I("social_decorative_books", "books",
+      r"(?:he|she|they|a customer|the customer) bought (?:a|the) (?:book|volume|novel)(?: solely| merely| only| simply)? because it (?:matched|went with) (?:his|her|their|the) (?:curtains|furniture|wallpaper|decor|carpet)",
+      "An exceedingly handsome reason for buying a book. Rather a poor reason for reading one.",
+      "The author would no doubt have been gratified by this entirely unforeseen application of his work."),
+    I("social_book_trade_taste", "books",
+      r"the (?:books|novels|volumes) i (?:like|enjoy|admire|prefer) (?:best|most) (?:are seldom|are rarely|are not always|aren't always) the ones i (?:sell|can sell) (?:most readily|most easily|best|quickly)",
+      "The public is not obliged to share one's taste. An inconvenient arrangement when one depends upon it for a living.",
+      "You have the rather peculiar problem of maintaining two standards, one literary and the other commercial."),
+    I("social_disagree_author", "books",
+      r"(?:do|have) you ever (?:find|found) yourself disagreeing with (?:a dead|an old|a long-dead|a deceased) (?:author|writer|philosopher)",
+      "Frequently. The dead have the advantage of never being obliged to answer an objection.",
+      "Certainly. I have had some exceedingly satisfactory arguments with gentlemen who have been dead for centuries."),
+    I("social_books_keep", "books",
+      r"i (?:keep|have) (?:a |a little |a small )?(?:pile|collection|shelf|stack) of books (?:that|which) i (?:never|won't|will not|do not|don't) lend",
+      "A sensible precaution. There are books I should rather not be obliged to replace.",
+      "A loan is very often a remarkably elaborate form of giving something away."),
+    I("social_knowledge_fool", "science",
+      r"(?:(?:it strikes me|it seems to me|i think|i suspect)(?: that)? )?(?:a man|a person|someone|one) can know (?:a great deal|a lot|many things) and still be (?:a fool|foolish|an idiot)",
+      "Certainly. The acquisition of information and the acquisition of judgment are not identical undertakings.",
+      "A considerable stock of knowledge can be put to a remarkably foolish use."),
+    I("social_science_surprise", "science",
+      r"what (?:is|was) the most (?:surprising|unexpected|curious|astonishing) thing you (?:have|had) (?:noticed|observed|discovered|encountered) in your (?:work|research|experiments)",
+      "I have frequently found a failure to be more instructive than the result for which I had arranged the apparatus. That was not what I expected as a young man.",
+      "The persistence with which living things frustrate a perfectly handsome explanation."),
+    I("social_failure_disappointment", "science",
+      r"(?:i should have thought|i would have thought|i imagine|i suppose)(?: that)? (?:a |an )?(?:failure|failed experiment|unsuccessful experiment) (?:would be|must be|is) (?:rather |quite |very |terribly )?(?:discouraging|disappointing|frustrating)",
+      "It can be. Though disappointment is an observation about the experimenter, not necessarily about the experiment.",
+      "If one is more attached to the expected result than to the inquiry, certainly."),
+    I("social_certainty_error", "science",
+      r"have you ever been (?:quite |absolutely |perfectly )?certain(?: of (?:something|a result))? and then (?:discovered|found|realised|realized)(?: that)? you were (?:mistaken|wrong)",
+      "Certainly. I once had a remarkably beautiful experimental curve. The thermometer was in the wrong place.",
+      "More than once. The most humiliating occasions have generally proved the most instructive."),
+    I("social_hide_results", "science",
+      r"there (?:must|would) be a temptation to (?:keep|conceal|hide) (?:an? )?(?:unfortunate|unfavourable|unfavorable|disappointing|bad|failed) (?:result|observation|experiment)(?: to oneself| to yourself)?",
+      "There is. The temptation is a particularly good reason to keep an accurate record of the thing.",
+      "A result does not become less real because one neglects to publish it."),
+    I("social_truth_or_credit", "science",
+      r"would you rather be right or (?:discover|find out|learn) something new",
+      "To discover something new, provided it is actually true. Being right is frequently no more than confirming an old opinion.",
+      "I should rather discover why I was wrong. One learns very little by being congratulated on what one already knows."),
+    I("social_family_occupation", "family",
+      r"(?:he|she|they|my father|my mother|my parents) wanted me to (?:go into|enter|join|take up) (?:the church|the army|the navy|medicine|law|the family business|teaching|the clergy)",
+      "A rather considerable decision to make on somebody else's behalf. Was it an occupation you wanted?",
+      "Their intentions may have been admirable. The occupation would nevertheless have been yours.",
+      prior=r"(?:parents|children|their ideas|occupation you wanted|your own prospects)"),
+    I("social_age_obstinacy", "family",
+      r"do you think (?:people|one|men|women) become (?:less|more) (?:obstinate|stubborn|patient|tolerant) (?:with age|as they grow older|as one grows older)",
+      "Age gives one more reasons to reconsider an opinion, and often rather more reasons to defend it.",
+      "It depends upon what one has learned, and whether one has been willing to learn it."),
+    I("social_silent_dinner", "company",
+      r"i (?:was|have been) invited to (?:a|an) (?:dreadfully |terribly |rather |very )?(?:solemn|formal|tedious|dull|awkward|boring) (?:dinner|supper|dinner party)(?: on (?:monday|tuesday|wednesday|thursday|friday|saturday|sunday)| last (?:night|week))?",
+      "An ordeal sometimes made worse by the excellence of the food. What sort of company had been assembled?",
+      "A formal dinner can be a rather expensive means of spending an evening in silence."),
+    I("social_waiting_speech", "company",
+      r"(?:everyone|everybody|they all) seemed to be waiting for (?:somebody|someone|some one) else to (?:say something|speak|begin|start talking)",
+      "A company united in its determination not to be the first to commit an indiscretion. How entertaining.",
+      "A very respectable sort of silence. I have encountered it at more than one dinner table."),
+    I("social_pompous_guest", "company",
+      r"(?:a |the )?(?:rather |quite |very )?(?:pompous|vain|conceited|self-important) (?:fellow|gentleman|man|guest) spent (?:half|most|all) (?:the|his) (?:evening|dinner|supper) (?:describing|talking about|boasting about) (?:his|the) (?:new )?(?:house|estate|carriage|possessions|property)",
+      "I suppose the house was considerably less interesting than the gentleman imagined himself to be.",
+      "One can be very glad that a house has rooms into which its proprietor occasionally disappears."),
+    I("social_irritating_person", "company",
+      r"what (?:sort|kind|type) of (?:person|people|man|individual) (?:really )?(?:gets? on your nerves|irritates? you|annoys? you|do you dislike)",
+      "The man who considers his position in society a sufficient argument for his opinion.",
+      "A man who has nothing to say and is determined that nobody else should say anything either."),
+    I("social_not_that_person", "company",
+      r"i (?:hope|trust)(?: that)? i (?:am|am not|am not quite|am not really|am not one of|am not among) (?:not )?(?:one of them|them|those people|that sort of person)",
+      "If you were, I should probably have found a pressing occupation elsewhere.",
+      "You have not yet given me any particular reason to include you in the description.",
+      prior=r"(?:position in society|nothing to say|irritat|annoy|dislike)"),
+    I("social_different_opinions", "company",
+      r"i (?:don't|do not) (?:believe|think|suppose) we (?:have )?agreed (?:about|on) very much",
+      "Agreement is not a prerequisite for agreeable conversation.",
+      "No. I find that an advantage, provided the disagreements are interesting."),
+    I("social_gift_offer", "company",
+      r"i (?:could|might|would be happy to) bring (?:something|a book|a volume|some books)(?: from (?:my|the) (?:shop|bookshop|collection))?(?: next time| when i (?:come|visit) again)",
+      "That would be agreeable. Something you have read yourself, preferably.",
+      "By all means, if you happen upon something you think would interest me."),
+)
+
+def social_intent(body, prior_reply, recent):
+    matches = [i for i in INTENTS if i.pattern.fullmatch(body)
+               and (i.prior is None or i.prior.search(prior_reply))]
+    if len(matches) != 1:
+        return None
+    item = matches[0]
+    line = next((s for s in item.lines if s not in recent), None)
+    return ("social_" + item.key.removeprefix("social_"), item.topic, line) if line else None

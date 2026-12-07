@@ -25,6 +25,8 @@ from pach_individual import INDIVIDUAL, IndividualVisit
 from pach_film_opinions import FILM_OPINIONS, FilmOpinionVisit
 from pach_opinions500 import OPINIONS500, OpinionBankVisit, VERSATILE, VersatileOpinionVisit
 
+from pach_private_life import PRIVATE_LIFE, PrivateLifeVisit
+from pach_unified import UNIFIED, UnifiedConversationVisit, CONVERSATION_ACCESS, ConversationAccessVisit, INITIATIVE, InitiativeVisit, NARRATIVE, NarrativeVisit, RECOLLECTION, RecollectionVisit
 from pach_live_conversation import LiveConversation
 from pach_partner_observation import PartnerLedger
 
@@ -62,7 +64,7 @@ def live_loop(visit, visitor, mode, out, idle_seconds, partner_state=None):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE, OFFLINE, ORDINARY, HABITS, OBSERVATION, REFERENCE, INDIVIDUAL, FILM_OPINIONS, OPINIONS500, VERSATILE), default=VERSATILE, help="Default: versatile offline candidate; other modes remain research controls.")
+    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE, OFFLINE, ORDINARY, HABITS, OBSERVATION, REFERENCE, INDIVIDUAL, FILM_OPINIONS, OPINIONS500, VERSATILE, PRIVATE_LIFE, UNIFIED, CONVERSATION_ACCESS, INITIATIVE, NARRATIVE, RECOLLECTION), default=RECOLLECTION, help="Default: consolidated offline recollection candidate; other modes remain research controls.")
     parser.add_argument("--model", default="gemma2:2b")
     parser.add_argument("--model-port", type=int, default=11434)
     parser.add_argument("--native-port", type=int, default=1025)
@@ -91,7 +93,13 @@ def main():
                            CharacterVisit if args.mode == CHARACTER_MODE else
                            ContinuityVisit if args.mode == CONTINUITY_MODE else
                            ComposedVisit if args.mode in COMPOSED_MODES else Visit)
-            visit = (VersatileOpinionVisit(Individual(), visitor) if args.mode == VERSATILE else
+            visit = (RecollectionVisit(Individual(), visitor) if args.mode == RECOLLECTION else
+                     NarrativeVisit(Individual(), visitor) if args.mode == NARRATIVE else
+                     InitiativeVisit(Individual(), visitor) if args.mode == INITIATIVE else
+                     ConversationAccessVisit(Individual(), visitor) if args.mode == CONVERSATION_ACCESS else
+                     UnifiedConversationVisit(Individual(), visitor) if args.mode == UNIFIED else
+                     PrivateLifeVisit(Individual(), visitor) if args.mode == PRIVATE_LIFE else
+                     VersatileOpinionVisit(Individual(), visitor) if args.mode == VERSATILE else
                      OpinionBankVisit(Individual(), visitor) if args.mode == OPINIONS500 else
                      FilmOpinionVisit(Individual(), visitor) if args.mode == FILM_OPINIONS else
                      IndividualVisit(Individual(), visitor) if args.mode == INDIVIDUAL else
@@ -102,7 +110,7 @@ def main():
                      IntegratedVisit(Individual(), visitor, OFFLINE) if args.mode == OFFLINE else
                      visit_class(Individual(), visitor, args.mode, generator, native))
             try:
-                if not args.cases and args.mode==VERSATILE:
+                if not args.cases and args.mode in (VERSATILE,UNIFIED,CONVERSATION_ACCESS,INITIATIVE,NARRATIVE,RECOLLECTION):
                     live_loop(visit,visitor,args.mode,out,args.idle_seconds,args.partner_state)
                     continue
                 for q in turns:
