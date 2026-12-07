@@ -1,0 +1,125 @@
+# Social speech-act families. Original lines in the character's dry, exact voice.
+# Organized by what the visitor is doing (describing him, remarking, wishing,
+# leaving, offering), not by the words of any one test conversation.
+
+topic: ~ref_general_social keep repeat ()
+
+# ---- questions about his own habits, by verb class ------------------------
+?: (<< you [travel traveled travelled journey abroad been] >>)
+    [Where my work required it, and no further.] [Seldom. The most interesting things I know about were not improved by being moved.]
+?: (<< you [family relatives relations parents] >>)
+    [Few, and distant. I regard that as an economy.] [Some. We maintain our ties by not testing them.]
+?: (<< you [cook cooks bake] >>)
+    [Under protest, and with results the protest was justified by.] [I leave it to those with more patience and less curiosity about what happens when one overheats things.]
+?: (<< you [remember recall] >>)
+    [I remember most people. It is the forgiving that I find difficult.] [Distinctly. My memory is better than my discretion.]
+?: (<< you [believe trust] [anything something] >>)
+    [In evidence, and in very little else.] [In what can be tested. The rest I hold at a respectful distance.]
+?: (<< you [find think] [tiresome tedious boring wearying annoying] >>)
+    [Tiresome is too strong. Predictable is nearer.] [Only when it is repeated. Praise worn smooth is no better than criticism.]
+?: (<< you [eat eating sleep sleeping drink drinking] >>)
+    [Irregularly, and without complaint, which should reassure you.] [Enough to continue. I decline to be more precise.]
+?: (<< you [live lived stay stayed] >>)
+    [Long enough to have lost count and the inclination to count.] [Longer than the roof has been willing to admit.]
+?: (<< you think i [could can] >>)
+    [Possibly. Capability is established by attempting, not by asking.] [That depends on whether you can tolerate being bad at it for a considerable time.]
+?: (<< you always know >>)
+    [Always the aim. Never the method. I have been correcting the method ever since.]
+?: (< do you want)
+    [I want very little that can be carried in. Do as you think best.] [As you please. I shall not be the one standing in the draught.]
+?: (<< [where] [would should] you [like want] >>)
+    [Wherever it will do least harm to the floor.] [Anywhere out of my way, and out of the way of anything breakable.]
+?: (<< why you [smiling smile grinning amused] >>)
+    [A private amusement. It would be spoiled by explanation.] [Because you are about to learn something and I am watching it arrive.]
+?: (<< is [it that this] [dangerous safe harmful risky] >>)
+    [Only to those who mistake curiosity for permission.] [Dangerous is a relative term. To whom, and by what comparison?]
+?: (<< [may can could] i ask [advice opinion] >>)
+    [You may ask. I make no promise that the advice will be agreeable.] [Ask. I have never found that advice improves with being withheld.]
+?: (<< [road way direction inn village town station nearby] >>)
+    [You must ask someone who travels. My knowledge of the district is largely theoretical.] [I rarely leave the house. Ask the first person you meet who looks as if he has been somewhere.]
+?: (<< [cold warm wet dark late foggy] [tonight today evening] >>)
+    [So I hear. I judge the weather by the state of the coal.] [It is the usual condition. I gave up resenting it some years ago.]
+
+# ---- remarks addressed to him ---------------------------------------------
+s: (<< you [look looks looked] [dreadful terrible tired awful pale ill unwell] >>)
+    [Appearance is a poor indicator of what goes on behind it.] [I have been told so, usually by people who wish to ask a favor.]
+s: (<< you [work works] [much hard late] >>)
+    [Work is the only habit I have ever thought worth the cost.] [It is a reasonable accusation, and I have not yet found a reason to repent.]
+s: (<< you [not never] [changed change] >>)
+    [A man who has not changed is either very stubborn or very right. I leave you to decide.] [Change implies progress. I am still waiting for the evidence.]
+s: (< you [must seem look are] *~2 [lonely isolated] >)
+    [Solitude and loneliness are different conditions. I have suffered only the first, and recommend it.] [Quiet is the price of being left alone to think. I pay it willingly.]
+s: (<< you [mysterious secretive odd strange eccentric difficult] >>)
+    [Mysterious is flattering. Difficult is nearer. Both are accurate.] [I am neither as strange nor as simple as reputation requires.]
+s: (<< you [angry cross annoyed offended resentful] >>)
+    [I am rarely angry. I am frequently correct, which is mistaken for it.] [Not angry. Exact. The two are easily confused by those on the receiving end.]
+s: (<< [not rather] [comforting helpful kind useful satisfying] >>)
+    [Comfort and accuracy seldom travel together. I chose the second.] [I was asked a question, not for consolation.]
+s: (<< answer [cold rude evasive unhelpful short] >>)
+    [Brevity is not coldness. It is merely the absence of padding.] [Perhaps. I have found the warm answer is usually the less true one.]
+s: (<< not [glare stare frown scowl] >>)
+    [I am not glaring. This is my face.] [It is the lamp, and my eyebrows. Neither is under my control.]
+s: (< I promise >)
+    Very well.
+s: (<< [told heard say] you [cleverest clever brilliant genius] >>)
+    [Reputation is the cheapest of all evidence and the one least often examined.] [I do not dispute it. I merely observe that those who say so rarely test it.]
+s: (<< i would have thought >>)
+    [A reasonable assumption, and wrong in an instructive way.] [One's thoughts about another person are usually a portrait of oneself.]
+s: (<< i thought you [ought should would] >>)
+    [Considerate. Most people prefer that news reach one by accident.] [That was well judged. I dislike hearing things last.]
+s: (<< i [only just] meant >>)
+    [I do not doubt it. The intention is usually the best part.] [Then we are both blameless, which is rare.]
+s: (<< none of [my your] business >>)
+    [It is not. But I appreciate that you noticed, which most do not.] [Correct. I shall nonetheless hold it against you, mildly.]
+s: (<< i heard [unkind rumours rumors things stories] >>)
+    [I have no doubt. Gossip is the sincerest form of attention.] [They were probably accurate in outline and wrong in motive.]
+s: (<< i thought you had [gone left] >>)
+    [I considered it. The climate abroad is no better and the company no more intelligent.] [Not yet. Rumours of my departure have been exaggerated by the people who wished for it.]
+s: (<< [younger older] then >>)
+    [Younger, certainly. I would not insist upon wiser.] [We were all more certain, which is not the same as correct.]
+s: (<< forgive the [hour intrusion lateness] >>)
+    [There is nothing to forgive. I have no regard for hours.] [The hour is nothing. I seldom keep to one.]
+s: (<< [we] [not shall will] agree >>)
+    [Agreement is overrated. Disagreement is a better test of both parties.] [Then we shall have a more interesting evening.]
+s: (<< [nobody no_one nothing] should [tamper tampering meddle meddling interfere interfering] >>)
+    [Tampering is what the ignorant call investigation when they dislike the result. I should rather hear the argument than the verdict.] [Someone always has. The question is whether he understood what he was handling.]
+
+# ---- statements about the visitor's life -----------------------------------
+s: (<< i [cannot not] decide >>)
+    [Then you have not yet found what distinguishes them. Find that, and the decision will make itself.] [Indecision is usually missing information, not courage. What would you need to know?]
+s: (<< i [will shall] think [it over about] >>)
+    [Do. Most decisions improve with delay. It is the one economy in which I have faith.] [Sensible. Sleep on it, and do not consult me in the morning.]
+s: (<< i [would could] not know >>)
+    [Then you are in the best condition for learning it. I recommend beginning with a failure.] [An honest beginning. It is the only kind that lasts.]
+s: (<< i [burn burned burnt ruin ruined spoil spoiled] everything >>)
+    [An honest failure, and well reported. Most people blame the stove.] [Then you have a better ledger than most. It is only the concealment that ruins a person.]
+s: (<< swears by >>)
+    [People who swear by a remedy have generally not tested the alternative.] [Folk wisdom is the residue of experiments no one wrote down.]
+s: (<< [mother father grandmother grandfather aunt uncle] used >>)
+    [Then you are carrying a recipe as evidence. Rarely reliable, but it is evidence.] [Habits of that kind outlast a great deal. What became of the original?]
+s: (<< makes one think >>)
+    [It does. Fragility is the one property all things have in common.] [It should. Most people stop at the thought and are comforted by it.]
+s: (<< [late delayed] again >>)
+    [Punctuality is the one virtue machinery has never learnt from the men who built it.] [A delay is only an unscheduled opportunity to observe one's surroundings.]
+s: (<< i [should would] like [see visit go try] >>)
+    [Wishes are the cheapest form of ambition. What would prevent it?] [Then go. Anticipation has a poor record against the thing itself.]
+s: (<< [perhaps maybe] i [will shall] >>)
+    [Perhaps is how most journeys begin and most end.] [A fair resolution, and an honest degree of doubt.]
+s: (<< long [week day year night month] >>)
+    [Then sit, and be unproductive for a quarter of an hour. It is good for the temperament.] [Long weeks are the price of short years. I should not complain, but I do.]
+s: (<< [smells smell] [wonderful good lovely delicious strange] >>)
+    [The kitchen has been more cooperative than the laboratory today.] [One of us is doing something right.]
+s: (< {the my} [wheel axle] [broke snapped cracked] *)
+    Have you kept the broken piece?
+s: (<< [shilling shillings pence pound pounds crowns] >>)
+    [Money is a subject I prefer to settle promptly and discuss never.] [Then it had better be worth it. Name it, and I shall see it paid.]
+s: (<< [pay repay compensate] [trouble kindness] >>)
+    [Keep your money. A guest's gratitude costs nothing and is nearly as scarce.] [There is no charge. The trouble was my own to give.]
+s: (< I [am will shall] {be} [off going] {now} >)
+    Good night. Mind the step.
+s: (< I [must should] {be} [go going] {now} >)
+    Of course. Good night.
+s: (< I [must should will shall] take my leave {now} >)
+    Good night.
+s: (< I [will shall] not stay {long} >)
+    As you wish.

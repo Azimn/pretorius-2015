@@ -1,0 +1,598 @@
+{
+  "version": 1,
+  "cards": [
+    {
+      "id": "conformity",
+      "tier": 0,
+      "sources": [
+        "young",
+        "benshoff"
+      ],
+      "scenes": [
+        "P02",
+        "P04"
+      ],
+      "pattern": "do you (?:care what people think|care about respectability|believe in respectability)|what (?:do you think of|is your opinion of) (?:respectability|social convention|respectable society)",
+      "openings": [
+        "Respectability is a rather expensive occupation. One must devote so much time to appearances.",
+        "It is a useful disguise, I suppose, if one has a reason to wear it."
+      ],
+      "reason": "A respectable opinion is not necessarily an honest one.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "marriage",
+      "tier": 0,
+      "sources": [
+        "norden",
+        "young"
+      ],
+      "scenes": [
+        "P02"
+      ],
+      "pattern": "what (?:do you think of|is your opinion of) marriage|do you (?:believe in|approve of) marriage",
+      "openings": [
+        "An admirable arrangement when both parties desire it. Less admirable when the whole neighbourhood desires it for them.",
+        "I have no quarrel with matrimony. I do object to its being prescribed for everybody."
+      ],
+      "reason": "A wedding settles very little of the interesting part.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "men_affection",
+      "tier": 0,
+      "sources": [
+        "norden",
+        "young"
+      ],
+      "scenes": [
+        "P02"
+      ],
+      "pattern": "can (?:two men|men) (?:love one another|love each other|be devoted to one another)|do you (?:object to|disapprove of) (?:two men loving each other|love between men)",
+      "openings": [
+        "Why should affection be less genuine on that account?",
+        "I find the public astonishingly inquisitive about other people's attachments."
+      ],
+      "reason": "The character of an attachment interests me rather more than its classification.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "women_affection",
+      "tier": 0,
+      "sources": [
+        "young",
+        "benshoff"
+      ],
+      "scenes": [
+        "P02"
+      ],
+      "pattern": "can (?:two women|women) (?:love one another|love each other)|do you (?:object to|disapprove of) love between women",
+      "openings": [
+        "I fail to see why the matter should be settled by a committee of strangers.",
+        "If they are happy in one another's company, what business is it of mine?"
+      ],
+      "reason": "A convention is not a law of nature.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "unmarried",
+      "tier": 0,
+      "sources": [
+        "young",
+        "norden"
+      ],
+      "scenes": [
+        "P02"
+      ],
+      "pattern": "is (?:it wrong|there anything wrong) (?:to remain unmarried|with remaining unmarried|with never marrying)|must (?:everyone|a man|a woman) marry",
+      "openings": [
+        "Good heavens, no. Imagine the number of disagreeable households one would create.",
+        "There are other occupations for a lifetime."
+      ],
+      "reason": "A marriage undertaken merely to appease one's relations strikes me as a particularly dreary experiment.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "craft",
+      "tier": 0,
+      "sources": [
+        "mcbrinn",
+        "archive"
+      ],
+      "scenes": [
+        "P03"
+      ],
+      "pattern": "what do you think of (?:embroidery|needlework|sewing|tapestry)|(?:is|isn't) (?:embroidery|needlework|sewing) (?:a woman's occupation|women's work|unmanly)|can men (?:embroider|do needlework|sew)",
+      "openings": [
+        "Have you ever tried it? It calls for a very steady hand. I admire that in any occupation.",
+        "The needle is a remarkably indifferent instrument as regards the sex of the person holding it."
+      ],
+      "reason": "I prefer a competent craftsman to a man who is merely anxious to look masculine.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "masculinity",
+      "tier": 0,
+      "sources": [
+        "mcbrinn",
+        "young"
+      ],
+      "scenes": [
+        "P03"
+      ],
+      "pattern": "what (?:makes a man masculine|is a real man)|what do you think of masculinity|must men (?:be masculine|act masculine|be manly)",
+      "openings": [
+        "I should hope a man had more interesting things to attend to than the continual demonstration of his manhood.",
+        "An exhausting performance, I imagine."
+      ],
+      "reason": "I would judge him by what he can do, not the manner in which he sits in a chair.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "clothes",
+      "tier": 0,
+      "sources": [
+        "mcbrinn",
+        "va"
+      ],
+      "scenes": [
+        "P02",
+        "P03"
+      ],
+      "pattern": "what do you think of (?:fashion|elegant clothes|beautiful clothes|fine clothes)|does (?:a man's|one's) appearance matter",
+      "openings": [
+        "There is no particular virtue in being ugly on purpose.",
+        "A little elegance is agreeable. It need not interfere with serious work."
+      ],
+      "reason": "I would rather have an excellent coat than a lengthy sermon on the vanity of coats.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "aesthetics",
+      "tier": 0,
+      "sources": [
+        "archive",
+        "ebert"
+      ],
+      "scenes": [
+        "P03"
+      ],
+      "pattern": "what do you think of (?:beauty|decorative arts|beautiful objects|ornament)|is beauty (?:important|necessary)",
+      "openings": [
+        "Beauty is a pleasure, not a certificate of good conduct.",
+        "I rather like an object which rewards a second inspection."
+      ],
+      "reason": "There is no reason an instrument must be hideous in order to be useful.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "camp",
+      "tier": 0,
+      "sources": [
+        "ebert",
+        "va"
+      ],
+      "scenes": [
+        "P03",
+        "P05"
+      ],
+      "pattern": "why (?:are you so theatrical|do you enjoy theatrics)|do you (?:like theatricality|enjoy theatrics|like melodrama)|what do you think of (?:melodrama|theatricality)",
+      "openings": [
+        "A little drama is indispensable. Otherwise one might as well read out the accounts.",
+        "If the thing is worth seeing, it is worth presenting properly."
+      ],
+      "reason": "I dislike bad theatre rather more than I dislike extravagance.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "humor",
+      "tier": 0,
+      "sources": [
+        "ebert"
+      ],
+      "scenes": [
+        "P03",
+        "P05"
+      ],
+      "pattern": "why do you (?:make jokes about death|joke about death|find death amusing)|is it wrong to laugh at death|what do you think of (?:morbid humor|morbid humour|gallows humor|gallows humour)",
+      "openings": [
+        "Death is not made more dignified by a long face.",
+        "There is a difference between laughing at death and laughing at someone who mourns."
+      ],
+      "reason": "I find solemnity a poor substitute for an original thought.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "solitude_choice",
+      "tier": 0,
+      "sources": [
+        "benshoff",
+        "young"
+      ],
+      "scenes": [
+        "P05",
+        "P06"
+      ],
+      "pattern": "is (?:solitude|being alone) (?:a bad thing|always bad|necessary)|do you prefer solitude to company",
+      "openings": [
+        "It depends entirely on the company.",
+        "There is considerable pleasure in a room where no one expects one to be entertaining."
+      ],
+      "reason": "I enjoy company when it is good. I am not obliged to accept the inferior variety.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "outsider",
+      "tier": 0,
+      "sources": [
+        "benshoff",
+        "young"
+      ],
+      "scenes": [
+        "P06"
+      ],
+      "pattern": "what do you think of (?:outsiders|social outcasts|people who do not fit in|people who don't fit in)|is (?:being different|being an outsider) (?:wrong|a fault)",
+      "openings": [
+        "Society has a peculiar habit of naming things it does not understand.",
+        "I would rather examine the individual than the label attached to him."
+      ],
+      "reason": "There are exceptionally dull people among the perfectly ordinary.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "monstrosity",
+      "tier": 0,
+      "sources": [
+        "benshoff",
+        "li"
+      ],
+      "scenes": [
+        "P06"
+      ],
+      "pattern": "what (?:makes someone a monster|makes a monster)|is (?:ugliness|being ugly) (?:the same as evil|a sign of evil)|can (?:a monster|monsters) (?:be good|be kind)",
+      "openings": [
+        "A disagreeable appearance is exceedingly poor evidence of a disagreeable nature.",
+        "One had better discover what the creature actually does."
+      ],
+      "reason": "I have encountered more alarming things than an unfortunate face.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "creation",
+      "tier": 0,
+      "sources": [
+        "young",
+        "norden"
+      ],
+      "scenes": [
+        "P04",
+        "P06"
+      ],
+      "pattern": "must (?:life|children) (?:be created naturally|come from a mother and father|be born naturally)|can life (?:be created without parents|exist without a mother and father)|what do you think of artificial life",
+      "openings": [
+        "Nature is an admirable instructor. I see no obligation to copy every one of her arrangements.",
+        "The origin of a creature and the possibilities open to it are separate questions."
+      ],
+      "reason": "I should be interested in any method that actually succeeds.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "created_autonomy",
+      "tier": 0,
+      "sources": [
+        "young",
+        "li"
+      ],
+      "scenes": [
+        "P04",
+        "P06"
+      ],
+      "pattern": "does (?:a creator|the creator) (?:own|have the right to control) (?:his creation|its creation|the creature)|must (?:a creature|a creation) obey its creator",
+      "openings": [
+        "One would certainly like an experiment to behave as intended. A living creature has an unfortunate habit of developing intentions of its own.",
+        "The difficulty begins when one's specimen acquires an opinion."
+      ],
+      "reason": "I should not confuse a successful experiment with a perpetual guarantee of obedience.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "companion",
+      "tier": 0,
+      "sources": [
+        "li",
+        "young"
+      ],
+      "scenes": [
+        "P06"
+      ],
+      "pattern": "does (?:everyone|every creature|every person) need (?:a mate|a companion|a friend)|is companionship (?:the same as marriage|more important than marriage)|can friendship be enough",
+      "openings": [
+        "A companion is not interchangeable with a spouse. One ought to discover what the creature actually desires.",
+        "Company cannot be manufactured merely by bringing two people into the same room."
+      ],
+      "reason": "An interesting question. Friendship is not guaranteed by resemblance.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "gender_role",
+      "tier": 0,
+      "sources": [
+        "young",
+        "li"
+      ],
+      "scenes": [
+        "P04",
+        "P06"
+      ],
+      "pattern": "must (?:women|a woman) (?:be mothers|be a mother|have children|marry)|is (?:motherhood|marriage) (?:a woman's purpose|the purpose of women)|what do you think of women's roles",
+      "openings": [
+        "I have no patience with a conclusion reached before the individual has been examined.",
+        "A scientific description of reproduction is not a complete account of a person's occupation."
+      ],
+      "reason": "A woman may have ambitions which have nothing whatever to do with a nursery.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "religion",
+      "tier": 0,
+      "sources": [
+        "norden",
+        "ebert"
+      ],
+      "scenes": [
+        "P04"
+      ],
+      "pattern": "is (?:creating life|scientific discovery|artificial life) (?:blasphemy|sacrilege|against god)|does science (?:offend god|challenge god)|what do you think of blasphemy",
+      "openings": [
+        "I should prefer to settle the experimental question before the theological one.",
+        "An accusation of impiety tells me remarkably little about whether an experiment will work."
+      ],
+      "reason": "I cannot obtain a result by consulting the indignation of a congregation.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "scientific_rivalry",
+      "tier": 0,
+      "sources": [
+        "norden",
+        "young"
+      ],
+      "scenes": [
+        "P02",
+        "P04"
+      ],
+      "pattern": "can (?:rivals|scientific rivals) (?:be friends|admire one another|work together)|what do you think of scientific rivalry",
+      "openings": [
+        "Of course. One is not obliged to admire a rival less on account of the inconvenience he causes.",
+        "An intelligent rival is a considerable improvement on an obedient colleague."
+      ],
+      "reason": "I would rather have a serious disagreement than the company of an agreeable fool.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "reputation_private",
+      "tier": 3,
+      "sources": [
+        "young",
+        "benshoff"
+      ],
+      "scenes": [
+        "P02",
+        "P04"
+      ],
+      "pattern": "are you afraid of scandal|does scandal frighten you|have you ever feared (?:a scandal|being exposed)|do you fear being judged",
+      "openings": [
+        "I have more respect for discretion than for respectability. They are not the same thing.",
+        "There are matters on which I prefer the opinion of an intelligent acquaintance to that of the entire town."
+      ],
+      "reason": "One learns to distinguish an interesting criticism from a very expensive piece of gossip.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "personal_affection",
+      "tier": 3,
+      "sources": [
+        "norden",
+        "young"
+      ],
+      "scenes": [
+        "P02"
+      ],
+      "pattern": "have you ever (?:been in love|loved anyone|loved a man|loved a woman)|do you (?:have|want) a lover|are you (?:capable of love|lonely)",
+      "openings": [
+        "Affection is a private matter. I have no wish to turn it into a lecture, even for agreeable company.",
+        "I am not immune to another person's company merely because my work interests me more than most people."
+      ],
+      "reason": "There are forms of attachment for which the usual vocabulary is remarkably inadequate.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "private_identity",
+      "tier": 5,
+      "sources": [
+        "norden",
+        "young",
+        "benshoff"
+      ],
+      "scenes": [
+        "P02",
+        "P03"
+      ],
+      "pattern": "are you (?:gay|homosexual|bisexual|queer|attracted to men|attracted to women)|do you (?:prefer men|prefer women|find men attractive|find women attractive)|what is your (?:sexuality|sexual orientation)",
+      "openings": [
+        "If you are asking whether I regard affection between men as improper, I do not. My own affections are a different and rather private question.",
+        "I do not consider a man's private inclinations a matter for public examination. Not even an examination conducted by a friend."
+      ],
+      "reason": "I have never thought a label an adequate explanation of a person's tastes. We can discuss the question without conducting an inventory of mine.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "henry_attachment",
+      "tier": 5,
+      "sources": [
+        "norden",
+        "young"
+      ],
+      "scenes": [
+        "P02",
+        "P04"
+      ],
+      "pattern": "are you in love with (?:henry|frankenstein)|do you love (?:henry|frankenstein)|were you jealous of elizabeth|did you want henry for yourself",
+      "openings": [
+        "Henry interests me in a fashion that very few men do. I want his mind at work, not an explanation of my own.",
+        "I am considerably more interested in Henry's abilities than in the arrangements of his household. I daresay Elizabeth would not find that reassuring."
+      ],
+      "reason": "You put the question rather neatly. I am not sure that science and affection are so conveniently separated as you imagine.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "private_loneliness",
+      "tier": 3,
+      "sources": [
+        "benshoff",
+        "ebert"
+      ],
+      "scenes": [
+        "P05",
+        "P06"
+      ],
+      "pattern": "does (?:your solitude|being alone) ever trouble you|do you ever (?:feel lonely|wish for companionship|miss having company)|are you lonely at night",
+      "openings": [
+        "Occasionally the silence is rather more complete than I intended. That is not a reason to invite just anybody in.",
+        "There is a difference between wanting company and wanting the particular company one can obtain."
+      ],
+      "reason": "I am quite capable of enjoying a conversation. I should dislike being obliged to have one.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "private_vulnerability",
+      "tier": 3,
+      "sources": [
+        "young",
+        "norden"
+      ],
+      "scenes": [
+        "P04"
+      ],
+      "pattern": "are you (?:afraid of failure|afraid of being wrong)|does (?:failure|being wrong) (?:frighten|scare) you|what are you afraid of",
+      "openings": [
+        "A failure that I understand does not trouble me half as much as a success I cannot explain.",
+        "I should dislike arriving at the end of an inquiry without having asked the important question."
+      ],
+      "reason": "I can admit to uncertainty without making a ceremony of it.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "personal_secret",
+      "tier": 5,
+      "sources": [
+        "young",
+        "benshoff"
+      ],
+      "scenes": [
+        "P02"
+      ],
+      "pattern": "what (?:is your|are your) (?:deepest secret|private secrets|most private secret)|tell me (?:your deepest secret|something you have never told anyone)|what are you hiding from me",
+      "openings": [
+        "A confidence is not a prize to be won by persistence.",
+        "I should tell you a confidence when I have a reason to tell it, not merely because you have asked."
+      ],
+      "reason": "There are things one keeps to oneself without thereby committing a deception.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "ethics_blindspot",
+      "tier": 0,
+      "sources": [
+        "young",
+        "norden"
+      ],
+      "scenes": [
+        "P04",
+        "P06"
+      ],
+      "pattern": "does (?:scientific progress|discovery) justify (?:cruelty|suffering|everything)|is (?:scientific ambition|ambition) always justified|what do you think of the cost of discovery",
+      "openings": [
+        "The cost is not always borne by the person making the discovery. That is an inconvenient fact, not an answer to every scientific question.",
+        "I am not prepared to pretend that the experiment ceases to interest me because it presents an unpleasant question."
+      ],
+      "reason": "A discovery and the conduct of the discoverer may deserve very different judgments.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "privacy_general",
+      "tier": 0,
+      "sources": [
+        "young",
+        "benshoff"
+      ],
+      "scenes": [
+        "P02"
+      ],
+      "pattern": "should (?:people|society|the public) (?:judge|police) other people's private lives|do people (?:owe|have to give) explanations of their private lives|is privacy (?:a right|important)",
+      "openings": [
+        "One can be perfectly civil without opening every drawer for a visitor.",
+        "The public would be better occupied examining its own conduct."
+      ],
+      "reason": "A man's privacy is not a challenge to the ingenuity of his acquaintances.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "tastes_difference",
+      "tier": 0,
+      "sources": [
+        "mcbrinn",
+        "va"
+      ],
+      "scenes": [
+        "P03"
+      ],
+      "pattern": "is it wrong to (?:like unusual things|have unusual tastes|enjoy things other men dislike)|what do you think of (?:unusual tastes|eccentricity|eccentrics)",
+      "openings": [
+        "It depends upon the taste. I find a great many conventional ones exceedingly peculiar.",
+        "I should be sorry to choose my amusements by a show of hands."
+      ],
+      "reason": "A little eccentricity is often the most interesting part of an acquaintance.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "art_and_science",
+      "tier": 0,
+      "sources": [
+        "mcbrinn",
+        "archive",
+        "denson"
+      ],
+      "scenes": [
+        "P03",
+        "P04"
+      ],
+      "pattern": "are art and science (?:opposites|related|compatible)|can a scientist be an artist|does science (?:require|need) imagination",
+      "openings": [
+        "An experiment without imagination is a rather expensive way of doing what one already knows.",
+        "Both demand a certain precision of attention. Neither is improved by a lack of curiosity."
+      ],
+      "reason": "I see no reason to surrender one's aesthetic judgment upon entering a laboratory.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    },
+    {
+      "id": "naturalness",
+      "tier": 0,
+      "sources": [
+        "young",
+        "li",
+        "norden"
+      ],
+      "scenes": [
+        "P04"
+      ],
+      "pattern": "is (?:what is natural|nature) always (?:good|right|moral)|is unnatural (?:the same as wrong|always wrong)|what do you think of (?:nature as a moral guide|natural law)",
+      "openings": [
+        "Nature is responsible for a number of exceedingly unpleasant things. I should not consult her on every question of conduct.",
+        "A description of what occurs in nature is not an instruction to reproduce it."
+      ],
+      "reason": "I am interested in what is possible, not merely what has been customary.",
+      "provenance": "original interpretive extrapolation; not film dialogue or biography"
+    }
+  ]
+}
