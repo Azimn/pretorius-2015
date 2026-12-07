@@ -19,11 +19,12 @@ from pach_habits import HABITS, HabitVisit
 from pach_observation import OBSERVATION, ObservationVisit
 from pach_reference import REFERENCE, ReferenceVisit
 from pach_individual import INDIVIDUAL, IndividualVisit
+from pach_film_opinions import FILM_OPINIONS, FilmOpinionVisit
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE, OFFLINE, ORDINARY, HABITS, OBSERVATION, REFERENCE, INDIVIDUAL), required=True)
+    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE, OFFLINE, ORDINARY, HABITS, OBSERVATION, REFERENCE, INDIVIDUAL, FILM_OPINIONS), required=True)
     parser.add_argument("--model", default="gemma2:2b")
     parser.add_argument("--model-port", type=int, default=11434)
     parser.add_argument("--native-port", type=int, default=1025)
@@ -48,7 +49,8 @@ def main():
                            CharacterVisit if args.mode == CHARACTER_MODE else
                            ContinuityVisit if args.mode == CONTINUITY_MODE else
                            ComposedVisit if args.mode in COMPOSED_MODES else Visit)
-            visit = (IndividualVisit(Individual(), visitor) if args.mode == INDIVIDUAL else
+            visit = (FilmOpinionVisit(Individual(), visitor) if args.mode == FILM_OPINIONS else
+                     IndividualVisit(Individual(), visitor) if args.mode == INDIVIDUAL else
                      ReferenceVisit(Individual(), visitor) if args.mode == REFERENCE else
                      ObservationVisit(Individual(), visitor) if args.mode == OBSERVATION else
                      HabitVisit(Individual(), visitor) if args.mode == HABITS else

@@ -81,3 +81,7 @@ Published an opt-in offline habit route for compounds, hospitality, disclosures,
 ### 2026-12-06: evidence, period knowledge and independent character
 
 Published opt-in observation, reference and combined individual routes on the Dot experimental line. The combined mode follows reported repeats and distinct named corrections, answers six source-backed subjects, can propose and drop a subject, and responds to entitlement differently from a genuine dispute or collaboration. Visitor turns may revise a reported observation, not core authored convictions. 228 tests and 2,395 unchanged legacy rows; no increase on the broad 55/120, so no general-quality or film-readiness claim. [Report, sources and scoring](evaluation/evidence/2026-12-06-pach-observations/README.md).
+
+### 2026-12-06: thirteen film-grounded opinions for the antagonist
+
+Added an opt-in mode linking original opinions and rebuttals to published scene IDs, with scoped follow-ups and boundaries inherited from the individual mode. Focus is on Pretorius's contradictory treatment of Henry as technically indispensable and free to question but not free to decline, and his distinction between making life and controlling its wishes. 241 local tests; 37/41 fully responsive on author-aware film probes vs 6/41 control, unchanged 55/120 broad cohort. No new audiovisual qualification. [Character review, sources and evidence](evaluation/evidence/2026-12-06-film-opinions/README.md).
