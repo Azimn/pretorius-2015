@@ -26,7 +26,7 @@ def count():
     pattern=re.compile(r"^\s*(?:[a-q]|r|s|u|t):\s")
     from pach_private_life import ASSOCIATIONS, REMARKS, STORIES, MOVES
     from pach_archive import count_rules as archive_rules
-    return {
+    result = {
         "default_python": {
             "opinion_cards": sum(len([s for s in lines(str(p.relative_to(ROOT))) if "|" in s]) for p in (ROOT/"authored/opinions500").glob("0*.txt")),
             "opinion_generalizations":len(lines("authored/opinions500/aliases.tsv")),
@@ -57,6 +57,16 @@ def count():
             "late_life_packet_counts":packet["inventory"]
         }
     }
+    # Conservative, explicit accounting of distinct rule units in audited banks.
+    # Do not add aliases, surface variants, alternate runtimes, or cue spellings.
+    d = result["default_python"]
+    p = result["opt_in_extension"]
+    a = result["archive_recall"]
+    authored = sum(d[k] for k in ("opinion_cards","opinion_rejoinders","opinion_bridges","film_topics","legacy_rules","period_topics")) + sum(p[k] for k in ("personal_topics","topic_associations","local_rejoinder_rules"))
+    narrative = a["event_opening_routes"] + a["event_continuation_routes"]
+    metadata = a["event_date_routes"] + a["event_people_routes"] + a["event_place_routes"]
+    result["target_10000"] = {"target":10000,"audited_authored_rule_units":authored,"data_conditioned_narrative_routes":narrative,"data_conditioned_metadata_routes":metadata,"combined_inventory_not_qualification":authored+narrative+metadata,"remaining_inventory_units":max(0,10000-authored-narrative-metadata),"note":"Distinct inventoried actions only; inherited Python rules not yet audited are excluded. Metadata routes share generic wording. No claim of independently validated coverage."}
+    return result
 
 if __name__=="__main__":
     import sys

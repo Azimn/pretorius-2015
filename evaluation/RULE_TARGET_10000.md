@@ -7,3 +7,9 @@ Inventory: python evaluation/repertoire_inventory.py. Count unique event-opening
 ## Second tranche
 
 22 existing personal topics now provide related episode context after actual elaboration and sufficient trust; all 27 episodes have at least one anchor. No need to expose the episode title as a conversational menu. 132 distinct new opinion rejoinders are connected through existing executable why/challenge routes, bringing this bank to 174. These are original topic-specific replies rather than synonyms or replicated generic fallback. No claim of 10,000 rules or independently rated quality. Verify CI before promotion.
+
+## Third tranche: natural recall invitations and count definition
+
+Added public anecdote discovery from an active personal subject. No title knowledge required. Person and place questions bind to an active recalled event and retrieve its stored participants or location; they use shared realization patterns and are not new authored lines. The Julian instrument encounter is now guarded due to its attraction subtext. All three archive tranches are within the same private-life experimental mode.
+
+The inventory now reports a conservative audited count toward 10,000, split into (1) distinct authored rule units, (2) data-conditioned narrative routes, (3) data-conditioned metadata routes. The combined inventory is not a qualification or unique hand-written rule count. Alternate runtimes, cue synonyms, regex spelling variants, and response alternatives are excluded from the target sum. Other inherited Python branches still need a separate rule registry audit. Authoring should prioritize more original contextual speech over generic metadata paths. This is incremental; target not reached.

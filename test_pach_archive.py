@@ -89,6 +89,32 @@ class ArchiveRecallTests(unittest.TestCase):
         _,t=self.v.turn("Tell me about the door left unlatched.")
         self.assertEqual(t["recall_act"],"guarded")
 
+    def test_example_opens_known_story_without_title(self):
+        self.v.turn("Your miniatures are beautiful.")
+        r,t=self.v.turn("Has anything like that happened to you?")
+        self.assertEqual(t["recall_act"],"example")
+        event=self.v.archive_recall.active
+        self.assertIn(event,PUBLIC)
+        self.assertEqual(r,EVENTS[event].speech[0])
+
+    def test_contextual_people_and_place(self):
+        self.v.turn("Tell me about the empty specimen drawer.")
+        r,t=self.v.turn("Who was there?")
+        self.assertIn("Kappel",r)
+        self.assertEqual(t["recall_act"],"people")
+        r,t=self.v.turn("Where was that?")
+        self.assertIn("Ingolstadt",r)
+        self.assertEqual(t["recall_act"],"place")
+        self.assertEqual(self.v.archive_recall.position,0)
+
+    def test_example_never_discloses_guarded_story(self):
+        self.v.trust=4
+        self.v.turn("Who was Theodor?")
+        self.v.turn("Tell me more.")
+        _,t=self.v.turn("Has anything like that happened to you?")
+        if t["route"]=="archive_recall":
+            self.assertIn(self.v.archive_recall.active,PUBLIC)
+
     def test_existing_personal_route_wins(self):
         _,t=self.v.turn("Tell me about the queen.")
         self.assertEqual(t["route"],"private_life")
