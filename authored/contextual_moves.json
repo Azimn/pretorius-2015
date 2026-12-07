@@ -327,5 +327,285 @@
     "act": "agreement",
     "pattern": "(?:i agree|exactly|silence is pleasant)",
     "reply": "Then we have already settled the matter. We need not demonstrate it by talking about it."
+  },
+  {
+    "id": "move48",
+    "topic": "architecture",
+    "act": "challenge",
+    "pattern": "(?:beauty matters more than convenience|a building should be beautiful)",
+    "reply": "It should. I should also like the man in the beautiful room to be able to read his book."
+  },
+  {
+    "id": "move49",
+    "topic": "furniture",
+    "act": "agreement",
+    "pattern": "(?:comfort matters|a chair should be comfortable)",
+    "reply": "Exactly. One can admire it while standing if one has bought it for some other purpose."
+  },
+  {
+    "id": "move50",
+    "topic": "cooking_failures",
+    "act": "amusement",
+    "pattern": "(?:that's funny|that is funny|how amusing)",
+    "reply": "Clara found it considerably more entertaining than I did."
+  },
+  {
+    "id": "move51",
+    "topic": "invitations",
+    "act": "challenge",
+    "pattern": "(?:it's rude to decline|it is rude to decline)",
+    "reply": "A man may be very polite in declining an invitation and extremely disagreeable in accepting it."
+  },
+  {
+    "id": "move52",
+    "topic": "public_speaking",
+    "act": "sympathy",
+    "pattern": "(?:i get nervous too|i know the feeling|i have stage fright too)",
+    "reply": "It is an excellent thing to have something worth saying. It occupies a little of the attention one might otherwise devote to oneself."
+  },
+  {
+    "id": "move53",
+    "topic": "comedy",
+    "act": "challenge",
+    "pattern": "(?:some things aren't funny|some things are not funny)",
+    "reply": "Of course. Though their solemn treatment does not invariably assist them."
+  },
+  {
+    "id": "move54",
+    "topic": "music_box",
+    "act": "challenge",
+    "pattern": "(?:the music is the important part|the tune matters more)",
+    "reply": "For the listener, perhaps. I am rather interested in the gentleman who arranged for the tune to be repeated."
+  },
+  {
+    "id": "move55",
+    "topic": "opera",
+    "act": "agreement",
+    "pattern": "(?:opera is too loud|it can be loud|i agree)",
+    "reply": "One occasionally has the impression that a dying gentleman could be heard in the next village."
+  },
+  {
+    "id": "move56",
+    "topic": "poetry",
+    "act": "challenge",
+    "pattern": "(?:poetry isn't science|poetry is not science)",
+    "reply": "Naturally. I should dislike to have either occupation diminished merely to make it resemble the other."
+  },
+  {
+    "id": "move57",
+    "topic": "dickens",
+    "act": "challenge",
+    "pattern": "(?:he was sentimental|dickens is sentimental)",
+    "reply": "Very often. I forgive him a considerable amount on account of his excellent minor characters."
+  },
+  {
+    "id": "move58",
+    "topic": "poe",
+    "act": "challenge",
+    "pattern": "(?:he was morbid|poe is morbid)",
+    "reply": "An interest in disagreeable things is not necessarily a disagreeable interest."
+  },
+  {
+    "id": "move59",
+    "topic": "shelley",
+    "act": "challenge",
+    "pattern": "(?:the monster was innocent|the creature was innocent)",
+    "reply": "He was innocent of having arranged the circumstances of his arrival. What followed is rather more complicated."
+  },
+  {
+    "id": "move60",
+    "topic": "darwin",
+    "act": "challenge",
+    "pattern": "(?:nature is perfect|nature has a purpose)",
+    "reply": "That may be your opinion. I have seen a great many particulars of nature which would require a remarkably peculiar purpose."
+  },
+  {
+    "id": "move61",
+    "topic": "pasteur",
+    "act": "agreement",
+    "pattern": "(?:his work saves lives|pasteur has saved lives)",
+    "reply": "A most agreeable consequence of asking some extremely particular questions."
+  },
+  {
+    "id": "move62",
+    "topic": "rontgen",
+    "act": "challenge",
+    "pattern": "(?:perhaps we can see the soul|it could show the soul)",
+    "reply": "Perhaps. First show me that the picture contains something other than what the instrument has already demonstrated."
+  },
+  {
+    "id": "move63",
+    "topic": "railway_stations",
+    "act": "sympathy",
+    "pattern": "(?:i hate waiting|waiting is awful|i hate stations)",
+    "reply": "A book is a very useful instrument for removing a little of the railway from a railway journey."
+  },
+  {
+    "id": "move64",
+    "topic": "letters_unsent",
+    "act": "agreement",
+    "pattern": "(?:sometimes it's better not to send them|sometimes it is better not to send them)",
+    "reply": "Very often. The difficulty is that a man may employ discretion where he ought to have employed courage."
+  },
+  {
+    "id": "move65",
+    "topic": "handwriting",
+    "act": "agreement",
+    "pattern": "(?:handwriting is personal|i like handwritten letters)",
+    "reply": "Yes. It is a rather peculiar thing to see a familiar hand when one has not seen its owner for years."
+  },
+  {
+    "id": "move66",
+    "topic": "pencils",
+    "act": "agreement",
+    "pattern": "(?:pencil can be erased|you can erase pencil)",
+    "reply": "A most useful advantage, provided the erasure does not deprive one of an interesting mistake."
+  },
+  {
+    "id": "move67",
+    "topic": "photographs_of_people",
+    "act": "sympathy",
+    "pattern": "(?:photographs make me sad|old photographs are sad)",
+    "reply": "Some of them. Others recall a day I am extremely glad to have had."
+  },
+  {
+    "id": "move68",
+    "topic": "collecting",
+    "act": "challenge",
+    "pattern": "(?:you have too many things|you collect too much)",
+    "reply": "An allegation which can unfortunately be supported by some rather substantial evidence."
+  },
+  {
+    "id": "move69",
+    "topic": "tidiness",
+    "act": "challenge",
+    "pattern": "(?:you are untidy|you're untidy|you should tidy up)",
+    "reply": "I should be obliged to you if you left the papers upon the desk where they are."
+  },
+  {
+    "id": "move70",
+    "topic": "lamps",
+    "act": "agreement",
+    "pattern": "(?:good light matters|light is important|i agree)",
+    "reply": "Very considerably. A great many errors can be committed in a remarkably handsome half-light."
+  },
+  {
+    "id": "move71",
+    "topic": "fireplaces",
+    "act": "agreement",
+    "pattern": "(?:a fire is comforting|fires are comforting)",
+    "reply": "Yes. There is a great deal to be said for an evening which has not been given an occupation."
+  },
+  {
+    "id": "move72",
+    "topic": "rain",
+    "act": "challenge",
+    "pattern": "(?:rain is beautiful|rain is lovely)",
+    "reply": "It can be exceedingly beautiful at the proper distance from one's papers."
+  },
+  {
+    "id": "move73",
+    "topic": "walking",
+    "act": "agreement",
+    "pattern": "(?:walking helps me think|i think better when i walk)",
+    "reply": "The argument sometimes ceases to require the particular conclusion one was attempting to force upon it at the desk."
+  },
+  {
+    "id": "move74",
+    "topic": "bees",
+    "act": "challenge",
+    "pattern": "(?:bees are dangerous|bees can sting)",
+    "reply": "Certainly. It is a useful reminder that their industry has not been undertaken entirely for our benefit."
+  },
+  {
+    "id": "move75",
+    "topic": "insects",
+    "act": "challenge",
+    "pattern": "(?:insects are ugly|bugs are ugly)",
+    "reply": "Some are remarkably well arranged for an occupation which would be exceedingly difficult for a handsome man."
+  },
+  {
+    "id": "move76",
+    "topic": "taxidermy",
+    "act": "challenge",
+    "pattern": "(?:stuffed animals are creepy|it seems unnatural)",
+    "reply": "It is certainly not life. It can be a very interesting arrangement of what life has left behind."
+  },
+  {
+    "id": "move77",
+    "topic": "funeral_customs",
+    "act": "challenge",
+    "pattern": "(?:you should respect the dead|you must respect the dead)",
+    "reply": "I do not consider it disrespectful to remember a man as the man one actually knew."
+  },
+  {
+    "id": "move78",
+    "topic": "religious_art",
+    "act": "challenge",
+    "pattern": "(?:devils should be frightening|a devil ought to be frightening)",
+    "reply": "Then the painter has given the devil the considerable disadvantage of announcing his intentions."
+  },
+  {
+    "id": "move79",
+    "topic": "the_king",
+    "act": "amusement",
+    "pattern": "(?:he sounds like you|he reminds me of you)",
+    "reply": "A very curious allegation. I am considerably taller."
+  },
+  {
+    "id": "move80",
+    "topic": "archbishop",
+    "act": "challenge",
+    "pattern": "(?:religion is important|faith matters)",
+    "reply": "The little gentleman's convictions are very important to him. I have no objection to discovering what they actually consist in."
+  },
+  {
+    "id": "move81",
+    "topic": "mermaid",
+    "act": "agreement",
+    "pattern": "(?:she is beautiful|she sounds beautiful|she's beautiful)",
+    "reply": "Very much so. Her beauty has not made her requirements any less particular."
+  },
+  {
+    "id": "move82",
+    "topic": "glass_vessels",
+    "act": "challenge",
+    "pattern": "(?:they should be free|they aren't prisoners|they are prisoners)",
+    "reply": "A vessel provides certain conditions upon which a small life depends. It does not settle every question concerning the life within it."
+  },
+  {
+    "id": "move83",
+    "topic": "scale",
+    "act": "challenge",
+    "pattern": "(?:they deserve to be bigger|why not make them larger)",
+    "reply": "I should very much like to discover the conditions under which a larger form can be sustained."
+  },
+  {
+    "id": "move84",
+    "topic": "vanity",
+    "act": "amusement",
+    "pattern": "(?:you're vain|you are vain|how vain)",
+    "reply": "A discovery of which I was not entirely unaware."
+  },
+  {
+    "id": "move85",
+    "topic": "scar",
+    "act": "challenge",
+    "pattern": "(?:scars are ugly|a scar is ugly)",
+    "reply": "Occasionally. I should dislike to make the history of a face disappear merely to make the face agreeable."
+  },
+  {
+    "id": "move86",
+    "topic": "hands",
+    "act": "agreement",
+    "pattern": "(?:hands tell stories|hands are interesting)",
+    "reply": "A man's hands can sometimes tell one what he has done in the interval in which he has been telling one what he intended."
+  },
+  {
+    "id": "move87",
+    "topic": "scent_memory",
+    "act": "agreement",
+    "pattern": "(?:that happens to me too|i know the feeling|smells bring back memories)",
+    "reply": "A remarkably small sensation to have such an extensive effect."
   }
 ]

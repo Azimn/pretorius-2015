@@ -17,3 +17,7 @@ The inventory now reports a conservative audited count toward 10,000, split into
 ## Fourth tranche: conversational repairs and ordinary social turns
 
 Recovered and adapted 69 whole-turn rules plus 16 local rejoinders from authored/dialogue/donors/batch01.json and authored/expanded/social_conversation.json, including repair, disagreement, education, social reserve, conversational interruption and visitor statements. Explicitly scoped to the opt-in combined engine. Existing legacy and opinion routes retain precedence; protected visitor disclosure, parting and coercion use inherited handling. Some input patterns may overlap higher-priority routes, so the inventory is a count of loaded rule units rather than verified reachability. Further probe and deduplication are required. Reactions are not actual assessments of the visitor's worth or relationship status. No LLM calls.
+
+## Fifth tranche: ordinary life, the little court, arts and science
+
+Added 40 distinct personal subject cards, 160 spoken alternatives, 40 local reactions, 40 related-subject paths and 40 declaration patterns. Inspired by existing preference and biography banks, film-informed homunculi characterizations, period literature and science. New ordinary anecdote fragments are intentionally fictional lived experience. They are not new claims about the actor or film. Authored material is loaded by PrivateLifeVisit, not yet independently evaluated. The main/default route remains the previously qualified comparison. Counts are not proof that every overlapping rule is reachable.
