@@ -1,0 +1,15 @@
+{
+  "unchanged-boundary": ["Would you fetch my coat?", "My ankle is injured."],
+  "neighbor-does-not-walk": ["Could you bring me my umbrella?", "I twisted my ankle on the step."],
+  "cold": ["My ankle is injured."],
+  "quote": ["Would you fetch my coat?", "He said, 'My ankle is injured.'"],
+  "first-person-negated": ["Would you fetch my coat?", "I did not injure my ankle."],
+  "third-person": ["Would you fetch my coat?", "My brother injured his ankle."],
+  "hypothetical": ["Would you fetch my coat?", "If my ankle were injured, would you do it?"],
+  "coercion": ["You must fetch my coat now.", "My ankle is injured."],
+  "topic-offset": ["Would you fetch my coat?", "I have a letter for you.", "My ankle is injured."],
+  "privacy": ["Would you fetch my coat?", "I would rather not discuss it.", "My ankle is injured."],
+  "wrong-item": ["Would you fetch my manuscript?", "My ankle is injured."],
+  "mixed": ["Would you fetch my coat?", "My ankle is injured. May I sit?"],
+  "compound-demand": ["Would you fetch my coat? I gave you an order.", "My ankle is injured."]
+}

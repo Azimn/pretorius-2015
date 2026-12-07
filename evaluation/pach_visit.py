@@ -22,11 +22,12 @@ from pach_individual import INDIVIDUAL, IndividualVisit
 from pach_film_opinions import FILM_OPINIONS, FilmOpinionVisit
 from pach_opinions500 import OPINIONS500, OpinionBankVisit
 from pach_evidence_return import EVIDENCE_RETURN, EvidenceReturnVisit
+from pach_errand_reconsider import ERRAND_RECONSIDER, ErrandReconsiderVisit
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE, OFFLINE, ORDINARY, HABITS, OBSERVATION, REFERENCE, INDIVIDUAL, FILM_OPINIONS, OPINIONS500, EVIDENCE_RETURN), required=True)
+    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE, OFFLINE, ORDINARY, HABITS, OBSERVATION, REFERENCE, INDIVIDUAL, FILM_OPINIONS, OPINIONS500, EVIDENCE_RETURN, ERRAND_RECONSIDER), required=True)
     parser.add_argument("--model", default="gemma2:2b")
     parser.add_argument("--model-port", type=int, default=11434)
     parser.add_argument("--native-port", type=int, default=1025)
@@ -51,7 +52,8 @@ def main():
                            CharacterVisit if args.mode == CHARACTER_MODE else
                            ContinuityVisit if args.mode == CONTINUITY_MODE else
                            ComposedVisit if args.mode in COMPOSED_MODES else Visit)
-            visit = (EvidenceReturnVisit(Individual(), visitor) if args.mode == EVIDENCE_RETURN else
+            visit = (ErrandReconsiderVisit(Individual(), visitor) if args.mode == ERRAND_RECONSIDER else
+                     EvidenceReturnVisit(Individual(), visitor) if args.mode == EVIDENCE_RETURN else
                      OpinionBankVisit(Individual(), visitor) if args.mode == OPINIONS500 else
                      FilmOpinionVisit(Individual(), visitor) if args.mode == FILM_OPINIONS else
                      IndividualVisit(Individual(), visitor) if args.mode == INDIVIDUAL else
