@@ -13,3 +13,11 @@ UNIFIED = "hybrid-integrated-unified-dialogue-offline"
 class UnifiedConversationVisit(ErrandReconsiderMixin, EvidenceReturnMixin,
                                PrivateLifeVisit, VersatileOpinionVisit):
     """Combine existing cooperative rule layers in one visit."""
+
+
+from pach_conversation_access import ConversationAccessMixin
+
+CONVERSATION_ACCESS = "hybrid-integrated-conversation-access-offline"
+
+class ConversationAccessVisit(ConversationAccessMixin, UnifiedConversationVisit):
+    """Newcomer conversational access candidate; unified remains the control."""
