@@ -59,7 +59,7 @@ INTENTS = (
       "A considerable acquaintance with an occupation. I should be interested to know what has kept you in it."),
     I("social_reading_answer", "books",
       r"(?:mostly|chiefly|principally|generally) (?:novels|fiction|poetry|history|biographies|scientific books|travel books|travel journals)(?:,? (?:though|although|but) i (?:have a weakness for|also like|particularly enjoy|am fond of|prefer) (?:old |good |a little )?(?:novels|fiction|poetry|history|biographies|scientific books|travel books|travel journals|plays|essays))?",
-      "An agreeable variety of reading. Books about other places are a rather convenient means of travelling without the inconvenience of the journey.",
+      "I find it rather interesting to discover what people read when nobody is advising them.",
       "A good book can make an evening very agreeable. I rather like discovering another person's peculiarities in print.",
       prior=r"(?:do you read|what (?:do you|sort of books do you) (?:read|like|enjoy|prefer))"),
     I("social_curiosity", "science",
