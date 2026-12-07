@@ -32,7 +32,7 @@ LINKS = (
     Link("visitor_success", r"\b(?:painting|drawing)\b", "painting", 0, 1, r"what did you learn about painting|what did the artist say|have you tried painting yourself"),
     Link("visitor_repair", r"\b(?:instrument|clock|watch|camera)\b", "wrong_chart", 1, 0, r"what happened to the chart|what happened on the second reading|what was wrong with the thermometer"),
     Link("visitor_repair", r"\bsewing machine\b", "needlework", 0, 0, r"what have you made with a needle|have you tried embroidery|what did you embroider"),
-    Link("visitor_hearsay", r"\b(?:ghost|haunted)\b", "widow_story", 2, 0, r"what happened at the supper|what did the widow do|did the demonstration take place"),
+    Link("visitor_hearsay", r"\b(?:ghost|haunted)\b", "widow_story", 0, 0, r"what happened at the supper|what did the widow do|did the demonstration take place"),
     Link("visitor_read", r"\b(?:science|medicine)\b", "press_story", 1, 1, r"what did the newspaper say|what was disagreeable about it|what was in the article"),
     Link("visitor_purchase", r"\b(?:violin|piano)\b", "concert", 1, 0, r"what performance do you remember|tell me about a concert|what concert do you remember"),
     Link("visitor_purchase", r"\b(?:painting|portrait|engraving)\b", "painting", 1, 1, r"what did you learn about painting|what did the artist say|have you tried painting yourself"),
