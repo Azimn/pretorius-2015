@@ -7,6 +7,7 @@ development material, not film quotations.
 import re
 from pach_identity_boundary import inspect as inspect_identity
 from pach_observation import _QUOTED
+from pach_social_intents import social_intent
 
 def normal(text):
     body = re.sub(r"\s+", " ", text.casefold().replace("’", "'")).strip(" .?!")
@@ -179,6 +180,8 @@ class ConversationAccessMixin:
         # but only its own fully specified wording is sufficient to reopen it.
         if hit is None and not _QUOTED.search(raw) and not inspect_identity(raw):
             hit = choose(raw, "company", recent) if COMPANY_CLARIFY[2].fullmatch(normal(raw)) and normal(raw).startswith("i ") else None
+        if hit is None and not _QUOTED.search(raw) and not inspect_identity(raw):
+            hit = social_intent(normal(raw), previous_reply, recent)
         if hit and answer_licensed(hit[0], raw, previous_reply):
             key, target, line = hit
             self.access_focus = None if key in {"grief_close", "visitor_departure", "silence_follow"} else target
