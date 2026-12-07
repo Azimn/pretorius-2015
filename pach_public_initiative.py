@@ -66,17 +66,73 @@ def initiative_candidate(raw, previous, used, gap):
             return key,line,False
     return None
 
+
+# Continue only from the actual spoken line. These public associations do
+# not unlock biography, infer visitor beliefs, or re-open a refused subject.
+# Each edge deliberately responds to the preceding proposition.
+_THREAD = (
+    ("natural_history", "Consider the sponge. It has very little of what the ordinary man would call an animal's equipment, yet it contrives to live.",
+     r"(?:does (?:it|a sponge) (?:even )?have a brain|how does it live without a brain|it has no brain(?: at all)?)",
+     "No brain in the ordinary sense. It feeds and grows nevertheless. We have rather extravagant notions of what an animal ought to possess."),
+    ("natural_history", "No brain in the ordinary sense. It feeds and grows nevertheless. We have rather extravagant notions of what an animal ought to possess.",
+     r"(?:does that make it less alive|surely it is still an animal|but surely it is alive)",
+     "Quite. Nature is under no obligation to conform to our notions of elegance. That is one of her more agreeable qualities."),
+    ("painting", "A man may arrange his expression for the painter. He cannot always arrange his character.",
+     r"(?:but (?:a|the) painter can flatter (?:him|the sitter)|a portrait can be flattering|surely the artist can flatter him)",
+     "Of course. A flattering portrait tells us something about two people instead of one. I should be rather curious about the price of it."),
+    ("painting", "Of course. A flattering portrait tells us something about two people instead of one. I should be rather curious about the price of it.",
+     r"(?:you mean the painter was paid to flatter him|do you mean the sitter paid for flattery|would you pay for a flattering portrait)",
+     "I should prefer to spend the money on a good picture of somebody else."),
+    ("theatre", "An audience can mistake conviction for evidence. So can a committee of learned men.",
+     r"(?:surely scientists require evidence|but scientists ought to know better|do scientists really do that)",
+     "They ought to. A degree is not a vaccination against vanity. I should like to see a bad result announced with the same ceremony as a good one."),
+    ("theatre", "They ought to. A degree is not a vaccination against vanity. I should like to see a bad result announced with the same ceremony as a good one.",
+     r"(?:nobody would applaud that|who would applaud a failure|would anyone applaud that)",
+     "I might. Particularly if the fellow had the courage to spoil his own theory."),
+    ("literature", "Quite. The hero is often condemned to respectability, which is a terrible handicap to an author.",
+     r"(?:but villains can be tiresome too|surely a villain can be dull|not all villains are interesting)",
+     "Certainly. Wickedness without imagination is no improvement upon virtue without imagination."),
+    ("literature", "Certainly. Wickedness without imagination is no improvement upon virtue without imagination.",
+     r"(?:what makes a villain interesting then|what would make him interesting|what do you find interesting in a villain)",
+     "An intelligible purpose. I dislike being told that a man is wicked when the author has not troubled to give him a reason for getting out of bed."),
+    ("evidence", "An obedient experiment is reassuring. A disobedient one may actually have something to teach us.",
+     r"(?:but an experiment can fail through carelessness|surely a failure can be a mistake|what if you made a mistake)",
+     "Then I have something to learn about my own methods, which is not quite the same discovery. It may be the more useful one."),
+    ("evidence", "Then I have something to learn about my own methods, which is not quite the same discovery. It may be the more useful one.",
+     r"(?:do you enjoy being proved wrong|do you like being wrong|is it pleasant to be wrong)",
+     "No. I have never pretended that an education must be agreeable."),
+    ("ambition", "An appetite merely wants to be satisfied. An ambition ought to have an object worth the inconvenience.",
+     r"(?:who decides what is worth the inconvenience|who decides what is worthwhile|who decides what is worth doing)",
+     "I should prefer to make that decision myself. The opinions of a committee may be valuable, but I have no wish to acquire its ambitions."),
+    ("ambition", "I should prefer to make that decision myself. The opinions of a committee may be valuable, but I have no wish to acquire its ambitions.",
+     r"(?:that sounds rather selfish|is that not selfish|isn't that selfish)",
+     "Possibly. I do not regard the word as an argument in itself."),
+)
+_THREAD = tuple((k, prior, re.compile(p, re.I), line) for k,prior,p,line in _THREAD)
+
+def thread_rejoinder(raw, key, prior):
+    if _QUOTED.search(raw) or len(clauses(raw)) != 1:
+        return None
+    body = clean(raw.replace("’", "'"))
+    for topic, spoken, pattern, line in _THREAD:
+        if topic == key and prior == spoken and pattern.fullmatch(body):
+            return line
+    return None
+
 class PublicInitiativeMixin:
     def __init__(self,*args,**kwargs):
         super().__init__(*args,**kwargs)
         self._initiative_focus=None
         self._initiative_used=set()
         self._initiative_last=-100
+        self._initiative_depth=0
 
     def turn(self,text):
         raw=text.strip()
         previous,self._initiative_focus=self._initiative_focus,None
         n=len(self.history)
+        depth,self._initiative_depth=self._initiative_depth,0
+        prior=self.history[-1][1] if n else ""
         # First let all existing privacy, identity, trust and other rules act.
         reply,trace=super().turn(text)
         if trace.get("calls")!=0 or not self.history or self.history[-1]!=(raw,reply):
@@ -87,8 +143,15 @@ class PublicInitiativeMixin:
         safe_acquaintance = route=="habit" and trace.get("retrieved")==["habit:public_acquaintance"] and not trace.get("unhandled")
         if route not in {"repair","authored_preference"} and not safe_acquaintance:
             return reply,trace
-        move=initiative_candidate(raw,previous,self._initiative_used | self._gambits_used | self._declined,
-                                  n-self._initiative_last)
+        # On a later edge, never restart the original rejoinder family.
+        # A different subject or a successful parent answer closes this thread.
+        linked=thread_rejoinder(raw,previous,prior) if previous and 1 <= depth < 3 and route=="repair" else None
+        if linked:
+            move=(previous,linked,True)
+        else:
+            move=initiative_candidate(raw,previous if depth==0 else None,
+                                      self._initiative_used | self._gambits_used | self._declined,
+                                      n-self._initiative_last)
         if move is None:
             return reply,trace
         key,line,follow=move
@@ -99,7 +162,8 @@ class PublicInitiativeMixin:
         if line in {s for _,s in self.history[:-1]}:
             return reply,trace
         self.history[-1]=(raw,line)
-        self._initiative_focus=None if follow else key
+        self._initiative_depth=depth+1 if follow else 0
+        self._initiative_focus=key if self._initiative_depth < 3 else None
         if not follow:
             self._initiative_used.add(key)
             self._initiative_last=n
@@ -107,5 +171,6 @@ class PublicInitiativeMixin:
         trace.update(route="initiative_rejoinder" if follow else "authored_initiative",
                      retrieved=["initiative:"+key],superseded_route=route,
                      reason="bounded public conversational opportunity",
-                     covered=[0],unhandled=[],initiative_kind="followup" if follow else "requested" if requested else "volunteered")
+                     covered=[0],unhandled=[],initiative_kind="followup" if follow else "requested" if requested else "volunteered",
+                     public_initiative_depth=self._initiative_depth)
         return line,trace
