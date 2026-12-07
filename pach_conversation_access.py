@@ -92,7 +92,7 @@ FOCUS = (
 from pach_everyday_packets import build, PREVIOUS
 from pach_social_continuations import continuation as social_continuation
 from pach_reviewed_packets import packet_reply
-from pach_turn_followthrough import reading_reply, independent_moves
+from pach_turn_followthrough import reading_reply, taste_reply, independent_moves
 
 EXTRA_OPEN, EXTRA_FOLLOW = build(rule)
 COMPANY_CLARIFY = FOLLOW[-1]
@@ -226,7 +226,7 @@ class ConversationAccessMixin:
         if hit is None and not _QUOTED.search(raw) and not inspect_identity(raw):
             hit = packet_reply(raw, previous_input, previous_reply, recent)
         if hit is None:
-            hit = reading_reply(raw, previous_reply)
+            hit = reading_reply(raw, previous_reply) or taste_reply(raw, previous_reply)
         if hit is None and not inspect_identity(raw) and not _QUOTED.search(raw):
             from pach_habits import clauses
             parts = clauses(raw)

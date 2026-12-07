@@ -17,7 +17,7 @@ _CLOSER = re.compile(
     r"(?:good ?night|goodbye|farewell|i (?:must|had better|should|ought to) (?:be going|go|leave|be on my way)"
     r"|i (?:fear|think) i (?:must|ought to|had better|should) (?:be going|go|leave|be on my way)"
     r"|that will do for (?:now|tonight))(?:,? (?:sir|doctor))?", re.I)
-_GREETING = re.compile(r"(?:good (?:morning|afternoon|evening)|hello)(?:,? (?:sir|doctor|doctor pretorius))?", re.I)
+_GREETING = re.compile(r"(?:good (?:morning|afternoon|evening)(?: to you)?|hello)(?:,? (?:sir|doctor|doctor pretorius))?", re.I)
 _BARE_OK = re.compile(r"(?:yes|certainly|quite|of course|i see|very well|that will do|as you say)", re.I)
 _OFFICE = r"(?:(?:my|our) (?:aunt|uncle|father|mother|sister|brother|cousin|daughter|son|niece|nephew|friend|neighbour|neighbor|colleague))"
 _ASK = r"(?:(?:might|could|may|can) i|should you mind if i)"
@@ -52,6 +52,8 @@ def m(key, *lines, topic=None, score=40, d=None):
 # see research/rule_donors/atlas/README.md. All public speech is original.
 _DIRECT = (
     (r"(?:good heavens,? )?" + _ASK + r" (?:sit(?: down)?|take (?:the|this|that|a) (?:chair|seat))(?: (?:beside you|by the (?:fire|stove|door|window)|here|there))?(?:,? (?:if i may|please|doctor|sir))?",
+     m("seat","Certainly. Sit down.","Do. There's no ceremony about a chair.",topic="seat",score=90)),
+    (r"(?:(?:may|might|could|can) i (?:sit(?: down)? (?:for a moment|a minute|for a minute|a moment)|have a chair)|(?:would|do) you mind if i (?:sat|sit)(?: down)?(?: (?:for a moment|a minute|for a minute|a moment))?|i(?:\'ll| will| shall) sit(?: down)?,? if i may)(?:,? (?:doctor|sir))?",
      m("seat","Certainly. Sit down.","Do. There's no ceremony about a chair.",topic="seat",score=90)),
     (r"(?:(?:i had better|i should like to) sit(?: down)?,? if i may|do you mind if i sit(?: down)?)",
      m("seat","Certainly. Sit down.","Do. There's no ceremony about a chair.",topic="seat",score=90)),
@@ -152,7 +154,9 @@ def recognize(text, last):
         if greeting not in ("good morning","good afternoon","good evening"):
             greeting = "Good evening"
         return m("welcome",greeting.capitalize()+". Do come in.",score=20)
-    if _CLOSER.fullmatch(body) or re.fullmatch(r"i (?:must|should|ought to|had better|need to) (?:go|leave|be going|be off|get home|head home)(?: before (?:i|it|the|my|we) [a-z' ]{1,70}| now| soon)?", body, re.I):
+    if re.fullmatch(r"(?:i (?:must|should|ought to|had better|have to) (?:lock up|be back)(?: before [a-z' ]{1,80})|i(?:'ll| will| shall| won't| will not) [a-z' ]{1,60} on (?:my|the) way home|i(?:'ve| have) kept you (?:late|long enough)|i(?:'ll| will| shall) say good evening|thank you and good evening)", body, re.I):
+        return m("parting",*_COURTESY["parting"],score=82)
+    if _CLOSER.fullmatch(body) or re.fullmatch(r"i (?:must|should|ought to|had better|need to) (?:go|leave|be going|be off|get home|head home)(?: (?:before|while) (?:i|it|the|my|we|they) [a-z' ]{1,70}| now| soon)?", body, re.I):
         return m("parting",*_COURTESY["parting"],score=82)
     if _THANKS.fullmatch(body):
         return m("thanks",*_COURTESY["thanks"],score=35)
@@ -165,7 +169,7 @@ def recognize(text, last):
                 return m("rejoinder_"+rule.key,rule.speech,score=75)
     # Permission tails do not state a hypothetical condition.
     permission = re.fullmatch(r"(?:(?:i had better|i should like to) sit(?: down)?,? if i may|"
-                              r"(?:do|would) you mind if i (?:sit(?: down)?|stay(?: (?:a (?:while|little longer)|for a moment))?))",
+                              r"(?:do|would) you mind if i (?:(?:sat|sit)(?: down)?(?: (?:for a moment|a minute|for a minute|a moment))?|stay(?: (?:a (?:while|little longer)|for a moment))?)(?:,? (?:doctor|sir))?)",
                               body,re.I)
     if _GUARD.search(body) and not permission:
         return None

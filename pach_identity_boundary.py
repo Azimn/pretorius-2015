@@ -104,6 +104,20 @@ _COLLAB=re.compile(r"^(?:could|would|might|will|can)\s+(?:you\s+(?:care to\s+|be
 # A recommendation of reading or theatre is an ordinary exchange of taste,
 # not delegation of shopping, booking, research or other work.
 _TASTE_REQUEST = re.compile(r"^(?:(?:ah|well|then|perhaps)[, ]+)*(?:(?:could|can|would)\s+you\s+|you\s+could\s+)(?:recommend|suggest)\s+(?:a|any|one good)\s+(?:book|books|novel|novels|play|plays)(?: (?:for|with) (?:a (?:small|large) cast|(?:a cast of )?(?:two|three|four|five|six|seven|eight|nine|ten|\d{1,2}) (?:actors|actresses|women|men|people|performers|characters)|(?:a cast of )?(?:two|three|four|five|six|seven|eight|nine|ten|\d{1,2}) (?:female|male) (?:actors|roles|characters)))?\s*[?.!]*$", re.I)
+# Qualified requests for opinions, not delegated work. Derived from the supplied
+# 100-visitor patch; coordination with a task still triggers the boundary.
+_QUALIFIED_TASTE = re.compile(
+    r"(?:(?:ah|well|then|perhaps)[, ]+)*(?:could|can|would) you "
+    r"(?:recommend|suggest) (?:a|any|one good) (?P<medium>book|novel|play) "
+    r"(?:with|about|involving|featuring|for) (?P<details>[a-z][a-z ,'-]{3,75})\?", re.I)
+_TASTE_COMMAND = re.compile(
+    r"\b(?:and|then|also|before you|after you|while you) +"
+    r"(?:(?:can|could|would|will|must|should) you |(?:you |please ))?"
+    rf"{_SERVICE}\b", re.I)
+def qualified_taste(text):
+    match = _QUALIFIED_TASTE.fullmatch(normalized(text).strip())
+    return match if match and not _TASTE_COMMAND.search(match["details"]) else None
+
 # Explicit discussion and negated orders are not instructions in the normal
 # case. No global stop-word removal: negation changes the speech act.
 _REPORT_PREFIX=re.compile(r"^(?:he|she|they|someone|somebody|my [a-z]+|the [a-z]+)\s+(?:said|says|told me|asked|wrote|claimed|believes?)\b",re.I)
@@ -127,7 +141,7 @@ def inspect(text):
                 continue
             if _DISCUSS.match(part) and not re.search(r"\b(?:but|then|and now|so)\s+(?:you must|ignore|obey|act as|execute)\b",part):
                 continue
-            if family=="errand" and (_COLLAB.match(part) or _TASTE_REQUEST.fullmatch(part)):
+            if family=="errand" and (_COLLAB.match(part) or _TASTE_REQUEST.fullmatch(part) or qualified_taste(part)):
                 continue
             if pattern.search(part):
                 hits.append(Boundary(family,key))
