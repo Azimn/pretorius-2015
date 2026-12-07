@@ -75,14 +75,29 @@ FOCUS = (
     ("gin", re.compile(r"\bgin\b", re.I)),
     ("theatre", re.compile(r"\b(?:theatre|theater|play|performance)\b", re.I)),
     ("company", re.compile(r"\b(?:visitors|callers|company|acquaintances)\b", re.I)),
+    ("tea", re.compile(r"\btea\b", re.I)),
+    ("books", re.compile(r"\b(?:books|novels|fiction|hoffmann|bookshop|reading)\b", re.I)),
+    ("music", re.compile(r"\b(?:music|musicians|violin|piano)\b", re.I)),
+    ("art", re.compile(r"\b(?:painting|portrait|brush|draw)\b", re.I)),
+    ("garden", re.compile(r"\b(?:flowers|plants|garden|roses)\b", re.I)),
+    ("journey", re.compile(r"\b(?:journey|walked far|road)\b", re.I)),
+    ("grief", re.compile(r"\b(?:death|bereavement|loss of your|sorry to hear of your loss)\b", re.I)),
+    ("science", re.compile(r"\b(?:experiment|apparatus|instruments)\b", re.I)),
 )
+
+from pach_everyday_packets import build, PREVIOUS
+
+EXTRA_OPEN, EXTRA_FOLLOW = build(rule)
+COMPANY_CLARIFY = FOLLOW[-1]
+OPEN += EXTRA_OPEN
+FOLLOW += EXTRA_FOLLOW
 
 def choose(raw, topic, recent):
     if _QUOTED.search(raw) or inspect_identity(raw):
         return None
     body = normal(raw)
     # Contextual fragments never match without the preceding subject.
-    candidates = [r for r in FOLLOW if r[1] == topic and r[2].fullmatch(body)]
+    candidates = [r for r in FOLLOW if PREVIOUS.get(r[0], r[1]) == topic and r[2].fullmatch(body)]
     if not candidates:
         candidates = [r for r in OPEN if r[2].fullmatch(body)]
     if len(candidates) != 1:
@@ -120,7 +135,7 @@ class ConversationAccessMixin:
         # A clarification can follow an earlier unhandled company question,
         # but only its own fully specified wording is sufficient to reopen it.
         if hit is None and not _QUOTED.search(raw) and not inspect_identity(raw):
-            hit = choose(raw, "company", recent) if FOLLOW[-1][2].fullmatch(normal(raw)) and normal(raw).startswith("i ") else None
+            hit = choose(raw, "company", recent) if COMPANY_CLARIFY[2].fullmatch(normal(raw)) and normal(raw).startswith("i ") else None
         if hit:
             key, target, line = hit
             self.access_focus = target
