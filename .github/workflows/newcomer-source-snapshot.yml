@@ -1,0 +1,15 @@
+name: Newcomer offline review source snapshot
+on:
+  push:
+    branches: [evaluation/newcomer-live-2026-12-07]
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Preserve pinned source for local offline interviews
+        run: git archive --format=zip HEAD -o newcomer-source.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: newcomer-source
+          path: newcomer-source.zip
