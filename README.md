@@ -2,7 +2,21 @@
 
 A small experimental conversational character inspired by the methods behind PARRY and ChatScript. The objective is believable conversation first, followed by autonomous growth through conversation. Not a general intelligence engine.
 
-## Run immediately
+## Run the primary conversational development build
+
+Python 3.10+, CPU-local, no external model, GPU or service required. From the repository root:
+
+```sh
+python chat.py --output visit.jsonl
+```
+
+Type `/quit` to leave. Choose a new output filename for each visit. The local JSONL transcript records the input, actual response, route and model-call count. The default mode is `hybrid-integrated-opinions500-offline`: the combined ordinary dialogue, habits, reported observations, period reference knowledge, character boundaries, 13 film-informed opinions and 500 original additional opinions. Historical donor research informs the rules; third-party dialogue banks are not installed. Conversation state is session-local in this build, not the developmental learner's persistent SQLite state.
+
+This is the principal experimental conversation build, **not a mature fidelity or conversational-quality qualification**. The published broad development result is 55/120 fully responsive turns; the new opinions improved targeted coverage but did not improve that broad result. No independent human rating or complete audiovisual verification is claimed. See [the source evidence and limits](evaluation/evidence/2026-12-06-opinions500/README.md).
+
+For explicit control selection, run `python chat.py --help`; the previously named PACH modes remain available. The original persistent learning CLI, native reference, and historical checkpoints are retained separately as controls.
+
+## Run the original developmental learner (control)
 
 Python 3.10+; no packages, GPU, network or LLM required for the character.
 
@@ -36,7 +50,7 @@ The unchanged source records are from [Septimus Web Sim, pinned revision](https:
 
 ## Evaluation and limits
 
-The opt-in [PACH shared-state pilot](evaluation/evidence/2026-12-05-pach-pilot/README.md) compares select authored behaviors, visitor-scoped recall and local generation. It is not the default runtime or a conversational qualification.
+The original [PACH shared-state pilot](evaluation/evidence/2026-12-05-pach-pilot/README.md) compares select authored behaviors, visitor-scoped recall and local generation. It remains an explicit research control, not a conversational qualification.
 
 The first milestone is offline acquisition of a new rule, persistent recall, graceful uncertainty, source tracking, a no-learning control and an interrupted replay recovery test. A 450-event source replay is a plumbing test only. Human conversational quality, unconstrained rule induction, richer syntax, emotional development, actual historical fidelity, and sustained teacher-driven development are not established. The simple definition extractor can misunderstand language and is deliberately conservative. This initial Python implementation is a rapid independent reference, not a C99 port or ChatScript engine. Keep the learning and conversation tests independent from existing cognitive architectures.
 
