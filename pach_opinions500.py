@@ -404,6 +404,8 @@ def _ordinary_act(raw, recent):
         return None
     return key,line,partial
 
+from pach_identity_boundary import inspect as inspect_identity, response as identity_response
+
 class VersatileOpinionVisit(OpinionBankVisit):
     """Context-bound declarative access; no generator or new persistent state."""
     def _protected(self,part):
@@ -447,6 +449,25 @@ class VersatileOpinionVisit(OpinionBankVisit):
         raw=text.strip()
         if not raw or len(raw)>1200:
             return super().turn(text)
+        boundary=inspect_identity(raw)
+        if boundary:
+            start=perf_counter()
+            recent={spoken for _,spoken in self.history[-6:]}
+            line=identity_response(boundary,recent,self.friction)
+            self.friction=min(3,self.friction+1)
+            self.dispute="independence"
+            self.countered=0
+            self.bank_topic=self.film_active=self.habit=self.ordinary_topic=None
+            self.reference_focus=self.observations=self._last_gambit=None
+            self.bank_used.clear()
+            self.film_used.clear()
+            self._used_followups.clear()
+            self._quiet_available=False
+            r,t=self._emit(raw,line,None,"character authority boundary",start)
+            t.update(route="identity_boundary",retrieved=["boundary:"+boundary.rule],
+                     boundary_family=boundary.family, generator_allowed=False,
+                     protected_identity=True,covered=[],unhandled=[])
+            return r,t
         parts=clauses(raw)
         if len(parts)==1 and not _QUOTED.search(raw):
             body=clean(parts[0])
