@@ -139,7 +139,12 @@ class NarrativeMixin:
         raw = text.strip()
         pending, self.narrative_pending = self.narrative_pending, None
         reply, trace = super().turn(text)
-        if trace.get("route") != "repair" or trace.get("calls") != 0:
+        previous_route = trace.get("route")
+        contextual = (pending is not None and specific_reaction(pending.key, normal(raw)) is not None)
+        # A generic ordinary affect reaction can be refined by an exact,
+        # current narrative subtype. Other successful routes retain precedence.
+        if trace.get("calls") != 0 or not (previous_route == "repair" or
+                (previous_route == "ordinary_reaction" and contextual)):
             return reply, trace
         if not self.history or self.history[-1] != (raw, reply):
             return reply, trace
@@ -154,7 +159,7 @@ class NarrativeMixin:
         if stage == 1:
             self.narrative_pending = selected
         reaction = specific_reaction(selected.key, normal(raw)) if stage == 2 else None
-        trace.update(route="visitor_narrative", superseded_route="repair",
+        trace.update(route="visitor_narrative", superseded_route=previous_route,
                      reason="bounded visitor-reported narrative frame",
                      retrieved=["narrative:" + selected.key],
                      narrative_stage=stage, narrative_provenance="visitor report",
