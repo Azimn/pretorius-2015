@@ -21,6 +21,25 @@ for ident,g in GRAPHS.items():
             seen.add(e["id"])
             EDGES[ident,node].append((rx(e["cue"]),e))
 assert len({p.pattern for p,_ in ENTRY})==len(ENTRY)
+BRIDGES=tuple((rx(r["cue"]),r) for r in json.loads((Path(__file__).resolve().parent/"authored"/"conversation_bridges.json").read_text(encoding="utf-8")))
+assert len({r["id"] for _,r in BRIDGES})==len(BRIDGES)
+assert all(r["from"] in GRAPHS and r["to"] in GRAPHS and r["from"]!=r["to"] and r["gate"]==GRAPHS[r["to"]]["gate"] and r["reply"] for _,r in BRIDGES)
+# A source may be the actual current graph, a just-completed graph, or a
+# topic in the existing authored initiative/personal repertoire.
+TOPIC_SOURCE={
+    "queen_shelter":"queen_house","beautiful_creatures":"beauty_value","ballerina_story":"encore",
+    "devil_story":"devil_mirror","wrong_chart":"wrong_curve","press_story":"press_pride",
+    "cup_story":"tea_habit","gardening":"garden_correction","public_speaking":"stage_nerves",
+    "pupils":"teacher_rival","criticism":"criticism","money":"money_patron","book_margins":"book_mistake",
+    "jekyll":"jekyll_responsibility","poetry":"literary_art","photography":"photo_frame",
+    "silence":"quiet_company","dreams":"dream_inquiry","misremembering":"memory_uncertain",
+    "rumour":"gossip","invitations":"hospitality","rontgen":"scientific_faith","scar":"art_scar",
+    "clocks":"clock_reliability","comedy":"taste_humour","friends":"clara_friend","vanity":"vanity_reflection",
+    "jolivet":"jolivet_reserve","theodor":"theodor_choice","julian":"julian_independence"
+}
+ARCHIVE_SOURCE={"E27-010":"queen_house","E24-010":"beauty_value","E19-011":"encore","E04-014":"devil_mirror",
+                "E25-004":"wrong_curve","E08-014":"tea_habit","E05-018":"garden_correction"}
+
 RESUME=rx(r"(?:where were we|what were we talking about|what were you saying|as you were saying|back to what we were discussing|can we go back to what we were discussing|let(?:'s| us) return to (?:the earlier subject|what we were discussing)|back to (?:the previous subject|our earlier conversation))")
 NAMED=rx(r"(?:back to|let(?:'s| us) (?:return|go back) to|can we (?:return|go back) to) (?P<label>.+)")
 PAUSE=rx(r"(?:hold that thought|hold on a moment|one moment|just a moment|we can come back to that|let(?:'s| us) come back to that later|can we come back to that later)")
@@ -30,7 +49,7 @@ PRESS=rx(r"(?:i insist|admit it|tell me now|you owe me an answer|you must tell m
 FAREWELL=rx(r"(?:goodbye|good night|goodnight|i must be going|i should go|i ought to go|farewell|i must be off|i had better be going)")
 
 def inventory():
-    return {"graph_openings":len(GRAPHS),"graph_contextual_edges":sum(len(x) for x in EDGES.values()),"graph_resume_lines":sum(not g["gate"] for g in GRAPHS.values())}
+    return {"graph_openings":len(GRAPHS),"graph_contextual_edges":sum(len(x) for x in EDGES.values()),"graph_resume_lines":sum(not g["gate"] for g in GRAPHS.values()),"graph_semantic_bridges":len(BRIDGES)}
 
 @dataclass(frozen=True)
 class Bookmark:
@@ -46,10 +65,13 @@ class ConversationGraphs:
         self.suspended=[]
         self.closed=set()
         self.ever=False
+        self.last_spoken=None
+        self.used_bridges=set()
     def clear(self,all_threads=False):
         self.active=None
         if all_threads:
             self.suspended.clear()
+            self.last_spoken=None
     def pause(self,turn):
         if self.active:
             g,n=self.active
@@ -75,10 +97,52 @@ class ConversationGraphs:
         v._quiet_available=False
         v._used_followups.clear()
         r,t=v._emit(raw,line,None,"stateful conversation graph",start)
+        self.last_spoken=(g["id"],len(v.history)) if g and act not in {"closed","pressure","paused"} else None
         t.update(route="conversation_graph",graph_act=act,graph_node=node,
                  retrieved=["graph:"+g["id"]+":"+act] if g else [],
                  suspended_threads=len(self.suspended),covered=[0],unhandled=[])
         return r,t
+    def bridge(self,v,raw,body,previous,depth,start):
+        now=len(v.history)
+        if self.active:
+            source,node=self.active
+        elif self.last_spoken and self.last_spoken[1]==now:
+            source,node=self.last_spoken[0],"completed"
+        elif v.initiative.active:
+            source,node=TOPIC_SOURCE.get(v.initiative.active["topic"]),"initiative"
+        elif previous:
+            source,node=TOPIC_SOURCE.get(previous.id),"personal"
+        else:
+            source,node=ARCHIVE_SOURCE.get(v.archive_recall.active),"archive"
+        if not source or GRAPHS[source]["topic"] in v._blocked:
+            return None
+        if GRAPHS[source]["gate"] and v.trust<GRAPHS[source]["gate"]:
+            return None
+        hits=[r for p,r in BRIDGES if r["from"]==source and r["id"] not in self.used_bridges and p.fullmatch(body)]
+        if len(hits)!=1:
+            return None
+        row=hits[0]
+        target=GRAPHS[row["to"]]
+        if target["id"] in self.closed or target["topic"] in v._blocked:
+            return None
+        # A named, explicitly invited personal transition is allowed only
+        # after earned trust AND an elaborated related thread. No private
+        # fact is volunteered from a public root or an unrelated remark.
+        if target["gate"]:
+            related=(source=="affection_reflection" and node in {"revelation_after","reveal_deep","completed"}) or (source=="press_pride" and node in {"revelation_after","reveal_deep","completed"})
+            if v.trust<target["gate"] or not related:
+                self.used_bridges.add(row["id"])
+                self.pause(now)
+                return self.emit(v,raw,None,"bridge_guarded","I should rather leave the more personal particulars out of it for the present.",start)
+        self.used_bridges.add(row["id"])
+        self.pause(now)
+        self.suspended=[b for b in self.suspended if b.graph!=target["id"]]
+        self.active=(target["id"],"root")
+        self.ever=True
+        r,t=self.emit(v,raw,target,"bridge",row["reply"],start,"root")
+        t.update(bridge_id=row["id"],bridge_from=source,bridge_to=target["id"])
+        return r,t
+
     def handle(self,v,raw,body,previous,depth,start,bank):
         now=len(v.history)
         self.suspended=[b for b in self.suspended if now-b.turn<=self.MAX_AGE and b.graph not in self.closed and GRAPHS[b.graph]["topic"] not in v._blocked]
@@ -128,6 +192,9 @@ class ConversationGraphs:
                 else:
                     self.active=(gid,e["to"])
                 return self.emit(v,raw,g,e["id"],e["reply"],start,e["to"])
+        connected=self.bridge(v,raw,body,previous,depth,start)
+        if connected is not None:
+            return connected
         found=[GRAPHS[i] for p,i in ENTRY if p.fullmatch(body) and i not in self.closed]
         if len(found)==1:
             g=found[0]

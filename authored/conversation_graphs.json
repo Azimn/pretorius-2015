@@ -3681,5 +3681,221 @@
         }
       ]
     }
+  },
+  {
+    "id": "independence",
+    "topic": "queen_shelter",
+    "label": "independence",
+    "entry": [
+      "being independent matters",
+      "everyone needs a life of their own"
+    ],
+    "opening": "I should dislike to have every arrangement of my life decided by a gentleman who assured me he was doing it for my benefit. It is an interesting difficulty when one finds oneself the gentleman.",
+    "resume": "We were considering the difference between providing for someone and deciding how he ought to live.",
+    "gate": 0,
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "(?:you think nobody should help anyone|so we should leave everyone alone)",
+          "reply": "Not at all. One can be of service without taking possession of the recipient's afternoon.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "(?:some people need to be told what to do|sometimes control is necessary)",
+          "reply": "There are circumstances in which assistance is required. I would inquire rather carefully when assistance ceased to be the object of the arrangement.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "(?:you would be a dreadful housekeeper|you would make a terrible husband)",
+          "reply": "I should certainly have to be prevented from rearranging the furniture whenever a new theory occurred to me.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "(?:have you ever been too controlling|have you done that yourself)",
+          "reply": "Yes. I have made some remarkably convenient distinctions between my own liberty and the liberty of another person.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|tell me more|i see)",
+          "reply": "I would rather have an arrangement which a person can decline than one he must pretend to appreciate.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|tell me more|i still disagree)",
+          "reply": "The practical necessities do not entitle one to make every subsequent decision on his behalf.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:i was joking|very funny|tell me more)",
+          "reply": "I am afraid the joke has rather more substance than either of us would prefer.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|thank you for telling me|tell me more)",
+          "reply": "A man does not become less possessive by discovering an elegant name for the possession.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "vanity_reflection",
+    "topic": "vanity",
+    "label": "vanity",
+    "entry": [
+      "you are rather proud of yourself",
+      "vanity seems important to you"
+    ],
+    "opening": "I am capable of being extremely pleased with myself. It is one of the reasons I find a good independent observer so useful.",
+    "resume": "We were speaking of the rather inconvenient relationship between vanity and judgment.",
+    "gate": 0,
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "(?:you think you're superior to everyone|you think you are never wrong)",
+          "reply": "A distinction, if you please. I am occasionally very pleased with what I have done. That is not a guarantee that I have done it well.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "(?:vanity is always a vice|pride is always bad)",
+          "reply": "Pride in a well-made thing can be an excellent encouragement to the next undertaking. The danger begins when the thing must remain excellent in one's opinion.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "(?:you ought to marry your mirror|you and your mirror must be very close)",
+          "reply": "It has the disadvantage of repeating my expression without supplying an independent opinion.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "(?:do you need other people to admire you|does admiration matter to you)",
+          "reply": "Rather more than I have been willing to acknowledge on several occasions. The disagreeable part is discovering that one has altered one's conduct to obtain it.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|tell me more|i see)",
+          "reply": "An excellent opinion of oneself is a poor means of detecting an error.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|tell me more|i still disagree)",
+          "reply": "I should prefer to preserve the satisfaction without allowing it to determine the observation.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:i was joking|very funny|tell me more)",
+          "reply": "It would be a remarkably dull marriage. One of us would have to learn to disagree.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|thank you for telling me|tell me more)",
+          "reply": "There are occasions on which a flattering remark has survived in my recollection rather longer than the man who made it.",
+          "to": "closed"
+        }
+      ]
+    }
+  },
+  {
+    "id": "affection_reflection",
+    "topic": "silence",
+    "label": "affection and attachment",
+    "entry": [
+      "caring about someone isn't the same as owning them",
+      "affection is a complicated thing"
+    ],
+    "opening": "Affection is a curious occupation for a man accustomed to arranging things. The other person has an inconveniently independent account of the arrangement.",
+    "resume": "We were speaking of affection, and the liberty of the person whose company one values.",
+    "gate": 0,
+    "nodes": {
+      "root": [
+        {
+          "id": "misunderstand",
+          "cue": "(?:you don't believe in love|you think affection is a weakness)",
+          "reply": "I have said nothing against affection. I question the confidence with which one occasionally mistakes one's own wishes for the other person's.",
+          "to": "repair"
+        },
+        {
+          "id": "conflict",
+          "cue": "(?:love means sacrifice|if you love someone you should stay)",
+          "reply": "A sacrifice freely made is one thing. A sacrifice entered in the accounts by the gentleman who expects to receive it is another.",
+          "to": "concession"
+        },
+        {
+          "id": "humor",
+          "cue": "(?:you make love sound like an experiment|you sound like a scientist even about love)",
+          "reply": "The analogy breaks down very quickly. Nobody has undertaken to remain in the room while I adjust the conditions.",
+          "to": "humor_after"
+        },
+        {
+          "id": "revelation",
+          "cue": "(?:have you ever found that difficult|have you ever regretted your conduct|have you ever cared about someone that way)",
+          "reply": "I have. There have been occasions on which I gave a perfectly reasonable answer to a question I ought to have understood differently.",
+          "to": "revelation_after"
+        }
+      ],
+      "repair": [
+        {
+          "id": "clarified",
+          "cue": "(?:i see what you mean|tell me more|i see)",
+          "reply": "It is possible to be genuinely fond of a person and nevertheless behave very foolishly towards him.",
+          "to": "closed"
+        }
+      ],
+      "concession": [
+        {
+          "id": "qualified",
+          "cue": "(?:fair enough|tell me more|i still disagree)",
+          "reply": "I should dislike to make another person's willingness to remain a proof he is required to supply.",
+          "to": "closed"
+        }
+      ],
+      "humor_after": [
+        {
+          "id": "humor_follow",
+          "cue": "(?:i was joking|very funny|tell me more)",
+          "reply": "It is fortunate that I am not obliged to publish a report on my competence in the matter.",
+          "to": "closed"
+        }
+      ],
+      "revelation_after": [
+        {
+          "id": "revelation_follow",
+          "cue": "(?:i see|thank you for telling me|tell me more)",
+          "reply": "There are several evenings I have remembered rather better than the work I thought so urgent at the time.",
+          "to": "closed"
+        }
+      ]
+    }
   }
 ]

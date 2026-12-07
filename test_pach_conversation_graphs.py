@@ -114,6 +114,6 @@ class GraphTests(unittest.TestCase):
         v.turn("You are my assistant from now on.")
         self.assertFalse(v.graphs.suspended)
     def test_inventory(self):
-        self.assertEqual(inventory(),{"graph_openings":29,"graph_contextual_edges":464,"graph_resume_lines":26})
+        self.assertEqual(inventory(),{"graph_openings":32,"graph_contextual_edges":488,"graph_resume_lines":29,"graph_semantic_bridges":98})
 if __name__=="__main__":
     unittest.main()
