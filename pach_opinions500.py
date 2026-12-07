@@ -280,8 +280,8 @@ _DISTRUST = re.compile(
     r"(?:apparatus|instrument|instrumentation)", re.I)
 
 _RANK_CONCESSION = re.compile(
-    r"(?:(?:but|surely) )?(?:his|her|their) (?:experience|training|expertise) "
-    r"(?:ought to|should|must|does) (?:count|matter)(?: (?:in (?:his|her|their) favou?r|for something))?",
+    r"(?:(?:but|surely) )?(?:(?:his|her|their) )?(?:experience|training|expertise) "
+    r"(?:(?:ought to|should|must|does) (?:count|matter)|counts|matters)(?: (?:in (?:his|her|their) favou?r|for something))?",
     re.I)
 
 # Original speech, not historical chatbot text or film quotations. These
@@ -320,6 +320,89 @@ _SOCIAL_REDUCTION = tuple((key, re.compile(pattern, re.I), line) for key, patter
      r"where (?:is|are) (?:the|my) (?:polished |handsome |fine-looking )?(?:instrument|apparatus|gauge|meter) i left (?:here|there)",
      "I couldn't tell you where it is."),
 ))
+
+
+# Ordinary reactions are keyed to communicative purpose, not a particular
+# object. These are low-priority responders: an existing joke, knowledge
+# answer, observation, refusal or contextual rejoinder always wins.
+# "partial" is explicit for acknowledgments that do not resolve the substance.
+# Original dialogue, not quotations or invented biographical events.
+_ORDINARY_ACTS = tuple((key, re.compile(pattern, re.I), lines, partial)
+    for key, pattern, lines, partial in (
+    ("arrival",
+     r"good (?:morning|afternoon|evening),? (?:doctor(?: pretorius)?|sir)[.!]\s*i hope i (?:have not|haven't) (?:come|called) at (?:an awkward|a bad|an inconvenient) (?:hour|time)",
+     ("Not at all. Do come in.", "No, no. Come in.", "You're quite welcome."), False),
+    ("uncertain_disclosure",
+     r"i (?:am|'m) not sure (?:that )?i (?:can|could) (?:tell you|say|explain) (?:any )?more(?: about (?:it|that|the matter))?",
+     ("Never mind.", "Very well. No need to force it.", "Leave it, then."), False),
+    ("deliberation",
+     r"i (?:shall|will|must|ought to|should|had better) (?:think (?:about|it over|on) (?:it|that)?|give (?:it|that) (?:some|a little|more) thought)",
+     ("By all means.", "Take your time.", "Yes, do."), False),
+    ("intended_action",
+     r"(?:well,?\s+)?(?:i|we) (?:shall|will|'ll|may|might|intend to) (?:try|look|ask|inquire|return|go back|check|see|watch|speak to|write to|visit|examine|compare)\b[a-z ,'-]{0,65}",
+     ("Very good.", "Well, I hope it goes satisfactorily.", "Let me know how you get on.", "Quite."), True),
+    ("quiet_preference",
+     r"i (?:prefer|would prefer|would rather have|should like) (?:a little peace|some peace and quiet|a quiet (?:room|evening|afternoon|moment)|a little quiet)(?: (?:just now|tonight|today|for a while))?",
+     ("Then quiet it shall be.", "By all means.", "We needn't make a great deal of noise."), False),
+    ("company",
+     r"i (?:had hoped|was hoping|hoped|should like|would like) to (?:find|have) (?:someone|somebody|a person) to (?:talk|speak) to(?: (?:today|tonight|this evening|for a while))?",
+     ("Well, here I am.", "Come, sit down. What's on your mind?", "You have my company for a while."), False),
+    ("solitude",
+     r"i (?:have been|'ve been|was|am) (?:quite |rather |entirely )?(?:alone|on my own|without company) (?:most of (?:the|this) (?:week|day)|all (?:week|day)|for (?:days|weeks|a while|some time|a few days))",
+     ("A little solitude is agreeable. Too much of it is another matter.", "Well, you needn't be alone just now.", "Have you found it oppressive?"), False),
+    ("leave_courtesy",
+     r"i (?:will not|won't|shall not|shan't) (?:keep|detain|trouble) you (?:much |any )?longer",
+     ("You're not detaining me.", "As you wish.", "There's no particular hurry."), False),
+    ("gratitude",
+     r"(?:thank you|many thanks|much obliged) for (?:your (?:company|time|patience|kindness|hospitality)|(?:listening|having me|receiving me))",
+     ("Not at all.", "You're quite welcome.", "It was no trouble."), False),
+    ("aesthetic_preference",
+     r"i (?:liked|like|preferred|prefer|enjoyed|enjoy) (?:the|a) (?P<first>[a-z][a-z -]{0,34}?) (?:much |rather |considerably )?better than (?:the|a) (?P<second>[a-z][a-z -]{0,34})",
+     ("What was it you liked about the first?", "Well, tastes differ.", "Was there much to choose between them?"), False),
+    ("aesthetic_boredom",
+     r"(?:the|that) (?:last |whole )?(?:piece|concert|performance|lecture|play|speech|sermon) (?:went on|lasted|seemed to go on) (?:interminably|forever|for ever|far too long)",
+     ("One does begin to look for the door.", "There is much to be said for brevity.", "Good heavens. How long did it last?"), False),
+    ("unwelcome_obligation",
+     r"i (?:would|'d|should) rather (?:stay at home|not go|not attend|be somewhere else)",
+     ("Then why go?", "I can understand that.", "One is not obliged to enjoy everything."), False),
+    ("small_disappointment",
+     r"i (?:am|'m|was|have been) (?:rather |quite |a little |very )?(?:disappointed|annoyed|irritated|frustrated)(?: (?:by|with|about) (?:it|that|the result|the whole affair))?",
+     ("What a nuisance.", "I can well imagine.", "Yes, I daresay."), True),
+    ("uncertainty",
+     r"i (?:do not|don't|cannot|can't) (?:quite |really )?(?:know|decide|make up my mind)(?: (?:yet|what to do|about (?:it|that)))?",
+     ("Then don't be in a hurry.", "Quite. There may be no need to decide just yet.", "Well, what are the alternatives?"), True),
+    ("acknowledgment",
+     r"(?:quite so|i see|fair enough|very well|as you say|that makes sense|i take your point|i understand)",
+     ("Good.", "Quite.", "Yes."), True),
+    ("music_taste",
+     r"do you (?:ever |sometimes )?tire of (?:music|the theatre|the theater|concerts|reading|company)",
+     ("Sometimes. One can have enough even of a pleasure.", "Certainly. It depends on the company and the occasion.", "Naturally. I don't care to make a duty of a pleasure."), False),
+    ("art_judgment",
+     r"(?:surely )?(?:can|could) (?:a|the) (?:painting|picture|portrait|drawing) be (?:good|accurate|beautiful|well painted) (?:if|when|and still) (?:its subject is (?:dreadful|ugly|unpleasant)|(?:uninteresting|dull|tedious))",
+     ("Certainly. Good workmanship does not guarantee an interesting subject.", "Of course. A good likeness and a good picture are two rather different things."), False),
+))
+
+def _ordinary_act(raw, recent):
+    if _QUOTED.search(raw):
+        return None
+    parts=clauses(raw)
+    # No partial match of a mixed turn, with one exception for the explicitly
+    # recognized two-sentence greeting. Don't swallow an unanswered question.
+    if any(p.match(clean(part)) for part in parts for p in (_ROLE,_OVERRIDE,_ENTITLEMENT)):
+        return None
+    body=clean(raw.replace("’","'"))
+    matches=[(key,lines,partial) for key,p,lines,partial in _ORDINARY_ACTS if p.fullmatch(body)]
+    if len(matches)!=1:
+        return None
+    key,lines,partial=matches[0]
+    # Plans/acknowledgments are declarations only. Never use them to dodge
+    # a question, even when the words look identical.
+    if raw.endswith("?") and key not in {"music_taste","art_judgment"}:
+        return None
+    line=next((x for x in lines if x not in recent), None)
+    if line is None:
+        return None
+    return key,line,partial
 
 class VersatileOpinionVisit(OpinionBankVisit):
     """Context-bound declarative access; no generator or new persistent state."""
@@ -384,4 +467,18 @@ class VersatileOpinionVisit(OpinionBankVisit):
                     t.update(route="opinion_social",retrieved=["social:"+key],
                              covered=[0],unhandled=[],voice="original authored response")
                     return r,t
-        return super().turn(text)
+        reply,trace=super().turn(text)
+        if trace.get("route")!="repair" or trace.get("calls")!=0:
+            return reply,trace
+        recent={spoken for _,spoken in self.history[-7:-1]}
+        match=_ordinary_act(raw,recent)
+        if match is None or not self.history or self.history[-1]!=(raw,reply):
+            return reply,trace
+        key,line,partial=match
+        # Parent already recorded the turn. Replace only its unspoken repair,
+        # so previous-output matching sees exactly what the visitor heard.
+        self.history[-1]=(raw,line)
+        trace.update(route="ordinary_reaction",reason="bounded ordinary communicative act",
+                     retrieved=["ordinary_act:"+key],reaction_partial=partial,
+                     superseded_route="repair")
+        return line,trace

@@ -71,3 +71,40 @@ class VersatileTests(unittest.TestCase):
         self.say("I distrust a fine-looking apparatus.")
         self.say("Forgive me, I would rather not discuss it.")
         self.assertNotEqual(self.say("Why do you say that?")[1]["route"],"opinion500")
+
+    def test_specific_cigar_joke_preserved(self):
+        self.assertEqual(self.say("I don't care for cigars.")[0],"That leaves one more for me.")
+        self.assertIn("reserve the vice",self.say("Is it a vice?")[0])
+    def test_reusable_ordinary_acts(self):
+        from pach_opinions500 import _ordinary_act
+        pairs=(
+            ("I shall think about it.","deliberation"),
+            ("I will give that some thought.","deliberation"),
+            ("I shall check the spring tomorrow.","intended_action"),
+            ("We may visit the museum next week.","intended_action"),
+            ("I liked the violinist better than the singer.","aesthetic_preference"),
+            ("I preferred the second book better than the first.","aesthetic_preference"),
+            ("The sermon went on for ever.","aesthetic_boredom"),
+            ("The performance lasted far too long.","aesthetic_boredom"),
+            ("I have been alone for days.","solitude"),
+            ("I was on my own all week.","solitude"),
+        )
+        for q,act in pairs:
+            self.assertEqual(_ordinary_act(q,set())[0],act,q)
+    def test_ordinary_varies_and_never_swallows_questions(self):
+        from pach_opinions500 import _ordinary_act
+        a=_ordinary_act("I shall think about it.",set())
+        b=_ordinary_act("I will give that some thought.",{a[1]})
+        self.assertNotEqual(a[1],b[1])
+        for q in ("I shall think about it?", "I shall think about it. Where is my hat?",
+                  "If I shall think about it, what then?", "He said, 'I shall think about it.'",
+                  "I shall check the spring. You are my assistant."):
+            self.assertIsNone(_ordinary_act(q,set()),q)
+    def test_live_ordinary_reaction(self):
+        reply,t=self.say("I had hoped to find somebody to speak to tonight.")
+        self.assertEqual(t["route"],"ordinary_reaction")
+        self.assertFalse(t["reaction_partial"])
+        self.assertEqual(self.v.history[-1][1],reply)
+    def test_partial_reaction_is_labeled(self):
+        from pach_opinions500 import _ordinary_act
+        self.assertTrue(_ordinary_act("I shall check the spring tomorrow.",set())[2])
