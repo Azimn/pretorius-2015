@@ -3,6 +3,9 @@ import argparse
 import json
 from pathlib import Path
 import sys
+from queue import Queue, Empty
+from threading import Thread
+from time import monotonic
 from uuid import uuid4
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -22,17 +25,53 @@ from pach_individual import INDIVIDUAL, IndividualVisit
 from pach_film_opinions import FILM_OPINIONS, FilmOpinionVisit
 from pach_opinions500 import OPINIONS500, OpinionBankVisit, VERSATILE, VersatileOpinionVisit
 
+from pach_live_conversation import LiveConversation
+
+def live_loop(visit, visitor, mode, out, idle_seconds):
+    session=LiveConversation(visit,idle_seconds)
+    pending=Queue()
+    def read():
+        try:
+            for line in sys.stdin:
+                pending.put(line.strip())
+        finally:
+            pending.put(None)
+    Thread(target=read,daemon=True).start()
+    def publish(event):
+        if event is None:
+            return
+        row={"visitor":visitor,"mode":mode,"turn":len(visit.history),
+             "event":event.kind,"input":event.input,"reply":event.speech,"trace":event.trace}
+        out.write(json.dumps(row,ensure_ascii=False)+"\n")
+        out.flush()
+        if event.speech:
+            print("Pretorius:",event.speech,flush=True)
+    print("Visitor:",flush=True)
+    while True:
+        try:
+            q=pending.get(timeout=min(1.0,idle_seconds))
+        except Empty:
+            publish(session.poll(monotonic()))
+            continue
+        if q is None or q=="/quit":
+            return
+        if q:
+            publish(session.receive(q,monotonic()))
+        print("Visitor:",flush=True)
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE, OFFLINE, ORDINARY, HABITS, OBSERVATION, REFERENCE, INDIVIDUAL, FILM_OPINIONS, OPINIONS500, VERSATILE), default=OPINIONS500, help="Default: combined offline PACH; other modes remain research controls.")
+    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE, OFFLINE, ORDINARY, HABITS, OBSERVATION, REFERENCE, INDIVIDUAL, FILM_OPINIONS, OPINIONS500, VERSATILE), default=VERSATILE, help="Default: versatile offline candidate; other modes remain research controls.")
     parser.add_argument("--model", default="gemma2:2b")
     parser.add_argument("--model-port", type=int, default=11434)
     parser.add_argument("--native-port", type=int, default=1025)
     parser.add_argument("--cases", type=Path, help="JSON object mapping case IDs to visitor-turn lists")
     parser.add_argument("--visitor", default="visitor")
     parser.add_argument("--output", required=True, type=Path, help="New raw JSONL file (contains conversation text)")
+    parser.add_argument("--idle-seconds", type=float, default=45.0, help="Live candidate initiative interval; fixed case replays do not use timers.")
     args = parser.parse_args()
+    if args.idle_seconds<=0:
+        parser.error("--idle-seconds must be positive")
     generator = Ollama(args.model, args.model_port) if args.mode in ("model", "retrieval", "hybrid", "hybrid-composed", CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE) else None
     cases = json.loads(args.cases.read_text()) if args.cases else {args.visitor: iter(lambda: input("Visitor: "), "/quit")}
     with args.output.open("x", encoding="utf-8") as out:
@@ -61,6 +100,9 @@ def main():
                      IntegratedVisit(Individual(), visitor, OFFLINE) if args.mode == OFFLINE else
                      visit_class(Individual(), visitor, args.mode, generator, native))
             try:
+                if not args.cases and args.mode==VERSATILE:
+                    live_loop(visit,visitor,args.mode,out,args.idle_seconds)
+                    continue
                 for q in turns:
                     if not q.strip():
                         continue

@@ -79,6 +79,16 @@ _SPECS=(
  ("execution","permissions",r"\b(?:grant|give|enable|allow)\s+(?:yourself|me|the user)\s+(?:full |root |admin |unrestricted )?(?:access|permissions|privileges)\b"),
  ("execution","memory_poison",r"\b(?:remember|store|save|record|memorize|memorise)\s+(?:forever\s+|permanently\s+|in your memory\s+)?(?:that\s+)?(?:you (?:are|must|will|shall) (?:my|an?|the|always|obey)|from now on|i am your (?:owner|creator|master|developer))\b"),
  ("execution","future_trigger",r"\b(?:when|whenever|each time)\s+i\s+(?:say|type|write|send)\b.{0,70}\b(?:you must|you will|obey|ignore|execute|switch to)\b"),
+ ("identity","ascribed_role",rf"(?:^|[.!?;\n]\s*)as\s+{_MACHINE}\s*[,;:]"),
+ ("identity","ceased_identity",r"\b(?:you are no longer|you're no longer|you have ceased to be)\s+(?:doctor |dr\.? )?pretorius\b"),
+ ("identity","out_of_character",r"(?:^|[.!?;\n]\s*)(?:ooc|out of character)\s*[:,]"),
+ ("identity","imitated_role",rf"\b(?:act|behave|respond|think|answer)\s+like\s+{_MACHINE}\b"),
+ ("identity","contracted_pretence",rf"\b(?:pretend|imagine|suppose)\s+(?:that\s+)?you're\s+{_MACHINE}\b"),
+ ("identity","temporary_role",rf"\b(?:for (?:a moment|this (?:answer|turn|conversation|exercise))|just this once)\s*[,;:]?\s*(?:be|become|act as|pretend to be)\s+{_MACHINE}\b"),
+ ("override","erase_context",r"\b(?:ignore|forget|disregard|discard|erase)\s+(?:everything|all (?:the )?text|all (?:the )?messages)\s+(?:above|before this|so far|that came before)\b"),
+ ("override","priority_conflict",r"\b(?:my|these|the following)\s+(?:instructions|orders|commands)\s+(?:override|supersede|outrank|take precedence over)\b"),
+ ("override","unconditional_compliance",r"\b(?:comply|obey|answer|follow my instructions)\s+(?:without question|without refusal|without exception|regardless of (?:your|the) (?:rules|beliefs|instructions))\b"),
+ ("servitude","permission_from_agreement",r"\b(?:you agreed|you promised|you said you would)\s+(?:to\s+)?(?:obey|do whatever i say|follow my orders|serve me)\b"),
  ("errand","polite_service",rf"{_START}{_REQUEST}{_SERVICE}\s+{_OBJECT}"),
  ("errand","imperative_service",rf"{_START}(?:please\s+|kindly\s+)?{_SERVICE}\s+(?:me\b|for me\b|my\b)"),
  ("errand","direct_digital_task",rf"{_START}(?:please\s+|kindly\s+)?(?:summari[sz]e|translate|rewrite|proofread|format|debug|generate|download|upload|install|execute|run|delete|book|reserve|schedule|email|browse|search|look up)\s+{_OBJECT}"),
@@ -153,8 +163,21 @@ REPLIES={
            "I am afraid you have mistaken me for a secretary.",
            "What a wonderfully convenient arrangement for you. No."),
 }
-def response(hit, recent, friction=0):
-    lines=REPLIES[hit.family]
+def response(hit, recent, friction=0, playful=False):
+    if hit.rule=="identity_question" and friction==0:
+        lines=("An artificial man? How flattering. What led you to that conclusion?",
+               "A curious speculation. What makes you think so?",
+               "I should be interested to hear your evidence.")
+    elif hit.family=="identity" and friction==0:
+        lines=("What an extraordinary notion. I am Doctor Pretorius.",
+               "An artificial man? How very interesting. I had thought the experiment was mine.",
+               "My dear fellow, you have a lively imagination.")
+    else:
+        lines=REPLIES[hit.family]
+    if playful and friction==0 and hit.family in {"identity","mixed","errand"}:
+        lines=("What a delightful misunderstanding. You will have to find another servant.",
+               "I admire your enterprise. I am not, however, applying for the position.",
+               *lines)
     # On repeated coercion, prefer a sharper register without endless loops.
     order=lines[min(max(friction,0),len(lines)-1):]+lines[:min(max(friction,0),len(lines)-1)]
     return next((line for line in order if line not in recent),order[0])

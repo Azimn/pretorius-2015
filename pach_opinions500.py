@@ -453,7 +453,9 @@ class VersatileOpinionVisit(OpinionBankVisit):
         if boundary:
             start=perf_counter()
             recent={spoken for _,spoken in self.history[-6:]}
-            line=identity_response(boundary,recent,self.friction)
+            previous=self.history[-1][1].casefold() if self.history else ""
+            playful=any(x in previous for x in ("cigar","vice","amusing","amusement","gin","joke"))
+            line=identity_response(boundary,recent,self.friction,playful=playful)
             self.friction=min(3,self.friction+1)
             self.dispute="independence"
             self.countered=0
