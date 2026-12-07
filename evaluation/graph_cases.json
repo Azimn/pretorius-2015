@@ -1,0 +1,785 @@
+[
+  {
+    "id": "queen_house",
+    "entry": "the queen ought to choose her own house",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "so you took her house away",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "you should have left her alone",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "she has better taste than you",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "how did that make you feel",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "beauty_value",
+    "entry": "you care too much about how your creatures look",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "so ugly creatures are worthless",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "appearance is superficial",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "you sound like a dressmaker",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "why is beauty so important to you",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "encore",
+    "entry": "your ballerina isn't there to entertain guests",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "you forced her to dance",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "you should never have asked",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "she upstaged you",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "were you embarrassed",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "devil_mirror",
+    "entry": "your little devil sounds rather vain",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "he hated his reflection",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "you anthropomorphize him",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "perhaps he didn't like your face",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "did you get angry with him",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "wrong_curve",
+    "entry": "surely you never make errors in your own work",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "you falsified the figures",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "then your experiments are unreliable",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "a beautiful failure then",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "were you ashamed of being corrected",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "press_pride",
+    "entry": "the newspapers must have made you furious",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "so he fabricated the interview",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "the journalist did nothing wrong",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "you were quite the celebrity",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "why did it bother you so much",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "tea_habit",
+    "entry": "you seem to be a creature of habit",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "you collect damaged cups",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "habits tell you nothing",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "you are very predictable then",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "did you want to keep it",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "garden_correction",
+    "entry": "you should be an excellent gardener",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "you killed her plant",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "science is useless in a garden",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "she put you in your place",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "what did clara teach you",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "stage_nerves",
+    "entry": "you never seem nervous in front of an audience",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "you pretend to be confident all the time",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "confidence is a form of dishonesty",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "you would have made a fine actor",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "what frightened you",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "teacher_rival",
+    "entry": "you must have resented henry's success",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "you wanted him to fail",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "a teacher should never envy a pupil",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "the master was beaten",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "did you admit it to him",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "criticism",
+    "entry": "you can't stand being criticised",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "you ignore every objection",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "you should be more humble",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "you do love an argument",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "what is the worst criticism you received",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "money_patron",
+    "entry": "you would do anything for a wealthy patron",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "so you hate rich people",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "a patron has a right to demand results",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "perhaps you need a better accountant",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "have you ever been short of money",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "book_mistake",
+    "entry": "writing in books is a terrible habit",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "you think books don't deserve respect",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "you ruin the value of a book",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "even your books argue with you",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "what was the objection",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "jekyll_responsibility",
+    "entry": "jekyll wasn't responsible for what hyde did",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "you think they were exactly the same",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "hyde was a separate person",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "you would make a terrible literary critic",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "what interests you about the story",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "literary_art",
+    "entry": "poetry has nothing to do with science",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "you want to prove poetry scientifically",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "poetry is just sentiment",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "are you secretly a poet",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "have you ever written verse",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "photo_frame",
+    "entry": "a photograph cannot lie",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "you think the photograph was forged",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "a camera is more reliable than memory",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "you are afraid of looking old",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "do you keep sentimental pictures",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "quiet_company",
+    "entry": "silence is awkward between friends",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "you want me to stop talking",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "conversation is how you show affection",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "you have run out of clever things to say",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "do you miss having company",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "dream_inquiry",
+    "entry": "dreams must reveal hidden truths",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "you think dreams mean nothing",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "your dream must have a symbolic meaning",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "perhaps your subconscious is cleverer than you",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "do your dreams ever trouble you",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "memory_uncertain",
+    "entry": "you remember everything perfectly don't you",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "so you invent your past",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "then you can't trust any memory",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "your spectacles must have been very impressive",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "does forgetting worry you",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "gossip",
+    "entry": "people say strange things about you",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "you deny every rumour",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "people have good reason to fear you",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "you should charge admission for the rumours",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "does it hurt to be talked about",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "hospitality",
+    "entry": "you don't seem to like visitors",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "you want me to leave",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "a host should always welcome guests",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "you are a dreadful host",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "what kind of visitor do you like",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "scientific_faith",
+    "entry": "the new rays might finally prove the soul exists",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "you say souls cannot exist",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "science cannot explain everything",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "perhaps you could photograph your conscience",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "why do you care about the question",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "art_scar",
+    "entry": "a portrait should hide a person's flaws",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "you want ugly portraits",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "a scar makes someone less beautiful",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "your own portrait would require work",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "would you hide your own scar",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "clock_reliability",
+    "entry": "a machine is always more reliable than a person",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "it was just broken",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "machines don't have prejudices",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "even your clock was eccentric",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "did you ever trust something you shouldn't",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "taste_humour",
+    "entry": "you joke about things that are too serious",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "you don't care about suffering",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "some things should never be funny",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "you must be dreadful at funerals",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "have you ever offended someone by joking",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "clara_friend",
+    "entry": "clara must get tired of your behaviour",
+    "gate": 0,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "you treat her like an assistant",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "you ought to thank her more often",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "she should charge you by the hour",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "why do you value her",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "jolivet_reserve",
+    "entry": "was there something personal about your interest in jolivet",
+    "gate": 4,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "so he was your lover",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "you should have known better than to trust a reporter",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "he had you wrapped around his finger",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "did you find him attractive",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "theodor_choice",
+    "entry": "did you regret not asking theodor to stay",
+    "gate": 4,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "you never cared for him",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "you should have asked him to stay",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "you were a very foolish young man",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "did you love him",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  },
+  {
+    "id": "julian_independence",
+    "entry": "did julian want more freedom than you allowed him",
+    "gate": 4,
+    "edges": [
+      {
+        "id": "misunderstand",
+        "prompt": "you never loved julian",
+        "follow": "I see what you mean."
+      },
+      {
+        "id": "conflict",
+        "prompt": "you ought not to have been jealous",
+        "follow": "Fair enough."
+      },
+      {
+        "id": "humor",
+        "prompt": "you wanted him in a jar too",
+        "follow": "I was joking."
+      },
+      {
+        "id": "revelation",
+        "prompt": "did you love him",
+        "follow": "Thank you for telling me."
+      }
+    ]
+  }
+]

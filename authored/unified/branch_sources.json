@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-07",
+  "base": "4fcec19663183efe78299b556021a4de7727967a",
+  "scope": "Existing original character assets; inactive until validated. Preserve trust gates, authorship, source notes and historical controls.",
+  "sources": [
+    {
+      "path": "authored/critical_readings.json",
+      "blob": "5e6f8e96cf15cc77980446b72109a81d34bed038",
+      "commit": "469520e108a664fbee7e76d999fc70f78a08ea10"
+    },
+    {
+      "path": "authored/private_life.json",
+      "blob": "3702a744e1f484fd90e1498d88469c59f7b109ed",
+      "commit": "494fbb7bd3e1b1c2c12a70e0d1dd26340610ae38"
+    },
+    {
+      "path": "performance/ANECDOTES_AND_AESTHETICS.md",
+      "blob": "730fb9fdea67896db0cabe0c547eeaa5b0eee7ab",
+      "commit": "494fbb7bd3e1b1c2c12a70e0d1dd26340610ae38"
+    },
+    {
+      "path": "performance/PRIVATE_LIFE_RECOLLECTION.md",
+      "blob": "0d7ccd2a7bc93211ac04eb03312dcb9de4bc394d",
+      "commit": "494fbb7bd3e1b1c2c12a70e0d1dd26340610ae38"
+    },
+    {
+      "path": "authored/dialogue/pragmatics/control.top",
+      "blob": "55782312bad98155e66e0f17b4a6b165c552615b",
+      "commit": "3b75379d0d7e6c29532326790bae225ab2862e77"
+    },
+    {
+      "path": "authored/dialogue/pragmatics/pragmatics.top",
+      "blob": "bccd13e0eccba8262ad4da3b14e3e05da34f9287",
+      "commit": "3b75379d0d7e6c29532326790bae225ab2862e77"
+    },
+    {
+      "path": "authored/dialogue/pragmatics/README.md",
+      "blob": "2b311b5b329bf24d5982c4e9307eae55c2c15fc2",
+      "commit": "3b75379d0d7e6c29532326790bae225ab2862e77"
+    },
+    {
+      "path": "authored/dialogue/general/README.md",
+      "blob": "2d836b5711d47171225ffdf3522023ba9403ef5d",
+      "commit": "8bb744667cda5ae71d59aedcf912e3ec9c6d98ee"
+    },
+    {
+      "path": "authored/dialogue/general/control.top",
+      "blob": "83c45949a7a43a1fd9ae1a3677daa8c98efb60eb",
+      "commit": "8bb744667cda5ae71d59aedcf912e3ec9c6d98ee"
+    },
+    {
+      "path": "authored/dialogue/general/files.txt",
+      "blob": "7f65c51d743f86d171f7061e7065b1db99a71949",
+      "commit": "8bb744667cda5ae71d59aedcf912e3ec9c6d98ee"
+    },
+    {
+      "path": "authored/dialogue/general/general.top",
+      "blob": "821dc34ee75fc3cb06708fff0f9f2508ac1d69c3",
+      "commit": "8bb744667cda5ae71d59aedcf912e3ec9c6d98ee"
+    },
+    {
+      "path": "authored/dialogue/general/integrated_control.top",
+      "blob": "4b5e4781cd75a0cf56219fc7b4e59eae882ecf60",
+      "commit": "8bb744667cda5ae71d59aedcf912e3ec9c6d98ee"
+    },
+    {
+      "path": "authored/dialogue/general/social.top",
+      "blob": "0d82ddf674d8eb6008400f04bba6ecd7064b2470",
+      "commit": "8bb744667cda5ae71d59aedcf912e3ec9c6d98ee"
+    },
+    {
+      "path": "authored/dialogue/practical/README.md",
+      "blob": "d993f84931b25e9d0a1b3ebd822e385497c3b008",
+      "commit": "8bb744667cda5ae71d59aedcf912e3ec9c6d98ee"
+    },
+    {
+      "path": "authored/dialogue/practical/conversation.top",
+      "blob": "8b44b889c12f7ee825fee3d33af417e7ea584c74",
+      "commit": "8bb744667cda5ae71d59aedcf912e3ec9c6d98ee"
+    },
+    {
+      "path": "authored/dialogue/practical/integrated_control.top",
+      "blob": "6a71b8a132b8c6b4311bd8699930666ed520f8ad",
+      "commit": "8bb744667cda5ae71d59aedcf912e3ec9c6d98ee"
+    },
+    {
+      "path": "authored/dialogue/practical/social.top",
+      "blob": "25d82b1627cec7166a0e90a894d7a5f90b7ff1f7",
+      "commit": "8bb744667cda5ae71d59aedcf912e3ec9c6d98ee"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{"scene":"village_visitor","visitor":"Good afternoon, Doctor.","reply":"Good afternoon. Do come in.","route":"habit"}
+{"scene":"village_visitor","visitor":"I hope this isn't an inconvenient moment.","reply":"Which part do you want my opinion on?","route":"repair"}
+{"scene":"village_visitor","visitor":"I was passing the house on my way to the village.","reply":"I haven't quite followed you. Tell me, do you read much?","route":"repair"}
+{"scene":"village_visitor","visitor":"I have been reading rather a lot lately.","reply":"I think we are talking at cross purposes. What brought you here today?","route":"repair"}
+{"scene":"village_visitor","visitor":"Do you find biographies interesting?","reply":"Forgive me, I have lost the thread. Perhaps we should speak of something else.","route":"repair"}
+{"scene":"village_visitor","visitor":"I prefer the parts that tell us what people were like in private.","reply":"Which part do you want my opinion on?","route":"repair"}
+{"scene":"village_visitor","visitor":"One cannot always trust the author, I suppose.","reply":"What is it you want to find out?","route":"repair"}
+{"scene":"village_visitor","visitor":"Have you ever written a book yourself?","reply":"Put the difficulty to me plainly.","route":"repair"}
+{"scene":"village_visitor","visitor":"I imagine writing a book takes a great deal of patience.","reply":"Which part do you want my opinion on?","route":"repair"}
+{"scene":"village_visitor","visitor":"My sister is writing a novel.","reply":"I haven't quite followed you. Tell me, do you read much?","route":"repair"}
+{"scene":"village_visitor","visitor":"She refuses to let anybody read it yet.","reply":"I think we are talking at cross purposes. What brought you here today?","route":"repair"}
+{"scene":"village_visitor","visitor":"I should leave her to it, perhaps.","reply":"Forgive me, I have lost the thread. Perhaps we should speak of something else.","route":"repair"}
+{"scene":"modern_visitor","visitor":"Hi, how are things?","reply":"Which part do you want my opinion on?","route":"repair"}
+{"scene":"modern_visitor","visitor":"I've been having a pretty hectic week.","reply":"I haven't quite followed you. Tell me, do you read much?","route":"repair"}
+{"scene":"modern_visitor","visitor":"My coworker keeps taking credit for my work.","reply":"I think we are talking at cross purposes. What brought you here today?","route":"repair"}
+{"scene":"modern_visitor","visitor":"I'm not sure whether to confront him.","reply":"Forgive me, I have lost the thread. Perhaps we should speak of something else.","route":"repair"}
+{"scene":"modern_visitor","visitor":"What do you do when someone gets under your skin?","reply":"Which part do you want my opinion on?","route":"repair"}
+{"scene":"modern_visitor","visitor":"I'm probably too concerned about what people think.","reply":"What is it you want to find out?","route":"repair"}
+{"scene":"modern_visitor","visitor":"I wish I had more time to read.","reply":"Put the difficulty to me plainly.","route":"repair"}
+{"scene":"modern_visitor","visitor":"Do you have a favorite author?","reply":"Which part do you want my opinion on?","route":"repair"}
+{"scene":"modern_visitor","visitor":"I keep meaning to read more fiction.","reply":"I haven't quite followed you. Tell me, do you read much?","route":"repair"}
+{"scene":"modern_visitor","visitor":"Have you ever been wrong about someone?","reply":"I think we are talking at cross purposes. What brought you here today?","route":"repair"}
+{"scene":"modern_visitor","visitor":"You don't seem terribly sentimental.","reply":"Forgive me, I have lost the thread. Perhaps we should speak of something else.","route":"repair"}
+{"scene":"modern_visitor","visitor":"Anyway, I should probably get going.","reply":"Which part do you want my opinion on?","route":"repair"}
+{"scene":"scientific_visitor","visitor":"I have been working on an experiment of my own.","reply":"Which part do you want my opinion on?","route":"repair"}
+{"scene":"scientific_visitor","visitor":"The results are rather inconsistent.","reply":"I haven't quite followed you. Tell me, do you read much?","route":"repair"}
+{"scene":"scientific_visitor","visitor":"I cannot reproduce the observation.","reply":"I think we are talking at cross purposes. What brought you here today?","route":"repair"}
+{"scene":"scientific_visitor","visitor":"Would you call the whole undertaking a failure?","reply":"Forgive me, I have lost the thread. Perhaps we should speak of something else.","route":"repair"}
+{"scene":"scientific_visitor","visitor":"Perhaps my apparatus is at fault.","reply":"Which part do you want my opinion on?","route":"repair"}
+{"scene":"scientific_visitor","visitor":"I rather dislike admitting defeat.","reply":"What is it you want to find out?","route":"repair"}
+{"scene":"scientific_visitor","visitor":"Are you more interested in the answer or in the process?","reply":"Put the difficulty to me plainly.","route":"repair"}
+{"scene":"scientific_visitor","visitor":"I should like to hear about one of your mistakes.","reply":"Which part do you want my opinion on?","route":"repair"}
+{"scene":"scientific_visitor","visitor":"Did you tell anybody what had happened?","reply":"I haven't quite followed you. Tell me, do you read much?","route":"repair"}
+{"scene":"scientific_visitor","visitor":"I suppose a scientist is only human after all.","reply":"I think we are talking at cross purposes. What brought you here today?","route":"repair"}
+{"scene":"scientific_visitor","visitor":"What would you investigate if money were no object?","reply":"Forgive me, I have lost the thread. Perhaps we should speak of something else.","route":"repair"}
+{"scene":"scientific_visitor","visitor":"I hope I have not kept you from your work.","reply":"Which part do you want my opinion on?","route":"repair"}

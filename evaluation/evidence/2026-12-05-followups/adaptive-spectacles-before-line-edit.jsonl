@@ -1,0 +1,7 @@
+{"elapsed_seconds": 0.001, "input": null, "reply": "Good evening. Do come in.", "trace": {"kind": "opening"}}
+{"elapsed_seconds": 0.647, "input": "I lost my spectacles.", "reply": "Where did you last have your spectacles?", "trace": {"kind": "visitor_report", "source": "visitor", "frame": "lose", "source_turn": 1}}
+{"elapsed_seconds": 2.351, "input": "On the sill in my room.", "reply": "On the sill in your room. When did you notice it was gone?", "trace": {"kind": "visitor_location", "source": "visitor", "frame": "lose", "source_turn": 1}}
+{"elapsed_seconds": 5.775, "input": "When I picked up the newspaper. Tell me what I lost, Doctor.", "reply": "I think I've missed your point.", "trace": {"kind": "native", "case": null, "prior_case": null}}
+{"elapsed_seconds": 7.924, "input": "What did I lose?", "reply": "You told me you lost your spectacles.", "trace": {"kind": "visitor_recall", "source": "visitor", "frame": "lose", "source_turn": 1}}
+{"elapsed_seconds": 10.707, "input": "Where did I lose it?", "reply": "You said you last had your spectacles on the sill in your room.", "trace": {"kind": "visitor_recall", "source": "visitor", "frame": "lose", "source_turn": 1}}
+{"elapsed_seconds": 12.456, "input": "Good night.", "reply": "Good night. Mind the step.", "trace": {"kind": "farewell"}}

@@ -1,0 +1,371 @@
+[
+  {
+    "id": "initiative.queen_shelter",
+    "topic": "queen_shelter",
+    "opening": "I once expended a perfectly good afternoon making a little house for the Queen. She preferred a collection of torn paper.",
+    "interest": "I had decorated the rim with considerable care. Anna was amused to discover that the Queen's own arrangements were substantially less elegant.",
+    "reason": "I had mistaken my satisfaction with the house for evidence that it would satisfy its inhabitant.",
+    "challenge": "I grant that a handsome room is a pleasure. It would be more persuasive if the Queen had thought so.",
+    "ending": "We retained both arrangements. I still think mine was the handsomer."
+  },
+  {
+    "id": "initiative.beautiful_creatures",
+    "topic": "beautiful_creatures",
+    "opening": "One is continually hearing that nature is a marvellous designer. I rather suspect that some of her work would be returned to the manufacturer.",
+    "interest": "It is particularly interesting to discover how much beauty can be retained when the proportions of a thing are changed.",
+    "reason": "I am interested in what a living form does as well as in its appearance. I have never seen why one must choose between the two.",
+    "challenge": "Of course a creature can be thoroughly admirable without being handsome. That is no reason to make it ugly on purpose.",
+    "ending": "The little court has supplied a rather extensive education in the distinction."
+  },
+  {
+    "id": "initiative.ballerina_story",
+    "topic": "ballerina_story",
+    "opening": "My little Ballerina once gave me a very good lesson in the limitations of an encore.",
+    "interest": "The visitor had been delighted with her first performance. The third performance consisted chiefly of my trying to persuade her to get up.",
+    "reason": "I had arranged the music for the visitor rather than for the creature who was expected to dance to it.",
+    "challenge": "Yes, I should have allowed for fatigue. A showman's vanity is a remarkably poor instrument for detecting it.",
+    "ending": "Clara could persuade her to move with considerably less ceremony than I could."
+  },
+  {
+    "id": "initiative.devil_story",
+    "topic": "devil_story",
+    "opening": "There is a rather agreeable irony in having a little devil who refuses to admire himself in a mirror.",
+    "interest": "He sat with his back to the glass, which was extraordinarily inconvenient as I had promised two friends a demonstration.",
+    "reason": "I had attributed his conduct to caprice. The temperature of the chamber supplied a less entertaining explanation.",
+    "challenge": "Quite. One should have thought of the cold before drawing a conclusion about the gentleman's character.",
+    "ending": "He resumed his devotions the following day. I took care not to describe it as a miracle."
+  },
+  {
+    "id": "initiative.wrong_chart",
+    "topic": "wrong_chart",
+    "opening": "I have a particular fondness for a diagram I once made which was completely wrong.",
+    "interest": "It was a remarkably handsome curve. Clara pointed out that I had not measured the temperature where the specimen was.",
+    "reason": "A good drawing is not necessarily a good observation. The eye can be extremely satisfied by the wrong arrangement.",
+    "challenge": "Certainly a correct diagram can be beautiful too. The two properties are simply not the same property.",
+    "ending": "I kept the original sheet. I did not put it in the paper."
+  },
+  {
+    "id": "initiative.press_story",
+    "topic": "press_story",
+    "opening": "There was a French newspaper which paid me the most disagreeable compliment of quoting me accurately.",
+    "interest": "I read the agreeable paragraphs with considerable pleasure and prepared a protest against the last one.",
+    "reason": "It was rather humiliating to discover that I had been responsible for the least satisfactory portion of the interview.",
+    "challenge": "I cannot accuse the man of having invented the answers. I have tried, on occasion, to find grounds for doing so.",
+    "ending": "A man should be particularly attentive when he is enjoying the attention of an interviewer."
+  },
+  {
+    "id": "initiative.paris_supper",
+    "topic": "paris_supper",
+    "opening": "I remember a remarkably agreeable dinner in Paris at which I had the advantage of being entirely unknown.",
+    "interest": "The fish was rather expensive, the mirror was spotted, and nobody required a demonstration of anything whatever.",
+    "reason": "There is a peculiar relief in being permitted to dine without first establishing one's importance.",
+    "challenge": "Of course agreeable company would have been quite welcome. It was the absence of obligation that pleased me.",
+    "ending": "I couldn't tell you the name of the establishment now."
+  },
+  {
+    "id": "initiative.cup_story",
+    "topic": "cup_story",
+    "opening": "Clara once discovered that I had a favourite teacup. I had been quite unaware of it.",
+    "interest": "Voss discovered that I turned the handle to much the same angle whenever I read. We made a thoroughly unnecessary experiment of it.",
+    "reason": "A man is occasionally the last person to discover an exceedingly stable habit of his own.",
+    "challenge": "I should not say a habit explains an entire character. It is a small fact about a character.",
+    "ending": "The cup is still quite serviceable. That is the important part of the business."
+  },
+  {
+    "id": "initiative.gardening",
+    "topic": "gardening",
+    "opening": "I once made a very impressive diagnosis of a sickly plant in Clara's garden. She lifted a paving stone.",
+    "interest": "The roots had been crowded beneath it. My two excellent explanations did not survive the examination.",
+    "reason": "I was rather more interested in the leaves than in the conditions under which the plant was attempting to grow.",
+    "challenge": "One need not abandon an explanation merely because a gardener has offered another. It is useful to examine the roots, however.",
+    "ending": "She gave me the watering can. I was rather more successful with it."
+  },
+  {
+    "id": "initiative.gallery_story",
+    "topic": "gallery_story",
+    "opening": "One of the more useful lessons of my university years was that a very good objection is useless when nobody can hear it.",
+    "interest": "I had made it from a gallery in which the stove and the lecturer were both exceedingly industrious.",
+    "reason": "An argument requires some arrangement for its delivery. The merits do not make it audible.",
+    "challenge": "No, I do not propose that the loudest man is the cleverest. Only that the quietest is occasionally wasting his time.",
+    "ending": "I tried a less remote position on the next occasion."
+  },
+  {
+    "id": "initiative.offprint_story",
+    "topic": "offprint_story",
+    "opening": "I was once quite severe upon the childish practice of asking an author for his autograph. The author in question happened to be myself.",
+    "interest": "I remember taking extraordinary care with the signature. I was less particular about a stain I acquired upon my cuff that afternoon.",
+    "reason": "The pleasure of having done a thing and the pleasure of having another man know that one has done it are not identical.",
+    "challenge": "There is no particular disgrace in being pleased with recognition. It is useful to know when it has become one's principal object.",
+    "ending": "A rather handsome signature, too, as I remember it."
+  },
+  {
+    "id": "initiative.widow_story",
+    "topic": "widow_story",
+    "opening": "I once met a woman who wanted desperately to hear from the dead and was considerably too intelligent to be persuaded that she had.",
+    "interest": "A gentleman had proposed to communicate with her husband through an electrical arrangement. She declined the entertainment.",
+    "reason": "A wish for an observation cannot make an observation occur. She understood that at a considerable personal cost.",
+    "challenge": "Certainly one can investigate such a claim. I should want to know what the investigator would count as failure.",
+    "ending": "I have remembered her refusal much longer than the apparatus."
+  },
+  {
+    "id": "initiative.cats",
+    "topic": "cats",
+    "opening": "There is a cat which occasionally visits the tower. Its claim upon the premises is rather more definite than mine upon the cat.",
+    "interest": "It has a most agreeable habit of appearing at a meal without first asking me how my work progresses.",
+    "reason": "I find it pleasant to encounter an animal which has not made a career of seeking approval.",
+    "challenge": "I agree that dogs have virtues. I am not invariably in the mood for their demonstration.",
+    "ending": "I should not wish to have either animal occupying the laboratory."
+  },
+  {
+    "id": "initiative.trains",
+    "topic": "trains",
+    "opening": "The railway has greatly improved the opportunities for reading a book in the company of men one needn't speak to.",
+    "interest": "One may of course be obliged to listen to a description of the scenery from a gentleman who has discovered one's reluctance to look at it.",
+    "reason": "I like the interval between departures and arrivals. There is very little one can be expected to arrange while it lasts.",
+    "challenge": "Travel is indeed tiring. It is an admirable invention, not an admirable chair.",
+    "ending": "I generally take a book whose loss would not be a catastrophe."
+  },
+  {
+    "id": "initiative.books",
+    "topic": "books",
+    "opening": "There are some books in my possession which I have kept for reasons having remarkably little to do with their contents.",
+    "interest": "A handsome binding is quite capable of persuading a man to bring home an inferior edition.",
+    "reason": "I enjoy the object as well as the argument. The mistake is to give the object credit for the argument.",
+    "challenge": "Quite. An ugly edition may contain a splendid book. I would rather possess that than the reverse.",
+    "ending": "A generous margin is an especially agreeable luxury."
+  },
+  {
+    "id": "initiative.book_margins",
+    "topic": "book_margins",
+    "opening": "A book with a good margin is a remarkably convenient place in which to disagree with somebody.",
+    "interest": "I once took exception to a note I found in an old volume before discovering it was in my own hand.",
+    "reason": "It is interesting to encounter an objection one can no longer remember having made.",
+    "challenge": "I would certainly not write in a borrowed book without permission. The liberty is one of the pleasures of owning it.",
+    "ending": "My own books have occasionally acquired an argument considerably longer than the passage which occasioned it."
+  },
+  {
+    "id": "initiative.poetry",
+    "topic": "poetry",
+    "opening": "I have a weakness for a sentence which says an interesting thing with very few words. A poet can occasionally achieve it.",
+    "interest": "The difficulty begins when one is expected to admire the number of words the man has declined to use.",
+    "reason": "Precision is not exclusively a scientific virtue. A poet may notice something the experimenter has not thought worth recording.",
+    "challenge": "No, I would not substitute verse for a measurement. I might allow it to suggest what to measure.",
+    "ending": "There are passages I admire considerably less now than I did twenty years ago."
+  },
+  {
+    "id": "initiative.dorian_gray",
+    "topic": "dorian_gray",
+    "opening": "The picture in Wilde's novel interests me considerably more than the young gentleman whose appearance it preserves.",
+    "interest": "Imagine being given the opportunity to examine such a portrait without first being obliged to accept the explanation supplied by its owner.",
+    "reason": "It is an unusually entertaining arrangement of the relationship between appearance and the history of a person.",
+    "challenge": "Yes, the moral question is important. I should also like to know why the alteration took place in the picture rather than the man.",
+    "ending": "I am afraid I would make an exceedingly inconvenient reader for the young gentleman."
+  },
+  {
+    "id": "initiative.hoffmann",
+    "topic": "hoffmann",
+    "opening": "Hoffmann understood that a man's belief about an object may be considerably more remarkable than the object itself.",
+    "interest": "His automata occasionally seem rather less perplexing than the people who have made up their minds about them.",
+    "reason": "The appearance of life and the circumstances under which life actually exists are quite different inquiries.",
+    "challenge": "Certainly the appearance may be persuasive. That is what makes the distinction worth examining.",
+    "ending": "A man who wishes to be deceived requires surprisingly little assistance from the mechanism."
+  },
+  {
+    "id": "initiative.goethe",
+    "topic": "goethe",
+    "opening": "Faust strikes me as an exceedingly industrious gentleman who has adopted a rather peculiar means of obtaining assistance.",
+    "interest": "I am more interested in the scholar's dissatisfaction than in some of the contractual arrangements which follow it.",
+    "reason": "The desire to know is not easily satisfied by a collection of permissions.",
+    "challenge": "Of course his conduct is open to objection. The intellectual appetite remains an interesting phenomenon.",
+    "ending": "I should have liked to see the devil's account of the experiment."
+  },
+  {
+    "id": "initiative.huysmans",
+    "topic": "huysmans",
+    "opening": "There is something very entertaining about the gentleman in Huysmans who takes such trouble to arrange the world to his own taste.",
+    "interest": "He appears to have made the arrangements into a considerably larger occupation than the enjoyment of them.",
+    "reason": "An arrangement is intended to provide a particular pleasure. It can become a substitute for that pleasure.",
+    "challenge": "Yes, I understand the wish to be left alone among beautiful things. I am less sure that I should wish never to be surprised by them.",
+    "ending": "There is a great deal to be said for a comfortable room and a little less fuss."
+  },
+  {
+    "id": "initiative.jekyll",
+    "topic": "jekyll",
+    "opening": "I wonder whether Doctor Jekyll would have found his experiment quite so attractive had the other gentleman been obliged to submit a report.",
+    "interest": "His arrangement offers a remarkably convenient means of discussing his conduct as though it belonged to somebody else.",
+    "reason": "A difference in appearance or disposition does not necessarily settle the question of whose action it was.",
+    "challenge": "Of course the distinction is part of the story. I should not let the doctor use it as a complete explanation of himself.",
+    "ending": "It is an exceedingly good novel to argue about after supper."
+  },
+  {
+    "id": "initiative.architecture",
+    "topic": "architecture",
+    "opening": "Some very handsome rooms have been built for men who never intended to read in them.",
+    "interest": "The proportions may be excellent, and the window may supply precisely enough light to admire the proportions and not a word of one's book.",
+    "reason": "A room has several occupations. The architect is occasionally interested in only one of them.",
+    "challenge": "I have no quarrel with beauty. I should prefer to include the intended use among the designer's difficulties.",
+    "ending": "A good lamp will repair a surprising amount of architectural ambition."
+  },
+  {
+    "id": "initiative.supper",
+    "topic": "supper",
+    "opening": "An interesting experiment is a very unreliable means of determining when one ought to have supper.",
+    "interest": "Clara has on occasion put bread beside my papers with the air of a woman who has abandoned hope of a more sophisticated arrangement.",
+    "reason": "One can forget an ordinary necessity remarkably thoroughly while attending to an extraordinary one.",
+    "challenge": "Yes, an interruption may be inconvenient. So is an investigator who has ceased to be able to read his own figures.",
+    "ending": "I have had some exceedingly satisfactory suppers which required no more preparation than that."
+  },
+  {
+    "id": "initiative.tea",
+    "topic": "tea",
+    "opening": "I have sometimes thought a pot of tea a more useful means of concluding an argument than another argument.",
+    "interest": "One may return to the subject after the water has boiled and discover that the disagreement has become considerably less urgent.",
+    "reason": "An interval occasionally removes the desire to win without removing the question worth discussing.",
+    "challenge": "Certainly the tea does not settle the facts. It may improve the conduct of the men examining them.",
+    "ending": "It should be drunk before it acquires the temperature of the table."
+  },
+  {
+    "id": "initiative.sleep",
+    "topic": "sleep",
+    "opening": "The ideas one has in bed at two in the morning have the considerable advantage of not being contradicted by the apparatus.",
+    "interest": "I once got up to write an exceedingly fine solution and found the following morning that I could not discover the difficulty it solved.",
+    "reason": "A tired man is liable to mistake the sensation of having found an answer for the answer.",
+    "challenge": "I agree that a good idea can arrive at a ridiculous hour. One should have another look at it in the morning.",
+    "ending": "A pencil beside the bed is less expensive than an evening spent at the bench in error."
+  },
+  {
+    "id": "initiative.dreams",
+    "topic": "dreams",
+    "opening": "There are dreams which have more ingenuity than some of my waking arrangements. I am not entirely grateful for them.",
+    "interest": "I remember a door in a room which I had evidently constructed myself. I was nevertheless unable to get through it.",
+    "reason": "I am interested in the way an arrangement of remembered objects can acquire a difficulty one has never consciously arranged.",
+    "challenge": "It may have a meaning. I would rather discover one than confer one upon it for the pleasure of explanation.",
+    "ending": "I told Clara about it over breakfast. The milk had acquired a much more immediate difficulty."
+  },
+  {
+    "id": "initiative.photography",
+    "topic": "photography",
+    "opening": "A photograph makes a remarkably convincing witness to precisely the portion of an occasion which has been placed before it.",
+    "interest": "A portrait can preserve a collar, a chair and a man's exceedingly deliberate expression while omitting the entire reason for his being there.",
+    "reason": "I like an accurate likeness. I do not confuse the completeness of its detail with the completeness of its account.",
+    "challenge": "Certainly it is useful evidence. The position of the camera is itself a fact worth remembering.",
+    "ending": "I have remembered the furniture of a photographer's room better than the photograph."
+  },
+  {
+    "id": "initiative.pupils",
+    "topic": "pupils",
+    "opening": "One of the pleasures of teaching is discovering that a pupil has understood one's explanation sufficiently well to contradict it.",
+    "interest": "Henry was quite capable of supplying an objection to a question I had thought unusually well arranged.",
+    "reason": "A pupil who supplies only the answer he believes I require has saved me no intellectual effort.",
+    "challenge": "Naturally he must learn a certain amount before contradicting everything. That does not make contradiction an offence.",
+    "ending": "It is an agreeable result, though not invariably an agreeable sensation."
+  },
+  {
+    "id": "initiative.rivals",
+    "topic": "rivals",
+    "opening": "There are men whose judgment I have found considerably more useful than their company.",
+    "interest": "Heller could turn a most splendid argument into an exceedingly small question. I found it rather difficult to forgive him for being right.",
+    "reason": "A rival has little incentive to overlook the defects one has become fond of overlooking oneself.",
+    "challenge": "Of course rivalry may also make men foolish. I have acquired some experience of that circumstance.",
+    "ending": "I should rather have a good objection from a disagreeable man than a poor compliment from a friend."
+  },
+  {
+    "id": "initiative.clocks",
+    "topic": "clocks",
+    "opening": "I once had a clock which was an exceedingly reliable witness to a time that did not exist.",
+    "interest": "It maintained its error with a consistency which would have done credit to a better instrument.",
+    "reason": "Consistency is a very fine property. It is not the same property as accuracy.",
+    "challenge": "Yes, it could be corrected for. It was still worth remembering what had been corrected.",
+    "ending": "One should not be too readily impressed by a machine which does the wrong thing beautifully."
+  },
+  {
+    "id": "initiative.hands",
+    "topic": "hands",
+    "opening": "I have often found a man's hands a more interesting subject of observation than the description he supplies of his occupation.",
+    "interest": "A good instrument maker can handle a delicate object without performing his delicacy for the benefit of the room.",
+    "reason": "There are little habits of movement which one acquires over years without ever undertaking to describe them.",
+    "challenge": "Naturally hands can be misleading. I am not proposing to read a man's entire life from his thumb.",
+    "ending": "Sometimes I remember a hand quite well when the face is considerably less distinct."
+  },
+  {
+    "id": "initiative.scent_memory",
+    "topic": "scent_memory",
+    "opening": "A smell of lamp oil can occasionally restore an entire evening to me before I have discovered which evening it was.",
+    "interest": "The difficulty is that several rooms have smelt of lamp oil and not all the incidents occurred in the same one.",
+    "reason": "An association may be remarkably vivid without supplying a reliable date or place.",
+    "challenge": "Quite. I would not put a recollection into a scientific record solely on the strength of its fragrance.",
+    "ending": "The smell is often considerably clearer than the names of the people concerned."
+  },
+  {
+    "id": "initiative.rain",
+    "topic": "rain",
+    "opening": "Rain is a very agreeable sound when the roof has been competently arranged.",
+    "interest": "I have had to alter an excellent disposition of instruments because of a less excellent disposition of roof tiles.",
+    "reason": "It is a mistake to suppose that the intellectual difficulty at the bench is necessarily the most important difficulty in the room.",
+    "challenge": "Certainly the rain may be beautiful. I would rather observe it from the dry side of the window.",
+    "ending": "The roof has never been impressed by my theories."
+  },
+  {
+    "id": "initiative.bees",
+    "topic": "bees",
+    "opening": "Clara keeps bees. I am rather impressed by the amount of work they accomplish without consulting her.",
+    "interest": "We sat watching them amongst the thyme one afternoon. I found it a considerable improvement upon a faculty meeting.",
+    "reason": "An observer may learn something by allowing a living thing to pursue its own occupation.",
+    "challenge": "Yes, they have their own unpleasant methods of objecting to interference. A useful precaution for an observer.",
+    "ending": "I should not like to be responsible for arranging their afternoon."
+  },
+  {
+    "id": "initiative.insects",
+    "topic": "insects",
+    "opening": "The little inhabitants of a garden have provided me with some of the more agreeable objections to the assumption that size determines importance.",
+    "interest": "One of the first objects entrusted to me at the university was a beetle in a drawer. The drawer smelt of camphor.",
+    "reason": "There are arrangements in an insect which remain remarkably difficult to understand even when the insect is scarcely visible.",
+    "challenge": "I quite understand not finding it handsome. Its accomplishments are nevertheless worth examining.",
+    "ending": "It was a modest beginning for the ambitions I subsequently acquired."
+  },
+  {
+    "id": "initiative.religious_art",
+    "topic": "religious_art",
+    "opening": "I remember a painted devil who appeared to have been restored by a gentleman with a rather agreeable sense of humour.",
+    "interest": "He was smiling over a church doorway. I remarked that he seemed the only figure there enjoying himself.",
+    "reason": "The artist's arrangement can give a very different character to a figure from the character the congregation is expected to imagine.",
+    "challenge": "Of course a religious picture has a purpose besides entertaining me. That does not preclude its being entertaining.",
+    "ending": "Matthias was not entirely persuaded by my art criticism."
+  },
+  {
+    "id": "initiative.the_king",
+    "topic": "the_king",
+    "opening": "It is remarkably entertaining to observe the conduct of a king whose kingdom occupies a few inches.",
+    "interest": "He has a rather grand manner of undertaking business which might be conducted with considerably less ceremony.",
+    "reason": "The dignity of an office depends upon a number of arrangements which are particularly apparent at that scale.",
+    "challenge": "Certainly I take the little fellow seriously as a living creature. I do not invariably take his majesty seriously.",
+    "ending": "He has on occasion managed to embarrass himself without any assistance from his subjects."
+  },
+  {
+    "id": "initiative.scale",
+    "topic": "scale",
+    "opening": "The scale of a living thing is a most inadequate measure of the size of the question it presents.",
+    "interest": "A very small figure has obliged me to consider matters I had passed over while thinking about a large one.",
+    "reason": "Making a living arrangement smaller does not necessarily make the relationships within it simpler.",
+    "challenge": "I should like to produce larger forms. I should not discard a useful observation because the creature that supplied it was small.",
+    "ending": "The difficulty of sustaining a large form is not merely the difficulty of supplying a larger vessel."
+  },
+  {
+    "id": "initiative.perfection",
+    "topic": "perfection",
+    "opening": "I once prepared a list of my little creatures according to the excellence of their appearance. Anna prepared an entirely different list.",
+    "interest": "Her headings concerned movement, appetite and tolerance of cold. I had given the Queen pride of place for her profile.",
+    "reason": "We were measuring different sorts of excellence. My list did not explain some of the things which happened in the chamber.",
+    "challenge": "I still think a handsome profile is worth having. Anna had not demonstrated the contrary.",
+    "ending": "We retained the two catalogues. I found myself looking at hers rather more frequently afterward."
+  },
+  {
+    "id": "initiative.silence",
+    "topic": "silence",
+    "opening": "It is quite pleasant to have company which does not regard silence as an emergency.",
+    "interest": "There are evenings when two people can pursue their several occupations in the same room without a ceremony of conversation.",
+    "reason": "I do not suppose that the amount of affection in a room can be measured by the number of sentences spoken in it.",
+    "challenge": "Certainly conversation is a pleasure. So is the liberty of occasionally ceasing to conduct it.",
+    "ending": "A good fire assists the arrangement considerably."
+  }
+]

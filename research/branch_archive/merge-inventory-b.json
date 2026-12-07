@@ -1,0 +1,341 @@
+{
+  "base": "4a8d1930371ef8fc765b70b6a09411fd2b660389",
+  "branches": [
+    {
+      "branch": "research/dot-pach-ordinary-dialogue-01",
+      "sha": "5dbae3167430922ef9b282ab75ecbbadac215813",
+      "files": [
+        {
+          "source": "evaluation/evidence/2026-12-07-evidence-return/README.md",
+          "destination": "evaluation/evidence/2026-12-07-evidence-return/README.md",
+          "blob": "e6868aa053826b57454813fd809abc88808cdc90",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-07-evidence-return/baseline.jsonl.gz",
+          "destination": "evaluation/evidence/2026-12-07-evidence-return/baseline.jsonl.gz",
+          "blob": "7e8051b7a1b800561a3c97c801c69c8ab1ba7d13",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-07-evidence-return/broad-bank.jsonl.gz",
+          "destination": "evaluation/evidence/2026-12-07-evidence-return/broad-bank.jsonl.gz",
+          "blob": "f25107e69d36107fd876bba37d37f4976e2d2f09",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-07-evidence-return/broad-return.jsonl.gz",
+          "destination": "evaluation/evidence/2026-12-07-evidence-return/broad-return.jsonl.gz",
+          "blob": "1b8f9f249552575aede4851fac436a0dc9ed8e7c",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-07-evidence-return/candidate.jsonl.gz",
+          "destination": "evaluation/evidence/2026-12-07-evidence-return/candidate.jsonl.gz",
+          "blob": "de89841e14ef16138ab4bffc97952861544b0fcd",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-07-evidence-return/changed-turn-relevance.csv",
+          "destination": "evaluation/evidence/2026-12-07-evidence-return/changed-turn-relevance.csv",
+          "blob": "f4e8337259dd75873c92935cef1db0a5e0d00f64",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-07-evidence-return/older-bank.jsonl.gz",
+          "destination": "evaluation/evidence/2026-12-07-evidence-return/older-bank.jsonl.gz",
+          "blob": "90da163cde3c57ea773b6418ca302bd145f9a873",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-07-evidence-return/older-return.jsonl.gz",
+          "destination": "evaluation/evidence/2026-12-07-evidence-return/older-return.jsonl.gz",
+          "blob": "fdb62561fa7ade3bfdb9a6fe514889c9851ed252",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-07-evidence-return/probes.json",
+          "destination": "evaluation/evidence/2026-12-07-evidence-return/probes.json",
+          "blob": "91992ed94f8103c3f1d884a152a7751f15c670f5",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-07-evidence-return/probes.sha256",
+          "destination": "evaluation/evidence/2026-12-07-evidence-return/probes.sha256",
+          "blob": "9c1c66144c54bee37930148294af7c2cf7722b5f",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-07-evidence-return/replay.py",
+          "destination": "evaluation/evidence/2026-12-07-evidence-return/replay.py",
+          "blob": "54b41298002a554e5c6819a690eccf48be25c082",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-07-evidence-return/unittest.txt",
+          "destination": "evaluation/evidence/2026-12-07-evidence-return/unittest.txt",
+          "blob": "e8084d76440050081940ca748c47b5bfaf00305f",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-07-hourly-intake/README.md",
+          "destination": "evaluation/evidence/2026-12-07-hourly-intake/README.md",
+          "blob": "06d699dea697f32fcffaec9b4e72ed465da46bb0",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-07-hourly-intake/coat-baseline.jsonl.gz",
+          "destination": "evaluation/evidence/2026-12-07-hourly-intake/coat-baseline.jsonl.gz",
+          "blob": "9e1290556f0d44fd3fbf3eff4620b7abce37e1ad",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-07-hourly-intake/coat-candidate.jsonl.gz",
+          "destination": "evaluation/evidence/2026-12-07-hourly-intake/coat-candidate.jsonl.gz",
+          "blob": "4f11998f7d430f602898bc9f57738440af09fb17",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-07-hourly-intake/coat-controls.json",
+          "destination": "evaluation/evidence/2026-12-07-hourly-intake/coat-controls.json",
+          "blob": "af5749b7d9de1d05570d19cbd7c2edce1a34c5b5",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-07-hourly-intake/packet-routes.csv",
+          "destination": "evaluation/evidence/2026-12-07-hourly-intake/packet-routes.csv",
+          "blob": "317e527704b9ca5c7f91a209b4fb772092a1a29e",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/pach_visit.py",
+          "destination": "research/branch_archive/research__dot-pach-ordinary-dialogue-01/evaluation/pach_visit.py.snapshot",
+          "blob": "bb867dd104e1e1aaf0862abaec8b4dfcf413ca78",
+          "disposition": "historical conflicting version preserved"
+        },
+        {
+          "source": "pach_errand_reconsider.py",
+          "destination": "research/branch_archive/research__dot-pach-ordinary-dialogue-01/pach_errand_reconsider.py.snapshot",
+          "blob": "d384fb23bc935d85316b97ccbb89d57274bf72da",
+          "disposition": "historical conflicting version preserved"
+        },
+        {
+          "source": "pach_evidence_return.py",
+          "disposition": "identical"
+        },
+        {
+          "source": "test_pach_errand_reconsider.py",
+          "disposition": "identical"
+        },
+        {
+          "source": "test_pach_evidence_return.py",
+          "disposition": "identical"
+        }
+      ]
+    },
+    {
+      "branch": "research/native-adaptive-integration-01",
+      "sha": "8e0d9814e36a4201d94aabb3bdaba7c165f11965",
+      "files": [
+        {
+          "source": "native/PRETORIUS/conversation.top",
+          "destination": "research/branch_archive/research__native-adaptive-integration-01/native/PRETORIUS/conversation.top.snapshot",
+          "blob": "98e96061d4557785ff3e871c93ea3587d87ae53c",
+          "disposition": "historical conflicting version preserved"
+        },
+        {
+          "source": "native_benchmark.py",
+          "destination": "research/branch_archive/research__native-adaptive-integration-01/native_benchmark.py.snapshot",
+          "blob": "76ff8190b961a7c0a93bc738ebd5a27cdf230969",
+          "disposition": "historical conflicting version preserved"
+        }
+      ]
+    },
+    {
+      "branch": "research/native-benchmark-recovery-01",
+      "sha": "9ec38c82ae01a62ededddd5ea01682095b19f1f9",
+      "files": [
+        {
+          "source": "evaluation/NATIVE_BENCHMARK_RECOVERY.md",
+          "destination": "evaluation/NATIVE_BENCHMARK_RECOVERY.md",
+          "blob": "c5b5a78d65d37d7ce71f7cac81312af5e8996064",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "native/PRETORIUS/conversation.top",
+          "destination": "research/branch_archive/research__native-benchmark-recovery-01/native/PRETORIUS/conversation.top.snapshot",
+          "blob": "98e96061d4557785ff3e871c93ea3587d87ae53c",
+          "disposition": "historical conflicting version preserved"
+        },
+        {
+          "source": "native_benchmark.py",
+          "destination": "research/branch_archive/research__native-benchmark-recovery-01/native_benchmark.py.snapshot",
+          "blob": "a24924733a504430438b6b31a20a85b4af7ae489",
+          "disposition": "historical conflicting version preserved"
+        }
+      ]
+    },
+    {
+      "branch": "research/pach-offline-control-01",
+      "sha": "3b97818eaa5c01facfce07564a39e6f743ef627c",
+      "files": [
+        {
+          "source": ".github/workflows/pach-model.yml",
+          "destination": "research/branch_archive/research__pach-offline-control-01/.github/workflows/pach-model.yml.snapshot",
+          "blob": "b8a101944fcf0db67b3af18febec48312f7f5203",
+          "disposition": "historical conflicting version preserved"
+        },
+        {
+          "source": ".github/workflows/pach-offline.yml",
+          "destination": "research/branch_archive/research__pach-offline-control-01/.github/workflows/pach-offline.yml.snapshot",
+          "blob": "c2f0fb2e2dd1373f999ccf43849cadeb0dbdc213",
+          "disposition": "historical executable preserved without activation"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-05-pach-adaptive-qualification/README.md",
+          "destination": "evaluation/evidence/2026-12-05-pach-adaptive-qualification/README.md",
+          "blob": "9b74e1c37b88dcce109961f6690d3c749cdb93da",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-05-pach-listening/README.md",
+          "destination": "evaluation/evidence/2026-12-05-pach-listening/README.md",
+          "blob": "6e769bf6ee0ba4b7350ab1cc65af8aa8db1dc56a",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-05-pach-moral-voice/README.md",
+          "destination": "evaluation/evidence/2026-12-05-pach-moral-voice/README.md",
+          "blob": "e07b3d920d2775e8693de75de9a1c53ffe7c5fff",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-05-pach-offline-control/README.md",
+          "destination": "evaluation/evidence/2026-12-05-pach-offline-control/README.md",
+          "blob": "8d4dec7d88b7aea12f48a465c04d48d887b36261",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-05-pach-scientist-voice/README.md",
+          "destination": "evaluation/evidence/2026-12-05-pach-scientist-voice/README.md",
+          "blob": "3599b5657b8003b74f4ef5e3cc2c048cf709f9b9",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/pach_adaptive.py",
+          "disposition": "identical"
+        },
+        {
+          "source": "evaluation/pach_adaptive_goals.json",
+          "disposition": "identical"
+        },
+        {
+          "source": "evaluation/pach_listening_probes.json",
+          "disposition": "identical"
+        },
+        {
+          "source": "evaluation/pach_moral_probes.json",
+          "disposition": "identical"
+        },
+        {
+          "source": "evaluation/pach_offline_control.py",
+          "destination": "research/branch_archive/research__pach-offline-control-01/evaluation/pach_offline_control.py.snapshot",
+          "blob": "82c006a06984dfe099b121a02dcebe92ca78e8dd",
+          "disposition": "historical executable preserved without activation"
+        },
+        {
+          "source": "evaluation/pach_scientist_probes.json",
+          "disposition": "identical"
+        },
+        {
+          "source": "evaluation/pach_visit.py",
+          "destination": "research/branch_archive/research__pach-offline-control-01/evaluation/pach_visit.py.snapshot",
+          "blob": "8e774bab41f5ea8d1ae4361407239b10b6040f68",
+          "disposition": "historical conflicting version preserved"
+        },
+        {
+          "source": "pach_listening.py",
+          "disposition": "identical"
+        },
+        {
+          "source": "pach_moral_voice.py",
+          "disposition": "identical"
+        },
+        {
+          "source": "pach_scientist_voice.py",
+          "disposition": "identical"
+        },
+        {
+          "source": "test_pach_adaptive.py",
+          "destination": "research/branch_archive/research__pach-offline-control-01/test_pach_adaptive.py.snapshot",
+          "blob": "3292ed31986e045c967ddab1b2f8e95b9de3fd09",
+          "disposition": "historical executable preserved without activation"
+        },
+        {
+          "source": "test_pach_listening.py",
+          "disposition": "identical"
+        },
+        {
+          "source": "test_pach_moral_voice.py",
+          "disposition": "identical"
+        },
+        {
+          "source": "test_pach_offline_control.py",
+          "destination": "research/branch_archive/research__pach-offline-control-01/test_pach_offline_control.py.snapshot",
+          "blob": "c8cae3f19d42157e01649e7f1b4215db4d38cc67",
+          "disposition": "historical executable preserved without activation"
+        },
+        {
+          "source": "test_pach_scientist_voice.py",
+          "disposition": "identical"
+        }
+      ]
+    },
+    {
+      "branch": "research/reference-and-practical-dialogue",
+      "sha": "8bb744667cda5ae71d59aedcf912e3ec9c6d98ee",
+      "files": [
+        {
+          "source": ".github/workflows/practical-dialogue.yml",
+          "destination": "research/branch_archive/research__reference-and-practical-dialogue/.github/workflows/practical-dialogue.yml.snapshot",
+          "blob": "209b185d121cd0feb4d007c6cc8fad94ff1d2b33",
+          "disposition": "historical executable preserved without activation"
+        },
+        {
+          "source": "authored/dialogue/practical/README.md",
+          "disposition": "identical"
+        },
+        {
+          "source": "authored/dialogue/practical/conversation.top",
+          "disposition": "identical"
+        },
+        {
+          "source": "authored/dialogue/practical/integrated_control.top",
+          "disposition": "identical"
+        },
+        {
+          "source": "authored/dialogue/practical/social.top",
+          "disposition": "identical"
+        },
+        {
+          "source": "evaluation/authored_interview.py",
+          "destination": "research/branch_archive/research__reference-and-practical-dialogue/evaluation/authored_interview.py.snapshot",
+          "blob": "3f98fe13c841575556f2609896ef77a8702fc12d",
+          "disposition": "historical conflicting version preserved"
+        },
+        {
+          "source": "evaluation/practical_cases.json",
+          "destination": "evaluation/practical_cases.json",
+          "blob": "6a372131e5a2745bb7734ad94ec0d5fe5ea57bd8",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/practical_review.py",
+          "destination": "research/branch_archive/research__reference-and-practical-dialogue/evaluation/practical_review.py.snapshot",
+          "blob": "4195867f5d162816193cc00c17c856f521fa5472",
+          "disposition": "historical executable preserved without activation"
+        }
+      ]
+    }
+  ]
+}

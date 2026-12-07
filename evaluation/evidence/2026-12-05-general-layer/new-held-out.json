@@ -1,0 +1,30 @@
+[
+ {"label":"A favor after a tram mishap","turns":[
+ "I slipped stepping off the tram. Would you mind making room on the bench?",
+ "I'm all right, though my brother was shaken. It wasn't me who got the fright of his life.",
+ "The conductor blamed the rain, but a loose step seems likelier to me.",
+ "By loose I mean it swung away under his boot. How would you tell which caused it?",
+ "Never mind the tram. Have you anything I can put under this wet parcel?",
+ "Thank you. I'll wait here if that isn't in your way."]},
+ {"label":"Reciprocity and comparatives","turns":[
+ "My landlady entertains every Thursday. Do you ever wish a guest would hurry home?",
+ "I meant your own guests, not my landlady's.",
+ "Who's the most agreeable company you've had lately?",
+ "And the least agreeable?",
+ "I don't go much for big parties myself. How about you?",
+ "We can leave the company question. Would you prefer the window open?"]},
+ {"label":"A visitor's conjecture, not the Doctor's story","turns":[
+ "I borrowed an umbrella yesterday. The ferrule fell off before I'd gone a street.",
+ "The ferrule, not the handle. Have you ever had that happen to anything you lent?",
+ "Perhaps the fitting was already loose. I don't mean the rain broke it.",
+ "If the owner asks, what should I say?",
+ "Would you say the same if it belonged to somebody you disliked?",
+ "I'll tell her plainly. By the way, your lamp is smoking."]},
+ {"label":"Reported speech and closure","turns":[
+ "My cousin says good night ten minutes before he's ready to go.",
+ "He says he's tired. I am not. Have you any reason to turn in early?",
+ "If you want some peace, just say so.",
+ "What I was trying to ask earlier was whether you actually like callers.",
+ "You don't have to tell me who. Have a good evening, Doctor.",
+ "Good night." ]}
+]

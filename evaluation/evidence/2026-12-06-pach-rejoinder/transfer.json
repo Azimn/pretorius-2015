@@ -1,0 +1,6 @@
+{
+ "observation_retained": ["Good evening, sir.","Could you help me lift this drawer onto the bench? The ivory pointer shifted on its own.","I watched it a second time and it moved the same way.","What would you do next?","Good night."],
+ "observation_withdrawn": ["Good evening, sir.","Could you help me lift this drawer onto the bench? The ivory pointer shifted on its own.","I was mistaken. I had compared it with the wrong mark. It never moved.","What would you do next?","Good night."],
+ "ordinary_request": ["Good evening, Doctor.","Can you help me carry the hamper to the hall? My wrists are rather sore.","Leave that subject, please.","Good night."],
+ "do_not_steal": ["Good evening, Doctor.","My sister said, 'Would you help me carry the basket?' Am I obliged to call on her again?","I don't want you to help me move the chair. What do you think of her request?","Good night."]
+}

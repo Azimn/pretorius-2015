@@ -1,0 +1,453 @@
+{
+  "base": "57e2c735e3410b34f2d01c8175858a7d6b037214",
+  "branches": [
+    {
+      "branch": "evaluation/main-dialogue-2026-12-06",
+      "sha": "798e9d75e99d07370127eec0bfa807e2a2c24af4",
+      "files": [
+        {
+          "source": ".github/workflows/main-dialogue-fresh.yml",
+          "destination": "research/branch_archive/evaluation__main-dialogue-2026-12-06/.github/workflows/main-dialogue-fresh.yml.snapshot",
+          "blob": "a9d084b60f60985a4c19dfdb9945a173b9d2aabd",
+          "disposition": "historical executable preserved without activation"
+        },
+        {
+          "source": "evaluation/main_dialogue_fresh.json",
+          "disposition": "identical"
+        },
+        {
+          "source": "evaluation/main_dialogue_fresh.py",
+          "destination": "research/branch_archive/evaluation__main-dialogue-2026-12-06/evaluation/main_dialogue_fresh.py.snapshot",
+          "blob": "950ef9acadab2496cc5b70646263a045c1c668e3",
+          "disposition": "historical conflicting version preserved"
+        }
+      ]
+    },
+    {
+      "branch": "evaluation/newcomer-live-2026-12-07",
+      "sha": "ad77a0438d22e68bd6dcad0564abda1de34d1083",
+      "files": [
+        {
+          "source": ".github/workflows/newcomer-source-snapshot.yml",
+          "destination": "research/branch_archive/evaluation__newcomer-live-2026-12-07/.github/workflows/newcomer-source-snapshot.yml.snapshot",
+          "blob": "ef3b4a4b29d2d9e661cf4f398d06da1a74ab3fc1",
+          "disposition": "historical executable preserved without activation"
+        }
+      ]
+    },
+    {
+      "branch": "research/conversation-pragmatics-02",
+      "sha": "3b75379d0d7e6c29532326790bae225ab2862e77",
+      "files": [
+        {
+          "source": ".github/workflows/pragmatics.yml",
+          "destination": "research/branch_archive/research__conversation-pragmatics-02/.github/workflows/pragmatics.yml.snapshot",
+          "blob": "283eec1b8dfc04e6467d21116edb5934d8f67099",
+          "disposition": "historical executable preserved without activation"
+        },
+        {
+          "source": "authored/dialogue/pragmatics/README.md",
+          "disposition": "identical"
+        },
+        {
+          "source": "authored/dialogue/pragmatics/control.top",
+          "disposition": "identical"
+        },
+        {
+          "source": "authored/dialogue/pragmatics/pragmatics.top",
+          "disposition": "identical"
+        },
+        {
+          "source": "evaluation/PRAGMATICS_FIRST_PASS.md",
+          "destination": "evaluation/PRAGMATICS_FIRST_PASS.md",
+          "blob": "9f74c26e06c81e4e0f891f5c044fd0bf475d7064",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/authored_interview.py",
+          "destination": "research/branch_archive/research__conversation-pragmatics-02/evaluation/authored_interview.py.snapshot",
+          "blob": "da85923c0fd082b1b6dac84af3ae1de5167a8ab1",
+          "disposition": "historical conflicting version preserved"
+        },
+        {
+          "source": "evaluation/pragmatics_cases.json",
+          "destination": "evaluation/pragmatics_cases.json",
+          "blob": "0ae1d2521601df8cbf79aaf0c70e49f9ce884041",
+          "disposition": "imported at original path"
+        }
+      ]
+    },
+    {
+      "branch": "research/dot-adaptive-conversation-01",
+      "sha": "784fccc45bf654a8daef204a67f51796e7bb28ad",
+      "files": [
+        {
+          "source": "evaluation/evidence/2026-12-06-pach-rejoinder/README.md",
+          "destination": "evaluation/evidence/2026-12-06-pach-rejoinder/README.md",
+          "blob": "91c6cea3f72b6645d73dc2ea40e8c92f25547e0e",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-06-pach-rejoinder/adaptive.jsonl",
+          "destination": "evaluation/evidence/2026-12-06-pach-rejoinder/adaptive.jsonl",
+          "blob": "8576cd959cce5fb6ad8b0daaafc8a5f11c55d6c2",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-06-pach-rejoinder/base_qwen.jsonl",
+          "destination": "evaluation/evidence/2026-12-06-pach-rejoinder/base_qwen.jsonl",
+          "blob": "22369b91fde4c1925b736ec0dcf5761cfc464b22",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-06-pach-rejoinder/gambit_qwen.jsonl",
+          "destination": "evaluation/evidence/2026-12-06-pach-rejoinder/gambit_qwen.jsonl",
+          "blob": "758d91c6d7f966d221f481c6b247c33973baf7e8",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-06-pach-rejoinder/heldout.json",
+          "destination": "evaluation/evidence/2026-12-06-pach-rejoinder/heldout.json",
+          "blob": "716f44a59ece547f3c7ec7f711b10720202adb4f",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-06-pach-rejoinder/legacy_gemma_retry.jsonl",
+          "destination": "evaluation/evidence/2026-12-06-pach-rejoinder/legacy_gemma_retry.jsonl",
+          "blob": "a2ba288fb6ae6a64e8f23157e78bd05652ed5fc1",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-06-pach-rejoinder/legacy_qwen.jsonl",
+          "destination": "evaluation/evidence/2026-12-06-pach-rejoinder/legacy_qwen.jsonl",
+          "blob": "edcb67e98983b18a25e87db81c00939b70f425a8",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-06-pach-rejoinder/listening_offline.jsonl",
+          "destination": "evaluation/evidence/2026-12-06-pach-rejoinder/listening_offline.jsonl",
+          "blob": "3910879be8a082ee34109a535c3ee42f3a897d6c",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-06-pach-rejoinder/listening_qwen.jsonl",
+          "destination": "evaluation/evidence/2026-12-06-pach-rejoinder/listening_qwen.jsonl",
+          "blob": "2cb68f535af4304a5c48d7a2cff511c23648a50a",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-06-pach-rejoinder/native.jsonl",
+          "destination": "evaluation/evidence/2026-12-06-pach-rejoinder/native.jsonl",
+          "blob": "f6a7a2b9c43d21fd8652619db6734966292d1111",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-06-pach-rejoinder/pilot_offline.jsonl",
+          "destination": "evaluation/evidence/2026-12-06-pach-rejoinder/pilot_offline.jsonl",
+          "blob": "8385c7ee6c25df1845bc66e029c8c5d426f29620",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-06-pach-rejoinder/rejoinder_scene.jsonl",
+          "destination": "evaluation/evidence/2026-12-06-pach-rejoinder/rejoinder_scene.jsonl",
+          "blob": "b110392c50703f8e7a140cdd50259b454350099f",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-06-pach-rejoinder/scientist_qwen.jsonl",
+          "destination": "evaluation/evidence/2026-12-06-pach-rejoinder/scientist_qwen.jsonl",
+          "blob": "b1c20d50c2d922a8db1668c10a65b7b8eaa1d21e",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-06-pach-rejoinder/transfer.json",
+          "destination": "evaluation/evidence/2026-12-06-pach-rejoinder/transfer.json",
+          "blob": "e2581282db17c829440baea67a60aec5907b6dbe",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-06-pach-rejoinder/transfer_hybrid-offline.jsonl",
+          "destination": "evaluation/evidence/2026-12-06-pach-rejoinder/transfer_hybrid-offline.jsonl",
+          "blob": "955ded98e02eb42a745af5987d56e742019e0258",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-06-pach-rejoinder/transfer_hybrid-rejoinder-offline.jsonl",
+          "destination": "evaluation/evidence/2026-12-06-pach-rejoinder/transfer_hybrid-rejoinder-offline.jsonl",
+          "blob": "b9325b7c92323db1b603b59b7b4b332a2e0c2588",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/pach_visit.py",
+          "destination": "research/branch_archive/research__dot-adaptive-conversation-01/evaluation/pach_visit.py.snapshot",
+          "blob": "00ed58fe6ef9c58c1363f680b976760b3dd3ea77",
+          "disposition": "historical conflicting version preserved"
+        },
+        {
+          "source": "pach_rejoinder.py",
+          "disposition": "identical"
+        },
+        {
+          "source": "test_pach_rejoinder.py",
+          "disposition": "identical"
+        }
+      ]
+    },
+    {
+      "branch": "research/dot-general-layer-review",
+      "sha": "725b66a69a224178ae4a218445f52ca1405511df",
+      "files": [
+        {
+          "source": "authored/dialogue/general/README.md",
+          "disposition": "identical"
+        },
+        {
+          "source": "authored/dialogue/general/control.top",
+          "disposition": "identical"
+        },
+        {
+          "source": "authored/dialogue/general/files.txt",
+          "disposition": "identical"
+        },
+        {
+          "source": "authored/dialogue/general/general.top",
+          "disposition": "identical"
+        },
+        {
+          "source": "authored/dialogue/general/integrated_control.top",
+          "disposition": "identical"
+        },
+        {
+          "source": "authored/dialogue/general/social.top",
+          "disposition": "identical"
+        },
+        {
+          "source": "evaluation/authored_interview.py",
+          "destination": "research/branch_archive/research__dot-general-layer-review/evaluation/authored_interview.py.snapshot",
+          "blob": "b224a2154dc5bb67c7b6bb1f44cc715cb05bf695",
+          "disposition": "historical conflicting version preserved"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-05-followups/README.md",
+          "destination": "evaluation/evidence/2026-12-05-followups/README.md",
+          "blob": "af6fa594fc93d755551de9f3e2824fcb8e7d9425",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-05-followups/adaptive-bell-before-repair.jsonl",
+          "destination": "evaluation/evidence/2026-12-05-followups/adaptive-bell-before-repair.jsonl",
+          "blob": "e869ee6a198f4d5b6e20d56d984e5e6a04c020ec",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-05-followups/adaptive-brooch-before-line-edit.jsonl",
+          "destination": "evaluation/evidence/2026-12-05-followups/adaptive-brooch-before-line-edit.jsonl",
+          "blob": "9f71d246d45f2858b086ff113c4679f5677ac7be",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-05-followups/adaptive-spectacles-before-line-edit.jsonl",
+          "destination": "evaluation/evidence/2026-12-05-followups/adaptive-spectacles-before-line-edit.jsonl",
+          "blob": "28b9873dea6ecdd94463830909a2496c490081f1",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-05-followups/default-receipt.json",
+          "destination": "evaluation/evidence/2026-12-05-followups/default-receipt.json",
+          "blob": "e3c8fe85f29e3a06d95ec11e56be585add233f8e",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-05-followups/frozen-visits.json",
+          "destination": "evaluation/evidence/2026-12-05-followups/frozen-visits.json",
+          "blob": "5093b30d14ae0abfd68dedb1162388bdaef832fb",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-05-followups/replay.jsonl",
+          "destination": "evaluation/evidence/2026-12-05-followups/replay.jsonl",
+          "blob": "6af3685b88445fb8ab443aaf3f3b991c8a4151b4",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-05-general-layer/README.md",
+          "destination": "evaluation/evidence/2026-12-05-general-layer/README.md",
+          "blob": "e56704e6d20ac0de1ad21f825570298a3150c9bd",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-05-general-layer/cases.json",
+          "destination": "evaluation/evidence/2026-12-05-general-layer/cases.json",
+          "blob": "312f1b0d5f99634cc826ecfdd8e1fa82a0c75c5b",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-05-general-layer/control-receipt.json",
+          "destination": "evaluation/evidence/2026-12-05-general-layer/control-receipt.json",
+          "blob": "9cb88dc882a60313cb6316252179145654fefb60",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-05-general-layer/counts.json",
+          "destination": "evaluation/evidence/2026-12-05-general-layer/counts.json",
+          "blob": "7b468328cfcc4e510aa699128e6e8ee82e524853",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-05-general-layer/native-matched.jsonl",
+          "destination": "evaluation/evidence/2026-12-05-general-layer/native-matched.jsonl",
+          "blob": "2fd1118c20fbacb88f58caafde2769433a982d81",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-05-general-layer/new-held-out.json",
+          "destination": "evaluation/evidence/2026-12-05-general-layer/new-held-out.json",
+          "blob": "59537ae2bac36e012c0a36cbca9c54faafa1c535",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/evidence/2026-12-05-general-layer/overlay-compatibility.jsonl",
+          "destination": "evaluation/evidence/2026-12-05-general-layer/overlay-compatibility.jsonl",
+          "blob": "3d87946b076dc2b63bb50c16b88dafe6de3a9ac1",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/followup_replay.py",
+          "destination": "research/branch_archive/research__dot-general-layer-review/evaluation/followup_replay.py.snapshot",
+          "blob": "a37ddefa4d8a5bfe785a3ad80bda94969bacf291",
+          "disposition": "historical executable preserved without activation"
+        },
+        {
+          "source": "evaluation/general_harness.py",
+          "destination": "research/branch_archive/research__dot-general-layer-review/evaluation/general_harness.py.snapshot",
+          "blob": "f9a36aa48189b8fcf94d1b2a32e7876a64617f19",
+          "disposition": "historical executable preserved without activation"
+        },
+        {
+          "source": "evaluation/general_sets/freshA.json",
+          "destination": "evaluation/general_sets/freshA.json",
+          "blob": "06e95cfad39ee77259f750e75d266c1c0965ea5d",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/general_sets/freshB.json",
+          "destination": "evaluation/general_sets/freshB.json",
+          "blob": "42b351b0f0e290b3ce8c11601fe31f18134bbcce",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/general_sets/freshC.json",
+          "destination": "evaluation/general_sets/freshC.json",
+          "blob": "548e51193b58ca2c566cf77d236837f45f9a891e",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/general_sets/freshD.json",
+          "destination": "evaluation/general_sets/freshD.json",
+          "blob": "9a2e675e2330a1cfec51462cb75e46b6abd7bcb1",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/general_sets/multi.json",
+          "destination": "evaluation/general_sets/multi.json",
+          "blob": "8f5094a8ceb9b12da78990a85d7a39c5cab472db",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/general_sets/zipvisit.json",
+          "destination": "evaluation/general_sets/zipvisit.json",
+          "blob": "e56980d04cd2cabc1f55cb200975ffddfc39b52e",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/general_transcripts/after-A.jsonl",
+          "destination": "evaluation/general_transcripts/after-A.jsonl",
+          "blob": "38833e02189fb3049fe87f8f32137ff9c6dbc505",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/general_transcripts/after-B.jsonl",
+          "destination": "evaluation/general_transcripts/after-B.jsonl",
+          "blob": "018c05dd99c6495b14549131e1f72cac3b183e78",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/general_transcripts/after-C.jsonl",
+          "destination": "evaluation/general_transcripts/after-C.jsonl",
+          "blob": "fe07bb4435fc31839bc551150a2418c36db6b78f",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/general_transcripts/after-D.jsonl",
+          "destination": "evaluation/general_transcripts/after-D.jsonl",
+          "blob": "b1a7c634255de493ff2cd2bce79cabe45e65cd7c",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/general_transcripts/after-visit.jsonl",
+          "destination": "evaluation/general_transcripts/after-visit.jsonl",
+          "blob": "4de0b9bd57bd96ed4436a46e2eed55eda62556f4",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/general_transcripts/before-A.jsonl",
+          "destination": "evaluation/general_transcripts/before-A.jsonl",
+          "blob": "82f23f20c7f0f2ab07379ec07565c74934de2d55",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/general_transcripts/before-B.jsonl",
+          "destination": "evaluation/general_transcripts/before-B.jsonl",
+          "blob": "235460507b9465c519ca843900d8b5fbe3a3d233",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/general_transcripts/before-C.jsonl",
+          "destination": "evaluation/general_transcripts/before-C.jsonl",
+          "blob": "9868daddea269e288d4595495ee26bd44f31990c",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/general_transcripts/before-D.jsonl",
+          "destination": "evaluation/general_transcripts/before-D.jsonl",
+          "blob": "f0937c4114f0c310378710aa4dcdcd4699fcad6d",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "evaluation/general_transcripts/before-visit.jsonl",
+          "destination": "evaluation/general_transcripts/before-visit.jsonl",
+          "blob": "9546662367392bc5b126ce436b43c81981654c76",
+          "disposition": "imported at original path"
+        },
+        {
+          "source": "native_benchmark.py",
+          "disposition": "identical"
+        },
+        {
+          "source": "proposal_semantics.py",
+          "destination": "research/branch_archive/research__dot-general-layer-review/proposal_semantics.py.snapshot",
+          "blob": "a35cbad95a806543480d0853b0973e8978f69e0d",
+          "disposition": "historical conflicting version preserved"
+        },
+        {
+          "source": "proposition_visit.py",
+          "destination": "research/branch_archive/research__dot-general-layer-review/proposition_visit.py.snapshot",
+          "blob": "33c55c13a8e519cc52a7ba98e8ce592801513ea0",
+          "disposition": "historical conflicting version preserved"
+        },
+        {
+          "source": "test_visitor_followups.py",
+          "destination": "research/branch_archive/research__dot-general-layer-review/test_visitor_followups.py.snapshot",
+          "blob": "1092ba4ef4f903afde3c96b9e7bc15007030aae6",
+          "disposition": "historical executable preserved without activation"
+        },
+        {
+          "source": "visitor_followups.py",
+          "destination": "research/branch_archive/research__dot-general-layer-review/visitor_followups.py.snapshot",
+          "blob": "de6bd3b6cc46825c1d64a108ba30deeef0394510",
+          "disposition": "historical executable preserved without activation"
+        }
+      ]
+    }
+  ]
+}

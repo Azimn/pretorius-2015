@@ -1,7 +1,9 @@
 name: Versatile opinion comparison
 on:
   push:
-    branches: [research/pach-versatile-opinions-01]
+    branches: [main, integration/main-reconciliation-20261207, research/pach-versatile-opinions-01]
+  pull_request:
+    branches: [main]
 permissions:
   contents: read
 jobs:

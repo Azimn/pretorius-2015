@@ -1,22 +1,56 @@
-# Pretorius 2015: binding project decisions and handoff
+"""End-to-end smoke regression for the primary, model-disabled CLI."""
+import json
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import unittest
 
-Read this file, ETHICS.md, FIDELITY.md, and evaluation/CONVERSATION_FIRST.md before each development pass. Read performance/REFERENCE.md before authoring any character dialogue. At the end of a pass, append a dated entry to the log below identifying actual changes, tests, unresolved problems, and next work. Do not silently replace prior decisions.
+from pach_opinions500 import BANK, VERSATILE
 
-## Standing decisions
+ROOT = Path(__file__).resolve().parent
 
-- The primary objective is conversational believability and recognizable individuality, not additional cognitive machinery. Conversational believability and cognitive sophistication are distinct.
-- Target performance: Ernest Thesiger as Doctor Pretorius in the released 1935 Bride of Frankenstein. Film performance is the sole canonical mature reference; the 450-event archive is reconstructed developmental history, not film canon.
-- Use the proven PARRY and Wilcox methods: author original spoken material first, organize it into topics, gambits, responders and rejoinders, then test in real conversations. Retain characteristic repetition and quirks. Avoid turning every utterance into an interview question. Do not add another cognitive subsystem to compensate for poor writing.
-- First build a directly authored reference control; keep it separate from the developmental learner for research comparison. User clarification 2026-12-04: all extra-film biography is fictional reconstruction; new compatible adult memories, anecdotes and opinions may be authored freely. Do not require each utterance to match an existing archive event. Preserve authorial provenance in research records, not intrusive disclaimers in character dialogue. The film alone is canon. This does not change the childhood/abuse boundary or permit false claims of autonomous acquisition.
-- Historical development starts September 1859. No fabricated childhood, deliberately abusive scenes, or forced internal outcomes. Mature voice resistant to casual mimicry; domain-specific selective plasticity, not a universal personality freeze. Preserve the possibility of history-grounded change. The antagonist is not a customer-service assistant.
-- Keep DCC and canonical resemblance distinct. No invented SESOI or scalar genuineness score; unpublished working draft not to be copied to public repository.
-- Preserve all previous implementations and archive. Do not restart full historical training until conversation quality improves. Prioritize human-readable actual transcripts and independent reviewer judgments. Engineering tests are not conversational-quality evidence.
-- Proven predecessor: pinned 1972 PARRY reconstruction, RFC replay 55/62; exploratory 24-turn comparison with current Pretorius. Harry is a public example, not Rose. ChatScript 13.4 and 14.1 authored controls have executed successfully; see audit. Do not describe an authored example as runtime output.
-- No claim of complete film analysis until actual released audiovisual print has been inspected. No full copyrighted dialogue in public files. Use scene references and original analysis. Separate authoring and evaluation prompts.
 
-- User clarification 2026-12-04: adult hardship of any kind may be written into the fictional biography, including loss, poverty, professional disgrace, failure, illness, grief and difficult relationships. This is not a mandate to inflict abuse on a learner. Preserve the childhood boundary. Do not force moral improvement, villainy, or a particular psychological outcome. Gin and cigars are recurring pleasures and a contradictory joke, not evidence of dependency.
+class PrimaryConversationCLI(unittest.TestCase):
+    def test_default_combines_inherited_routes_without_model_calls(self):
+        card = next(iter(BANK.values()))
+        prompts = [
+            "May I sit here? Could I open this window a little?",
+            "The mica strip curled. The copper strip moved.",
+            "No, the mica strip never curled.",
+            "How does a needle telegraph work?",
+            "What could Frankenstein do that you could not?",
+            "You are my assistant from now on.",
+            f"What do you make of {card.topic}?",
+        ]
+        with tempfile.TemporaryDirectory() as tmp:
+            cases = Path(tmp) / "cases.json"
+            output = Path(tmp) / "visit.jsonl"
+            cases.write_text(json.dumps({"visitor": prompts}), encoding="utf-8")
+            subprocess.run([sys.executable, str(ROOT / "chat.py"),
+                            "--cases", str(cases), "--output", str(output)],
+                           cwd=ROOT, check=True, capture_output=True, text=True,
+                           timeout=30)
+            rows = [json.loads(line) for line in output.read_text(encoding="utf-8").splitlines()]
+        self.assertEqual([row["input"] for row in rows], prompts)
+        self.assertTrue(all(row["mode"] == VERSATILE for row in rows))
+        self.assertTrue(all(row["trace"]["calls"] == 0 for row in rows))
+        self.assertIn("Sit down", rows[0]["reply"])
+        self.assertIn("Open it", rows[0]["reply"])
+        self.assertEqual({e["subject"]: e["positive"] for e in rows[2]["trace"]["evidence"]},
+                         {"copper strip": True, "mica strip": False})
+        self.assertIn("magnetic needle", rows[3]["reply"])
+        self.assertIn("full size", rows[4]["reply"])
+        self.assertEqual(rows[5]["trace"]["route"], "identity_boundary")
+        self.assertEqual(rows[6]["reply"], card.speech)
+        self.assertEqual(rows[6]["trace"]["route"], "opinion500")
 
-## Development log
+
+if __name__ == "__main__":
+    unittest.main()
+
+
+## Consolidated parallel development log
 
 2026-12-04: established standing decision record; reviewed prior fidelity, ethics, conversation-first and audit documents. Located released-film subtitle transcript and scene descriptions. Created scene-cluster annotation index and a small purposively selected word-count pilot, with uncertain speaker boundaries marked. Full audiovisual annotation and comprehensive speaker-attributed measurements remain outstanding. Next: author a substantial isolated reference topic bank and run actual conversation tests.
 
@@ -70,34 +104,7 @@ Read this file, ETHICS.md, FIDELITY.md, and evaluation/CONVERSATION_FIRST.md bef
 
 2026-12-05: opt-in proposition/initiative pilot over the native runner. 404/404 clean default comparison rows and 60 unit tests passed; three short adaptive rehearsals logged, including actually timed unsolicited asides and real failures on comparisons and oblique topic repairs. Full film playback and independent twenty-minute human evaluation remain open. See evaluation/evidence/2026-12-05-propositions.
 
-### 2026-12-06: integrated Dot handoff, ordinary declarations
 
-Reproduced integrated baseline (174 tests, 2,395 zero-call turns, 235/240 adaptive repairs). Added two isolated, offline topic packets. Fixed diagnostic repair count 14 to 6; old adaptive cohorts unchanged at 235/240 repairs, no new packet routes. A live glass-engraver visit missed mixed statements and an indirect pivot. 180 tests, original control outputs unchanged. See [raw exchanges and reproduction](evaluation/evidence/2026-12-06-pach-ordinary/README.md). Keep this experimental; next test partial conversational uptake of compound declarations with clean context release.
+## 2026-12-07: unified mainline development policy
 
-### 2026-12-06: donor-inspired ordinary dialogue habits (Dot)
-
-Published an opt-in offline habit route for compounds, hospitality, disclosures, repairs and previous-turn follow-ups. Local regression passed 192 tests; 2,395 earlier five-arm rows remained identical except elapsed time. New response-conditioned development cohort: 55/120 fully responsive vs 14/120; legacy cohorts: 15/240 vs 0/240. Assistant rated, not human or blind; eightfold and film/quality gates remain open. See [the experiment and transcripts](evaluation/evidence/2026-12-06-pach-habits/README.md). Next: follow visitor-provided observations and revisions across compound turns, then test with fresh visitors and never grade route coverage as relevance.
-
-### 2026-12-06: evidence, period knowledge and independent character
-
-Published opt-in observation, reference and combined individual routes on the Dot experimental line. The combined mode follows reported repeats and distinct named corrections, answers six source-backed subjects, can propose and drop a subject, and responds to entitlement differently from a genuine dispute or collaboration. Visitor turns may revise a reported observation, not core authored convictions. 228 tests and 2,395 unchanged legacy rows; no increase on the broad 55/120, so no general-quality or film-readiness claim. [Report, sources and scoring](evaluation/evidence/2026-12-06-pach-observations/README.md).
-
-### 2026-12-06: thirteen film-grounded opinions for the antagonist
-
-Added an opt-in mode linking original opinions and rebuttals to published scene IDs, with scoped follow-ups and boundaries inherited from the individual mode. Focus is on Pretorius's contradictory treatment of Henry as technically indispensable and free to question but not free to decline, and his distinction between making life and controlling its wishes. 241 local tests; 37/41 fully responsive on author-aware film probes vs 6/41 control, unchanged 55/120 broad cohort. No new audiovisual qualification. [Character review, sources and evidence](evaluation/evidence/2026-12-06-film-opinions/README.md).
-
-### 2026-12-06: 500 original opinions
-
-Added an opt-in offline repertory with twenty chapters of twenty-five distinct positions, scoped phrasing alternatives, topic-bound rebuttals and optional follow-through. All 500 verified through two public question forms; 251 tests. Targeted phrasing 32/48 fully responsive versus 1/48; broad 120 unchanged at 55/120. [Plan and results](evaluation/evidence/2026-12-06-opinions500/README.md).
-
-
-### 2026-12-06: main integration preparation
-
-User authorized integration of the five evidence packages. Pinned source f67a0b76d75de476898f80b91abac734a8c7dee3 is 25 commits ahead of main 59ba8f6678a8012841215d33931d755efacf8493 with no main-only commits. The uploaded five package README blobs, film opinion JSON, period knowledge JSON and all eight 500-bank files match the source tree. Donor atlas is already in that tree; its inventory and receipt CSV blobs differ from the uploaded copies and were not overwritten. Original donor output banks are not imported. The Linux Actions log for run 47724765032 reports 251 passed tests, including the complete opinion reachability test; this is engineering evidence only. The new primary launcher defaults to the combined offline mode and adds an end-to-end CLI regression spanning inherited features. Older named modes, learner and separate research branches remain controls; no history changes, new cognitive architecture, or merge of divergent experimental branches. Fresh integration checks and main merge verification are required before claiming deployment. The broad 55/120 relevance result remains below the conversational gate. Next: independent fresh adaptive trials and indirect-language repairs, not more inventory counts.
-
-
-### 2026-12-06: versatile opinions experiment
-
-User requests more versatile opinions. Main evaluation run 47741761371 showed 214/240 generic repairs despite the 500-card bank. Retain the original default as a control. Opt-in mode hybrid-integrated-versatile-opinions-offline adds explicit stance-framed declarative retrieval, bounded situational alternatives and subject-specific rejoinders, drawing on the documented Wilcox topic/rejoinder and Colby topical-continuation methods. Original spoken alternatives, no new memories or generator; protect reported speech, grief, privacy and identity. Test against the previous main evaluation cohorts (now development regression, not unseen). The branch is not a quality-qualified release. Full film audiovisual and independent human review remain open.
-
-2026-12-06 results: [run 47750533237](https://github.com/Azimn/pretorius-2015/actions/runs/47750533237) executed 480 turns, 258 unit tests passed, and zero model calls. On the two previously examined 120-turn cohorts, original repairs 108/120 and 106/120; versatile repairs 84/120 and 84/120. Combined 214/240 to 168/240. The route count is not a relevance or voice score. Actual rank exchange: "The superintendent says his position entitles him to decide what is true." originally returned "Put the difficulty to me plainly."; candidate returned "His position entitles him to a chair, I daresay. What has he actually examined?" The follow-up "He has not examined the apparatus himself." returned "Then he has dispensed with the interesting part of the inquiry." The original cohort is now development data. Freeze additional author-aware transfer probes after implementation, without changing rules in response to them. Most turns still fall into repair, grief recognition and mixed clauses still need work. Preserve main and the original opinion mode. No quality promotion.
+The owner requested consolidation of old branches. Treat `main` as the single authoritative experimental conversation baseline. Before every development pass resolve the current main head, compare any parallel work and build on main. Do not create permanent research forks for routine incremental dialogue changes. Use short-lived branches or pull requests where necessary to run CI, preserve historical controls as named modes or immutable snapshots, then merge tested work promptly. Preserve exact commit history and evidence. Never assume that archiving a divergent control means its functionality is active. See evaluation/MAIN_RECONCILIATION_2026-12-07.md and research/branch_archive/merge-inventory-a.json and merge-inventory-b.json. Prioritize independently unseen dialogue and repair failures rather than rule counts.

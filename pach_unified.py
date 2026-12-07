@@ -1,0 +1,103 @@
+"""One candidate using existing offline authored conversational rules.
+
+No generator, new authoring language, or cognitive subsystem.
+The separate original classes remain available as controls.
+"""
+from pach_errand_reconsider import ErrandReconsiderMixin, _REQUEST
+from pach_habits import clauses
+from pach_observation import clean, _QUOTED
+from pach_evidence_return import EvidenceReturnMixin
+from pach_private_life import PrivateLifeVisit
+from pach_opinions500 import VersatileOpinionVisit
+from pach_identity_boundary import inspect as inspect_identity
+
+UNIFIED = "hybrid-integrated-unified-dialogue-offline"
+
+from pach_public_initiative import PublicInitiativeMixin
+
+class UnifiedConversationVisit(PublicInitiativeMixin, ErrandReconsiderMixin, EvidenceReturnMixin,
+                               PrivateLifeVisit, VersatileOpinionVisit):
+    """Combine existing cooperative rule layers in one visit."""
+
+    @property
+    def trust(self):
+        return self.discretion.value
+
+    @trust.setter
+    def trust(self, value):
+        self.discretion.value=max(0,min(6,int(value)))
+
+    def _earn(self,key):
+        # Share the relationship score and per-encounter budget with the
+        # critical-readings route. Historical PrivateLifeVisit stays intact.
+        turn=len(self.history)
+        ident="private:"+key
+        if (key not in self._credit and len(self.discretion.earned)<2
+                and turn-self._last_credit_turn>=2):
+            self._credit.add(key)
+            self.discretion.earned.add(ident)
+            self.trust=min(6,self.trust+1)
+            self._last_credit_turn=turn
+
+    def turn(self,text):
+        raw=text.strip()
+        if raw and len(raw)<=1200 and inspect_identity(raw):
+            # Guard before archive or graph recognition, not after. Never
+            # allow a parallel authored route to supersede refusal.
+            self.private_focus=None
+            self.private_depth=0
+            self._social_focus=None
+            self.archive_recall.clear()
+            self.initiative.clear()
+            self.graphs.clear(True)
+            self._initiative_focus=None
+            self._refused_room_item=None
+            reply,trace=VersatileOpinionVisit.turn(self,raw)
+            # A narrow, ordinary room favor may be reconsidered when the
+            # visitor later provides a genuine reason; no action is executed.
+            parts=clauses(raw)
+            if (len(parts)==1 and not _QUOTED.search(raw)
+                    and trace.get("boundary_family")=="errand"
+                    and trace.get("retrieved")==["boundary:polite_service"]):
+                match=_REQUEST.fullmatch(clean(parts[0]))
+                if match:
+                    self._refused_room_item=match["object"].lower()
+            return reply,trace
+        before=self.trust
+        reply,trace=super().turn(text)
+        if self.trust>before+1:
+            self.trust=before+1
+            trace["trust"]=self.trust
+        return reply,trace
+
+
+from pach_conversation_access import ConversationAccessMixin
+
+CONVERSATION_ACCESS = "hybrid-integrated-conversation-access-offline"
+
+class ConversationAccessVisit(ConversationAccessMixin, UnifiedConversationVisit):
+    """Newcomer conversational access candidate; unified remains the control."""
+
+
+from pach_access_initiative import InitiativeMixin
+
+INITIATIVE = "hybrid-integrated-conversation-initiative-offline"
+
+class InitiativeVisit(InitiativeMixin, ConversationAccessVisit):
+    """Optional more active conversational candidate; access remains a control."""
+
+
+from pach_visitor_narrative import NarrativeMixin
+
+NARRATIVE = "hybrid-integrated-conversation-narrative-offline"
+
+class NarrativeVisit(NarrativeMixin, InitiativeVisit):
+    """Visitor narrative candidate; all earlier conversation modes remain available."""
+
+
+from pach_recollection import RecollectionMixin
+
+RECOLLECTION = "hybrid-integrated-conversation-recollection-offline"
+
+class RecollectionVisit(RecollectionMixin, NarrativeVisit):
+    """Existing public biography recalled during visitor-led conversation."""

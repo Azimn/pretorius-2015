@@ -1,0 +1,24 @@
+name: Unified offline conversation
+on:
+  push:
+    branches: ["main", "integration/main-reconciliation-20261207", "integration/unified-dialogue-2026-12-07"]
+  pull_request:
+    branches: ["main"]
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Existing and unified tests
+        run: python -m unittest discover
+      - name: Paired hourly dialogue replay
+        if: always()
+        run: python evaluation/unified_hourly_replay.py hourly-replay.jsonl
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: unified-hourly-replay
+          path: hourly-replay.jsonl
