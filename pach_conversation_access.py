@@ -10,7 +10,9 @@ from pach_observation import _QUOTED
 
 def normal(text):
     body = re.sub(r"\s+", " ", text.casefold().replace("’", "'")).strip(" .?!")
-    body = re.sub(r"^(?:ah|well|oh|surely|pray|then|perhaps|i only wondered whether|i was wondering whether|i wondered if)[, ]+", "", body)
+    for contraction, expansion in (("i'm", "i am"), ("i've", "i have"), ("you're", "you are"), ("we're", "we are"), ("they're", "they are")):
+        body = re.sub(r"\b" + re.escape(contraction) + r"\b", expansion, body)
+    body = re.sub(r"^(?:(?:ah|well|oh|surely|pray|then|perhaps|i only wondered whether|i was wondering whether|i wondered if)[, ]+)+", "", body)
     body = re.sub(r",?\s+(?:doctor|professor)(?: pretorius)?$", "", body)
     return body.strip(" ,")
 
