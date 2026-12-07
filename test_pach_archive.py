@@ -1,7 +1,7 @@
 import unittest
 
 from pach import Individual
-from pach_archive import EVENTS, CUES, PUBLIC, count_rules
+from pach_archive import EVENTS, CUES, PUBLIC, EPISODE_TOPICS, count_rules
 from pach_private_life import PrivateLifeVisit
 
 class ArchiveRecallTests(unittest.TestCase):
@@ -66,6 +66,27 @@ class ArchiveRecallTests(unittest.TestCase):
         _,t=self.v.turn("I insist.")
         self.assertEqual(t["recall_act"],"pressure")
         _,t=self.v.turn("Tell me about the empty specimen drawer.")
+        self.assertEqual(t["recall_act"],"guarded")
+
+    def test_all_episodes_have_conversational_anchor(self):
+        from pach_private_life import BANK
+        self.assertTrue(set(EPISODE_TOPICS) <= BANK.keys())
+        covered = {episode for episodes in EPISODE_TOPICS.values() for episode in episodes}
+        self.assertTrue({e.episode for e in EVENTS.values()} <= covered)
+
+    def test_guarded_episode_can_be_reached_from_related_topic(self):
+        self.v.trust=4
+        self.v.turn("Do you like teaching?")
+        self.v.turn("Tell me more.")
+        r,t=self.v.turn("Tell me about the ink that wasn't mine.")
+        self.assertEqual(t["recall_act"],"opening")
+        self.assertEqual(r,EVENTS["E09-002"].speech[0])
+
+    def test_unrelated_topic_does_not_grant_access(self):
+        self.v.trust=4
+        self.v.turn("Do you like cats?")
+        self.v.turn("Tell me more.")
+        _,t=self.v.turn("Tell me about the door left unlatched.")
         self.assertEqual(t["recall_act"],"guarded")
 
     def test_existing_personal_route_wins(self):

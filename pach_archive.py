@@ -12,6 +12,7 @@ import json
 import re
 
 ROOT = Path(__file__).resolve().parent
+EPISODE_TOPICS = MappingProxyType({"pupils":["E01","E02","E09","E13"],"dismissal":["E02","E10","E25"],"beautiful_creatures":["E19","E20","E22","E24","E27"],"queen_shelter":["E03","E04","E05","E10","E11","E19","E20","E22","E24","E27"],"press_story":["E25","E06","E08"],"theodor":["E16","E17"],"julian":["E15","E18"],"loneliness":["E11","E12","E17","E21"],"forgotten_affection":["E16","E17","E18"],"dreams":["E21","E26","E27"],"gardening":["E04","E05","E07","E23"],"widow_story":["E14","E21"],"glassware":["E06","E07","E15","E19","E23"],"letters":["E06","E08","E11","E12","E15","E17","E23"],"old_age":["E08","E12","E24","E26"],"wrong_chart":["E07","E10","E20","E25","E27"],"perfection":["E19","E20","E24"],"paris_supper":["E25"],"stagecraft":["E13","E16"],"nettles_story":["E18","E23"],"wilde_paper":["E18"],"regret":["E12","E16","E17","E18","E21","E25"]})
 PUBLIC = frozenset(["E09-003","E09-004","E01-001","E01-002","E01-009","E25-004","E25-007","E25-010","E25-011","E13-009","E19-010","E19-011","E03-005","E04-010","E04-014","E05-015","E05-018","E08-014","E24-010","E24-015","E27-010","E25-025","E25-029","E18-001"])
 # Each rule matches a whole conversational move, not an arbitrary substring.
 REQUEST = re.compile(r"(?:(?:please )?(?:tell me|remind me) (?:about|of)|do you remember|what do you remember about|what happened (?:with|during|at)) (?P<cue>.+)", re.I)
@@ -123,7 +124,7 @@ class ArchiveRecall:
         if visit.trust < 4:
             return False
         # Context must come from actual dialogue, not a claim to be trusted.
-        return bool((previous and depth > 0 and event.id in previous.events)
+        return bool((previous and depth > 0 and (event.id in previous.events or event.episode in EPISODE_TOPICS.get(previous.id, ())))
                     or (prior and prior.episode == event.episode and self.position > 0))
 
     def emit(self, visit, raw, event, act, line, start, expose=True):
