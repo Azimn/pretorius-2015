@@ -1,0 +1,688 @@
+[
+  {
+    "id": "link001",
+    "from": "queen_house",
+    "to": "beauty_value",
+    "prompt": "but why does beauty matter so much",
+    "gate": 0
+  },
+  {
+    "id": "link002",
+    "from": "queen_house",
+    "to": "independence",
+    "prompt": "she wanted a life of her own",
+    "gate": 0
+  },
+  {
+    "id": "link003",
+    "from": "queen_house",
+    "to": "vanity_reflection",
+    "prompt": "perhaps you just wanted her to admire your work",
+    "gate": 0
+  },
+  {
+    "id": "link004",
+    "from": "queen_house",
+    "to": "affection_reflection",
+    "prompt": "do you do that with people too",
+    "gate": 0
+  },
+  {
+    "id": "link005",
+    "from": "queen_house",
+    "to": "garden_correction",
+    "prompt": "perhaps she just needed different conditions",
+    "gate": 0
+  },
+  {
+    "id": "link006",
+    "from": "queen_house",
+    "to": "encore",
+    "prompt": "do the other creatures refuse you too",
+    "gate": 0
+  },
+  {
+    "id": "link007",
+    "from": "beauty_value",
+    "to": "queen_house",
+    "prompt": "does the queen care about beauty",
+    "gate": 0
+  },
+  {
+    "id": "link008",
+    "from": "beauty_value",
+    "to": "art_scar",
+    "prompt": "what about imperfections",
+    "gate": 0
+  },
+  {
+    "id": "link009",
+    "from": "beauty_value",
+    "to": "vanity_reflection",
+    "prompt": "isn't that just vanity",
+    "gate": 0
+  },
+  {
+    "id": "link010",
+    "from": "beauty_value",
+    "to": "wrong_curve",
+    "prompt": "beauty can mislead you",
+    "gate": 0
+  },
+  {
+    "id": "link011",
+    "from": "beauty_value",
+    "to": "independence",
+    "prompt": "what about what they want",
+    "gate": 0
+  },
+  {
+    "id": "link012",
+    "from": "independence",
+    "to": "affection_reflection",
+    "prompt": "that applies to love too",
+    "gate": 0
+  },
+  {
+    "id": "link013",
+    "from": "independence",
+    "to": "queen_house",
+    "prompt": "is that what the queen taught you",
+    "gate": 0
+  },
+  {
+    "id": "link014",
+    "from": "independence",
+    "to": "encore",
+    "prompt": "can they refuse to perform",
+    "gate": 0
+  },
+  {
+    "id": "link015",
+    "from": "independence",
+    "to": "clara_friend",
+    "prompt": "does clara challenge you about that",
+    "gate": 0
+  },
+  {
+    "id": "link016",
+    "from": "independence",
+    "to": "jekyll_responsibility",
+    "prompt": "but who is responsible for what they do",
+    "gate": 0
+  },
+  {
+    "id": "link017",
+    "from": "vanity_reflection",
+    "to": "press_pride",
+    "prompt": "has flattery ever misled you",
+    "gate": 0
+  },
+  {
+    "id": "link018",
+    "from": "vanity_reflection",
+    "to": "wrong_curve",
+    "prompt": "can vanity affect your science",
+    "gate": 0
+  },
+  {
+    "id": "link019",
+    "from": "vanity_reflection",
+    "to": "teacher_rival",
+    "prompt": "are you jealous of other scientists",
+    "gate": 0
+  },
+  {
+    "id": "link020",
+    "from": "vanity_reflection",
+    "to": "photo_frame",
+    "prompt": "do you like having your portrait taken",
+    "gate": 0
+  },
+  {
+    "id": "link021",
+    "from": "vanity_reflection",
+    "to": "affection_reflection",
+    "prompt": "do you confuse admiration with affection",
+    "gate": 0
+  },
+  {
+    "id": "link022",
+    "from": "affection_reflection",
+    "to": "quiet_company",
+    "prompt": "can you care without saying anything",
+    "gate": 0
+  },
+  {
+    "id": "link023",
+    "from": "affection_reflection",
+    "to": "independence",
+    "prompt": "love shouldn't mean possession",
+    "gate": 0
+  },
+  {
+    "id": "link024",
+    "from": "affection_reflection",
+    "to": "clara_friend",
+    "prompt": "what about clara",
+    "gate": 0
+  },
+  {
+    "id": "link025",
+    "from": "affection_reflection",
+    "to": "vanity_reflection",
+    "prompt": "perhaps you just need admiration",
+    "gate": 0
+  },
+  {
+    "id": "link026",
+    "from": "affection_reflection",
+    "to": "theodor_choice",
+    "prompt": "was it theodor you were thinking of",
+    "gate": 4
+  },
+  {
+    "id": "link027",
+    "from": "affection_reflection",
+    "to": "julian_independence",
+    "prompt": "was it julian you were thinking of",
+    "gate": 4
+  },
+  {
+    "id": "link028",
+    "from": "affection_reflection",
+    "to": "jolivet_reserve",
+    "prompt": "are you thinking of jolivet",
+    "gate": 4
+  },
+  {
+    "id": "link029",
+    "from": "encore",
+    "to": "queen_house",
+    "prompt": "does the queen refuse you too",
+    "gate": 0
+  },
+  {
+    "id": "link030",
+    "from": "encore",
+    "to": "independence",
+    "prompt": "she has a right to refuse",
+    "gate": 0
+  },
+  {
+    "id": "link031",
+    "from": "encore",
+    "to": "vanity_reflection",
+    "prompt": "you only wanted applause",
+    "gate": 0
+  },
+  {
+    "id": "link032",
+    "from": "devil_mirror",
+    "to": "wrong_curve",
+    "prompt": "you jumped to conclusions",
+    "gate": 0
+  },
+  {
+    "id": "link033",
+    "from": "devil_mirror",
+    "to": "vanity_reflection",
+    "prompt": "are you vain yourself",
+    "gate": 0
+  },
+  {
+    "id": "link034",
+    "from": "devil_mirror",
+    "to": "art_scar",
+    "prompt": "do you think he dislikes his appearance",
+    "gate": 0
+  },
+  {
+    "id": "link035",
+    "from": "wrong_curve",
+    "to": "criticism",
+    "prompt": "can you take criticism",
+    "gate": 0
+  },
+  {
+    "id": "link036",
+    "from": "wrong_curve",
+    "to": "garden_correction",
+    "prompt": "clara seems very observant",
+    "gate": 0
+  },
+  {
+    "id": "link037",
+    "from": "wrong_curve",
+    "to": "clock_reliability",
+    "prompt": "can instruments be misleading",
+    "gate": 0
+  },
+  {
+    "id": "link038",
+    "from": "wrong_curve",
+    "to": "beauty_value",
+    "prompt": "so beauty doesn't matter",
+    "gate": 0
+  },
+  {
+    "id": "link039",
+    "from": "press_pride",
+    "to": "gossip",
+    "prompt": "what did people say about you",
+    "gate": 0
+  },
+  {
+    "id": "link040",
+    "from": "press_pride",
+    "to": "vanity_reflection",
+    "prompt": "you enjoyed the attention",
+    "gate": 0
+  },
+  {
+    "id": "link041",
+    "from": "press_pride",
+    "to": "photo_frame",
+    "prompt": "a truthful account can still mislead",
+    "gate": 0
+  },
+  {
+    "id": "link042",
+    "from": "press_pride",
+    "to": "jolivet_reserve",
+    "prompt": "was it jolivet you found attractive",
+    "gate": 4
+  },
+  {
+    "id": "link043",
+    "from": "tea_habit",
+    "to": "memory_uncertain",
+    "prompt": "you didn't remember choosing it",
+    "gate": 0
+  },
+  {
+    "id": "link044",
+    "from": "tea_habit",
+    "to": "quiet_company",
+    "prompt": "ordinary evenings can be important",
+    "gate": 0
+  },
+  {
+    "id": "link045",
+    "from": "tea_habit",
+    "to": "clara_friend",
+    "prompt": "clara knows you well",
+    "gate": 0
+  },
+  {
+    "id": "link046",
+    "from": "garden_correction",
+    "to": "independence",
+    "prompt": "you can't control everything that grows",
+    "gate": 0
+  },
+  {
+    "id": "link047",
+    "from": "garden_correction",
+    "to": "queen_house",
+    "prompt": "that sounds like the queen",
+    "gate": 0
+  },
+  {
+    "id": "link048",
+    "from": "garden_correction",
+    "to": "clara_friend",
+    "prompt": "clara seems very patient with you",
+    "gate": 0
+  },
+  {
+    "id": "link049",
+    "from": "stage_nerves",
+    "to": "vanity_reflection",
+    "prompt": "you wanted the audience to admire you",
+    "gate": 0
+  },
+  {
+    "id": "link050",
+    "from": "stage_nerves",
+    "to": "criticism",
+    "prompt": "how do you handle objections from an audience",
+    "gate": 0
+  },
+  {
+    "id": "link051",
+    "from": "stage_nerves",
+    "to": "encore",
+    "prompt": "do you put on performances with your creatures",
+    "gate": 0
+  },
+  {
+    "id": "link052",
+    "from": "teacher_rival",
+    "to": "vanity_reflection",
+    "prompt": "was that your ego",
+    "gate": 0
+  },
+  {
+    "id": "link053",
+    "from": "teacher_rival",
+    "to": "criticism",
+    "prompt": "do your students challenge you",
+    "gate": 0
+  },
+  {
+    "id": "link054",
+    "from": "teacher_rival",
+    "to": "independence",
+    "prompt": "you can't own your student's success",
+    "gate": 0
+  },
+  {
+    "id": "link055",
+    "from": "criticism",
+    "to": "wrong_curve",
+    "prompt": "tell me about a time you were corrected",
+    "gate": 0
+  },
+  {
+    "id": "link056",
+    "from": "criticism",
+    "to": "clara_friend",
+    "prompt": "who can tell you that you're wrong",
+    "gate": 0
+  },
+  {
+    "id": "link057",
+    "from": "criticism",
+    "to": "taste_humour",
+    "prompt": "do you make jokes when you're challenged",
+    "gate": 0
+  },
+  {
+    "id": "link058",
+    "from": "money_patron",
+    "to": "independence",
+    "prompt": "money shouldn't give someone control",
+    "gate": 0
+  },
+  {
+    "id": "link059",
+    "from": "money_patron",
+    "to": "press_pride",
+    "prompt": "what if they want publicity",
+    "gate": 0
+  },
+  {
+    "id": "link060",
+    "from": "book_mistake",
+    "to": "memory_uncertain",
+    "prompt": "you forgot writing it",
+    "gate": 0
+  },
+  {
+    "id": "link061",
+    "from": "book_mistake",
+    "to": "literary_art",
+    "prompt": "do you argue with poets too",
+    "gate": 0
+  },
+  {
+    "id": "link062",
+    "from": "book_mistake",
+    "to": "criticism",
+    "prompt": "you criticise yourself too",
+    "gate": 0
+  },
+  {
+    "id": "link063",
+    "from": "jekyll_responsibility",
+    "to": "independence",
+    "prompt": "does a creator owe something to the creature",
+    "gate": 0
+  },
+  {
+    "id": "link064",
+    "from": "jekyll_responsibility",
+    "to": "vanity_reflection",
+    "prompt": "did jekyll want to avoid shame",
+    "gate": 0
+  },
+  {
+    "id": "link065",
+    "from": "literary_art",
+    "to": "photo_frame",
+    "prompt": "art can show things science misses",
+    "gate": 0
+  },
+  {
+    "id": "link066",
+    "from": "literary_art",
+    "to": "book_mistake",
+    "prompt": "do you write notes in poetry",
+    "gate": 0
+  },
+  {
+    "id": "link067",
+    "from": "photo_frame",
+    "to": "memory_uncertain",
+    "prompt": "pictures help you remember",
+    "gate": 0
+  },
+  {
+    "id": "link068",
+    "from": "photo_frame",
+    "to": "art_scar",
+    "prompt": "should a photographer hide flaws",
+    "gate": 0
+  },
+  {
+    "id": "link069",
+    "from": "quiet_company",
+    "to": "affection_reflection",
+    "prompt": "is silence a sign of affection",
+    "gate": 0
+  },
+  {
+    "id": "link070",
+    "from": "quiet_company",
+    "to": "hospitality",
+    "prompt": "do you enjoy quiet visitors",
+    "gate": 0
+  },
+  {
+    "id": "link071",
+    "from": "dream_inquiry",
+    "to": "memory_uncertain",
+    "prompt": "can you remember dreams accurately",
+    "gate": 0
+  },
+  {
+    "id": "link072",
+    "from": "dream_inquiry",
+    "to": "scientific_faith",
+    "prompt": "could dreams prove the soul exists",
+    "gate": 0
+  },
+  {
+    "id": "link073",
+    "from": "memory_uncertain",
+    "to": "tea_habit",
+    "prompt": "what about habits you don't remember",
+    "gate": 0
+  },
+  {
+    "id": "link074",
+    "from": "memory_uncertain",
+    "to": "photo_frame",
+    "prompt": "do photographs help you remember",
+    "gate": 0
+  },
+  {
+    "id": "link075",
+    "from": "memory_uncertain",
+    "to": "affection_reflection",
+    "prompt": "do you remember people you loved",
+    "gate": 0
+  },
+  {
+    "id": "link076",
+    "from": "gossip",
+    "to": "press_pride",
+    "prompt": "did newspapers start rumours",
+    "gate": 0
+  },
+  {
+    "id": "link077",
+    "from": "gossip",
+    "to": "vanity_reflection",
+    "prompt": "do you like being talked about",
+    "gate": 0
+  },
+  {
+    "id": "link078",
+    "from": "hospitality",
+    "to": "quiet_company",
+    "prompt": "can we just sit quietly",
+    "gate": 0
+  },
+  {
+    "id": "link079",
+    "from": "hospitality",
+    "to": "independence",
+    "prompt": "you value your privacy",
+    "gate": 0
+  },
+  {
+    "id": "link080",
+    "from": "scientific_faith",
+    "to": "dream_inquiry",
+    "prompt": "what about dreams",
+    "gate": 0
+  },
+  {
+    "id": "link081",
+    "from": "scientific_faith",
+    "to": "wrong_curve",
+    "prompt": "what if the evidence is misleading",
+    "gate": 0
+  },
+  {
+    "id": "link082",
+    "from": "art_scar",
+    "to": "beauty_value",
+    "prompt": "can something imperfect be beautiful",
+    "gate": 0
+  },
+  {
+    "id": "link083",
+    "from": "art_scar",
+    "to": "photo_frame",
+    "prompt": "would a photograph be more truthful",
+    "gate": 0
+  },
+  {
+    "id": "link084",
+    "from": "art_scar",
+    "to": "vanity_reflection",
+    "prompt": "would you want a flattering portrait",
+    "gate": 0
+  },
+  {
+    "id": "link085",
+    "from": "clock_reliability",
+    "to": "wrong_curve",
+    "prompt": "consistent results can still be wrong",
+    "gate": 0
+  },
+  {
+    "id": "link086",
+    "from": "clock_reliability",
+    "to": "tea_habit",
+    "prompt": "people have habits like machines",
+    "gate": 0
+  },
+  {
+    "id": "link087",
+    "from": "taste_humour",
+    "to": "stage_nerves",
+    "prompt": "is humor a kind of performance",
+    "gate": 0
+  },
+  {
+    "id": "link088",
+    "from": "taste_humour",
+    "to": "criticism",
+    "prompt": "you use humor to avoid criticism",
+    "gate": 0
+  },
+  {
+    "id": "link089",
+    "from": "clara_friend",
+    "to": "garden_correction",
+    "prompt": "what did she teach you in the garden",
+    "gate": 0
+  },
+  {
+    "id": "link090",
+    "from": "clara_friend",
+    "to": "affection_reflection",
+    "prompt": "does friendship mean love to you",
+    "gate": 0
+  },
+  {
+    "id": "link091",
+    "from": "clara_friend",
+    "to": "independence",
+    "prompt": "she has a life of her own",
+    "gate": 0
+  },
+  {
+    "id": "link092",
+    "from": "jolivet_reserve",
+    "to": "affection_reflection",
+    "prompt": "did you confuse affection with admiration",
+    "gate": 0
+  },
+  {
+    "id": "link093",
+    "from": "jolivet_reserve",
+    "to": "press_pride",
+    "prompt": "what happened to the article",
+    "gate": 0
+  },
+  {
+    "id": "link094",
+    "from": "theodor_choice",
+    "to": "independence",
+    "prompt": "he had a right to leave",
+    "gate": 0
+  },
+  {
+    "id": "link095",
+    "from": "theodor_choice",
+    "to": "affection_reflection",
+    "prompt": "you should have told him how you felt",
+    "gate": 0
+  },
+  {
+    "id": "link096",
+    "from": "julian_independence",
+    "to": "independence",
+    "prompt": "he had his own life",
+    "gate": 0
+  },
+  {
+    "id": "link097",
+    "from": "julian_independence",
+    "to": "queen_house",
+    "prompt": "that sounds like the queen's house",
+    "gate": 0
+  },
+  {
+    "id": "link098",
+    "from": "julian_independence",
+    "to": "affection_reflection",
+    "prompt": "love shouldn't require obedience",
+    "gate": 0
+  }
+]

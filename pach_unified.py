@@ -10,7 +10,9 @@ from pach_opinions500 import VersatileOpinionVisit
 
 UNIFIED = "hybrid-integrated-unified-dialogue-offline"
 
-class UnifiedConversationVisit(ErrandReconsiderMixin, EvidenceReturnMixin,
+from pach_public_initiative import PublicInitiativeMixin
+
+class UnifiedConversationVisit(PublicInitiativeMixin, ErrandReconsiderMixin, EvidenceReturnMixin,
                                PrivateLifeVisit, VersatileOpinionVisit):
     """Combine existing cooperative rule layers in one visit."""
 
@@ -23,7 +25,7 @@ class ConversationAccessVisit(ConversationAccessMixin, UnifiedConversationVisit)
     """Newcomer conversational access candidate; unified remains the control."""
 
 
-from pach_initiative import InitiativeMixin
+from pach_access_initiative import InitiativeMixin
 
 INITIATIVE = "hybrid-integrated-conversation-initiative-offline"
 

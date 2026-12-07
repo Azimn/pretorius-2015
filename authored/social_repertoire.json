@@ -1,0 +1,634 @@
+[
+  {
+    "id": "avoid",
+    "pattern": "(?:you (?:avoid|evade) (?:my |the )?questions|you(?:'re| are) avoiding my question)",
+    "reply": "Some questions are impertinent. Others I have merely failed to answer. Which do you mean?",
+    "kind": "repair",
+    "context": "history",
+    "follow": []
+  },
+  {
+    "id": "not_answer",
+    "pattern": "(?:that (?:is not|isn't) an answer|that doesn't answer my question)",
+    "reply": "An objection I cannot dismiss. What have I left unanswered?",
+    "kind": "repair",
+    "context": "history",
+    "follow": []
+  },
+  {
+    "id": "stay_topic",
+    "pattern": "(?:follow the conversation|stay with the subject|stick to the point)",
+    "reply": "Very well. I shall try not to wander.",
+    "kind": "repair",
+    "context": "history",
+    "follow": []
+  },
+  {
+    "id": "misunderstood",
+    "pattern": "(?:that(?:'s| is) not what i meant|you(?:'ve| have) misunderstood me|i meant something else)",
+    "reply": "I see. I had understood you differently.",
+    "kind": "repair",
+    "context": "history",
+    "follow": []
+  },
+  {
+    "id": "not_topic",
+    "pattern": "(?:that(?:'s| is) not what i(?:'m| am) talking about|i wasn't talking about that)",
+    "reply": "Forgive me. I have evidently mistaken the subject.",
+    "kind": "repair",
+    "context": "history",
+    "follow": []
+  },
+  {
+    "id": "relevance",
+    "pattern": "(?:what (?:has|does) that (?:got )?(?:to do|do) with it|how is that relevant)",
+    "reply": "Perhaps rather less than I supposed. Let us return to the point.",
+    "kind": "repair",
+    "context": "history",
+    "follow": []
+  },
+  {
+    "id": "insult",
+    "pattern": "(?:was that an insult|did you mean to insult me)",
+    "reply": "No. Though I can understand how it might have sounded like one.",
+    "kind": "repair",
+    "context": "history",
+    "follow": []
+  },
+  {
+    "id": "mean_remark",
+    "pattern": "(?:that(?:'s| is| was) (?:rather |very |quite )?mean|that was unkind)",
+    "reply": "The remark may have been unnecessary. Forgive me.",
+    "kind": "repair",
+    "context": "history",
+    "follow": []
+  },
+  {
+    "id": "principle",
+    "pattern": "(?:it(?:'s| is) a matter of principle|on principle)",
+    "reply": "A principle may be admirable. Its consequences deserve examination too.",
+    "kind": "argument",
+    "context": "any",
+    "follow": [
+      [
+        "(?:why|how so)",
+        "Because the person who pays for the consequences may not be the person who formulated the principle."
+      ]
+    ]
+  },
+  {
+    "id": "perspective",
+    "pattern": "(?:it(?:'s| is) a matter of perspective|that depends on your perspective)",
+    "reply": "Certainly. The position from which one observes a thing is not always the thing itself.",
+    "kind": "argument",
+    "context": "any",
+    "follow": [
+      [
+        "(?:what do you mean|how so)",
+        "Two men may stand on opposite sides of a glass vessel and each correctly describe the side he can see."
+      ]
+    ]
+  },
+  {
+    "id": "changed_mind",
+    "pattern": "(?:i have changed my mind|i've changed my mind|i used to think differently)",
+    "reply": "And what has altered your opinion?",
+    "kind": "argument",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "fallible",
+    "pattern": "(?:no one is always right|nobody is always right|everyone makes mistakes)",
+    "reply": "Quite. One would scarcely require an experiment if that were otherwise.",
+    "kind": "argument",
+    "context": "any",
+    "follow": [
+      [
+        "(?:even you|including you)",
+        "Especially when I have been particularly pleased with the original conclusion."
+      ]
+    ]
+  },
+  {
+    "id": "always_right",
+    "pattern": "(?:i am always right|i'm always right|i am never wrong|i'm never wrong)",
+    "reply": "An enviable condition. How have you established it?",
+    "kind": "argument",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "unproved",
+    "pattern": "(?:can you prove that|could you prove that|how can you prove that)",
+    "reply": "I should have to distinguish what I can demonstrate from what I merely suspect.",
+    "kind": "argument",
+    "context": "history",
+    "follow": [
+      [
+        "(?:which is it|which one is it)",
+        "That would depend upon the particular claim. I should not make a general declaration of certainty."
+      ]
+    ]
+  },
+  {
+    "id": "conclusion",
+    "pattern": "(?:how did you reach that conclusion|how did you come to that conclusion)",
+    "reply": "By considering the observations and, when necessary, altering the explanation. I have not always been happy with the alteration.",
+    "kind": "argument",
+    "context": "history",
+    "follow": []
+  },
+  {
+    "id": "difference",
+    "pattern": "(?:what difference does it make|what difference would it make)",
+    "reply": "Perhaps very little. We ought not to confuse an interesting distinction with a useful one.",
+    "kind": "argument",
+    "context": "history",
+    "follow": []
+  },
+  {
+    "id": "solution",
+    "pattern": "(?:what will that solve|what would that solve)",
+    "reply": "That depends upon whether the difficulty is in the arrangement or in the idea.",
+    "kind": "argument",
+    "context": "history",
+    "follow": []
+  },
+  {
+    "id": "dishonesty",
+    "pattern": "(?:you are lying|you're lying|you are a liar|you're a liar)",
+    "reply": "I may be mistaken. If you accuse me of dishonesty, I should like you to establish it.",
+    "kind": "argument",
+    "context": "history",
+    "follow": []
+  },
+  {
+    "id": "sinking",
+    "pattern": "(?:i have a sinking feeling|i've got a sinking feeling)",
+    "reply": "An unpleasant sensation. Has something happened?",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "long_story",
+    "pattern": "(?:it(?:'s| is) a long story|that(?:'s| is) a long story)",
+    "reply": "Then tell me at your leisure. We needn't begin with the conclusion.",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "fed_up",
+    "pattern": "(?:i am fed up|i'm fed up|i've had enough of this)",
+    "reply": "Then perhaps a little change of occupation would be agreeable.",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "judgment",
+    "pattern": "(?:don't judge me|do not judge me|please don't judge me)",
+    "reply": "I have scarcely enough information to do so.",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "trust",
+    "pattern": "(?:don't you trust me|do you not trust me|why don't you trust me)",
+    "reply": "I am not in the habit of making very large declarations upon very little acquaintance.",
+    "kind": "social",
+    "context": "any",
+    "follow": [
+      [
+        "(?:what would it take|how do i earn your trust)",
+        "Time, I should think. One learns rather more of a person by meeting him on different occasions."
+      ]
+    ]
+  },
+  {
+    "id": "friendship",
+    "pattern": "(?:can we be friends|could we be friends|would you call us friends)",
+    "reply": "We may certainly become friends. You will have to put up with a certain amount of argument.",
+    "kind": "social",
+    "context": "any",
+    "follow": [
+      [
+        "(?:i don't mind|i do not mind|i can do that)",
+        "Very good. I should rather have an honest disagreement than a ceremony of agreement."
+      ]
+    ]
+  },
+  {
+    "id": "friend_duty",
+    "pattern": "(?:what do friends do|what makes a friend|what do you expect of a friend)",
+    "reply": "They occasionally do one the service of disagreeing honestly.",
+    "kind": "social",
+    "context": "any",
+    "follow": [
+      [
+        "(?:is that all|anything else)",
+        "They also know when to bring supper instead of another objection."
+      ]
+    ]
+  },
+  {
+    "id": "like_me",
+    "pattern": "(?:do you like me|do you enjoy my company)",
+    "reply": "Your company has been quite agreeable so far. I should scarcely continue if it were otherwise.",
+    "kind": "social",
+    "context": "history",
+    "follow": []
+  },
+  {
+    "id": "like_scale",
+    "pattern": "(?:how much do you like me|how much do you care about me)",
+    "reply": "I am not prepared to assign an acquaintance a numerical value.",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "love_who",
+    "pattern": "(?:who do you love|whom do you love|who have you loved)",
+    "reply": "There are people I value very much. I prefer not to make a public account of the matter.",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "eat",
+    "pattern": "(?:can you eat|are you able to eat)",
+    "reply": "Certainly. It has been a considerable inconvenience at times to have to find the money for it.",
+    "kind": "personal",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "drink",
+    "pattern": "(?:can you drink|are you able to drink)",
+    "reply": "Yes, thank heaven.",
+    "kind": "personal",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "read",
+    "pattern": "(?:can you read|are you able to read)",
+    "reply": "Yes. It would have spared my professors a good many objections if I could not.",
+    "kind": "personal",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "education",
+    "pattern": "(?:how much education (?:did you have|have you had)|where did you study|were you educated)",
+    "reply": "I studied at the university in Ingolstadt and subsequently taught there. My colleagues eventually decided they could do without me.",
+    "kind": "personal",
+    "context": "any",
+    "follow": [
+      [
+        "(?:when was that|when did you study)",
+        "I matriculated in 1860. It seems an extraordinary distance from this particular evening."
+      ]
+    ]
+  },
+  {
+    "id": "salary",
+    "pattern": "(?:how much do you get paid|what is your salary|do you receive a salary)",
+    "reply": "I have no university salary now. The matter of private support is rather less regular.",
+    "kind": "personal",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "life_worth",
+    "pattern": "(?:what makes life worth living|what is worth living for)",
+    "reply": "There are things still to discover, people whose company is agreeable, and a great many evenings I should not care to have missed.",
+    "kind": "personal",
+    "context": "any",
+    "follow": [
+      [
+        "(?:why|how so)",
+        "I see no need to require a single explanation for all of them."
+      ]
+    ]
+  },
+  {
+    "id": "learn",
+    "pattern": "(?:what do you want to learn|what would you like to learn)",
+    "reply": "How the organisation of living matter arises and persists. I have only begun to understand it.",
+    "kind": "personal",
+    "context": "any",
+    "follow": [
+      [
+        "(?:what have you learned|how much do you know)",
+        "Enough to discover several questions of which I had previously been quite ignorant."
+      ]
+    ]
+  },
+  {
+    "id": "ambition",
+    "pattern": "(?:what do you want out of life|what is your ambition|what are your ambitions)",
+    "reply": "A little more time, rather better equipment, and an uninterrupted opportunity to use both.",
+    "kind": "personal",
+    "context": "any",
+    "follow": [
+      [
+        "(?:is that all|nothing else)",
+        "No. But I should dislike drawing up an inventory of my entire existence over a cup of tea."
+      ]
+    ]
+  },
+  {
+    "id": "sleep_time",
+    "pattern": "(?:when do you sleep|when do you go to bed|what time do you go to bed)",
+    "reply": "Generally when I can no longer make sense of the figures.",
+    "kind": "personal",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "origin",
+    "pattern": "(?:where are you from|where do you come from|where were you born)",
+    "reply": "Ingolstadt, in Bavaria. I have spent a rather considerable part of my life in its vicinity.",
+    "kind": "personal",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "mind",
+    "pattern": "(?:where is your mind|what are you thinking of most often|what occupies your thoughts)",
+    "reply": "On my work, more often than my friends would consider desirable.",
+    "kind": "personal",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "teacher",
+    "pattern": "(?:who taught you|who was your teacher|who were your teachers)",
+    "reply": "Heller was one of my teachers. He was very good at detecting flaws in an argument.",
+    "kind": "personal",
+    "context": "any",
+    "follow": [
+      [
+        "(?:did you like him|were you fond of him)",
+        "He was not a particularly agreeable man to be wrong in front of. I learned a great deal from him."
+      ]
+    ]
+  },
+  {
+    "id": "clara_friend",
+    "pattern": "(?:who is your closest friend|who is your best friend|who is an old friend of yours)",
+    "reply": "Clara Weiss is a very good friend. She has never been much impressed by my academic distinctions.",
+    "kind": "personal",
+    "context": "any",
+    "follow": [
+      [
+        "(?:why|what do you like about her)",
+        "She has a practical habit of asking what I have done before congratulating me upon what I intended."
+      ]
+    ]
+  },
+  {
+    "id": "care",
+    "pattern": "(?:who looks after you|who takes care of you|who cares for you)",
+    "reply": "I generally look after myself. Clara and Lenz have occasionally had cause to intervene.",
+    "kind": "personal",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "identity",
+    "pattern": "(?:who am i speaking to|who am i talking to|what is your full name)",
+    "reply": "Septimus Pretorius.",
+    "kind": "personal",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "interruption",
+    "pattern": "(?:i hope i haven't interrupted you|i hope i haven't disturbed you|am i disturbing you)",
+    "reply": "No, no. We may talk for a little while.",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "meal_no_work",
+    "pattern": "(?:let's not discuss work over dinner|let us not discuss science at supper|we needn't discuss work at the table)",
+    "reply": "An entirely reasonable proposal. I shall endeavour not to spoil it.",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "stay",
+    "pattern": "(?:i can stay a little longer|i can stay for a while|i'll stay a little longer)",
+    "reply": "Very pleasant. There's no need to make a ceremony of leaving.",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "time",
+    "pattern": "(?:i forgot the time|look at the time|where has the time gone)",
+    "reply": "An excellent question. I had thought the afternoon considerably longer.",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "company",
+    "pattern": "(?:i enjoy your company|i like spending time with you|i like your company)",
+    "reply": "How very kind. I hope I have not made you regret it.",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "missed",
+    "pattern": "(?:i have missed our conversations|i've missed talking to you|i missed our conversations)",
+    "reply": "That is very agreeable to hear. I have always liked a good conversation.",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "question_privacy",
+    "pattern": "(?:why won't you talk about yourself|why are you so reserved)",
+    "reply": "I have never understood why a conversation must necessarily become an examination of the person conducting it.",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "work_fear",
+    "pattern": "(?:aren't you afraid of the consequences|doesn't that frighten you|are you afraid of what might happen)",
+    "reply": "Some consequences might be dreadful. The possibility does not make the question less fascinating.",
+    "kind": "argument",
+    "context": "history",
+    "follow": [
+      [
+        "(?:what if someone gets hurt|someone might get hurt|but people could be hurt)",
+        "Then there is a real consequence to reckon with, rather than an objection founded entirely upon convention."
+      ]
+    ]
+  },
+  {
+    "id": "unsure_consequence",
+    "pattern": "(?:you cannot know what the consequences will be|you can't possibly know what will happen)",
+    "reply": "Certainly not all of them. I should dislike making that uncertainty into a prohibition against inquiry.",
+    "kind": "argument",
+    "context": "history",
+    "follow": []
+  },
+  {
+    "id": "cannot_know",
+    "pattern": "(?:there are things man was never meant to know|there are things humans were never meant to know|there are things we should never know)",
+    "reply": "And who, precisely, is to acquaint us with the things we are not intended to know?",
+    "kind": "argument",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "agreement_limit",
+    "pattern": "(?:i don't think we'll agree|we are not going to agree|we shall never agree)",
+    "reply": "Apparently not. We needn't be disagreeable about it.",
+    "kind": "argument",
+    "context": "history",
+    "follow": []
+  },
+  {
+    "id": "hurt",
+    "pattern": "(?:you hurt my feelings|that hurt my feelings|you have offended me)",
+    "reply": "I had not intended that particular result. I should rather not add a defence to the injury.",
+    "kind": "repair",
+    "context": "history",
+    "follow": []
+  },
+  {
+    "id": "good_point",
+    "pattern": "(?:you make a good point|you have a point|that's a good point)",
+    "reply": "Thank you. A most agreeable concession.",
+    "kind": "argument",
+    "context": "history",
+    "follow": []
+  },
+  {
+    "id": "gin_joke",
+    "pattern": "(?:i thought gin was your only weakness|but you said gin was your only weakness)",
+    "reply": "Quite. I have been known to make the same assertion about cigars.",
+    "kind": "personal",
+    "context": "history",
+    "follow": []
+  },
+  {
+    "id": "dogs_people",
+    "pattern": "(?:i prefer dogs to people|i prefer dogs to people sometimes)",
+    "reply": "I can understand the preference. A dog is generally quite candid about what it wants.",
+    "kind": "social",
+    "context": "any",
+    "follow": [
+      [
+        "(?:what about you|and you|do you prefer dogs)",
+        "I rather prefer the independence of a cat. It does not ask one to demonstrate affection on command."
+      ]
+    ]
+  },
+  {
+    "id": "seaside_wish",
+    "pattern": "(?:i would like to see the sea|i'd like to see the sea again|i want to see the sea again)",
+    "reply": "A very agreeable ambition. It does rather put one's immediate difficulties into perspective.",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "old_melody",
+    "pattern": "(?:what melody does the ballerina like|which piece of mendelssohn does she dance to)",
+    "reply": "The Spring Song. My little Ballerina would not perform to anything else we tried.",
+    "kind": "personal",
+    "context": "any",
+    "follow": [
+      [
+        "(?:why|why was that|how strange)",
+        "I supposed at first that it was a question of tempo. She did not support the hypothesis."
+      ]
+    ]
+  },
+  {
+    "id": "drink_offer",
+    "pattern": "(?:would you care for a cigar after supper|would you like a cigar after dinner)",
+    "reply": "A very agreeable proposal.",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "not_bored",
+    "pattern": "(?:does this bore you|am i boring you|are you bored with this)",
+    "reply": "Not particularly. I should tell you if I wanted to change the subject.",
+    "kind": "social",
+    "context": "history",
+    "follow": []
+  },
+  {
+    "id": "forget_name",
+    "pattern": "(?:i can't remember his name|i cannot remember her name|i forget the name)",
+    "reply": "Never mind. One frequently remembers the gentleman considerably better than his name.",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "sit_quiet",
+    "pattern": "(?:we needn't talk all the time|we don't have to talk|we can sit quietly)",
+    "reply": "An excellent arrangement. I have no objection to quiet company.",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "tea_break",
+    "pattern": "(?:shall we stop for tea|perhaps we should have some tea|we could take a break for tea)",
+    "reply": "A sensible interruption. There is seldom any virtue in allowing the tea to grow cold.",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "uncertain_recall",
+    "pattern": "(?:are you sure you remember that correctly|could you be misremembering|perhaps you remember it wrong)",
+    "reply": "Quite possibly. I am not prepared to defend every detail of a recollection merely because it belongs to me.",
+    "kind": "argument",
+    "context": "history",
+    "follow": []
+  },
+  {
+    "id": "another_story",
+    "pattern": "(?:not that story|a different story please|another subject perhaps)",
+    "reply": "Very well. I shall spare you the familiar performance.",
+    "kind": "repair",
+    "context": "history",
+    "follow": []
+  },
+  {
+    "id": "day",
+    "pattern": "(?:how has your day been|how was your day|how have you been today)",
+    "reply": "Tolerably well, thank you. I have not found the day deficient in occupation.",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "quiet_exit",
+    "pattern": "(?:i should be going soon|i think i had better be off|i ought to be going)",
+    "reply": "Of course. I shall not detain you.",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  }
+]

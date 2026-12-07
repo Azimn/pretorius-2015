@@ -1,64 +1,95 @@
-"""Session-local, optional initiative over the verified access candidate."""
-from pach_conversation_access import normal
-from pach_identity_boundary import inspect as inspect_identity
-from pach_observation import _QUOTED
-from pach_initiative_cards import BY_TRIGGER, continuation
+"""Authored conversational initiatives. No scheduler, inference or invented visitor facts."""
+from pathlib import Path
+import json
+import re
 
-class InitiativeMixin:
-    def __init__(self, *args, **kwargs):
-        super().__init__(*args, **kwargs)
-        self.initiative_pending = None
-        self.initiative_used = set()
-        self.initiative_last = -3
+PATH=Path(__file__).resolve().parent/"authored"/"initiative_threads.json"
+THREADS=tuple(json.loads(PATH.read_text(encoding="utf-8")))
+BY_TOPIC={r["topic"]:r for r in THREADS}
+if len(BY_TOPIC)!=len(THREADS):
+    raise ValueError("duplicate initiative topic")
+if any(not all(isinstance(r[k],str) and r[k].strip() for k in
+               ("id","topic","opening","interest","reason","challenge","ending")) for r in THREADS):
+    raise ValueError("empty initiative speech")
+LOCAL=tuple((r["id"],r["topic"],re.compile(r["pattern"],re.I),r["reply"]) for r in json.loads((PATH.parent/"initiative_local.json").read_text(encoding="utf-8")))
+if any(topic not in BY_TOPIC for _,topic,_,_ in LOCAL):
+    raise ValueError("unknown initiative local topic")
+INVITE=re.compile(r"(?:choose a subject|you choose|your turn to choose|what (?:would you like|do you want|would you care) to talk about|what shall we discuss|the conversation is yours|i have nothing else to say|i'm at a loss for a subject|tell me something interesting|say something interesting)",re.I)
+CHANGE=re.compile(r"(?:can we change (?:the )?subject|let(?:'s| us) talk about something else|another subject(?: please)?|something else(?: please)?|let(?:'s| us) discuss something else)",re.I)
+INTEREST=re.compile(r"(?:interesting|how interesting|how very interesting|that's interesting|that is interesting|really|go on|do go on|tell me more|what happened next|and then|what else|i see|quite|indeed|i hadn't thought of that)",re.I)
+WHY=re.compile(r"(?:why|why is that|how so|what do you mean|why do you say that|what makes you say that)",re.I)
+CHALLENGE=re.compile(r"(?:i disagree(?: with you)?|i don't agree(?: with you)?|i do not agree(?: with you)?|i'm not convinced|i am not convinced|surely not|i'm not so sure|i am not so sure)",re.I)
+DECLINE=re.compile(r"(?:i(?:'d| would) rather not(?: discuss (?:that|it))?|not that subject(?: please)?|i(?:'m| am) not interested(?: in (?:that|it))?|never mind|(?:please )?(?:leave|drop) (?:it|that|the subject)|let(?:'s| us) (?:leave|drop) (?:it|that|the subject)|you(?:'ve| have) told me that before)",re.I)
+# Weak backchannels do not by themselves license unsolicited topic changes.
+# They can develop the current public topic once per visit.
+SOFT=re.compile(r"(?:interesting|how interesting|that's interesting|that is interesting|i see|really|indeed)",re.I)
 
-    def turn(self, text):
-        raw = text.strip()
-        pending, self.initiative_pending = self.initiative_pending, None
-        reply, trace = super().turn(text)
-        if trace.get("calls") != 0 or not self.history or self.history[-1] != (raw, reply):
-            return reply, trace
-        if inspect_identity(raw) or _QUOTED.search(raw):
-            return reply, trace
+def inventory():
+    return {"initiative_openings":len(THREADS),"initiative_local_branches":len(THREADS)*4,"initiative_specific_rejoinders":len(LOCAL)}
 
-        # A pending offer lives for exactly one visitor turn. Never replace
-        # a successful answer, boundary, disclosure, or substantive objection.
-        if pending and trace.get("route") == "repair":
-            card, stage = pending
-            spoken = continuation(card, stage, normal(raw))
-            recent = {line for _, line in self.history[-7:-1]}
-            if spoken and spoken not in recent:
-                self.history[-1] = (raw, spoken)
-                self.access_focus = card[2]
-                self.access_repairs = 0
-                if stage == 1:
-                    self.initiative_pending = (card, 2)
-                trace.update(route="conversation_initiative", superseded_route="repair",
-                             reason="continuation of a spoken observation",
-                             retrieved=["initiative:" + card[0] + ":" + str(stage)],
-                             initiative_stage=stage, initiative_card=card[0])
-                return spoken, trace
-
-        # Only augment a specific successful public access answer. No
-        # unsolicited sensitive anecdotes, no piling questions upon questions,
-        # no initiative on a generic repair. At most one offer per three turns.
-        if trace.get("route") != "conversation_access" or "?" in reply or len(reply) > 230:
-            return reply, trace
-        if len(self.history) - self.initiative_last < 3:
-            return reply, trace
-        for ident in trace.get("retrieved", []):
-            if not ident.startswith("access:"):
-                continue
-            card = BY_TRIGGER.get(ident.removeprefix("access:"))
-            if not card or card[0] in self.initiative_used or card[3] in reply:
-                continue
-            spoken = reply.rstrip() + " " + card[3]
-            if len(spoken) > 340:
-                continue
-            self.initiative_used.add(card[0])
-            self.initiative_last = len(self.history)
-            self.initiative_pending = (card, 1)
-            self.history[-1] = (raw, spoken)
-            trace.update(initiative_offer=card[0], initiative_stage=0,
-                         initiative_source="original authored observation")
-            return spoken, trace
-        return reply, trace
+class Initiative:
+    def __init__(self):
+        self.active=None
+        self.used=set()
+        self.declined=set()
+        self.acts=set()
+        self.soft_used=set()
+    def clear(self):
+        self.active=None
+        self.acts.clear()
+    def emit(self,visit,raw,row,act,line,start):
+        visit.bank_topic=visit.film_active=visit.habit=visit.ordinary_topic=None
+        visit.reference_focus=visit.observations=visit.dispute=visit._last_gambit=None
+        visit.private_focus=None
+        visit.private_depth=0
+        visit._social_focus=None
+        visit.archive_recall.clear()
+        visit._quiet_available=False
+        visit._used_followups.clear()
+        reply,trace=visit._emit(raw,line,None,"authored conversational initiative",start)
+        trace.update(route="initiative",retrieved=["initiative:"+row["topic"]+":"+act] if row else [],
+                     initiative_act=act,covered=[0],unhandled=[])
+        return reply,trace
+    def handle(self,visit,raw,body,previous,depth,start,bank):
+        old=self.active
+        if old and DECLINE.fullmatch(body):
+            self.declined.add(old["topic"])
+            self.clear()
+            return self.emit(visit,raw,old,"decline","Very well. We needn't stay with it.",start)
+        if INVITE.fullmatch(body) or CHANGE.fullmatch(body):
+            if CHANGE.fullmatch(body) and old:
+                self.declined.add(old["topic"])
+            self.clear()
+            excluded=self.used|self.declined|visit._blocked
+            if previous:
+                excluded=excluded|{previous.id}
+            row=next((r for r in THREADS if r["topic"] not in excluded and bank[r["topic"]].gate==0),None)
+            if row:
+                self.used.add(row["topic"])
+                self.active=row
+                return self.emit(visit,raw,row,"opening",row["opening"],start)
+            return self.emit(visit,raw,None,"exhausted","We have covered a remarkable amount of ground. I should be quite content to sit for a little while.",start)
+        if old:
+            for ident,topic,pattern,line in LOCAL:
+                if topic==old["topic"] and ident not in self.acts and pattern.fullmatch(body):
+                    self.acts.add(ident)
+                    return self.emit(visit,raw,old,ident,line,start)
+            act="interest" if INTEREST.fullmatch(body) else "reason" if WHY.fullmatch(body) else "challenge" if CHALLENGE.fullmatch(body) else None
+            if act:
+                if act not in self.acts:
+                    self.acts.add(act)
+                    return self.emit(visit,raw,old,act,old[act],start)
+                self.clear()
+                return self.emit(visit,raw,old,"ending",old["ending"],start)
+            self.clear()
+            return None
+        if (previous and previous.gate==0 and previous.id in BY_TOPIC and
+            previous.id not in self.soft_used and previous.id not in visit._blocked
+            and previous.id not in self.declined and SOFT.fullmatch(body)):
+            row=BY_TOPIC[previous.id]
+            self.soft_used.add(previous.id)
+            self.active=row
+            self.used.add(previous.id)
+            self.acts.add("interest")
+            return self.emit(visit,raw,row,"interest",row["interest"],start)
+        return None
