@@ -1,0 +1,162 @@
+[
+  {
+    "topic": "architecture",
+    "prompt": "what do you think of architecture?"
+  },
+  {
+    "topic": "furniture",
+    "prompt": "what sort of furniture do you like?"
+  },
+  {
+    "topic": "cooking_failures",
+    "prompt": "have you ever ruined a meal?"
+  },
+  {
+    "topic": "invitations",
+    "prompt": "do you like invitations?"
+  },
+  {
+    "topic": "public_speaking",
+    "prompt": "do you enjoy public speaking?"
+  },
+  {
+    "topic": "comedy",
+    "prompt": "do you enjoy comedy?"
+  },
+  {
+    "topic": "music_box",
+    "prompt": "do you like music boxes?"
+  },
+  {
+    "topic": "opera",
+    "prompt": "do you like opera?"
+  },
+  {
+    "topic": "poetry",
+    "prompt": "do you like poetry?"
+  },
+  {
+    "topic": "dickens",
+    "prompt": "have you read dickens?"
+  },
+  {
+    "topic": "poe",
+    "prompt": "have you read poe?"
+  },
+  {
+    "topic": "shelley",
+    "prompt": "have you read mary shelley?"
+  },
+  {
+    "topic": "darwin",
+    "prompt": "what do you think of darwin?"
+  },
+  {
+    "topic": "pasteur",
+    "prompt": "what do you think of pasteur?"
+  },
+  {
+    "topic": "rontgen",
+    "prompt": "what do you think of x rays?"
+  },
+  {
+    "topic": "railway_stations",
+    "prompt": "do you like railway stations?"
+  },
+  {
+    "topic": "letters_unsent",
+    "prompt": "do you ever write letters you don't send?"
+  },
+  {
+    "topic": "handwriting",
+    "prompt": "what do you think of handwriting?"
+  },
+  {
+    "topic": "pencils",
+    "prompt": "do you prefer pen or pencil?"
+  },
+  {
+    "topic": "photographs_of_people",
+    "prompt": "do you keep photographs of friends?"
+  },
+  {
+    "topic": "collecting",
+    "prompt": "do you collect things?"
+  },
+  {
+    "topic": "tidiness",
+    "prompt": "are you tidy?"
+  },
+  {
+    "topic": "lamps",
+    "prompt": "do you like oil lamps?"
+  },
+  {
+    "topic": "fireplaces",
+    "prompt": "do you like fireplaces?"
+  },
+  {
+    "topic": "rain",
+    "prompt": "do you like rain?"
+  },
+  {
+    "topic": "walking",
+    "prompt": "do you like walking?"
+  },
+  {
+    "topic": "bees",
+    "prompt": "do you like bees?"
+  },
+  {
+    "topic": "insects",
+    "prompt": "do you like insects?"
+  },
+  {
+    "topic": "taxidermy",
+    "prompt": "what do you think of taxidermy?"
+  },
+  {
+    "topic": "funeral_customs",
+    "prompt": "what do you think of funerals?"
+  },
+  {
+    "topic": "religious_art",
+    "prompt": "do you like religious art?"
+  },
+  {
+    "topic": "the_king",
+    "prompt": "Tell me about the king?"
+  },
+  {
+    "topic": "archbishop",
+    "prompt": "Tell me about the archbishop?"
+  },
+  {
+    "topic": "mermaid",
+    "prompt": "Tell me about the mermaid?"
+  },
+  {
+    "topic": "glass_vessels",
+    "prompt": "why do you keep them in jars?"
+  },
+  {
+    "topic": "scale",
+    "prompt": "why are your creatures so small?"
+  },
+  {
+    "topic": "vanity",
+    "prompt": "why are you so vain?"
+  },
+  {
+    "topic": "scar",
+    "prompt": "do you have scars?"
+  },
+  {
+    "topic": "hands",
+    "prompt": "do you notice people's hands?"
+  },
+  {
+    "topic": "scent_memory",
+    "prompt": "can smells remind you of things?"
+  }
+]
