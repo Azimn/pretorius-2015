@@ -29,3 +29,11 @@ INITIATIVE = "hybrid-integrated-conversation-initiative-offline"
 
 class InitiativeVisit(InitiativeMixin, ConversationAccessVisit):
     """Optional more active conversational candidate; access remains a control."""
+
+
+from pach_visitor_narrative import NarrativeMixin
+
+NARRATIVE = "hybrid-integrated-conversation-narrative-offline"
+
+class NarrativeVisit(NarrativeMixin, InitiativeVisit):
+    """Visitor narrative candidate; all earlier conversation modes remain available."""
