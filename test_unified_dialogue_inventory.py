@@ -54,6 +54,8 @@ class UnifiedDialogueInventoryTests(unittest.TestCase):
             path = ROOT / row["source"]
             if key == ("authored/private_life.json", "3702a744e1f484fd90e1498d88469c59f7b109ed"):
                 path = BANK / "source-snapshots/private_life-3702a744.json"
+            if key == ("authored/opinions500/rejoinders.tsv", "1b29702a215965b28e0e63b7968bc08a5e5cdb43"):
+                path = BANK / "source-snapshots/opinion-rejoinders-1b29702a.tsv"
             self.assertTrue(path.is_file(), row["source"])
             # Git may convert LF to CRLF on Windows checkouts.
             content = path.read_bytes()
