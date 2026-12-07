@@ -108,6 +108,24 @@ def choose(raw, topic, recent):
     line = next((s for s in lines if s not in recent), None)
     return (key, target, line) if line else None
 
+# Bare answers are licensed by what the Doctor actually asked, not merely
+# by a topic label. Explicit new statements do not require such a question.
+_BARE = re.compile(r"(?:yes|no)(?:,? i (?:have|haven't|have not|do|don't|do not))?|not (?:yet|at all|very well|particularly|really|very|always)", re.I)
+_ANSWER_CUES = {
+    "theatre_seen": r"\bhave you seen\b",
+    "book_read": r"\bhave you read\b",
+    "journey_good": r"\b(?:was the journey|was the road)\b",
+    "journey_bad": r"\b(?:was the journey|was the road)\b",
+    "music_no": r"\bdo you play\b",
+    "garden_result": r"\bdo they prosper\b",
+}
+
+def answer_licensed(key, raw, previous_reply):
+    if not _BARE.fullmatch(normal(raw)):
+        return True
+    cue = _ANSWER_CUES.get(key)
+    return cue is None or bool(re.search(cue, previous_reply, re.I))
+
 class ConversationAccessMixin:
     """One actual turn per input; replace only a proven unspoken repair."""
     def __init__(self, *args, **kwargs):
@@ -118,6 +136,7 @@ class ConversationAccessMixin:
     def turn(self, text):
         raw = text.strip()
         old = self.access_focus
+        previous_reply = self.history[-1][1] if self.history else ""
         reply, trace = super().turn(text)
         if trace.get("route") != "repair" or trace.get("calls") != 0:
             self.access_repairs = 0
@@ -138,9 +157,9 @@ class ConversationAccessMixin:
         # but only its own fully specified wording is sufficient to reopen it.
         if hit is None and not _QUOTED.search(raw) and not inspect_identity(raw):
             hit = choose(raw, "company", recent) if COMPANY_CLARIFY[2].fullmatch(normal(raw)) and normal(raw).startswith("i ") else None
-        if hit:
+        if hit and answer_licensed(hit[0], raw, previous_reply):
             key, target, line = hit
-            self.access_focus = target
+            self.access_focus = None if key in {"grief_close", "visitor_departure", "silence_follow"} else target
             self.access_repairs = 0
             self.history[-1] = (raw, line)
             trace.update(route="conversation_access", reason="bounded ordinary-language access",
