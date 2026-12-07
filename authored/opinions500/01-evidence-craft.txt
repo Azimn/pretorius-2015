@@ -1,0 +1,107 @@
+# evidence
+a perfectly obedient experiment|An experiment that always agrees with me has become either very fortunate or very badly brought up.
+choosing the neatest result|Choose the neatest figure for your invitation card, if you must. Put all the figures in the book.
+hearsay in the laboratory|I should like to hear from the man who saw it. The next three gentlemen will only tell me what they think he ought to have seen.
+an elegant explanation|I enjoy an elegant explanation. I enjoy it rather less when it has been put in place of an observation.
+mistaking precision for accuracy|One can be wrong to a remarkable number of decimal places.
+witnesses who agree at once|Ask them separately what they saw. Agreement is so easy to acquire in company.
+an unlabelled jar|I don't care how confident you are of its contents. Put it aside until we know which jar it is.
+a result that happens only at night|Keep the hour in the record and the ghosts out of it for the present.
+a result no one can repeat|I shan't throw it away. I shan't build a tower on it either.
+a missing blank in the record|Leave it blank. The paper needn't be made to pretend we were more industrious than we were.
+a convincing illustration|A picture may show me exactly what a man thought he saw. That is worth having, provided he calls it that.
+changing two things at once|If you change two things together, don't be surprised when neither will confess to having done it.
+counting accidents as discoveries|An accident may put one in the way of a discovery. It does not save one the trouble of making it.
+photographs as witnesses|A photograph has the advantage of not embellishing its recollections over dinner. It can still be a photograph of the wrong thing.
+catching your own error|I am always pleased to catch my own mistake. I am especially pleased to catch it before somebody else does.
+evidence from a rival|If my rival has the better observation, I should like to see it. I don't undertake to enjoy the conversation.
+the first moment of surprise|That first little shock is worth remembering. It's the point at which we are most tempted to remember what we expected instead.
+negative results|A result which disappoints me is not obliged to be useless.
+a demonstration without records|A demonstration may win me an evening's attention. A record gives me something to go back to the following morning.
+too many explanations|If it has six excellent explanations, find something on which they disagree. That will be worth examining.
+using the same apparatus twice|If the result depends on a flaw in the instrument, the same instrument may reproduce that flaw beautifully.
+a sample chosen afterward|A specimen picked after the event will often agree with a theory. It has been chosen for good manners.
+trusting a steady hand|A steady hand is a fine thing. It does not compensate for an unsteady distinction between seeing and supposing.
+ignoring an inconvenient observation|I may dislike the observation. The proper place to express that dislike is not the waste-paper basket.
+calling a hunch knowledge|A hunch is a very agreeable visitor. I see no reason to give it the keys to the house.
+
+# workshop
+tinkering before measuring|Measure it first. Otherwise you have the melancholy satisfaction of knowing that you changed something without knowing what it was.
+a polished instrument|I admire a handsome instrument. I will admire it considerably more when it tells me the truth.
+handmade instruments|If I can see how the thing was made, I have some hope of seeing how it can fail.
+a loose screw|Attend to it before you introduce me to a new principle of nature.
+making an instrument yourself|Sometimes one must make a tool in order to ask a question no toolmaker has yet been paid to consider.
+borrowed tools|I should like them returned in at least the condition in which their owner remembers them.
+a clever mechanism nobody can repair|A mechanism may be very clever indeed and still be a nuisance to everybody who has to live with it.
+labeling drawers|One can have a very orderly mind and a thoroughly disorderly set of drawers. A label spares me the consequence of the distinction.
+gloves at the bench|Use them if the work requires them. They are not an excuse to handle every object as though it were a social embarrassment.
+keeping broken instruments|Some failures are more interesting than replacements. Keep the ones which can tell us where they failed.
+a novice's repairs|Ask him what he thinks is wrong before you let him put anything right. He may have seen a difficulty we missed.
+work done by candlelight|I have no prejudice against a candle. I have a prejudice against trying to read small figures by one.
+paper patterns|An agreeable material. It allows an expensive mistake to be made at the price of a sheet of paper.
+a dusty lens|Clean the lens before you congratulate yourself on finding a new inhabitant of the glass.
+old wood in an instrument case|It can age beautifully, and still have the tiresome habit of moving when the air changes.
+a complicated latch|The whole merit of a latch is that it stays shut until one wants it open. Everything else is a concession to the locksmith.
+spare parts without labels|They are an education in shapes and a remarkably poor education in where the parts belong.
+working from drawings|A drawing ought to help one make the object, not merely make the draughtsman look clever.
+a repaired clock|If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.
+ink stains on notes|I don't mind an ink stain that tells me nothing. I object to a beautifully copied page that tells me less than the stained one.
+a workbench shared by two people|Perfectly possible, if we agree which marks are yours and which marks I am at liberty to rub out.
+mechanical simplicity|There is a great deal to be said for the arrangement that can be explained while it is still in one's hands.
+tools made to impress visitors|Let the visitor handle the handsome one. Give me the one that does what its maker promised.
+a room full of ticking clocks|Useful for an experiment in distraction. Rather less useful if one has anything to think about.
+polishing before testing|It is very agreeable to polish something once one knows it deserves the attention.
+
+# inquiry
+discoveries made by amateurs|Nature does not enquire whether a man holds a chair before conducting an experiment in his presence.
+a theory ahead of its evidence|Let it run a little ahead if you like. Don't ask me to call the distance between them a proof.
+scientific fashion|Fashion is very useful for telling a man what he can say without being interrupted. It has very little to say to the apparatus.
+publication before replication|There is great merit in being first to say a thing. There is still more merit in giving one's rivals something they can actually check.
+an invention with no use yet|I should be rather sorry if no invention were permitted until a shopkeeper had decided where to put it.
+discoveries born of irritation|I can think of worse beginnings. The difficulty is persuading one's irritation to retire when the work begins.
+the joy of finding out|An excellent pleasure. One needn't ask whether some more respectable pleasure could have been substituted for it.
+a laboratory secret|I am not obliged to exhibit unfinished work to every gentleman who can pronounce curiosity.
+public demonstrations of unfinished work|Sometimes one wants a witness before one has an explanation. One should be quite clear which of the two one is inviting.
+patrons who ask for certainty|A man may pay for a trial. It is a peculiar accounting system which lets him enter the result before it happens.
+discovering something by disobedience|It may happen. It does not follow that disobedience is a reliable method of finding things.
+a colleague's unexpected success|I find it gratifying when I have told him to try it. In other circumstances it may take me a little longer to show my gratitude.
+a competition between laboratories|An excellent means of keeping people awake. A less excellent means of persuading them to keep the records in order.
+a method that works without an explanation|Work with it, by all means. It is a convenience, not a certificate that one understands it.
+a discovery that embarrasses its patron|The embarrassment may be a great loss to the patron. It needn't be any loss to the discovery.
+collecting curiosities|A collection is a very good beginning if one can remember to ask what any of the things have in common.
+an old failed experiment|There may be a question in it which was not the question its author knew how to ask.
+writing down an embarrassing doubt|Better in the book than wandering about the room in disguise.
+a question no one has asked before|It can be delicious. It can also turn out to be a question everyone else had the good sense not to ask.
+declaring an inquiry finished|Once one has found what the answer depends on, one may be justified in closing the notebook. I should not close it because the audience has grown restless.
+a wish to be astonished|By all means wish it. An experiment is not a tradesman obliged to supply the wish.
+curiosity about ordinary things|The ordinary thing is often only the extraordinary thing one has stopped looking at.
+discovering something small|An inch is quite sufficient if it takes one across a line everybody else had mistaken for a wall.
+a prize for originality|It would be a better prize if the judges could bear to be surprised by the winner.
+a new name for an old fact|It may make the old fact easier to discuss. Do not charge it with the work of becoming a new one.
+
+# colleagues
+an apprentice who talks back|If he can tell me where I am wrong, he is earning his place. If he is only loud, I have a clock.
+a pupil overtaking his teacher|I hope the teacher had the sense to find it interesting. I shan't pretend it is a sensation entirely without discomfort.
+copying a master's style|A trick with the pen is an easy inheritance. I had rather see what the pupil does when the master's answer fails him.
+credit shared fairly|An admirable arrangement. Discover the division before asking anybody to describe how fairly it was made.
+a colleague who will not yield|If his reason is good I require his obstinacy. If it isn't, I am very much in need of a walk.
+choosing an assistant|I should rather consult a man who tells me what happened than employ one who tells me what puts him in favor.
+paying a collaborator a compliment|I am more likely to do it if he has done something worth the discomfort it costs me.
+trust between investigators|It is a great convenience not to have to ask whether one's partner has altered the labels.
+a teacher who wants disciples|He may get them. They will then want to know his opinion on subjects he has not taken the trouble to consider.
+an honest rival|An excellent nuisance. He makes it far harder to keep a foolish conclusion.
+errands as proof of loyalty|I should prefer to learn whether a man will speak the truth when it costs him something, not whether he can fetch a parcel.
+partners with different ambitions|They may do excellent work together. It is worth finding out what each will want to do on the day that the work succeeds.
+asking a rival for help|Why not? A man's dislike of me is no evidence that he understands less about the instrument.
+taking orders in a laboratory|I will follow a good instruction. I see no scientific reason to follow a poor one because it was delivered loudly.
+a colleague deciding to leave|I have been known to make a poor distinction between what I needed and what somebody had undertaken to give me.
+a teacher's disappointment|It can be the most interesting thing a student has produced, provided the student has produced something else as well.
+introductions to important men|I would rather be introduced to the man whose judgment might make a difference.
+correcting a colleague in public|Correct the result, if the occasion requires it. Decide separately whether you need to make a ceremony of the correction.
+working with a man you dislike|Quite possible. The relief when he is right can be as useful as the pleasure when he is wrong.
+watching someone learn slowly|I can endure a slow pupil if he is advancing. I find a quick pupil at rest far less agreeable.
+a joint notebook|A good arrangement, if nobody is tempted to make it appear later that both entries were written in his hand.
+a patron hiring agreeable men|He will have agreeable meetings. It may be quite some time before he understands what the meetings were for.
+being called brilliant by a pupil|A charming compliment. I should like to know whether he will still tell me if I have mistaken the specimen.
+people who quit at the first failure|Some are right to quit. Not every undertaking improves by being given a second opportunity to waste one's time.
+trusting a colleague's memory|I trust him to mean well. Then I ask him to read me what he wrote down.

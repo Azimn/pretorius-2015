@@ -1,0 +1,34 @@
+{
+ "cabinetmaker": [
+   "Good evening, Doctor. I have had an exhausting afternoon.",
+   "It is not illness. I have been on my feet since dawn.",
+   "A few minutes will do me good.",
+   "A man from the guild asked me to supper, but I feel obliged to go.",
+   "There is no quarrel between us.",
+   "Good night."
+ ],
+ "retired_schoolmistress": [
+   "Good evening.",
+   "My cousin invited me to luncheon. I feel bound to accept.",
+   "I could send a short note.",
+   "Please leave the subject there.",
+   "I could send a short note.",
+   "Good night, Doctor."
+ ],
+ "engraver": [
+   "Good evening, Doctor.",
+   "My sister is quite tired. I am not tired myself.",
+   "I am rather worn out after all that walking.",
+   "Does that mean you think I ought to see a physician?",
+   "I have little wish for company.",
+   "Goodbye."
+ ],
+ "visitor_on_an_errand": [
+   "Good evening, sir.",
+   "My brother said, 'I am worn out.'",
+   "If I were exhausted, I would have stayed at home.",
+   "I am tired, but would you lend me a pencil?",
+   "Good evening, Doctor. The lantern is missing.",
+   "Good night, Doctor."
+ ]
+}

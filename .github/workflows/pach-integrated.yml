@@ -1,0 +1,35 @@
+name: PACH integrated offline comparison
+on:
+  push:
+    branches:
+      - research/pach-integration-handoff-01
+    paths:
+      - '**.py'
+      - 'evaluation/**'
+      - '.github/workflows/pach-integrated.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Focused regression
+        run: python -m unittest -v test_pach test_pach_composed test_pach_continuity test_pach_character test_pach_gambit test_pach_legacy test_pach_moral_voice test_pach_scientist_voice test_pach_listening test_pach_rejoinder test_pach_integrated
+      - name: Execute model-disabled comparison
+        run: |
+          python evaluation/pach_integrated_compare.py --output evidence
+          python evaluation/pach_compare_summary.py evidence > evidence/summary.json
+          cat evidence/summary.json
+      - name: Preserve raw evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pach-integrated-offline
+          path: evidence/
+          if-no-files-found: warn

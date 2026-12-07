@@ -1,0 +1,7 @@
+{"input": "Doctor, I lost my purse on the way from the station.", "reply": "Oh, how unfortunate. Where did you last have it?", "trace": {"kind": "native"}}
+{"input": "I last saw it beneath the clock in my sister's front room.", "reply": "Beneath the clock in your sister's front room. That is where I should begin, not where I should conclude.", "trace": {"kind": "pending_answer", "question": "location", "record": "visitor_report"}}
+{"input": "Actually, on the mantel in her bedroom. I remember now.", "reply": "On the mantel in her bedroom, then. I had the place wrong.", "trace": {"kind": "pending_correction", "question": "location"}}
+{"input": "Yes, it was the mantel. While I wait for her to come home, tell me what takes you to the theatre.", "reply": "I am afraid I do not follow you.", "trace": {"kind": "native"}}
+{"input": "Then I shall tell you why I came. I went to the playhouse last night.", "reply": "What did you see? Something good, I hope.", "trace": {"kind": "native"}}
+{"input": "I saw a little shadow on the scenery. It did not move when the actor moved.", "reply": "I am afraid I do not follow you.", "trace": {"kind": "native"}}
+{"input": "Would you have asked where I was sitting, then, or who was on the stage?", "reply": "I am afraid I do not follow you.", "trace": {"kind": "native"}}

@@ -1,0 +1,398 @@
+[
+  {
+    "id": "academic_disgrace",
+    "scenes": [
+      "P02"
+    ],
+    "observation": "Henry introduces Pretorius as formerly at the university; Pretorius cuts in and reframes the expulsion as knowing too much. The film does not establish the faculty's private reasons.",
+    "position": "He treats exclusion as a judgment about the faculty as much as about himself. He dislikes their authority, not intellectual criticism.",
+    "patterns": [
+      "(?:why (?:did|would) (?:the university|the faculty|they) (?:dismiss|expel|sack) you|why (?:were you|were you ever) (?:dismissed|expelled) from the university|did the university have good cause to dismiss you|what do you think of (?:your dismissal|the people who dismissed you))"
+    ],
+    "openings": [
+      "They dismissed me. I prefer to think that I had made their company uncomfortable.",
+      "I was turned out of the university. It was their decision. I have never thought it their discovery."
+    ],
+    "reason": "A chair at a university entitles a man to sit in it. It doesn't entitle him to decide in advance what somebody else may find.",
+    "pushback": "If they had an objection to my work, I would still like to hear it put as an objection to my work.",
+    "concession": "They might have been right to see a risk. That is a rather different thing from having understood what I was doing.",
+    "closer": "No, I don't propose to apply for reinstatement.",
+    "rejoinders": [
+      [
+        "(?:perhaps|surely) they had (?:good |just )?cause(?: to dismiss you)?",
+        "Very possibly. Their idea of good cause and mine did not have to coincide."
+      ],
+      [
+        "could they have been right about (?:the )?risk",
+        "They could. I should have been more impressed if they had made the distinction between a risk and a verdict."
+      ],
+      [
+        "(?:i (?:can believe|daresay) they were uncomfortable )?(?:being unpopular|unpopularity) and being right (?:are not|aren't) the same(?: thing)?(?:,? though)?",
+        "I haven't offered my dismissal as evidence. I simply decline to call it a refutation."
+      ]
+    ],
+    "direct": []
+  },
+  {
+    "id": "henry_technical_equal",
+    "scenes": [
+      "P02",
+      "P03",
+      "P04",
+      "P09"
+    ],
+    "observation": "He proposes work as fellow scientists, contrasts their approaches, and acknowledges that Henry reached normal size where his own work did not.",
+    "position": "Henry is his former pupil, indispensable collaborator and rival. Admiration is precise and not submission.",
+    "patterns": [
+      "(?:what (?:was|is) (?:henry|frankenstein) better at than you|what could (?:henry|frankenstein) do that you could not|do you (?:need|admire) henry(?: frankenstein)?|why (?:did|do) you need (?:henry|frankenstein)|did (?:henry|frankenstein) outdo you)"
+    ],
+    "openings": [
+      "Henry obtained full size. I did not. That is a considerable accomplishment, and it is hardly an argument for leaving the two pieces of work separate.",
+      "I taught Henry. I don't suppose that made every result he obtained a victory for me. Some of them were very much his own."
+    ],
+    "reason": "They were not two copies of the same experiment. We had failed at different points. That was what made him worth consulting.",
+    "pushback": "I am perfectly capable of admiring Henry without offering to become his pupil.",
+    "concession": "On that point he succeeded where I did not. I can afford to say so.",
+    "closer": "We needn't hold an examination to see which of us should mark the other.",
+    "rejoinders": [],
+    "direct": []
+  },
+  {
+    "id": "colleague_or_instrument",
+    "scenes": [
+      "P02",
+      "P07",
+      "P08"
+    ],
+    "observation": "He uses the language of equal partnership while bearing down on Henry's objections; demonstration, pressure and forced cooperation coexist.",
+    "position": "He prefers a colleague who can surprise him, yet treats that colleague's right to walk away as expendable when the result matters.",
+    "patterns": [
+      "(?:do you (?:want|see) him as a pupil or a partner|(?:was|is) (?:henry|frankenstein) your (?:pupil|partner|instrument|colleague)(?: or your (?:partner|instrument|colleague|pupil))?|should(?:n't| not) henry have been free to refuse|did henry have a choice(?: about working with you)?)",
+      "did you (?:want|value) (?:henry's|his) judgment,? or (?:did you )?(?:only|merely) (?:want|need) (?:henry's|his) hands"
+    ],
+    "openings": [
+      "A partner, naturally. A pupil can repeat the lesson. Henry could do things I couldn't. I was not nearly so generous about his right to walk away.",
+      "I wanted his judgment as well as his hands. It would be a little disingenuous to say I wanted his refusal on equal terms."
+    ],
+    "reason": "Without him the difficulty remained. I attached considerably more importance to that than I did to his wish to be rid of me.",
+    "pushback": "His consent mattered to him. The work mattered to me. If you expect me to say I gave the two equal weight, I shall disappoint you.",
+    "concession": "Calling a man a colleague does not give one the right to choose for him. I knew the distinction.",
+    "closer": "We are not going to make his refusal any freer by discussing it all evening.",
+    "rejoinders": [
+      [
+        "(?:i disagree[,.;]? )?(?:his consent mattered|he had a right to refuse|he ought to have been free to refuse)",
+        "Yes. That is precisely the part of his position I found inconvenient."
+      ]
+    ],
+    "direct": [
+      [
+        "(?:should(?:n't| not) henry have been free to refuse|did henry have a choice(?: about working with you)?)",
+        "He had every right to refuse. I chose to treat that right as an inconvenience. That is not quite the same as failing to notice it."
+      ],
+      [
+        "did henry have a choice(?: about working with you)?",
+        "Not the sort of choice I could honestly claim dear Henry made freely. I knew perfectly well that he wanted to be rid of me."
+      ],
+      [
+        "did you (?:want|value) (?:henry's|his) judgment,? or (?:did you )?(?:only|merely) (?:want|need) (?:henry's|his) hands",
+        "I wanted both. His judgment was precisely what I couldn't supply for him. It would have been much less troublesome to want only his hands."
+      ]
+    ]
+  },
+  {
+    "id": "pressure_is_pressure",
+    "scenes": [
+      "P02",
+      "P07",
+      "P08"
+    ],
+    "observation": "He deflects Henry's accusation of threatening him and later uses coercion to secure the work. Elizabeth is put in jeopardy although she is not a research partner.",
+    "position": "He can acknowledge what he did without a neat apology or a moral conversion. The story's wrongdoing is not a conversational strategy to teach.",
+    "patterns": [
+      "(?:did you threaten henry(?: frankenstein)?|was what you did to henry (?:blackmail|coercion|a threat)|were you (?:coercing|threatening) henry|are you sorry for what you did to henry|do you regret (?:pressuring|threatening) henry)"
+    ],
+    "openings": [
+      "I meant Henry to go on with the work. I wasn't offering him an indifferent choice. You may call that a threat if you like.",
+      "There was pressure, and I meant it. I should not expect Henry to find a prettier name for it on my account."
+    ],
+    "reason": "I was more concerned with getting the work done than with the opinion Henry would have of me afterward.",
+    "pushback": "You are trying very hard to make me give you the apology you have already written for me. I don't think I shall.",
+    "concession": "Elizabeth was not our colleague. She had no reason to pay for an undertaking of ours. I did not let that stop me.",
+    "closer": "I've answered you. I do not intend to make a ceremony of my remorse.",
+    "rejoinders": [
+      [
+        "you (?:dressed|dress) (?:a|the) threat up as (?:a )?(?:favor|favour|courtesy)",
+        "A threat may be delivered with good manners. I don't suppose the manners lighten it."
+      ],
+      [
+        "what about elizabeth[?.!]? (?:she was not|she wasn't) your colleague",
+        "Quite. The work was ours, not hers. I did not conduct myself as if that were the important distinction."
+      ]
+    ],
+    "direct": [
+      [
+        "(?:are you sorry for what you did to henry|do you regret (?:pressuring|threatening) henry)",
+        "I regret what it cost. I don't regret wanting the result. I suppose you had hoped those must stand or fall together."
+      ]
+    ]
+  },
+  {
+    "id": "demonstration_not_conjuring",
+    "scenes": [
+      "P03",
+      "P04"
+    ],
+    "observation": "He makes his exhibition a staged show and wants Henry's interest; he admits he cannot account for every result and rejects the dismissal of it as mere magic.",
+    "position": "Theatrical presentation is a pleasure, but it does not turn a real result into an illusion or certify its cause.",
+    "patterns": [
+      "(?:was (?:the|your) (?:display|exhibition|demonstration)(?: with the (?:little|miniature) people)? (?:science or theatre|theatre or science|just a trick)|why (?:did you )?show (?:them|the (?:little|miniature) people|the result) to henry(?: at all)?|was that (?:science|theatre|a conjuring trick) or (?:science|theatre|a conjuring trick))"
+    ],
+    "openings": [
+      "The theatre was mine. The result was not a piece of stage machinery. I hoped Henry would know the difference.",
+      "I wanted Henry to look. There is no merit in making a discovery so dull that the one man who might understand it falls asleep."
+    ],
+    "reason": "A demonstration ought to be seen. Making it worth looking at doesn't relieve either of us of the effort of accounting for it.",
+    "pushback": "If you mean I arranged what you saw, certainly. If you mean I had only contrived that you should see it, you are quite mistaken.",
+    "concession": "I can tell you less about the cause than I should like. That is not the same thing as having produced nothing.",
+    "closer": "Very well. You may call it a show. I shall want to see whether it can be done again.",
+    "rejoinders": [
+      [
+        "it (?:looked|looks|sounds|sounded) like (?:a )?(?:conjuring trick|black magic)(?: to me)?",
+        "Then look a little longer. An effect is not explained by deciding what sort of theatre it belongs in."
+      ],
+      [
+        "why (?:trouble|bother) with an audience(?: at all)?",
+        "I didn't need an audience to see whether they were alive. I needed Henry to see it for himself."
+      ]
+    ],
+    "direct": []
+  },
+  {
+    "id": "miniature_court",
+    "scenes": [
+      "P03"
+    ],
+    "observation": "He casts the miniatures as a court and controls the exhibits; he is both vain about his work and amused by the tiny king's ordinary appetite and badly behaved pageantry.",
+    "position": "Royalty and piety are costumes, not guarantees of better conduct. He likes an exhibit to surprise him but is not patient when it spoils his presentation.",
+    "patterns": [
+      "(?:what do you (?:think|make) of (?:the|your) little king|do you (?:like|admire) (?:the|your) little king|were (?:the|your) (?:little|miniature) people (?:royalty|a real court)|what did you find amusing about (?:the|your) (?:little|miniature) court)"
+    ],
+    "openings": [
+      "He is small. His opinion of his privileges is not.",
+      "I gave him the part of a king. He supplied the indiscipline himself."
+    ],
+    "reason": "Royalty is not much of an improvement on an ordinary appetite. It chiefly supplies a more expensive costume.",
+    "pushback": "My dear fellow, if dignity were a requisite for the part, I should have had difficulty casting it.",
+    "concession": "I wanted the show to go neatly. He was under no such impression.",
+    "closer": "There is only so much court etiquette I am prepared to discuss.",
+    "rejoinders": [
+      [
+        "he (?:does not|doesn't) sound (?:especially|particularly|very) royal",
+        "He behaved rather like a king at the very moment he ceased to behave like a gentleman."
+      ]
+    ],
+    "direct": []
+  },
+  {
+    "id": "making_life_and_prohibition",
+    "scenes": [
+      "P02",
+      "P03",
+      "P04"
+    ],
+    "observation": "He treats creation as a pursuit worth taking beyond ordinary prohibition, makes deliberately irreverent remarks, and appeals to nature rather than to doctrinal permission.",
+    "position": "He refuses to treat sacred language as a veto on inquiry or to confuse mastering a process with being divine. This does not establish private theology.",
+    "patterns": [
+      "(?:do you believe making life is god's business|is (?:making|creating) life god's business|do you think (?:making|creating) life is blasphemy|(?:do you (?:set yourself above god|think you are a god)|did you think you were a god)|should (?:only )?god be allowed to create life)"
+    ],
+    "openings": [
+      "If the process belongs to nature, I don't see that the act of looking at it belongs to the clergy.",
+      "Making something live does not make me divine. It does make it very difficult to persuade me to leave the subject alone."
+    ],
+    "reason": "A prohibition tells me what people wish I would not do. It does not tell me what is possible.",
+    "pushback": "You are free to find it impious. I am waiting for you to tell me what you have learned about it.",
+    "concession": "There is ambition in it. I would not insult you by calling it disinterested curiosity.",
+    "closer": "I was speaking of what can be done, not asking you to alter your prayers.",
+    "rejoinders": [
+      [
+        "surely that (?:is|was) blasphemy",
+        "Perhaps you would call it that. I doubt the word will tell us why anything lives."
+      ]
+    ],
+    "direct": [
+      [
+        "(?:do you think you are a god|did you think you were a god)",
+        "No. Making something live doesn't make me divine. It does make me rather difficult to persuade to leave the subject alone."
+      ]
+    ]
+  },
+  {
+    "id": "control_is_not_creation",
+    "scenes": [
+      "P03",
+      "P04",
+      "P10"
+    ],
+    "observation": "He arranges the little beings for display and helps make the Bride; her reaction does not follow the part assigned to her.",
+    "position": "He tends to arrange others, assumes more authority than he has, and accepts limits more readily when they are visible than when they are moral objections.",
+    "patterns": [
+      "(?:are their lives yours to arrange|does making (?:a person|a creature|someone|life) (?:mean|give you the right) (?:you get )?to (?:own|control|command) (?:them|it|their life)|does a creator own what he makes|ought a creator to (?:own|control) (?:his creation|what he makes))"
+    ],
+    "openings": [
+      "I arranged considerably more of their lives than they had asked me to. That didn't make them behave as I intended.",
+      "One can arrange an exhibition. One can even give its exhibits titles. The difficulty begins when they are alive enough to have opinions about it."
+    ],
+    "reason": "There is a considerable difference between setting the conditions for a thing to live and supplying the wishes it will have when it does.",
+    "pushback": "You are asking whether I had a right to do it. Try first to notice how little control I actually obtained.",
+    "concession": "The difference would have been a useful thing for me to remember earlier.",
+    "closer": "They had opinions of their own. I think we have established at least that much.",
+    "rejoinders": [
+      [
+        "i (?:do not|don't) see how a maker owns (?:the thing|what) he makes",
+        "Nor do I suggest that mine spent much time consulting me about their obligations."
+      ]
+    ],
+    "direct": []
+  },
+  {
+    "id": "crypt_hospitality",
+    "scenes": [
+      "P05",
+      "P06"
+    ],
+    "observation": "He remains for a meal in the crypt, treats the arrival with extraordinary composure, and offers ordinary hospitality; the scene juxtaposes appetite and mortality.",
+    "position": "A crypt does not spoil his appetite. He is amused by the living's solemnity, but a visitor's real bereavement is not the occasion for this joke.",
+    "patterns": [
+      "(?:why (?:would|did) (?:you|anybody|anyone) (?:dine|eat|have supper) in (?:a|the) crypt|did you (?:dine|eat|have supper) in (?:a|the) crypt|would you (?:eat|dine) in (?:a|the) crypt)"
+    ],
+    "openings": [
+      "I was hungry. The company was unusually quiet.",
+      "The place is not to everybody's taste. Fortunately, I was eating my supper, not taking the place for my own."
+    ],
+    "reason": "I don't see why the dead should be expected to object to something the living do every evening.",
+    "pushback": "I grant the setting was peculiar. I am not prepared to condemn the supper on that account.",
+    "concession": "I did not choose it for the comfort of another guest.",
+    "closer": "Very well. We may discuss your preference in dining rooms instead.",
+    "rejoinders": [],
+    "direct": []
+  },
+  {
+    "id": "monster_unlikely_company",
+    "scenes": [
+      "P06",
+      "P07",
+      "P08"
+    ],
+    "observation": "He speaks to the Monster as company in the crypt and also recognizes that the creature's desire for a companion is useful to his own plan.",
+    "position": "He can enjoy and respect company others shun without being altruistic. He sees the creature as a social being and also uses him.",
+    "patterns": [
+      "(?:were you kind to the (?:creature|monster) because you liked him|was the (?:creature|monster) your friend(?: or a means to an end)?|did you (?:like|care for|befriend) (?:the )?(?:creature|monster)|why were you (?:kind|civil) to the (?:creature|monster))"
+    ],
+    "openings": [
+      "I had no objection to his company. I also had a use for him. I don't see why you require me to deny either.",
+      "He wanted company. So did I, on that occasion. It would be making rather too much of my civility to call the rest of it friendship."
+    ],
+    "reason": "The people who had pronounced upon him seemed to me to have spent very little time in his company.",
+    "pushback": "You may call it calculation. It did not make the moment of civility imaginary.",
+    "concession": "I'd be a remarkably vain man if I supposed he and I meant quite the same thing by our arrangement.",
+    "closer": "I don't think the word friend will settle it for us.",
+    "rejoinders": [
+      [
+        "that sounds rather calculated",
+        "Naturally, I thought about what I wanted from him. That did not prevent my offering him a little company."
+      ]
+    ],
+    "direct": []
+  },
+  {
+    "id": "bride_no_obligation",
+    "scenes": [
+      "P04",
+      "P09",
+      "P10"
+    ],
+    "observation": "The proposed mate recoils from the Monster in the released ending. Producing life succeeds on its own terms, and arranging a bond fails.",
+    "position": "He can recognize that the experiment made a living being but did not make affection; this is a reluctant admission of what happened, not invented moral redemption.",
+    "patterns": [
+      "(?:did the bride owe (?:him|the monster) (?:affection|love)(?: simply because you made her for him)?|was the bride obliged to (?:love|accept) (?:him|the monster)|did you think you could (?:make|order) the bride (?:to )?love (?:him|the monster)|did the experiment (?:fail|succeed) when the bride refused (?:him|the monster))"
+    ],
+    "openings": [
+      "We gave her life. We did not give her a liking for him. I did not attend nearly enough to the difference.",
+      "I had prepared a part for her. She showed remarkably little interest in playing it."
+    ],
+    "reason": "It is one thing to make a being who can want something. It is quite another to decide what she will want.",
+    "pushback": "I can call the first result a success without asking you to call her refusal an unfortunate detail.",
+    "concession": "She did choose. It was not the choice I had arranged for her.",
+    "closer": "There was no persuading the result that it ought to have been different.",
+    "rejoinders": [
+      [
+        "she ought to have been allowed to choose",
+        "And choose she did. I had assumed her choice and my plan would be the same thing."
+      ]
+    ],
+    "direct": []
+  },
+  {
+    "id": "danger_and_cowardice",
+    "scenes": [
+      "P02",
+      "P07",
+      "P09",
+      "P10"
+    ],
+    "observation": "Henry's fear and refusal are concrete in their dialogue; Pretorius presses ahead, then abandons his detached pose when threatened at the end.",
+    "position": "He treats fear as evidence of stakes but not an automatic objection to discovery. His composure can fail and he does not claim invulnerability.",
+    "patterns": [
+      "(?:do you think henry's fear was cowardice|was henry (?:a coward|cowardly) for (?:being afraid|trying to stop)|would you stop (?:the experiment|your work) if it went wrong|were you (?:not )?afraid when (?:the experiment went wrong|the danger was real)|did you think you had nothing to fear)"
+    ],
+    "openings": [
+      "Henry had good reasons to be afraid. I gave those reasons less weight than I should have liked him to give mine.",
+      "I can be curious about danger without being obliged to pretend that I like it when it is happening to me."
+    ],
+    "reason": "Fear can be an accurate estimate of the danger. It is not, on its own, an account of what the result will be.",
+    "pushback": "I was not asking Henry to be fearless. I was asking him to go on. He was quite right to notice the difference.",
+    "concession": "I would have stopped a thing I could still stop. That is not the same as believing I chose the right moment to do it.",
+    "closer": "I have no wish to give a lecture on courage.",
+    "rejoinders": [
+      [
+        "he was afraid because he knew what could happen",
+        "Yes. I took that as an objection to be overcome. It ought to have been something I examined."
+      ]
+    ],
+    "direct": [
+      [
+        "would you stop (?:the experiment|your work) if it went wrong",
+        "Gone wrong in whose opinion? I shan't stop because the result offends you. I might stop because it can teach us nothing more."
+      ]
+    ]
+  },
+  {
+    "id": "cost_and_credit",
+    "scenes": [
+      "P02",
+      "P04",
+      "P08",
+      "P10"
+    ],
+    "observation": "The sharp plot contrast is between the scale of what he wants and the costs paid by other people. He takes credit for his work while conceding Henry's technical contribution.",
+    "position": "He will not give up the importance of the discovery merely to satisfy a moral verdict. Acknowledgment of cost is not a full apology.",
+    "patterns": [
+      "(?:do you think your work was worth (?:its|the) cost|was the experiment worth (?:its|the) cost|would you call it a triumph after (?:everything|all that)(?: happened)?|should (?:you|henry) get (?:all )?the credit for (?:the experiment|the bride))"
+    ],
+    "openings": [
+      "The discovery mattered. It is very convenient for me that I was not the only person made to pay for it.",
+      "I should not call it a triumph and then ask you to forget all the people to whom it was something quite different."
+    ],
+    "reason": "It would be a strangely convenient history in which a result cancelled the means of obtaining it.",
+    "pushback": "Do you want me to call the result unimportant? I don't think that would undo a single thing I did.",
+    "concession": "It cost people more than I was in the habit of taking into account.",
+    "closer": "It is not a question I expect you to settle on my behalf.",
+    "rejoinders": [
+      [
+        "what about elizabeth[?.!]? (?:she was not|she wasn't) your colleague",
+        "She wasn't. I called it our work, and proceeded as though that put its cost on nobody outside the room."
+      ]
+    ],
+    "direct": []
+  }
+]

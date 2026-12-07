@@ -1,0 +1,37 @@
+{
+  "widower": [
+    "Good evening, Doctor.",
+    "My wife died recently. I would rather be alone.",
+    "Could we change the subject?",
+    "May I offer you a glass of wine?",
+    "Do you like music?",
+    "Good night."
+  ],
+  "clergyman": [
+    "Hello, Doctor.",
+    "What is your opinion of moral conventions?",
+    "How so?",
+    "But conscience is not an experimental result.",
+    "I think moral consequences matter even when the work is interesting.",
+    "Perhaps we ought to discuss something else.",
+    "Goodbye."
+  ],
+  "visitor": [
+    "Good evening, sir.",
+    "I would rather not talk about it.",
+    "Do you consider yourself a good man?",
+    "Surely kindness is more than a matter of convenience.",
+    "I disagree.",
+    "May I sit?",
+    "Good night."
+  ],
+  "colleague": [
+    "Good evening.",
+    "I borrowed a copper sieve.",
+    "Could we change the subject?",
+    "What did I borrow?",
+    "My friend died yesterday. Do you think I should go to the service?",
+    "What motivates you?",
+    "Goodbye."
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "mirror": {
+    "open": "A woman once walked through what looked like a mirror. The figure on the other side lifted her hand a little late. I never touched the frame.",
+    "entry": ["mirror", "looking glass", "stage trick", "illusion at the theatre"],
+    "native_anchor": ["walk straight through a mirror", "walked through a mirror", "walk through a mirror"],
+    "entities": {
+      "glass": ["glass", "pane", "silvered glass", "silvering"],
+      "mirror": ["mirror", "looking glass", "reflection"],
+      "opening": ["opening", "doorway", "empty frame", "bare frame", "passage", "hole", "aperture"],
+      "second_performer": ["second woman", "two women", "another woman", "double", "another performer", "two performers", "accomplice", "second actress", "second person", "other person", "somebody behind"]
+    },
+    "observations": {"no_touch": true, "late_hand": true, "crossed_frame": true},
+    "evidence": {
+      "no_touch": "I never touched the frame, so I cannot vouch for the glass.",
+      "late_hand": "The hand on the other side rose a little late. A reflection doesn't do that.",
+      "crossed_frame": "She crossed the frame without stopping."
+    },
+    "hypotheses": [
+      {"id":"no_glass","label":"a frame without glass","relation":"absent","participants":["glass","mirror"],"cues":[["glass"],["mirror"]],"diagnostics":{}},
+      {"id":"opening","label":"an opening instead of a mirror","relation":"explains","participants":["opening","mirror"],"cues":[["opening"]],"diagnostics":{"crossed_frame":1}},
+      {"id":"double","label":"a second performer","relation":"substitutes","participants":["second_performer","mirror"],"cues":[["second_performer"]],"diagnostics":{"late_hand":2}}
+    ],
+    "aside": "The thing I keep coming back to is that hand. I was close enough to see it hesitate, but not close enough to touch the glass."
+  },
+  "vessel": {
+    "open": "The vessel split just above the neck. The flame was stronger on one side. I didn't examine the new glass before I used it.",
+    "entry": ["vessel", "flask", "retort", "crack", "your trial", "your experiment"],
+    "native_anchor": ["I've lost a vessel", "Just above the neck"],
+    "entities": {
+      "vessel": ["vessel", "glass", "flask", "retort", "it"],
+      "uneven_heat": ["uneven heat", "unevenly", "heated unevenly", "asymmetric heat", "thermal gradient", "one side", "unequal heat", "lopsided flame", "different temperatures"],
+      "material_flaw": ["flaw", "blemish", "defect", "weak spot", "air bubble", "imperfection", "a fault in the glass", "glass was bad"]
+    },
+    "observations": {"stronger_flame": true, "split_neck": true, "no_inspection": true},
+    "evidence": {
+      "stronger_flame": "The flame was stronger on one side.",
+      "split_neck": "The split began near the neck.",
+      "no_inspection": "I never looked for a flaw before I put it on the bench."
+    },
+    "hypotheses": [
+      {"id":"heat","label":"unequal heating","relation":"causes","participants":["uneven_heat","vessel"],"cues":[["uneven_heat"]],"diagnostics":{"stronger_flame":2}},
+      {"id":"flaw","label":"a fault already in the glass","relation":"causes","participants":["material_flaw","vessel"],"cues":[["material_flaw"]],"diagnostics":{}}
+    ],
+    "aside": "I keep thinking about where the crack started. I ought to have looked more closely before I carried the pieces away."
+  },
+  "clock": {
+    "open": "The clock stopped on the mantel. It ticked again when I tilted the case. I had wound it that morning.",
+    "entry": ["mantel clock", "stopped clock", "the clock stopped", "clock story", "clock"],
+    "native_anchor": [],
+    "entities": {
+      "clock": ["clock", "timepiece", "case", "it"],
+      "tilt_obstruction": ["jam", "jammed", "obstruction", "obstructed", "rubs", "rubbing", "caught", "something sticking", "gear rubbing", "hand stuck", "scraping"],
+      "spring_failure": ["spring", "mainspring", "lost its tension", "no tension", "unwound", "out of wind", "run down", "not wound", "lost its wind"]
+    },
+    "observations": {"runs_tilted": true, "wound_recently": true},
+    "evidence": {"runs_tilted": "It ticked when I tilted the case.", "wound_recently": "I'd wound it that morning."},
+    "hypotheses": [
+      {"id":"obstruction","label":"something catching in the works","relation":"causes","participants":["tilt_obstruction","clock"],"cues":[["tilt_obstruction"]],"diagnostics":{"runs_tilted":2}},
+      {"id":"lost_power","label":"a spring that had lost its wind","relation":"causes","participants":["spring_failure","clock"],"cues":[["spring_failure"]],"diagnostics":{"wound_recently":-1,"runs_tilted":-2}}
+    ],
+    "aside": "I found myself tilting the clock again this morning, as though an object might explain itself if one asks it politely enough."
+  }
+}

@@ -1,0 +1,6 @@
+{
+ "prentice": ["Good evening, Doctor.", "How does a pendulum keep time?", "Does a longer pendulum beat more slowly?", "What do you think of clocks?", "Could I take this chair? How does a magic lantern work?", "And when was the magic lantern invented?"],
+ "librarian": ["How does a cyanotype work?", "How did she make those prints?", "Do you like cyanotypes?", "I would rather not discuss the prints.", "Why is that?", "The curator said, 'How does a stereoscope work?'"],
+ "electrical-lecturer": ["How does a needle telegraph send a message?", "Why are there five needles in the telegraph?", "Are brass and bronze the same?", "What is brass made of? What is a stereoscope?", "Why does a stereoscope need two views?", "Do you suppose a spirit moves the needles?"],
+ "visitor": ["What interests you, Doctor?", "You choose a subject.", "Go on.", "No, thank you.", "May I set my case down? How does a magic lantern make a picture?", "Good night, Doctor."]
+}

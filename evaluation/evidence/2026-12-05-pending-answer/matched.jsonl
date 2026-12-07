@@ -1,0 +1,28 @@
+{"mode": "control", "visit": "loss", "input": "I lost my wallet.", "reply": "Oh, how unfortunate. Where did you last have it?"}
+{"mode": "control", "visit": "loss", "input": "It was inside the drawer beneath the stair. I checked the hall already.", "reply": "I am afraid I do not follow you."}
+{"mode": "control", "visit": "loss", "input": "No, on the shelf under the stair.", "reply": "I am afraid I do not follow you."}
+{"mode": "control", "visit": "loss", "input": "Do you like chamber music?", "reply": "Music can be delightful. Repetition does not invariably improve it."}
+{"mode": "control", "visit": "theatre", "input": "I went to the theatre.", "reply": "What did you see? Something good, I hope."}
+{"mode": "control", "visit": "theatre", "input": "I saw a woman in a blue veil. The pit applauded.", "reply": "I am afraid I do not follow you."}
+{"mode": "control", "visit": "theatre", "input": "The veil made the ending hard to follow.", "reply": "I am afraid I do not follow you."}
+{"mode": "control", "visit": "theatre", "input": "Have you ever taught younger men?", "reply": "I am afraid I do not follow you."}
+{"mode": "control", "visit": "uncertainty", "input": "I lost my purse.", "reply": "Oh, how unfortunate. Where did you last have it?"}
+{"mode": "control", "visit": "uncertainty", "input": "It might be on the windowsill, but I did not see it there.", "reply": "I am afraid I do not follow you."}
+{"mode": "control", "visit": "uncertainty", "input": "It is none of your business.", "reply": "I am afraid I do not follow you."}
+{"mode": "control", "visit": "boundary", "input": "It was beside the umbrella stand.", "reply": "I am afraid I do not follow you."}
+{"mode": "control", "visit": "boundary", "input": "I saw a brass lantern.", "reply": "I am afraid I do not follow you."}
+{"mode": "control", "visit": "boundary", "input": "What did I see?", "reply": "I am afraid I do not follow you."}
+{"mode": "candidate", "visit": "loss", "input": "I lost my wallet.", "reply": "Oh, how unfortunate. Where did you last have it?", "trace": {"kind": "native"}}
+{"mode": "candidate", "visit": "loss", "input": "It was inside the drawer beneath the stair. I checked the hall already.", "reply": "Inside the drawer beneath the stair. That is where I should begin, not where I should conclude.", "trace": {"kind": "pending_answer", "question": "location", "record": "visitor_report"}}
+{"mode": "candidate", "visit": "loss", "input": "No, on the shelf under the stair.", "reply": "On the shelf under the stair, then. I had the place wrong.", "trace": {"kind": "pending_correction", "question": "location"}}
+{"mode": "candidate", "visit": "loss", "input": "Do you like chamber music?", "reply": "Music can be delightful. Repetition does not invariably improve it.", "trace": {"kind": "native"}}
+{"mode": "candidate", "visit": "theatre", "input": "I went to the theatre.", "reply": "What did you see? Something good, I hope.", "trace": {"kind": "native"}}
+{"mode": "candidate", "visit": "theatre", "input": "I saw a woman in a blue veil. The pit applauded.", "reply": "A woman in a blue veil? What about it caught your eye?", "trace": {"kind": "pending_answer", "question": "sighting", "record": "visitor_report"}}
+{"mode": "candidate", "visit": "theatre", "input": "The veil made the ending hard to follow.", "reply": "I am afraid I do not follow you.", "trace": {"kind": "native"}}
+{"mode": "candidate", "visit": "theatre", "input": "Have you ever taught younger men?", "reply": "I am afraid I do not follow you.", "trace": {"kind": "native"}}
+{"mode": "candidate", "visit": "uncertainty", "input": "I lost my purse.", "reply": "Oh, how unfortunate. Where did you last have it?", "trace": {"kind": "native"}}
+{"mode": "candidate", "visit": "uncertainty", "input": "It might be on the windowsill, but I did not see it there.", "reply": "A possibility, then. Where did you last see it for certain?", "trace": {"kind": "pending_uncertain", "question": "location"}}
+{"mode": "candidate", "visit": "uncertainty", "input": "It is none of your business.", "reply": "I am afraid I do not follow you.", "trace": {"kind": "native"}}
+{"mode": "candidate", "visit": "boundary", "input": "It was beside the umbrella stand.", "reply": "I am afraid I do not follow you.", "trace": {"kind": "native"}}
+{"mode": "candidate", "visit": "boundary", "input": "I saw a brass lantern.", "reply": "I am afraid I do not follow you.", "trace": {"kind": "native"}}
+{"mode": "candidate", "visit": "boundary", "input": "What did I see?", "reply": "I am afraid I do not follow you.", "trace": {"kind": "native"}}

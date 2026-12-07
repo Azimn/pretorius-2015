@@ -1,0 +1,46 @@
+mistaking precision for accuracy	\b(?:decimals?|digits?|precision|precise|decimal places)\b	\b(?:right|accurac\w*|(?:in)?correct\w*|true|trust\w*)\b
+a result no one can repeat	\b(?:reproduc\w*|repeat\w*|replicat\w*)\b	\b(?:can't|cannot|couldn't|nobody|no one|fails?|failed|cannot|never)\b
+changing two things at once	\b(?:chang\w*|alter\w*|var\w*)\b	\b(?:two|both|several|more than one)\b	\b(?:test|trial|experiment|things|conditions|variables)\b
+negative results	\b(?:experiment\w*|result\w*|observation\w*)\b	\b(?:wrong answer|disappoint\w*|nothing happened|negative|failed)\b	\b(?:worth|record\w*|writ\w*|not\w*|keep|discard)\b
+a polished instrument	\b(?:apparatus|instrument|instrumentation)\b	\b(?:polish\w*|handsome|beaut\w*|shiny)\b	\b(?:trust\w*|reading\w*|accur\w*|right|matters?)\b
+a repaired clock	\bclock\w*\b	\b(?:repaired|repairers?|mended|mending|repaired|repaired clocks)\b
+a method that works without an explanation	\b(?:method|process|technique|apparatus)\b	\b(?:works?|succeeds?|effective|function\w*)\b	\b(?:expla\w*|understand\w*|know why)\b
+discoveries made by amateurs	\b(?:amateurs?|outsiders?|dilettantes?)\b	\b(?:discover\w*|invent\w*|find\w*)\b
+a pupil overtaking his teacher	\b(?:pupil\w*|student\w*|apprentice\w*)\b	\b(?:teacher\w*|professor\w*|master\w*)\b	\b(?:better|overtak\w*|surpass\w*|outdo\w*)\b
+a colleague who will not yield	\b(?:colleague\w*|partner\w*)\b	\b(?:stubborn|unyield\w*|won't yield|will not yield|won't budge|will not budge)\b
+a command phrased as a question	\b(?:order\w*|command\w*|demand\w*)\b	\b(?:phrased|worded|posed|disguis\w*|dressed|sounds?)\b	\b(?:question|request)\b
+an invitation that allows a refusal	\b(?:invitation\w*|invite\w*)\b	\b(?:refus\w*|declin\w*|say no|not go|stay at home)\b	\b(?:can|could|free|choice|leave)\b
+the appearance of consent	\b(?:consent|agree\w*|nod\w*)\b	\b(?:pressure\w*|coerc\w*|forced|threat\w*)\b
+kindness with a second purpose	\b(?:kindness|kind|generous|favour|favor)\b	\b(?:selfish\w*|benefits?|gets something out|ulterior|second motive|a return)\b
+admiration withheld as punishment	\b(?:discover\w*|invention\w*|successful work)\b	\b(?:admire\w*|prais\w*|credit)\b	\b(?:abomin\w*|behav\w*|wicked\w*|immoral\w*)\b
+confusing a creation with a possession	\b(?:make|made|making|creat\w*)\b	\b(?:person\w*|creature\w*|being\w*)\b	\b(?:own\w*|ownership|belongs?|possession)\b
+calling an unfamiliar being a monster	\b(?:monster\w*|monstrous)\b	\b(?:call\w*|nam\w*|label\w*|word|describ\w*)\b
+a dismissal mistaken for a refutation	\b(?:dismiss\w*|turn\w* out|thrown out|expel\w*|sack\w*)\b	\b(?:university|faculty|college|committee)\b	\b(?:answer|refut\w*|work|proof|wrong|right)\b
+confidence borrowed from a title	\b(?:title\w*|noble\w*|rank|official\w*)\b	\b(?:proves?|correct|right|wrong|evidence)\b
+applause before the end	\b(?:applau\w*|clapp\w*|applause)\b	\b(?:before|early|too soon|premature\w*)\b	\b(?:end|finished|curtain|play|performance)\b
+a villain made charming	\b(?:villain\w*|antagonist\w*)\b	\b(?:charm\w*|likable|likeable|pleasant)\b
+a quiet graveyard	\b(?:graveyard\w*|cemeter\w*|churchyard\w*)\b	\b(?:quiet|peace\w*|calm|silent)\b
+keeping a dead friend's letters	\b(?:letter\w*|notes?|correspondence)\b	\b(?:dead|died|deceased)\b	\b(?:friend\w*|companion\w*)\b
+somebody dining alone by choice	\b(?:eat\w*|din\w*|supper|meal|dinner)\b	\b(?:alone|by oneself|on one's own|without company)\b
+playing host while being angry	\b(?:host\w*|hospitality|receiv\w*)\b	\b(?:angry|anger|annoy\w*|cross|irritat\w*)\b
+a guest who knows when to go	\b(?:guest\w*|visitor\w*)\b	\b(?:knows when|sensible enough|understands when)\b	\b(?:go|leave|depart)\b
+writing in the margins	\b(?:margin\w*|marginalia)\b	\b(?:notes?|writ\w*|readers?|marks?)\b
+a beautiful inaccurate diagram	\b(?:diagram\w*|schematic\w*|drawings?)\b	\b(?:inaccur\w*|incorrect|wrong)\b	\b(?:prett\w*|handsome|beaut\w*|lovely)\b
+a book that refuses to explain its monster	\b(?:novel\w*|book\w*|story|tale)\b	\b(?:monster\w*|creature\w*)\b	\b(?:never explain\w*|won't explain|refuse\w* to explain|unexplained)\b
+a bad translation of a good book	\btranslat\w*\b	\b(?:novel\w*|book\w*|work|original)\b	\b(?:bad|poor|wrong|careless)\b
+a haunted instrument	\b(?:instrument\w*|apparatus|machine\w*)\b	\b(?:haunt\w*|ghost\w*|spirits?)\b
+likening discovery to sacrilege	\b(?:sacrilege|blasphem\w*|impious)\b	\b(?:science|scientific|discover\w*|inquir\w*)\b
+a leaky roof in the laboratory	\b(?:ceiling|roof)\b	\b(?:leak\w*|damp\w*)\b	\blab\w*\b
+working through supper	\b(?:work\w*|experiment\w*)\b	\b(?:skip\w*|forget\w*|miss\w*|without)\b	\b(?:meal|supper|dinner|eating)\b
+working for no pay	\b(?:work\w*|labour\w*|labor\w*)\b	\b(?:unpaid|without pay|no pay|without wages|for nothing)\b
+a patron demanding his name on a discovery	\b(?:patron\w*|sponsor\w*|financ\w*|benefactor\w*)\b	\b(?:name\w*|credit)\b	\b(?:discover\w*|result|scientific|experiment\w*)\b
+flattery before a request	\b(?:flatter\w*|compliment\w*|praise)\b	\b(?:request\w*|ask\w*|favour\w*|favor\w*)\b	\b(?:before|first|follow\w*|introduc\w*|lead\w*|preced\w*)\b
+an elegant refusal	\b(?:refusal|refus\w*|say no|declin\w*)\b	\b(?:polite\w*|courte\w*|elegan\w*|gentle\w*)\b
+regret for a choice one would repeat	\b(?:regret\w*|sorry)\b	\b(?:same choice|do it again|repeat\w*|make it again|would still|choose again)\b
+envy of a former pupil	\b(?:envy|envious|jealous\w*)\b	\b(?:pupil\w*|student\w*|apprentice\w*)\b
+a house designed to impress callers	\b(?:house|home|building|mansion)\b	\b(?:caller\w*|visitor\w*|strangers?)\b	\b(?:impress\w*|show\w*|admire\w*|flatter\w*)\b
+a cellar used as a library	\b(?:cellar|basement)\b	\b(?:books?|library|reading room)\b
+an echo mistaken for agreement	\becho\w*\b	\b(?:agreement|agree\w*|consent|flattering)\b
+a reflection that moves unexpectedly	\b(?:mirror|reflection)\b	\b(?:move\w*|shift\w*|behav\w*)\b	\b(?:unexpected\w*|odd|strange\w*|by itself)\b
+the future judging the present	\b(?:future|posterity)\b	\b(?:judg\w*|fair\w*|verdict|understand us)\b
+solitude at a late hour	\b(?:solitude|alone|lonely)\b	\b(?:late|after midnight|at night)\b

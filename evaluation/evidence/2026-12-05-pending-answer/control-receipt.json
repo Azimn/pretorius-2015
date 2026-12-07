@@ -1,0 +1,7 @@
+{
+  "reference": "evaluation/evidence/2026-12-05-donor-context/matched-replies.jsonl",
+  "reference_sha256": "12605f40728481923a8ba7b82052e29fc103f5e58578d1adcc1e875d7de4024f",
+  "turns": 404,
+  "exact_agreement": 404,
+  "mode": "scene-batch; pending answers disabled"
+}

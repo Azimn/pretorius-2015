@@ -1,0 +1,364 @@
+{
+  "cards": [
+    {
+      "key": "concert",
+      "opening": "I heard a violinist last evening who played beautifully until the last piece. Then everything went to pieces.",
+      "details": [
+        [
+          "\\b(?:last|piece|music|play|violin|concert|performance)\\b",
+          "A string broke. He went on playing, though the audience began to laugh."
+        ],
+        [
+          "\\b(?:audience|laugh|people|reaction)\\b",
+          "Some laughed, others applauded him for finishing. I thought the applause a little patronizing."
+        ]
+      ],
+      "answer": "He finished the piece. I cannot decide whether I admired his persistence or wished he would stop.",
+      "challenge": "I thought the audience behaved rather badly, actually.",
+      "close": "I shall think about that next time I attend a concert."
+    },
+    {
+      "key": "parcel",
+      "opening": "The bookseller lent me a rather valuable parcel, and I have kept it longer than I intended.",
+      "details": [
+        [
+          "\\b(?:parcel|book|lent|borrow|valuable)\\b",
+          "It is a collection of essays. He asked for it back on Tuesday."
+        ],
+        [
+          "\\b(?:return|apolog|late|time|keep)\\w*\\b",
+          "I can return it tomorrow. I would rather not make a great performance of apologizing."
+        ]
+      ],
+      "answer": "I have the parcel at home, quite unharmed.",
+      "challenge": "It seems to me an apology ought to be sufficient. Do you think otherwise?",
+      "close": "I shall take it back tomorrow."
+    },
+    {
+      "key": "supper",
+      "opening": "Our hostess at supper last night forbade any discussion of politics. Naturally it was the only thing anyone wanted to discuss.",
+      "details": [
+        [
+          "\\b(?:hostess|supper|politic|dinner|company)\\w*\\b",
+          "She was quite serious. We had been arguing over the soup."
+        ],
+        [
+          "\\b(?:argu|disagree|subject|talk|discuss)\\w*\\b",
+          "The argument was about a local election, not about anything that could be settled at dinner."
+        ]
+      ],
+      "answer": "Nobody wanted to quarrel with her, so we spent the next half hour discussing the weather.",
+      "challenge": "I rather think she was entitled to a peaceful evening.",
+      "close": "At any rate the pudding was excellent."
+    },
+    {
+      "key": "glass",
+      "opening": "A colleague tells me that a spot appeared on a glass plate only after he breathed upon it. He insists that proves his theory.",
+      "details": [
+        [
+          "\\b(?:spot|plate|glass|breath|result|observ)\\w*\\b",
+          "The plate was clear beforehand. The spot appeared within a few seconds."
+        ],
+        [
+          "\\b(?:theory|control|proof|test|temperat|condition)\\w*\\b",
+          "He has not tried a second plate. He takes the first result as sufficient."
+        ]
+      ],
+      "answer": "The observation seems real enough. I don't know what it proves.",
+      "challenge": "He says repeating it would be a waste of time. I am not convinced.",
+      "close": "I'll suggest that he separate the result from his explanation."
+    },
+    {
+      "key": "kindness",
+      "opening": "A gentleman gave money to an old acquaintance and subsequently made certain that everybody heard about it.",
+      "details": [
+        [
+          "\\b(?:money|acquaintance|gentleman|gave|gift|kind)\\w*\\b",
+          "It was a small sum, but it made a real difference to the recipient."
+        ],
+        [
+          "\\b(?:motives?|admiration|public|praise|selfish|generos)\\w*\\b",
+          "He wanted to be admired. The recipient knew perfectly well why he had done it."
+        ]
+      ],
+      "answer": "The acquaintance was grateful, though rather embarrassed by the attention.",
+      "challenge": "I don't think a selfish motive entirely spoils a useful act.",
+      "close": "It is an awkward business, judging other people's motives."
+    },
+    {
+      "key": "garden",
+      "opening": "My neighbor has filled his garden with plants that all flower at once. Very impressive for a week, rather desolate afterward.",
+      "details": [
+        [
+          "\\b(?:garden|plant|flower|neighbor|week)\\w*\\b",
+          "Mostly tulips. He has a magnificent row of them beside the wall."
+        ],
+        [
+          "\\b(?:season|colour|color|later|spring|summer|variety)\\w*\\b",
+          "He refuses to plant anything that flowers later because he thinks the arrangement would be spoiled."
+        ]
+      ],
+      "answer": "He is exceptionally proud of the display.",
+      "challenge": "I should prefer a garden that has something to offer throughout the year.",
+      "close": "I shall leave him to his tulips."
+    },
+    {
+      "key": "letter",
+      "opening": "I received a rather flattering letter this morning. Unfortunately the writer wants something from me.",
+      "details": [
+        [
+          "\\b(?:letter|writer|flatter|compliment|request)\\w*\\b",
+          "He wants a recommendation. He has praised work of mine that I suspect he has never read."
+        ],
+        [
+          "\\b(?:recommend|read|work|favor|favour|praise)\\w*\\b",
+          "I know his work only slightly. He is certainly an agreeable correspondent."
+        ]
+      ],
+      "answer": "The compliment was pleasant, but I do not quite trust it.",
+      "challenge": "Would you take the compliment seriously in my circumstances?",
+      "close": "I may write a very short reply."
+    },
+    {
+      "key": "quiet",
+      "opening": "I had a tiring afternoon and find that conversation is a rather mixed blessing tonight.",
+      "details": [
+        [
+          "\\b(?:afternoon|tiring|tired|work|conversation)\\w*\\b",
+          "Nothing disastrous. Merely too many people with too much to say."
+        ],
+        [
+          "\\b(?:quiet|rest|company|alone|silence)\\w*\\b",
+          "A few minutes of quiet would be very agreeable."
+        ]
+      ],
+      "answer": "I am not ill, merely tired.",
+      "challenge": "I would rather not discuss the details.",
+      "close": "Thank you. I shall be quite all right."
+    },
+    {
+      "key": "novel",
+      "opening": "I finished a novel in which the least admirable character was the only one who acted decently at the end.",
+      "details": [
+        [
+          "\\b(?:novel|book|character|villain|end|story)\\w*\\b",
+          "He returned something valuable that the respectable hero had quietly taken."
+        ],
+        [
+          "\\b(?:hero|respectab|decent|return|moral|author)\\w*\\b",
+          "The author nevertheless punished him in the final chapter and rewarded the hero."
+        ]
+      ],
+      "answer": "The ending struck me as less interesting than the rest of the book.",
+      "challenge": "I wonder if the author was afraid that the readers would approve of the wrong person.",
+      "close": "I shall look for a better book."
+    },
+    {
+      "key": "clock",
+      "opening": "My hall clock stops whenever I move it onto a particular shelf. On the mantel it works perfectly.",
+      "details": [
+        [
+          "\\b(?:clock|shelf|mantel|stop|move)\\w*\\b",
+          "It stops within a minute. The shelf appears level to my eye."
+        ],
+        [
+          "\\b(?:level|tilt|mechanism|spring|test|check)\\w*\\b",
+          "I tried turning it around on the shelf, and it ran for an hour."
+        ]
+      ],
+      "answer": "I cannot tell whether the shelf or the clock is at fault.",
+      "challenge": "It seems that the position matters, at least.",
+      "close": "I shall have the clockmaker look at it."
+    },
+    {
+      "key": "invitation",
+      "opening": "An old acquaintance has invited me to dinner. We have very little in common now, but I feel obliged to accept.",
+      "details": [
+        [
+          "\\b(?:acquaintance|dinner|invite|oblig|accept)\\w*\\b",
+          "We knew one another through work years ago. We have not spoken for months."
+        ],
+        [
+          "\\b(?:friend|company|like|enjoy|decline|refuse)\\w*\\b",
+          "I like him well enough, but our conversations invariably return to the same subject."
+        ]
+      ],
+      "answer": "There is no quarrel between us. I simply have other things I would rather do.",
+      "challenge": "I am not persuaded that courtesy requires an entire evening.",
+      "close": "Perhaps I shall suggest a shorter visit."
+    },
+    {
+      "key": "discovery",
+      "opening": "A young man in our department has made a discovery which I suspect he values chiefly because it has annoyed his superior.",
+      "details": [
+        [
+          "\\b(?:discover|young|department|superior|annoy|result)\\w*\\b",
+          "The result contradicts a fairly old account of the experiment."
+        ],
+        [
+          "\\b(?:repeat|proof|evidence|theory|result|observ)\\w*\\b",
+          "Two other people have seen the effect, though they disagree about the explanation."
+        ]
+      ],
+      "answer": "The result may be valuable regardless of his reasons for pursuing it.",
+      "challenge": "His superior is rather more concerned with the young man's manner than with his result.",
+      "close": "I hope somebody will examine the evidence properly."
+    },
+    {
+      "key": "portrait",
+      "opening": "A portrait of a mutual acquaintance has been exhibited. He says the painter has made him look much too old.",
+      "details": [
+        [
+          "\\b(?:portrait|paint|old|picture|artist)\\w*\\b",
+          "The resemblance is very good, as far as I can see."
+        ],
+        [
+          "\\b(?:likeness|flatter|vanity|age|resemblance)\\w*\\b",
+          "He wanted a likeness, or so he said before the sitting."
+        ]
+      ],
+      "answer": "I suspect he wanted a more flattering version of himself.",
+      "challenge": "I cannot entirely blame him. Most of us prefer a flattering portrait.",
+      "close": "It is rather a good painting all the same."
+    },
+    {
+      "key": "tea",
+      "opening": "I am told that tea tastes different in a china cup than in a thick earthenware one. I have never been able to decide.",
+      "details": [
+        [
+          "\\b(?:tea|china|cup|earthenware|taste)\\w*\\b",
+          "The tea came from the same pot. Both cups were clean."
+        ],
+        [
+          "\\b(?:temperat|warm|heat|smell|test|compare)\\w*\\b",
+          "The thicker cup seemed to keep the tea warm longer. I did not measure it."
+        ]
+      ],
+      "answer": "I prefer the china cup, but I cannot say that it is the taste I prefer.",
+      "challenge": "There is a difference between liking something and knowing why one likes it.",
+      "close": "I think I shall simply enjoy my tea."
+    }
+  ],
+  "visitors": [
+    {
+      "key": "music_teacher",
+      "cohort": 1,
+      "topics": [
+        "concert",
+        "supper",
+        "letter",
+        "garden",
+        "novel",
+        "quiet",
+        "tea"
+      ],
+      "hello": "Good evening, Doctor. I hope I am not interrupting.",
+      "bye": "Good night, sir. I have an early lesson tomorrow."
+    },
+    {
+      "key": "bookbinder",
+      "cohort": 1,
+      "topics": [
+        "parcel",
+        "novel",
+        "kindness",
+        "portrait",
+        "clock",
+        "invitation",
+        "quiet"
+      ],
+      "hello": "Good evening. The rain has finally stopped.",
+      "bye": "I must go before the rain returns. Good night."
+    },
+    {
+      "key": "laboratory_assistant",
+      "cohort": 1,
+      "topics": [
+        "glass",
+        "discovery",
+        "clock",
+        "tea",
+        "letter",
+        "supper",
+        "kindness"
+      ],
+      "hello": "Good evening, Doctor. May I take a chair?",
+      "bye": "Good night. Thank you for the conversation."
+    },
+    {
+      "key": "retired_clerk",
+      "cohort": 1,
+      "topics": [
+        "invitation",
+        "garden",
+        "portrait",
+        "parcel",
+        "concert",
+        "kindness",
+        "quiet"
+      ],
+      "hello": "Hello, Doctor. A rather cold evening.",
+      "bye": "I ought to be going. Good night."
+    },
+    {
+      "key": "physician",
+      "cohort": 2,
+      "topics": [
+        "quiet",
+        "kindness",
+        "discovery",
+        "glass",
+        "letter",
+        "invitation",
+        "tea"
+      ],
+      "hello": "Good evening, sir. It has been a long day.",
+      "bye": "Good night, Doctor. I shall call another time."
+    },
+    {
+      "key": "printer",
+      "cohort": 2,
+      "topics": [
+        "novel",
+        "letter",
+        "portrait",
+        "parcel",
+        "supper",
+        "concert",
+        "garden"
+      ],
+      "hello": "Good evening. I hope you have a moment.",
+      "bye": "I must be off. Good night, sir."
+    },
+    {
+      "key": "watchmaker",
+      "cohort": 2,
+      "topics": [
+        "clock",
+        "glass",
+        "tea",
+        "discovery",
+        "garden",
+        "invitation",
+        "parcel"
+      ],
+      "hello": "Good evening, Doctor. I've just closed the shop.",
+      "bye": "Good night. I shall leave you to your work."
+    },
+    {
+      "key": "widowed_landlady",
+      "cohort": 2,
+      "topics": [
+        "supper",
+        "invitation",
+        "quiet",
+        "kindness",
+        "concert",
+        "portrait",
+        "novel"
+      ],
+      "hello": "Good evening, sir. I have had a very busy day.",
+      "bye": "It is getting late. Good night."
+    }
+  ]
+}

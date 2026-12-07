@@ -4,6 +4,7 @@ import json
 import shutil
 import subprocess
 import sys
+from uuid import uuid4
 from pathlib import Path
 ROOT=Path(__file__).resolve().parent.parent
 sys.path.insert(0,str(ROOT))
@@ -32,8 +33,21 @@ def main():
     p.add_argument("--donor-batch",action="store_true")
     p.add_argument("--scene-batch",action="store_true")
     p.add_argument("--interactive",action="store_true")
+    p.add_argument("--pending-answers", action="store_true",
+                   help="Opt-in native visit experiment: answer a question the doctor just asked")
+    p.add_argument("--proposition-visit", action="store_true",
+                   help="Opt-in proposition and initiative layer; preserves other controls")
+    p.add_argument("--visitor-role", choices=("visitor", "collaborator"), default="visitor")
+    p.add_argument("--idle-seconds", type=float, default=22)
+    p.add_argument("--port", type=int, default=1025)
     p.add_argument("--engine",type=Path,help="Explicit engine executable, e.g. source-built ChatScript")
     a=p.parse_args()
+    if a.pending_answers and (not a.scene_batch or not a.interactive or a.proposition_visit):
+        p.error("--pending-answers requires --scene-batch --interactive without --proposition-visit")
+    if a.proposition_visit and not (a.scene_batch and a.interactive):
+        p.error("--proposition-visit requires --scene-batch --interactive")
+    if a.idle_seconds < 0:
+        p.error("--idle-seconds may be zero to disable initiative or positive")
     if a.scene_batch: a.donor_batch=True
     if a.donor_batch: a.dialogue_repair=True
     cs=a.chatscript.resolve()
@@ -84,30 +98,61 @@ def main():
     if not buildmap.exists() or "~ref_occupation" not in buildmap.read_text(errors="replace").lower():
         raise RuntimeError("Compiler did not generate the reference topic map")
     shutil.copy2(buildmap,out/"compiled-map.txt")
-    server_args=[str(exe),"port=1025","interface=127.0.0.1","nodebug"]
+    server_args=[str(exe),"port="+str(a.port),"interface=127.0.0.1","nodebug"]
     if a.diagnostics:
         # Disposable CI checkout only. No user-provided command strings.
         (cs/"authorizedIP.txt").write_text("127.0.0.1\n",encoding="ascii")
-        server_args=[str(exe),"port=1025","interface=127.0.0.1","authorize=127.0.0.1"]
+        server_args=[str(exe),"port="+str(a.port),"interface=127.0.0.1","authorize=127.0.0.1"]
     with (out/"server.log").open("w") as log:
         proc=subprocess.Popen(server_args,cwd=cs,stdin=subprocess.DEVNULL,stdout=log,stderr=subprocess.STDOUT)
         try:
-            wait_server(proc,1025,"pretoriusref")
+            wait_server(proc,a.port,"pretoriusref",probe_user=("health"+uuid4().hex if a.pending_answers else None))
             if a.diagnostics:
                 from evaluation.native_diagnostics import diagnose
-                diagnose(1025,out)
+                diagnose(a.port,out)
+            if a.proposition_visit:
+                from proposition_visit import interactive_foreground
+                user = "prop" + uuid4().hex
+                def foreground_native(q, reset):
+                    nonlocal user
+                    if reset:
+                        # Do not inherit a ChatScript rejoinder whose actual
+                        # preceding reply was delivered by the foreground.
+                        user = "prop" + uuid4().hex
+                        volley(a.port, user, "pretoriusref", "")
+                    return volley(a.port, user, "pretoriusref", q)
+                interactive_foreground(foreground_native, out, a.visitor_role, a.idle_seconds)
+                return
             if a.interactive:
-                user="interactive_visitor"
-                print("Pretorius: "+volley(1025,user,"pretoriusref",""),flush=True)
+                from pending_answers import PendingAnswers
+                follow=PendingAnswers() if a.pending_answers else None
+                user="pending"+uuid4().hex if follow else "interactive_visitor"
+                reset=False
+                print("Pretorius: "+volley(a.port,user,"pretoriusref",""),flush=True)
                 with (out/"interactive.jsonl").open("a",encoding="utf-8") as transcript:
                     while True:
                         try: q=input("Visitor: ").strip()
                         except (EOFError,KeyboardInterrupt): break
                         if q.casefold()=="/quit": break
                         if not q: continue
-                        reply=volley(1025,user,"pretoriusref",q)
+                        event=follow.answer(q) if follow else None
+                        if event:
+                            reply, trace = event
+                            reset=True
+                        else:
+                            if reset:
+                                # The engine never emitted the foreground's speech.
+                                # Don't re-enter a rejoinder the visitor did not hear.
+                                user="pending"+uuid4().hex
+                                volley(a.port,user,"pretoriusref","")
+                                reset=False
+                            reply=volley(a.port,user,"pretoriusref",q)
+                            trace={"kind":"native"}
+                            if follow: follow.observe(reply)
                         print("Pretorius: "+reply,flush=True)
-                        transcript.write(json.dumps({"input":q,"reply":reply},ensure_ascii=False)+"\n");transcript.flush()
+                        row={"input":q,"reply":reply}
+                        if follow:row["trace"]=trace
+                        transcript.write(json.dumps(row,ensure_ascii=False)+"\n");transcript.flush()
                 return
             rows=[]
             cases=CASES
@@ -115,11 +160,11 @@ def main():
                 cases=cases+[x["turns"] for x in json.loads(a.probe_file.read_text(encoding="utf-8"))["cases"]]
             for i,case in enumerate(cases):
                 user="refcase"+str(i)
-                greeting=volley(1025,user,"pretoriusref","")
+                greeting=volley(a.port,user,"pretoriusref","")
                 d=Doctor(":memory:",seed=2015,learn=False)
                 try:
                     for q in case:
-                        row={"case":i,"input":q,"authored":volley(1025,user,"pretoriusref",q),"python_reference":d.respond(q,speaker="Visitor",origin="evaluation")}
+                        row={"case":i,"input":q,"authored":volley(a.port,user,"pretoriusref",q),"python_reference":d.respond(q,speaker="Visitor",origin="evaluation")}
                         rows.append(row);print(json.dumps(row,ensure_ascii=False),flush=True)
                 finally: d.close()
             (out/"interviews.json").write_text(json.dumps(rows,indent=2),encoding="utf-8")

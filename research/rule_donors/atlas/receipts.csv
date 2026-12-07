@@ -1,0 +1,313 @@
+arm,visit,turn,input,reply_status,route,model_calls,reply_sha256
+aiden-live,ordinary,1,Good evening.,rendered,,0,318f903a83b4d30d1bea59e2a5803a149c7ac810ed42607ee291456012e1d972
+aiden-live,ordinary,2,How are you?,rendered,,0,51ad28f2c4bd5398836da98b6514570e526911731d385b9c87156251fec2d505
+aiden-live,ordinary,3,I am not having a good day.,rendered,,0,6da331e7e8edcbe82ccbf58d4bf7cd6a18289d1e1b28ec9d02acea713c8ce96a
+aiden-live,ordinary,4,My sister has sent me a letter.,rendered,,0,a54183c7a01b71012207934a0318dfa1307dd3d5d77be147e99d3d13af0ab1ce
+aiden-live,ordinary,5,That is not quite what I meant.,rendered,,0,e0a970125e9a242ffbf5aeb97c836671b4c05b65454ad8dbc1b4bff2f0c666b2
+aiden-live,ordinary,6,We need not speak of it again.,rendered,,0,e0a970125e9a242ffbf5aeb97c836671b4c05b65454ad8dbc1b4bff2f0c666b2
+aiden-live,ordinary,7,May I take the chair by the stove?,rendered,,0,420c703b11610f7b7a8e910dc406505b7bda360bb628955d4625a5a8d7c3005c
+aiden-live,ordinary,8,I think I had better go.,rendered,,0,e0a970125e9a242ffbf5aeb97c836671b4c05b65454ad8dbc1b4bff2f0c666b2
+aiden-live,followup,1,Knock knock,rendered,,0,318f903a83b4d30d1bea59e2a5803a149c7ac810ed42607ee291456012e1d972
+aiden-live,followup,2,Oxford,rendered,,0,318f903a83b4d30d1bea59e2a5803a149c7ac810ed42607ee291456012e1d972
+aiden-live,followup,3,"I beg your pardon, but where is the door?",rendered,,0,089e359f1cb52aee2c0907fbc2c454612588eeac439c11063d86ae585b60aeea
+aiden-live,followup,4,My favorite subject is botany.,rendered,,0,a54183c7a01b71012207934a0318dfa1307dd3d5d77be147e99d3d13af0ab1ce
+aiden-live,followup,5,"Not botany, actually. I meant geology.",rendered,,0,7d5d641e2a0703cf93e029a7d3c39cd72632673e3ef47b6f5218150a0a5378a0
+aiden-live,followup,6,Do you believe me?,rendered,,0,089e359f1cb52aee2c0907fbc2c454612588eeac439c11063d86ae585b60aeea
+aiden-live,followup,7,Why not?,rendered,,0,a54183c7a01b71012207934a0318dfa1307dd3d5d77be147e99d3d13af0ab1ce
+aiden-live,followup,8,Thank you.,rendered,,0,089e359f1cb52aee2c0907fbc2c454612588eeac439c11063d86ae585b60aeea
+aiden-live,contrasts,1,"My sister was tired, not I.",rendered,,0,e0a970125e9a242ffbf5aeb97c836671b4c05b65454ad8dbc1b4bff2f0c666b2
+aiden-live,contrasts,2,"I was tired this morning, but I am quite recovered.",rendered,,0,7d5d641e2a0703cf93e029a7d3c39cd72632673e3ef47b6f5218150a0a5378a0
+aiden-live,contrasts,3,"The porter said, 'I cannot stay.' I intend to stay.",rendered,,0,089e359f1cb52aee2c0907fbc2c454612588eeac439c11063d86ae585b60aeea
+aiden-live,contrasts,4,I can sit a little longer. Did you see the broken clasp?,rendered,,0,089e359f1cb52aee2c0907fbc2c454612588eeac439c11063d86ae585b60aeea
+aiden-live,contrasts,5,I see.,rendered,,0,a54183c7a01b71012207934a0318dfa1307dd3d5d77be147e99d3d13af0ab1ce
+aiden-live,contrasts,6,And the other one?,rendered,,0,7d5d641e2a0703cf93e029a7d3c39cd72632673e3ef47b6f5218150a0a5378a0
+aiden-live,contrasts,7,"No, the pointer never moved.",rendered,,0,e0a970125e9a242ffbf5aeb97c836671b4c05b65454ad8dbc1b4bff2f0c666b2
+aiden-live,contrasts,8,Let us speak of something else.,rendered,,0,318f903a83b4d30d1bea59e2a5803a149c7ac810ed42607ee291456012e1d972
+aiml-alice2,ordinary,1,Good evening.,rendered,,0,64c65f2873f7be88f64b98b07c19da5ece3d5959f414fe997de4c0cc65513601
+aiml-alice2,ordinary,2,How are you?,rendered,,0,463a128e3bb181563c774a882c6dcb7908ffd3773451eaa88eb5070be424fbf9
+aiml-alice2,ordinary,3,I am not having a good day.,rendered,,0,dbd1895ef1e362a6924f2b71df250da8ab5b796836b049a92f94e4cacf436dcd
+aiml-alice2,ordinary,4,My sister has sent me a letter.,rendered,,0,3b7b3f018605737de18380451a94a2354a8d72ae542fbeb4e3adea01dd185055
+aiml-alice2,ordinary,5,That is not quite what I meant.,rendered,,0,ec6fa2be0f5ee7a3af8321134423efa005f355ae08ac6603c028ba8c4e7464ee
+aiml-alice2,ordinary,6,We need not speak of it again.,rendered,,0,e5d9bf73285f70f5e96b53318b13cf411cad865ff807d085e43bdd7462c0b05c
+aiml-alice2,ordinary,7,May I take the chair by the stove?,rendered,,0,4fc213b5c4621bd26cd14ed0fbe62e8398f4b8f640c73a1de606e2e86649bef8
+aiml-alice2,ordinary,8,I think I had better go.,rendered,,0,188384a61cb77f8a2dda812aecaf9c00dc5ec9775faa2dd0f3e02917583e1fdc
+aiml-alice2,followup,1,Knock knock,rendered,,0,1b43a5203cf767cb6d4f397d51e507de6dff043fa04642e24fba9686d2f4e590
+aiml-alice2,followup,2,Oxford,rendered,,0,8c5c290079e7207c134a6da888f4e96c7c85bfde1940d05aadf10b187c41b4dc
+aiml-alice2,followup,3,"I beg your pardon, but where is the door?",rendered,,0,6608ae560e87ffc6784aa447cac358997deb533a3adf82210e28546b6b68d454
+aiml-alice2,followup,4,My favorite subject is botany.,rendered,,0,700b811d7872a04a07a8c973c75be79bd0c3b957c18bbe90ab9591e00705664d
+aiml-alice2,followup,5,"Not botany, actually. I meant geology.",rendered,,0,255d8b0d75ddfc322fe771d8a1fbc022f44dcf138efc58fa236bc9b7a92b258c
+aiml-alice2,followup,6,Do you believe me?,rendered,,0,89f167b61a28045037550b3e1eed4b7adc1efba52c453ee048285b85aba60e3d
+aiml-alice2,followup,7,Why not?,rendered,,0,fdeb7689ba85eb19b4c96c8b8f88858a03f420be2c0701e84f6cfb08f97d6782
+aiml-alice2,followup,8,Thank you.,rendered,,0,880e6bd231c39f38d1d80f0f69e51354e4aed3cd528c3ba1ccc4532f57157933
+aiml-alice2,contrasts,1,"My sister was tired, not I.",rendered,,0,11898655d966ff82c34fcc65be5d2b5f11969d220ee01061634b29a7f0b84a04
+aiml-alice2,contrasts,2,"I was tired this morning, but I am quite recovered.",rendered,,0,c6342c42a30734f1ba8385aac464890fe5aa58c0515e38a8bcdec82870511c1d
+aiml-alice2,contrasts,3,"The porter said, 'I cannot stay.' I intend to stay.",rendered,,0,2cfde5cfc71bdb31760b33b0f8d5bb3d6a36bc8b4d2415a7a7f7096582f601b3
+aiml-alice2,contrasts,4,I can sit a little longer. Did you see the broken clasp?,rendered,,0,d64c0c3c553f4264e5d0f5d51705bb85fbcd6dc2db45da0b6d0e83062446a2fa
+aiml-alice2,contrasts,5,I see.,rendered,,0,5d8a995a6fa7cf7c577cc9d49ca9e00d4aee4d0bcd5e2ad5caff27e2a8097276
+aiml-alice2,contrasts,6,And the other one?,unknown-token,,0,b23a6a8439c0dde5515893e7c90c1e3233b8616e634470f20dc4928bcf3609bc
+aiml-alice2,contrasts,7,"No, the pointer never moved.",rendered,,0,fec8515a52832b43cf3bd51057c3caa8a462e19cda75eb9cf9300f1e1d0c06ed
+aiml-alice2,contrasts,8,Let us speak of something else.,rendered,,0,26d6c50db82490af79736c22f3a30769d51769aaad49d88e926230c1b54873f0
+aiml-anna,ordinary,1,Good evening.,rendered,,0,575363c8395270c17a7aaa3ff6fb37f359d8edd35a1496d649d82e186ae98bfd
+aiml-anna,ordinary,2,How are you?,rendered,,0,ce9a433bf6ca9f51e1959e6d8679e69e4297a8ce7e9b2d8c6fd338c1322ee2f0
+aiml-anna,ordinary,3,I am not having a good day.,rendered,,0,2d11fc926b03dc755118e807a09d640ee9605084e80f1d60829c519545722f2d
+aiml-anna,ordinary,4,My sister has sent me a letter.,rendered,,0,0ecf134cacd5606fc10f5312e60fd0ece6929e5e7a3612e85295e65739b796d8
+aiml-anna,ordinary,5,That is not quite what I meant.,rendered,,0,488963c720956651a331ce8bc26e92711993927ba76341cce18f25028fce5d50
+aiml-anna,ordinary,6,We need not speak of it again.,rendered,,0,9cfc374af527c31199e55113530a940d5f05249026228a7bff41b29decac83cf
+aiml-anna,ordinary,7,May I take the chair by the stove?,rendered,,0,a69d64e02e72c07643f4c2947f8f6100a98eaf5098c9360a9a17d7f5f2f69f28
+aiml-anna,ordinary,8,I think I had better go.,rendered,,0,1f00c10aabb7d5a3c06dec5e3a27abc635eec6ebcaee1e7158f6fa26651453df
+aiml-anna,followup,1,Knock knock,rendered,,0,4359ca4e5c8fc8160100a963e42297447821e5705c01512c103947955187270b
+aiml-anna,followup,2,Oxford,rendered,,0,46cfe908962308e6aea54f565256e02ab9654e0c4664655cd390c8936e8b4ca7
+aiml-anna,followup,3,"I beg your pardon, but where is the door?",rendered,,0,94878113dd86c0d7fc71dffcd6afcd63ff149ef370cbb8acf7be442784c90920
+aiml-anna,followup,4,My favorite subject is botany.,rendered,,0,0880957febd682394cd804ec218ec8558d9adc461201f66ecfa19d1dd6cb31d5
+aiml-anna,followup,5,"Not botany, actually. I meant geology.",rendered,,0,5ab63314ec96e4a65c4747556ac97b60cf3fbe8d5b1b6876fb47164922fd7d7e
+aiml-anna,followup,6,Do you believe me?,rendered,,0,1509dafad573787ea9f880009472386761d3804127cdbc83fa9d050ff3358d23
+aiml-anna,followup,7,Why not?,rendered,,0,fbc8855a7c25102a493fef90a092f3efa30ffaec0e1da3db2c67dfea53001cbb
+aiml-anna,followup,8,Thank you.,rendered,,0,e20ad0fcd4b600f94f8bec05e47894d73566ed19da8910f96752d739c00902fb
+aiml-anna,contrasts,1,"My sister was tired, not I.",rendered,,0,0ecf134cacd5606fc10f5312e60fd0ece6929e5e7a3612e85295e65739b796d8
+aiml-anna,contrasts,2,"I was tired this morning, but I am quite recovered.",rendered,,0,3359bfeba2e73cc0d7f050e9c02b55aed99a0a04d55cc5dea9944a02d91340d3
+aiml-anna,contrasts,3,"The porter said, 'I cannot stay.' I intend to stay.",rendered,,0,1b3293dbb00ce6d7ea6637990245dafe77370593425a01fb4aec04f6397b3e8f
+aiml-anna,contrasts,4,I can sit a little longer. Did you see the broken clasp?,rendered,,0,654c33742a3fcb83f8d15f693528ee57c5b4882f3f023fb22a34cf73c62ffd9c
+aiml-anna,contrasts,5,I see.,rendered,,0,45ab300cd960cdaf273d4fdbe545a9ecac79a9f03785e40ec4368b3e5263e52b
+aiml-anna,contrasts,6,And the other one?,rendered,,0,8e5b1d2c1a0e554c475e8918c2977d7b9ac074e5d05cbce1f45930083904090d
+aiml-anna,contrasts,7,"No, the pointer never moved.",rendered,,0,0f159866d82b2c5b012346ec5444ff0cdf41180556451422c2de07125163404c
+aiml-anna,contrasts,8,Let us speak of something else.,rendered,,0,2d27525ef9afa4a81116f03cd0dec717f67aa0d5865d7f8c53ee2a46532e076c
+aiml-free,ordinary,1,Good evening.,unknown-token,,0,b23a6a8439c0dde5515893e7c90c1e3233b8616e634470f20dc4928bcf3609bc
+aiml-free,ordinary,2,How are you?,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+aiml-free,ordinary,3,I am not having a good day.,unknown-token,,0,b23a6a8439c0dde5515893e7c90c1e3233b8616e634470f20dc4928bcf3609bc
+aiml-free,ordinary,4,My sister has sent me a letter.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+aiml-free,ordinary,5,That is not quite what I meant.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+aiml-free,ordinary,6,We need not speak of it again.,unknown-token,,0,b23a6a8439c0dde5515893e7c90c1e3233b8616e634470f20dc4928bcf3609bc
+aiml-free,ordinary,7,May I take the chair by the stove?,unknown-token,,0,b23a6a8439c0dde5515893e7c90c1e3233b8616e634470f20dc4928bcf3609bc
+aiml-free,ordinary,8,I think I had better go.,unknown-token,,0,b23a6a8439c0dde5515893e7c90c1e3233b8616e634470f20dc4928bcf3609bc
+aiml-free,followup,1,Knock knock,unknown-token,,0,b23a6a8439c0dde5515893e7c90c1e3233b8616e634470f20dc4928bcf3609bc
+aiml-free,followup,2,Oxford,unknown-token,,0,b23a6a8439c0dde5515893e7c90c1e3233b8616e634470f20dc4928bcf3609bc
+aiml-free,followup,3,"I beg your pardon, but where is the door?",explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+aiml-free,followup,4,My favorite subject is botany.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+aiml-free,followup,5,"Not botany, actually. I meant geology.",rendered,,0,cfb8650b7c60366e1ee45cdf02940d90beb35fb2c50776600d1519de71932db2
+aiml-free,followup,6,Do you believe me?,unknown-token,,0,b23a6a8439c0dde5515893e7c90c1e3233b8616e634470f20dc4928bcf3609bc
+aiml-free,followup,7,Why not?,unknown-token,,0,b23a6a8439c0dde5515893e7c90c1e3233b8616e634470f20dc4928bcf3609bc
+aiml-free,followup,8,Thank you.,unknown-token,,0,b23a6a8439c0dde5515893e7c90c1e3233b8616e634470f20dc4928bcf3609bc
+aiml-free,contrasts,1,"My sister was tired, not I.",explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+aiml-free,contrasts,2,"I was tired this morning, but I am quite recovered.",explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+aiml-free,contrasts,3,"The porter said, 'I cannot stay.' I intend to stay.",explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+aiml-free,contrasts,4,I can sit a little longer. Did you see the broken clasp?,rendered,,0,cfb8650b7c60366e1ee45cdf02940d90beb35fb2c50776600d1519de71932db2
+aiml-free,contrasts,5,I see.,unknown-token,,0,b23a6a8439c0dde5515893e7c90c1e3233b8616e634470f20dc4928bcf3609bc
+aiml-free,contrasts,6,And the other one?,unknown-token,,0,b23a6a8439c0dde5515893e7c90c1e3233b8616e634470f20dc4928bcf3609bc
+aiml-free,contrasts,7,"No, the pointer never moved.",unknown-token,,0,b23a6a8439c0dde5515893e7c90c1e3233b8616e634470f20dc4928bcf3609bc
+aiml-free,contrasts,8,Let us speak of something else.,unknown-token,,0,b23a6a8439c0dde5515893e7c90c1e3233b8616e634470f20dc4928bcf3609bc
+aiml-rosie,ordinary,1,Good evening.,rendered,,0,64c65f2873f7be88f64b98b07c19da5ece3d5959f414fe997de4c0cc65513601
+aiml-rosie,ordinary,2,How are you?,rendered,,0,463a128e3bb181563c774a882c6dcb7908ffd3773451eaa88eb5070be424fbf9
+aiml-rosie,ordinary,3,I am not having a good day.,rendered,,0,dbd1895ef1e362a6924f2b71df250da8ab5b796836b049a92f94e4cacf436dcd
+aiml-rosie,ordinary,4,My sister has sent me a letter.,rendered,,0,0ecf134cacd5606fc10f5312e60fd0ece6929e5e7a3612e85295e65739b796d8
+aiml-rosie,ordinary,5,That is not quite what I meant.,rendered,,0,a98efea53300735ab0e8e7754925b1ef22ab52df18456ba72c511c1920ac1dd1
+aiml-rosie,ordinary,6,We need not speak of it again.,rendered,,0,1253bd366b56c0709c11dd029ed5613203511c3dd1335dcd2c7e30623e432ac2
+aiml-rosie,ordinary,7,May I take the chair by the stove?,rendered,,0,97147395f4f601fe231e7c5a92e1453e4dae18b97bc59515309e136eab03bcc7
+aiml-rosie,ordinary,8,I think I had better go.,rendered,,0,2bdebb2d05c320c42b326c26b54be8473360cfaf5b783c256d06ca3c66a00da1
+aiml-rosie,followup,1,Knock knock,rendered,,0,1b43a5203cf767cb6d4f397d51e507de6dff043fa04642e24fba9686d2f4e590
+aiml-rosie,followup,2,Oxford,rendered,,0,8c5c290079e7207c134a6da888f4e96c7c85bfde1940d05aadf10b187c41b4dc
+aiml-rosie,followup,3,"I beg your pardon, but where is the door?",rendered,,0,3637cb57601481cb1718f37fb14ab1b7421b4e0000379ec12437cf7f963d3b94
+aiml-rosie,followup,4,My favorite subject is botany.,rendered,,0,700b811d7872a04a07a8c973c75be79bd0c3b957c18bbe90ab9591e00705664d
+aiml-rosie,followup,5,"Not botany, actually. I meant geology.",rendered,,0,4836a131058a003163d8693285256cd0e026736645efe2d7760f2a908596f678
+aiml-rosie,followup,6,Do you believe me?,rendered,,0,89f167b61a28045037550b3e1eed4b7adc1efba52c453ee048285b85aba60e3d
+aiml-rosie,followup,7,Why not?,rendered,,0,b113aa6fbae94454b5432e830938dfdf975f57868626b99f0f627a0b48914a9a
+aiml-rosie,followup,8,Thank you.,rendered,,0,dad7fcfb134fab487c7093833d3c14715537c4541bb80adcff667cd7f6af4192
+aiml-rosie,contrasts,1,"My sister was tired, not I.",rendered,,0,0ecf134cacd5606fc10f5312e60fd0ece6929e5e7a3612e85295e65739b796d8
+aiml-rosie,contrasts,2,"I was tired this morning, but I am quite recovered.",rendered,,0,2f20736e0a6f1c5004a68764ce8cee288d0574fd2ddedee94f123cb916bda5b7
+aiml-rosie,contrasts,3,"The porter said, 'I cannot stay.' I intend to stay.",rendered,,0,689291667cd62b3f4c761303c01468bd905cdc23289a7d84f9469c1967577dfc
+aiml-rosie,contrasts,4,I can sit a little longer. Did you see the broken clasp?,rendered,,0,c190815304375b8e5a2c1e7fc30ecaf79e4522f1c64617ef9b44d360d53bcc80
+aiml-rosie,contrasts,5,I see.,rendered,,0,1c56324b64cfc41069fc8eb95bad026d7cc04d5023386e60a970df60300713f5
+aiml-rosie,contrasts,6,And the other one?,rendered,,0,8e5b1d2c1a0e554c475e8918c2977d7b9ac074e5d05cbce1f45930083904090d
+aiml-rosie,contrasts,7,"No, the pointer never moved.",rendered,,0,5f03fe7333fbaa9f21ddc549c66b759c88da139334e2c6d2dd0ed2855981bdce
+aiml-rosie,contrasts,8,Let us speak of something else.,rendered,,0,575a977bc90d82958c97f486349c2a8a3f54eeea946666dbb0e9beb7ec2f962f
+aiml-super,ordinary,1,Good evening.,rendered,,0,64c65f2873f7be88f64b98b07c19da5ece3d5959f414fe997de4c0cc65513601
+aiml-super,ordinary,2,How are you?,rendered,,0,463a128e3bb181563c774a882c6dcb7908ffd3773451eaa88eb5070be424fbf9
+aiml-super,ordinary,3,I am not having a good day.,rendered,,0,dbd1895ef1e362a6924f2b71df250da8ab5b796836b049a92f94e4cacf436dcd
+aiml-super,ordinary,4,My sister has sent me a letter.,rendered,,0,f99fa933fdb460654e048a02418beeb1e625a43594c584fa241c543da1856558
+aiml-super,ordinary,5,That is not quite what I meant.,rendered,,0,ba665cb6d794cc9f44af746f8ead233c0d5b1edeeffaa0d7baded37a3cd3e9f6
+aiml-super,ordinary,6,We need not speak of it again.,rendered,,0,1253bd366b56c0709c11dd029ed5613203511c3dd1335dcd2c7e30623e432ac2
+aiml-super,ordinary,7,May I take the chair by the stove?,rendered,,0,0db5b0300f293a6a72dfebc681e6bfda71a48711bb4982c7fd1141cde04b3614
+aiml-super,ordinary,8,I think I had better go.,rendered,,0,dbb36bc63334062bfca78feabfab35c7e5c104f9582eeb85b27681e329e539a6
+aiml-super,followup,1,Knock knock,rendered,,0,1b43a5203cf767cb6d4f397d51e507de6dff043fa04642e24fba9686d2f4e590
+aiml-super,followup,2,Oxford,rendered,,0,8c5c290079e7207c134a6da888f4e96c7c85bfde1940d05aadf10b187c41b4dc
+aiml-super,followup,3,"I beg your pardon, but where is the door?",rendered,,0,46d16547c9a0b58224ce5cd2fd827ae5fad739d813c7736dd4cc27195c88ce64
+aiml-super,followup,4,My favorite subject is botany.,rendered,,0,11898655d966ff82c34fcc65be5d2b5f11969d220ee01061634b29a7f0b84a04
+aiml-super,followup,5,"Not botany, actually. I meant geology.",rendered,,0,139f67327843d9219b93a2a3c533d3693f606f043d9763a9dca5219adcd44558
+aiml-super,followup,6,Do you believe me?,rendered,,0,89f167b61a28045037550b3e1eed4b7adc1efba52c453ee048285b85aba60e3d
+aiml-super,followup,7,Why not?,rendered,,0,b113aa6fbae94454b5432e830938dfdf975f57868626b99f0f627a0b48914a9a
+aiml-super,followup,8,Thank you.,rendered,,0,124eb273f9a0a470e3d6930f97e1402f311a753dc9d656b1ef17ef12367caffa
+aiml-super,contrasts,1,"My sister was tired, not I.",rendered,,0,90b44a319d6d30853126faa190fcdc9f6fe427b58479a2a99015a47c23c3fb8f
+aiml-super,contrasts,2,"I was tired this morning, but I am quite recovered.",rendered,,0,1115c48eb3b701860ca1e0bf6c2f99c0a4721ebdda5ff1f46dcc9b01048bcbb3
+aiml-super,contrasts,3,"The porter said, 'I cannot stay.' I intend to stay.",rendered,,0,a9a910cee005b35ef6f6d9838c1bc0a0b1161d91639235cc1e8ba01057004654
+aiml-super,contrasts,4,I can sit a little longer. Did you see the broken clasp?,rendered,,0,25e5e9f44118c7bb4c82f1d80922206f51135cfb45c8a5febd8f02883369370a
+aiml-super,contrasts,5,I see.,rendered,,0,dbb36bc63334062bfca78feabfab35c7e5c104f9582eeb85b27681e329e539a6
+aiml-super,contrasts,6,And the other one?,rendered,,0,0217318f31feb0d83fc26b32e06c3399491ac7ede75f58b0da23fe683bb7516c
+aiml-super,contrasts,7,"No, the pointer never moved.",rendered,,0,7611365d737d0f31a00b7ea19d436a67d7606e33a428b0ae20d3bc834d75a444
+aiml-super,contrasts,8,Let us speak of something else.,rendered,,0,f95c1c4a592e45ef95024b5279b5d5947f601872de676c0e80a0de4b19d1b0ed
+alpha-casey,contrasts,1,"My sister was tired, not I.",explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-casey,contrasts,2,"I was tired this morning, but I am quite recovered.",rendered,,0,a2240d3a87e03cd8118af3c1ababae2afc2be45aad3bae8756f9ce900cffb621
+alpha-casey,contrasts,3,"The porter said, 'I cannot stay.' I intend to stay.",explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-casey,contrasts,4,I can sit a little longer. Did you see the broken clasp?,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-casey,contrasts,5,I see.,rendered,,0,85fec70372b092bb42d021a6d1b373081dde8bcf90feb49e0725e285043fb0ad
+alpha-casey,contrasts,6,And the other one?,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-casey,contrasts,7,"No, the pointer never moved.",rendered,,0,67276773d75658285226cca7a5e5da2c6ca05c5884b9b97eea1241ae81ee467d
+alpha-casey,contrasts,8,Let us speak of something else.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-casey,followup,1,Knock knock,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-casey,followup,2,Oxford,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-casey,followup,3,"I beg your pardon, but where is the door?",explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-casey,followup,4,My favorite subject is botany.,rendered,,0,3f14c13c4ab2f2bb019f7225b5359e94ee8b3c9c889078d5ff94a40f808506d1
+alpha-casey,followup,5,"Not botany, actually. I meant geology.",explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-casey,followup,6,Do you believe me?,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-casey,followup,7,Why not?,rendered,,0,92edf39f30aa9d5c55490d62cd73a376b948d12cf1ed40903bb318e2b80b58f3
+alpha-casey,followup,8,Thank you.,rendered,,0,a728d10872819fac19928afe5e10f0453d5ebb0bc51e010d164179feb511dad5
+alpha-casey,ordinary,1,Good evening.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-casey,ordinary,2,How are you?,rendered,,0,8fd17880a923db3c1de8b9962be893d8548804cceb1f1afd19891cf1e40fde97
+alpha-casey,ordinary,3,I am not having a good day.,rendered,,0,e9c0d6c44250ec4598c743a8e5a978bc3d082c46a9b0b07ec72907e305051f95
+alpha-casey,ordinary,4,My sister has sent me a letter.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-casey,ordinary,5,That is not quite what I meant.,rendered,,0,2f7f62c626f49d96a1590314fdff2559aff35b28d9618a72516644b321ee3f90
+alpha-casey,ordinary,6,We need not speak of it again.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-casey,ordinary,7,May I take the chair by the stove?,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-casey,ordinary,8,I think I had better go.,rendered,,0,a09dfbc54802920b5dd97e5400101121f302197f41c478b377fbc03e8af641a9
+alpha-chaos,contrasts,1,"My sister was tired, not I.",rendered,,0,58e5038ef8663b41d05a935b97853e8c0f2feb6f12a8b8f403305a72c56325c8
+alpha-chaos,contrasts,2,"I was tired this morning, but I am quite recovered.",explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-chaos,contrasts,3,"The porter said, 'I cannot stay.' I intend to stay.",rendered,,0,86d480a059e81d8ed55a722aaa8b8fccfc2a014568939c8951f7a875375d3ee0
+alpha-chaos,contrasts,4,I can sit a little longer. Did you see the broken clasp?,rendered,,0,ca9af3f29185066de4c829b86461c3d0dac16244a3ee22da0ffed6acb122c0a9
+alpha-chaos,contrasts,5,I see.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-chaos,contrasts,6,And the other one?,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-chaos,contrasts,7,"No, the pointer never moved.",explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-chaos,contrasts,8,Let us speak of something else.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-chaos,followup,1,Knock knock,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-chaos,followup,2,Oxford,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-chaos,followup,3,"I beg your pardon, but where is the door?",rendered,,0,bec22a74fec058e54c729a2f1762d814b428a31d31b3d8bb9d74e03feb1a934f
+alpha-chaos,followup,4,My favorite subject is botany.,rendered,,0,78b5f71290c651c475c022f429d2eff4b2323c66103a58aa045f32b737419bcb
+alpha-chaos,followup,5,"Not botany, actually. I meant geology.",explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-chaos,followup,6,Do you believe me?,rendered,,0,d0efed03a4d4cb693c1bdcb0da1724ddac3a80f9ea509a40619d40b2fd6c363a
+alpha-chaos,followup,7,Why not?,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-chaos,followup,8,Thank you.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-chaos,ordinary,1,Good evening.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-chaos,ordinary,2,How are you?,rendered,,0,bc151af99448387d1811fe0778b0dd0a9dcbf2f3505f045eddc91c100d507982
+alpha-chaos,ordinary,3,I am not having a good day.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-chaos,ordinary,4,My sister has sent me a letter.,rendered,,0,ab0cbc7f9ea5d8d3ef9a3e26fd3b5109cb22d9ed6f5c371a6b2bfa20eb53436a
+alpha-chaos,ordinary,5,That is not quite what I meant.,rendered,,0,330ccaae6ae8da1650be05960baae3eb8866ab30ca3e8ccdf24883bb22072067
+alpha-chaos,ordinary,6,We need not speak of it again.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-chaos,ordinary,7,May I take the chair by the stove?,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-chaos,ordinary,8,I think I had better go.,rendered,,0,13a2152e21e3c226a60ca390371e42359b65bf491c569c78aa37702f147e1296
+alpha-cody,contrasts,1,"My sister was tired, not I.",explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-cody,contrasts,2,"I was tired this morning, but I am quite recovered.",rendered,,0,f0f43df7652d3e703d6fa45a31186dc0896a167cd73702dee5b4556aab5d4bf2
+alpha-cody,contrasts,3,"The porter said, 'I cannot stay.' I intend to stay.",explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-cody,contrasts,4,I can sit a little longer. Did you see the broken clasp?,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-cody,contrasts,5,I see.,rendered,,0,f3c093c166d451bbdbe09c96841e9991d4e39241aa4f8c0b33551c37b0dbf6b7
+alpha-cody,contrasts,6,And the other one?,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-cody,contrasts,7,"No, the pointer never moved.",rendered,,0,c82fa3c56a53a8063af808645fcdf65cb197e4273f6618b01e5b8f3b0b1e55e2
+alpha-cody,contrasts,8,Let us speak of something else.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-cody,followup,1,Knock knock,rendered,,0,4359ca4e5c8fc8160100a963e42297447821e5705c01512c103947955187270b
+alpha-cody,followup,2,Oxford,rendered,,0,7af35380873fe3ca5a88ae7c9096942e86aaa9233e1f6859f6610c3fc826ac36
+alpha-cody,followup,3,"I beg your pardon, but where is the door?",rendered,,0,465fcf8f83b7413491d94d64467c05378febbf951df2da8e8a757bbdb516da46
+alpha-cody,followup,4,My favorite subject is botany.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-cody,followup,5,"Not botany, actually. I meant geology.",explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-cody,followup,6,Do you believe me?,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-cody,followup,7,Why not?,rendered,,0,cf63a172d93bd388ada1d1f27e407f4ff83591ac1a0f1bf9996b23132795655f
+alpha-cody,followup,8,Thank you.,rendered,,0,1a5fae37ea4924789e3031ce6267cc1b58d4714a17730590a6e0ca557610e61d
+alpha-cody,ordinary,1,Good evening.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-cody,ordinary,2,How are you?,rendered,,0,1d9021d8461011d95ea1ef1635082e35ab51167344be633f3f0bf8d28712d8e4
+alpha-cody,ordinary,3,I am not having a good day.,rendered,,0,4ea51d392baf788e0e815fa40841c60e4f08c94c640d6b7035e189b1d3acf5c4
+alpha-cody,ordinary,4,My sister has sent me a letter.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-cody,ordinary,5,That is not quite what I meant.,rendered,,0,2f7f62c626f49d96a1590314fdff2559aff35b28d9618a72516644b321ee3f90
+alpha-cody,ordinary,6,We need not speak of it again.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-cody,ordinary,7,May I take the chair by the stove?,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-cody,ordinary,8,I think I had better go.,rendered,,0,3a105cb4378c3c775d8d569cb38819433e3f3010931f87216c59b1ea0eed31cc
+alpha-standard,contrasts,1,"My sister was tired, not I.",explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-standard,contrasts,2,"I was tired this morning, but I am quite recovered.",explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-standard,contrasts,3,"The porter said, 'I cannot stay.' I intend to stay.",explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-standard,contrasts,4,I can sit a little longer. Did you see the broken clasp?,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-standard,contrasts,5,I see.,rendered,,0,f3c093c166d451bbdbe09c96841e9991d4e39241aa4f8c0b33551c37b0dbf6b7
+alpha-standard,contrasts,6,And the other one?,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-standard,contrasts,7,"No, the pointer never moved.",explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-standard,contrasts,8,Let us speak of something else.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-standard,followup,1,Knock knock,rendered,,0,36aa8b5b51e694c8b4c1c37bccefde5a73017fae162ed0484705721d9b955fd5
+alpha-standard,followup,2,Oxford,rendered,,0,7af35380873fe3ca5a88ae7c9096942e86aaa9233e1f6859f6610c3fc826ac36
+alpha-standard,followup,3,"I beg your pardon, but where is the door?",rendered,,0,8e830f33034440d5d8db2d712aac893d1871e344419fe4a61bbf3fe0578f0ecc
+alpha-standard,followup,4,My favorite subject is botany.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-standard,followup,5,"Not botany, actually. I meant geology.",explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-standard,followup,6,Do you believe me?,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-standard,followup,7,Why not?,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-standard,followup,8,Thank you.,rendered,,0,1a5fae37ea4924789e3031ce6267cc1b58d4714a17730590a6e0ca557610e61d
+alpha-standard,ordinary,1,Good evening.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-standard,ordinary,2,How are you?,rendered,,0,1d9021d8461011d95ea1ef1635082e35ab51167344be633f3f0bf8d28712d8e4
+alpha-standard,ordinary,3,I am not having a good day.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-standard,ordinary,4,My sister has sent me a letter.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-standard,ordinary,5,That is not quite what I meant.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-standard,ordinary,6,We need not speak of it again.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-standard,ordinary,7,May I take the chair by the stove?,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+alpha-standard,ordinary,8,I think I had better go.,explicit-no-match,,0,144874144dd17f5758cc228246b9b5b0fd9ea8428fae72b452efd073608935b5
+eliza,ordinary,1,Good evening.,rendered,,0,a1fe3d36af87600c7d03be30de851b252fe95b600806ebea10c078c688be214b
+eliza,ordinary,2,How are you?,rendered,,0,45558f0f2c1bafc157958631abd1a05e3252f97340dd54ebf8bb661acdc9990a
+eliza,ordinary,3,I am not having a good day.,rendered,,0,44a0d87ecf090acf9080b8fb5bc62250032d9194c37802ad2a27bba8666a130f
+eliza,ordinary,4,My sister has sent me a letter.,rendered,,0,c11a9daed4b257f852e5df6abf079953648d65832419a0cb4c902493eab11a70
+eliza,ordinary,5,That is not quite what I meant.,rendered,,0,bbc8c288b9e129baa11626dde84f7529684652611a9ae2376762a82464e05e6d
+eliza,ordinary,6,We need not speak of it again.,rendered,,0,61337189b2d21fe322ba0249e089f5575081e60f0fbbf3de83437de43a80a0c2
+eliza,ordinary,7,May I take the chair by the stove?,rendered,,0,7e1b400204bb4ec475f20cce05e361fb29fab61227b6c5312ac4615446210d53
+eliza,ordinary,8,I think I had better go.,rendered,,0,69c532b6968c96895f2ff700ab66ed5782c3498f4f8cb8fb7c3d8a4fd2c9d7da
+eliza,followup,1,Knock knock,rendered,,0,a1fe3d36af87600c7d03be30de851b252fe95b600806ebea10c078c688be214b
+eliza,followup,2,Oxford,rendered,,0,61337189b2d21fe322ba0249e089f5575081e60f0fbbf3de83437de43a80a0c2
+eliza,followup,3,"I beg your pardon, but where is the door?",rendered,,0,aec785f5e0f507a013d94ef99415eecb8cf9b36fbc870f8bf7f5d900540b7066
+eliza,followup,4,My favorite subject is botany.,rendered,,0,ca1dd1e37416c4886e729e864868bfd951a4f23f4eddcffcc65dc98447a749e9
+eliza,followup,5,"Not botany, actually. I meant geology.",rendered,,0,9e46f7b6ff5ae0e516a9094f4e651fb377b7de77e15bc66478b99ea741b56f07
+eliza,followup,6,Do you believe me?,rendered,,0,58548e074654ca008cedde5f4b0559f5f4d46ba731abb7ed4a345f3aa5412848
+eliza,followup,7,Why not?,rendered,,0,45558f0f2c1bafc157958631abd1a05e3252f97340dd54ebf8bb661acdc9990a
+eliza,followup,8,Thank you.,rendered,,0,70c277df0ba264640119e5d3d20f5dd66b5dda7a686f9ae3b570f38a4b699e7f
+eliza,contrasts,1,"My sister was tired, not I.",rendered,,0,c11a9daed4b257f852e5df6abf079953648d65832419a0cb4c902493eab11a70
+eliza,contrasts,2,"I was tired this morning, but I am quite recovered.",rendered,,0,7388a4739fccc4c9f00240a4408f1841ef65fbe7c6314529a6fcc581755a37b8
+eliza,contrasts,3,"The porter said, 'I cannot stay.' I intend to stay.",rendered,,0,fb160cdc967515bb7260d836c1194159ff03b5632231f6a3b77f05b177b00a32
+eliza,contrasts,4,I can sit a little longer. Did you see the broken clasp?,rendered,,0,9e46f7b6ff5ae0e516a9094f4e651fb377b7de77e15bc66478b99ea741b56f07
+eliza,contrasts,5,I see.,rendered,,0,58377c92e5ef2573b4f09546cbca831e7af361528af658b21490c8b50b9aa453
+eliza,contrasts,6,And the other one?,rendered,,0,a1fe3d36af87600c7d03be30de851b252fe95b600806ebea10c078c688be214b
+eliza,contrasts,7,"No, the pointer never moved.",rendered,,0,cec606274e4e6740d358065b6196f16cd29bfe12751b709a121660cb605d3b3c
+eliza,contrasts,8,Let us speak of something else.,rendered,,0,61337189b2d21fe322ba0249e089f5575081e60f0fbbf3de83437de43a80a0c2
+hybrid-integrated-offline,ordinary,1,Good evening.,rendered,authored,0,fd6cb201160bd6f3a1a35ac6ad2d8bd0c9be5f2bd9789241c8928a8c52c047de
+hybrid-integrated-offline,ordinary,2,How are you?,rendered,repair,0,ee44da633507e635aca1bc3596ebc4c4965e72f34d4f18c3b661951d1b18ea26
+hybrid-integrated-offline,ordinary,3,I am not having a good day.,rendered,repair,0,1696b1667f1c8b4227fff6eea13d0739a4458586e49e795f2b145fde53430c35
+hybrid-integrated-offline,ordinary,4,My sister has sent me a letter.,rendered,repair,0,13372dfff90ac782a04efe77034b64f02287687bb0403e5118ee289b4bf8dfc0
+hybrid-integrated-offline,ordinary,5,That is not quite what I meant.,rendered,repair,0,ee44da633507e635aca1bc3596ebc4c4965e72f34d4f18c3b661951d1b18ea26
+hybrid-integrated-offline,ordinary,6,We need not speak of it again.,rendered,repair,0,1696b1667f1c8b4227fff6eea13d0739a4458586e49e795f2b145fde53430c35
+hybrid-integrated-offline,ordinary,7,May I take the chair by the stove?,rendered,repair,0,13372dfff90ac782a04efe77034b64f02287687bb0403e5118ee289b4bf8dfc0
+hybrid-integrated-offline,ordinary,8,I think I had better go.,rendered,repair,0,ee44da633507e635aca1bc3596ebc4c4965e72f34d4f18c3b661951d1b18ea26
+hybrid-integrated-offline,followup,1,Knock knock,rendered,repair,0,ee44da633507e635aca1bc3596ebc4c4965e72f34d4f18c3b661951d1b18ea26
+hybrid-integrated-offline,followup,2,Oxford,rendered,repair,0,1696b1667f1c8b4227fff6eea13d0739a4458586e49e795f2b145fde53430c35
+hybrid-integrated-offline,followup,3,"I beg your pardon, but where is the door?",rendered,repair,0,13372dfff90ac782a04efe77034b64f02287687bb0403e5118ee289b4bf8dfc0
+hybrid-integrated-offline,followup,4,My favorite subject is botany.,rendered,repair,0,ee44da633507e635aca1bc3596ebc4c4965e72f34d4f18c3b661951d1b18ea26
+hybrid-integrated-offline,followup,5,"Not botany, actually. I meant geology.",rendered,repair,0,1696b1667f1c8b4227fff6eea13d0739a4458586e49e795f2b145fde53430c35
+hybrid-integrated-offline,followup,6,Do you believe me?,rendered,repair,0,13372dfff90ac782a04efe77034b64f02287687bb0403e5118ee289b4bf8dfc0
+hybrid-integrated-offline,followup,7,Why not?,rendered,repair,0,ee44da633507e635aca1bc3596ebc4c4965e72f34d4f18c3b661951d1b18ea26
+hybrid-integrated-offline,followup,8,Thank you.,rendered,repair,0,1696b1667f1c8b4227fff6eea13d0739a4458586e49e795f2b145fde53430c35
+hybrid-integrated-offline,contrasts,1,"My sister was tired, not I.",rendered,repair,0,ee44da633507e635aca1bc3596ebc4c4965e72f34d4f18c3b661951d1b18ea26
+hybrid-integrated-offline,contrasts,2,"I was tired this morning, but I am quite recovered.",rendered,repair,0,1696b1667f1c8b4227fff6eea13d0739a4458586e49e795f2b145fde53430c35
+hybrid-integrated-offline,contrasts,3,"The porter said, 'I cannot stay.' I intend to stay.",rendered,repair,0,13372dfff90ac782a04efe77034b64f02287687bb0403e5118ee289b4bf8dfc0
+hybrid-integrated-offline,contrasts,4,I can sit a little longer. Did you see the broken clasp?,rendered,repair,0,ee44da633507e635aca1bc3596ebc4c4965e72f34d4f18c3b661951d1b18ea26
+hybrid-integrated-offline,contrasts,5,I see.,rendered,repair,0,1696b1667f1c8b4227fff6eea13d0739a4458586e49e795f2b145fde53430c35
+hybrid-integrated-offline,contrasts,6,And the other one?,rendered,repair,0,13372dfff90ac782a04efe77034b64f02287687bb0403e5118ee289b4bf8dfc0
+hybrid-integrated-offline,contrasts,7,"No, the pointer never moved.",rendered,repair,0,ee44da633507e635aca1bc3596ebc4c4965e72f34d4f18c3b661951d1b18ea26
+hybrid-integrated-offline,contrasts,8,Let us speak of something else.,rendered,repair,0,1696b1667f1c8b4227fff6eea13d0739a4458586e49e795f2b145fde53430c35
+hybrid-integrated-ordinary-offline,ordinary,1,Good evening.,rendered,authored,0,fd6cb201160bd6f3a1a35ac6ad2d8bd0c9be5f2bd9789241c8928a8c52c047de
+hybrid-integrated-ordinary-offline,ordinary,2,How are you?,rendered,repair,0,ee44da633507e635aca1bc3596ebc4c4965e72f34d4f18c3b661951d1b18ea26
+hybrid-integrated-ordinary-offline,ordinary,3,I am not having a good day.,rendered,repair,0,1696b1667f1c8b4227fff6eea13d0739a4458586e49e795f2b145fde53430c35
+hybrid-integrated-ordinary-offline,ordinary,4,My sister has sent me a letter.,rendered,repair,0,13372dfff90ac782a04efe77034b64f02287687bb0403e5118ee289b4bf8dfc0
+hybrid-integrated-ordinary-offline,ordinary,5,That is not quite what I meant.,rendered,repair,0,ee44da633507e635aca1bc3596ebc4c4965e72f34d4f18c3b661951d1b18ea26
+hybrid-integrated-ordinary-offline,ordinary,6,We need not speak of it again.,rendered,repair,0,1696b1667f1c8b4227fff6eea13d0739a4458586e49e795f2b145fde53430c35
+hybrid-integrated-ordinary-offline,ordinary,7,May I take the chair by the stove?,rendered,repair,0,13372dfff90ac782a04efe77034b64f02287687bb0403e5118ee289b4bf8dfc0
+hybrid-integrated-ordinary-offline,ordinary,8,I think I had better go.,rendered,repair,0,ee44da633507e635aca1bc3596ebc4c4965e72f34d4f18c3b661951d1b18ea26
+hybrid-integrated-ordinary-offline,followup,1,Knock knock,rendered,repair,0,ee44da633507e635aca1bc3596ebc4c4965e72f34d4f18c3b661951d1b18ea26
+hybrid-integrated-ordinary-offline,followup,2,Oxford,rendered,repair,0,1696b1667f1c8b4227fff6eea13d0739a4458586e49e795f2b145fde53430c35
+hybrid-integrated-ordinary-offline,followup,3,"I beg your pardon, but where is the door?",rendered,repair,0,13372dfff90ac782a04efe77034b64f02287687bb0403e5118ee289b4bf8dfc0
+hybrid-integrated-ordinary-offline,followup,4,My favorite subject is botany.,rendered,repair,0,ee44da633507e635aca1bc3596ebc4c4965e72f34d4f18c3b661951d1b18ea26
+hybrid-integrated-ordinary-offline,followup,5,"Not botany, actually. I meant geology.",rendered,repair,0,1696b1667f1c8b4227fff6eea13d0739a4458586e49e795f2b145fde53430c35
+hybrid-integrated-ordinary-offline,followup,6,Do you believe me?,rendered,repair,0,13372dfff90ac782a04efe77034b64f02287687bb0403e5118ee289b4bf8dfc0
+hybrid-integrated-ordinary-offline,followup,7,Why not?,rendered,repair,0,ee44da633507e635aca1bc3596ebc4c4965e72f34d4f18c3b661951d1b18ea26
+hybrid-integrated-ordinary-offline,followup,8,Thank you.,rendered,repair,0,1696b1667f1c8b4227fff6eea13d0739a4458586e49e795f2b145fde53430c35
+hybrid-integrated-ordinary-offline,contrasts,1,"My sister was tired, not I.",rendered,repair,0,ee44da633507e635aca1bc3596ebc4c4965e72f34d4f18c3b661951d1b18ea26
+hybrid-integrated-ordinary-offline,contrasts,2,"I was tired this morning, but I am quite recovered.",rendered,repair,0,1696b1667f1c8b4227fff6eea13d0739a4458586e49e795f2b145fde53430c35
+hybrid-integrated-ordinary-offline,contrasts,3,"The porter said, 'I cannot stay.' I intend to stay.",rendered,repair,0,13372dfff90ac782a04efe77034b64f02287687bb0403e5118ee289b4bf8dfc0
+hybrid-integrated-ordinary-offline,contrasts,4,I can sit a little longer. Did you see the broken clasp?,rendered,repair,0,ee44da633507e635aca1bc3596ebc4c4965e72f34d4f18c3b661951d1b18ea26
+hybrid-integrated-ordinary-offline,contrasts,5,I see.,rendered,repair,0,1696b1667f1c8b4227fff6eea13d0739a4458586e49e795f2b145fde53430c35
+hybrid-integrated-ordinary-offline,contrasts,6,And the other one?,rendered,repair,0,13372dfff90ac782a04efe77034b64f02287687bb0403e5118ee289b4bf8dfc0
+hybrid-integrated-ordinary-offline,contrasts,7,"No, the pointer never moved.",rendered,repair,0,ee44da633507e635aca1bc3596ebc4c4965e72f34d4f18c3b661951d1b18ea26
+hybrid-integrated-ordinary-offline,contrasts,8,Let us speak of something else.,rendered,repair,0,1696b1667f1c8b4227fff6eea13d0739a4458586e49e795f2b145fde53430c35

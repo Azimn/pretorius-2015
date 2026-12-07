@@ -1,0 +1,33 @@
+{
+  "agnes_reed": [
+    "Good evening, Doctor. I come from the photographic rooms. What interests you these days?",
+    "Then let me be more particular. What do you think of cyanotypes, Doctor?",
+    "And yet one can do quite a lot with the light. How did she make those prints, exactly?",
+    "How did Anna Atkins print seaweed? I have trouble getting the edges to show.",
+    "The outline is just the trouble. Am I to blame the paper or the way I hold the specimen?",
+    "Choose a subject. I shall leave the paper to my colleague.",
+    "Very well. You choose a subject.",
+    "Choose a subject.",
+    "I have seen a lantern show. I'd rather hear what you like about it, not how it works.",
+    "Do you like magic lanterns, then?",
+    "No matter. The company will be waiting for me. Good night, Doctor."
+  ],
+  "clara_march": [
+    "It is kind of you to receive me. I tapped the china plate beneath the lamp and saw a mark appear.",
+    "On the glass plate, the mark appeared under the lamp. In the dark it did not appear.",
+    "It is the mark I cannot account for; it appeared beneath the lamp and faded in the dark.",
+    "The mark appeared under the lamp. It darkened when the lamp was nearer. What would you look at next?",
+    "I will leave the lamp as it is. The mark darkened beneath the lamp. May I wait a moment?",
+    "No, not darkened. The mark never darkened beneath the lamp.",
+    "Enough of the lamp. I really must go. Good night."
+  ],
+  "oswald_wynn": [
+    "Good evening, Doctor. The left pointer moved. The right pointer stopped under a weight.",
+    "No, the right pointer never stopped; it was the left one I meant to describe.",
+    "Yes, I mean the left pointer stopped. The left did not move at all. And the right pointer?",
+    "Never mind those pointers. Could I shut the window, Doctor?",
+    "I meant could I close the window? I will not talk of the pointers again.",
+    "Could I close the window?",
+    "Then I thank you, Doctor. Good night."
+  ]
+}

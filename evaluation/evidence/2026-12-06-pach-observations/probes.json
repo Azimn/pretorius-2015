@@ -1,0 +1,6 @@
+{
+ "lens-grinder": ["Good evening, Doctor.", "I saw the disc darken under the green lamp but it looked clear under the candle.", "I tried it three times, and with a new disc.", "It darkened every time.", "Might I set my case on the table? What would you try next?", "I would rather not discuss it.", "It never darkened.", "Good night, sir."],
+ "watch-repairer": ["The large needle moved. The small lever clicked.", "No, the small lever never clicked.", "And the large needle?", "It didn't move.", "The large needle did not move.", "What does that leave us?", "May I sit a little?", "And now?"],
+ "conservator": ["The paper curled when it was damp but it lay flat when it was dry.", "I repeated the test twice with a new sheet, with the same result.", "Do you still think it was chance?", "What would you look at next?", "The joiner said, 'The sheet never curled.'", "Never mind the sheet. Do you like the theatre?", "It never curled.", "I thank you."],
+ "bookbinder": ["The brass clasp slipped under pressure, while the steel clasp held without pressure.", "It never slipped.", "No, the brass clasp held.", "If the steel clasp had slipped, I would have noticed.", "The brass clasp held after I dried it, but it slipped when I wet it.", "It slipped less than before.", "May I close the window?", "I did it again."]
+}

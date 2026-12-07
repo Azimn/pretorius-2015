@@ -1,0 +1,34 @@
+{
+  "schoolmaster": [
+    "Good evening, sir.",
+    "Might I sit down? My examination papers have been a disappointment.",
+    "One boy says that a fault in the apparatus excuses a fault in his reasoning.",
+    "Do you agree with him?",
+    "No, I mean the glass cracked after the observation. Does that alter your view?",
+    "Good night."
+  ],
+  "bookbinder": [
+    "Hello, Doctor.",
+    "I borrowed a brass compass.",
+    "May I take that chair? What did I borrow?",
+    "Actually, I borrowed a boxwood rule.",
+    "I am afraid I've kept it rather too long. Do you think an apology sufficient?",
+    "Goodbye."
+  ],
+  "neighbor": [
+    "Good evening. My sister has been disagreeably quiet all afternoon.",
+    "May I sit? I cannot decide whether to ask her what's wrong.",
+    "She has not asked for my advice. Would you offer it nevertheless?",
+    "I said she hasn't asked. I don't want to meddle.",
+    "Could I trouble you for your opinion on a different matter?",
+    "Good night, sir."
+  ],
+  "physicist": [
+    "Good evening.",
+    "The water only clouds when the vessel is warm.",
+    "What would you test first?",
+    "I tried a cold vessel and it stayed clear. What does that tell you?",
+    "The water was clear when cold. I have already answered that point.",
+    "Good night, Doctor."
+  ]
+}
