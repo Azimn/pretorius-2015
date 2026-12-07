@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-07",
+  "source_branch_heads_scanned": 23,
+  "scope": "Structured original authored banks, hourly packets, and explicit RiveScript reply declarations; not a runtime reachability count. Does not count native ChatScript control syntax, inline Python expressions, developmental transcripts, or historical event narratives.",
+  "normalization": "Unicode NFC, trim, collapse whitespace; case and punctuation preserved. Exact normalized text only; all distinct contextual origins retained.",
+  "raw_declarations": 3423,
+  "unique_normalized_utterances": 2467,
+  "duplicate_declarations": 956,
+  "structured_only_raw": 2420,
+  "structured_only_unique": 2366,
+  "hourly_packets": 72,
+  "hourly_triggers": 216,
+  "hourly_replies_and_rejoinders": 216,
+  "private_life_cards": 66,
+  "critical_reading_cards": 32,
+  "counts_by_kind": {
+    "gambit": 115,
+    "rejoinder": 314,
+    "response": 337,
+    "direct": 30,
+    "social": 81,
+    "preference": 72,
+    "period_knowledge": 36,
+    "film_informed_opinion": 78,
+    "film_informed_response": 21,
+    "critical_interpretation": 96,
+    "private_life": 340,
+    "donor_adaptation": 108,
+    "donor_rejoinder": 2,
+    "legacy_adaptation": 32,
+    "opinion_rejoinder": 42,
+    "rivescript_declaration": 1003,
+    "opinion": 500,
+    "hourly_response": 144,
+    "hourly_rejoinder": 72
+  },
+  "catalog_parts": [
+    "authored/unified/catalog/core-declarations.jsonl",
+    "authored/unified/catalog/extended-declarations.jsonl",
+    "authored/unified/catalog/opinion-declarations.jsonl",
+    "authored/unified/catalog/hourly-declarations.jsonl"
+  ]
+}
