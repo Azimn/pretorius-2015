@@ -1,0 +1,23 @@
+name: Versatile opinion comparison
+on:
+  push:
+    branches: [research/pach-versatile-opinions-01]
+permissions:
+  contents: read
+jobs:
+  comparison:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m unittest discover -v
+      - run: python evaluation/main_dialogue_fresh.py
+      - run: python evaluation/versatile_transfer.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: versatile-opinion-comparison
+          path: dialogue-results/

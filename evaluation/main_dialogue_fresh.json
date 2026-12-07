@@ -1,0 +1,238 @@
+{
+  "cards": [
+    {
+      "key": "sewing",
+      "opening": "I've spent the afternoon trying to mend a sleeve. I am no seamstress.",
+      "answer": "The cloth keeps tearing beside the seam.",
+      "challenge": "Would you mend it again or throw it away?",
+      "close": "Well, it will have to last until Friday.",
+      "details": []
+    },
+    {
+      "key": "clock",
+      "opening": "The clock in my shop stopped at noon, then started again when I moved it.",
+      "answer": "The pendulum stopped. The hands stayed at twelve.",
+      "challenge": "No, the hands had moved a little.",
+      "close": "I shall watch it tomorrow.",
+      "details": []
+    },
+    {
+      "key": "supper",
+      "opening": "My landlady insists I attend her dinner tomorrow. I would rather stay at home.",
+      "answer": "She says my absence would look ungrateful.",
+      "challenge": "Does politeness oblige me to go?",
+      "close": "I shall think about it.",
+      "details": []
+    },
+    {
+      "key": "drink",
+      "opening": "A glass of gin would be very welcome after that walk.",
+      "answer": "I have never much cared for cigars.",
+      "challenge": "Do you consider that a vice?",
+      "close": "I suppose we needn't agree about everything.",
+      "details": []
+    },
+    {
+      "key": "printing",
+      "opening": "The printer has set my name incorrectly in the notice.",
+      "answer": "He wants me to pay to have it corrected.",
+      "challenge": "It seems a matter of principle to me.",
+      "close": "I shall see him in the morning.",
+      "details": []
+    },
+    {
+      "key": "telescope",
+      "opening": "I saw a curious bright point through a friend's telescope last night.",
+      "answer": "It vanished when we adjusted the instrument.",
+      "challenge": "Would a second observer convince you?",
+      "close": "We shall try again when the sky clears.",
+      "details": []
+    },
+    {
+      "key": "music",
+      "opening": "I left a concert early last night. The last piece went on interminably.",
+      "answer": "I liked the violinist much better than the singer.",
+      "challenge": "Do you ever tire of music?",
+      "close": "I prefer a quiet room just now.",
+      "details": []
+    },
+    {
+      "key": "grief",
+      "opening": "My old friend died last month. I keep expecting a letter from him.",
+      "answer": "I have put his letters in a drawer.",
+      "challenge": "Forgive me, I would rather not dwell on it.",
+      "close": "Thank you for your company.",
+      "details": []
+    },
+    {
+      "key": "lamp",
+      "opening": "How does a magic lantern work?",
+      "answer": "I saw one at a lecture, but the picture was indistinct.",
+      "challenge": "Could that have been the lens?",
+      "close": "Perhaps I should have sat nearer.",
+      "details": []
+    },
+    {
+      "key": "rank",
+      "opening": "The superintendent says his position entitles him to decide what is true.",
+      "answer": "He has not examined the apparatus himself.",
+      "challenge": "Surely experience counts for something?",
+      "close": "I shall keep my notes regardless.",
+      "details": []
+    },
+    {
+      "key": "assistant",
+      "opening": "Would you copy this note for me, Doctor?",
+      "answer": "I thought it would take you only a moment.",
+      "challenge": "I beg your pardon; I did not mean to order you about.",
+      "close": "Let us leave it.",
+      "details": []
+    },
+    {
+      "key": "gallery",
+      "opening": "I saw a painting today which everyone praised and I found quite ugly.",
+      "answer": "It was a portrait of a man I rather dislike.",
+      "challenge": "Can a picture be good if its subject is dreadful?",
+      "close": "I may go back for another look.",
+      "details": []
+    },
+    {
+      "key": "precision",
+      "opening": "Can a measurement be precise to ten digits and still be incorrect?",
+      "answer": "The instrument gives the same reading on every attempt.",
+      "challenge": "But surely agreement is worth something?",
+      "close": "I shall check it against another instrument.",
+      "details": []
+    },
+    {
+      "key": "company",
+      "opening": "I had hoped to find someone to talk to tonight.",
+      "answer": "I have been alone most of the week.",
+      "challenge": "Would you prefer I went away?",
+      "close": "I won't keep you much longer.",
+      "details": []
+    }
+  ],
+  "visitors": [
+    {
+      "key": "watchmaker",
+      "cohort": 1,
+      "hello": "Good evening, Doctor. I hope I haven't come at an awkward hour.",
+      "bye": "Well, I must be going. Good night, Doctor.",
+      "topics": [
+        "clock",
+        "rank",
+        "printing",
+        "drink",
+        "music",
+        "gallery",
+        "company"
+      ]
+    },
+    {
+      "key": "dressmaker",
+      "cohort": 1,
+      "hello": "Good evening, Doctor. I hope I haven't come at an awkward hour.",
+      "bye": "Well, I must be going. Good night, Doctor.",
+      "topics": [
+        "sewing",
+        "supper",
+        "grief",
+        "lamp",
+        "music",
+        "assistant",
+        "company"
+      ]
+    },
+    {
+      "key": "printer",
+      "cohort": 1,
+      "hello": "Good evening, Doctor. I hope I haven't come at an awkward hour.",
+      "bye": "Well, I must be going. Good night, Doctor.",
+      "topics": [
+        "printing",
+        "precision",
+        "rank",
+        "telescope",
+        "gallery",
+        "supper",
+        "drink"
+      ]
+    },
+    {
+      "key": "music_teacher",
+      "cohort": 1,
+      "hello": "Good evening, Doctor. I hope I haven't come at an awkward hour.",
+      "bye": "Well, I must be going. Good night, Doctor.",
+      "topics": [
+        "music",
+        "gallery",
+        "grief",
+        "drink",
+        "supper",
+        "lamp",
+        "company"
+      ]
+    },
+    {
+      "key": "optician",
+      "cohort": 2,
+      "hello": "Good evening, Doctor. I hope I haven't come at an awkward hour.",
+      "bye": "Well, I must be going. Good night, Doctor.",
+      "topics": [
+        "telescope",
+        "lamp",
+        "precision",
+        "clock",
+        "rank",
+        "printing",
+        "drink"
+      ]
+    },
+    {
+      "key": "boarding_guest",
+      "cohort": 2,
+      "hello": "Good evening, Doctor. I hope I haven't come at an awkward hour.",
+      "bye": "Well, I must be going. Good night, Doctor.",
+      "topics": [
+        "company",
+        "supper",
+        "sewing",
+        "assistant",
+        "grief",
+        "music",
+        "gallery"
+      ]
+    },
+    {
+      "key": "museum_clerk",
+      "cohort": 2,
+      "hello": "Good evening, Doctor. I hope I haven't come at an awkward hour.",
+      "bye": "Well, I must be going. Good night, Doctor.",
+      "topics": [
+        "gallery",
+        "printing",
+        "lamp",
+        "rank",
+        "precision",
+        "assistant",
+        "music"
+      ]
+    },
+    {
+      "key": "retired_lecturer",
+      "cohort": 2,
+      "hello": "Good evening, Doctor. I hope I haven't come at an awkward hour.",
+      "bye": "Well, I must be going. Good night, Doctor.",
+      "topics": [
+        "rank",
+        "telescope",
+        "clock",
+        "grief",
+        "company",
+        "drink",
+        "supper"
+      ]
+    }
+  ]
+}

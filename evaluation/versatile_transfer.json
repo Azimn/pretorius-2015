@@ -1,0 +1,62 @@
+{
+  "accuracy": [
+    "I believe precision is no guarantee of accuracy.",
+    "The apparatus shows the same result on each trial.",
+    "But consistency is evidence, surely?"
+  ],
+  "hospitality": [
+    "My friend expects me to come to his supper tonight.",
+    "He thinks my absence would seem rude.",
+    "Does courtesy require me to attend?"
+  ],
+  "rank": [
+    "The director believes that his rank entitles him to determine what is correct.",
+    "He has not looked at the evidence.",
+    "Surely his experience ought to count in his favor."
+  ],
+  "tobacco": [
+    "I don't care for cigars.",
+    "Is it a vice?",
+    "Would you object if I opened the window?"
+  ],
+  "drink": [
+    "A little gin would be quite welcome.",
+    "I rarely drink wine.",
+    "I prefer tea in the afternoon."
+  ],
+  "author_opinion": [
+    "I distrust a fine-looking apparatus.",
+    "I think shiny instrumentation is no proof that its readings are right.",
+    "Why do you say that?"
+  ],
+  "competing_meanings": [
+    "I suspect rank is no evidence of truth.",
+    "I have been given two different accounts of the discovery.",
+    "Do you think the experiment was performed properly?"
+  ],
+  "grief_boundary": [
+    "My dear friend died in the spring.",
+    "I think keeping a dead friend's letters is important.",
+    "Forgive me, I would rather not dwell on it."
+  ],
+  "factual_boundary": [
+    "Where is the polished instrument I left here?",
+    "He said, 'A precise result must be correct.'",
+    "I believe precision does not guarantee accuracy."
+  ],
+  "art": [
+    "The gallery was crowded. I found the portraits rather tedious.",
+    "Surely a painting can be accurate and still uninteresting?",
+    "I think writing notes in book margins is rather useful."
+  ],
+  "privacy_boundary": [
+    "What do you make of a polished instrument?",
+    "Please drop the subject.",
+    "Why do you say that?"
+  ],
+  "unrelated_claim": [
+    "I think the train may be late.",
+    "I have been considering a journey to Bath.",
+    "I suspect my coat is at the station."
+  ]
+}

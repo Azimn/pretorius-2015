@@ -6,7 +6,7 @@ import sys
 import tempfile
 import unittest
 
-from pach_opinions500 import BANK, OPINIONS500
+from pach_opinions500 import BANK, VERSATILE
 
 ROOT = Path(__file__).resolve().parent
 
@@ -33,7 +33,7 @@ class PrimaryConversationCLI(unittest.TestCase):
                            timeout=30)
             rows = [json.loads(line) for line in output.read_text(encoding="utf-8").splitlines()]
         self.assertEqual([row["input"] for row in rows], prompts)
-        self.assertTrue(all(row["mode"] == OPINIONS500 for row in rows))
+        self.assertTrue(all(row["mode"] == VERSATILE for row in rows))
         self.assertTrue(all(row["trace"]["calls"] == 0 for row in rows))
         self.assertIn("Sit down", rows[0]["reply"])
         self.assertIn("Open it", rows[0]["reply"])
@@ -41,7 +41,7 @@ class PrimaryConversationCLI(unittest.TestCase):
                          {"copper strip": True, "mica strip": False})
         self.assertIn("magnetic needle", rows[3]["reply"])
         self.assertIn("full size", rows[4]["reply"])
-        self.assertEqual(rows[5]["trace"]["route"], "individual")
+        self.assertEqual(rows[5]["trace"]["route"], "identity_boundary")
         self.assertEqual(rows[6]["reply"], card.speech)
         self.assertEqual(rows[6]["trace"]["route"], "opinion500")
 
