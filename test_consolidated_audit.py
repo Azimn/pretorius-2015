@@ -16,6 +16,8 @@ from pach_visitor_narrative import FRAMES
 from pach_narrative_reactions import REACTIONS
 from pach_recollection import LINKS
 from pach_social_intents import INTENTS
+from pach_reviewed_packets import ROWS as PUBLIC_PACKETS
+from pach_social_continuations import ROWS as SOCIAL_CONTINUATIONS
 from pach_habits import _DIRECT, _DISCLOSE, _REJOINDERS, _COURTESY
 
 ROOT = Path(__file__).resolve().parent
@@ -30,6 +32,8 @@ def inventory():
         "meaning_specific_continuations": len(REACTIONS),
         "recollection_associations": len(LINKS)*2,
         "social_intent_families": len(INTENTS),
+        "reviewed_packet_open_and_follow": len(PUBLIC_PACKETS)*2,
+        "scoped_social_continuations": len(SOCIAL_CONTINUATIONS),
         "habit_direct_disclosure_rejoinders": len(_DIRECT)+len(_DISCLOSE)+len(_REJOINDERS)+len(_COURTESY),
     }
     authored = totals["audited_authored_rule_units"] + sum(extra.values())
