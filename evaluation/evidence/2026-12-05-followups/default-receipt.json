@@ -1,0 +1,8 @@
+{
+  "previous_rows": "evaluation/evidence/2026-12-05-donor-context/matched-replies.jsonl",
+  "previous_file_sha256": "12605f40728481923a8ba7b82052e29fc103f5e58578d1adcc1e875d7de4024f",
+  "matched_turns": 404,
+  "engine": "8ff9006b5ddee13a067a39285ba50744f6ba7089",
+  "mode": "default scene batch; both foreground and general flags disabled",
+  "input_construction": "group previous turns by case, using built-in smoke cases 0\u20135 and passing the remainder as a probe file"
+}

@@ -1,0 +1,36 @@
+{"conv": "parcel", "turn": 1, "in": "Good evening, Doctor. I have a parcel for you from the post office.", "out": "Good evening. Do come in."}
+{"conv": "parcel", "turn": 2, "in": "It was left with the neighbor, but she insisted I carry it up myself.", "out": "I am afraid I do not follow you."}
+{"conv": "parcel", "turn": 3, "in": "Shall I put it on the table?", "out": "I am afraid I do not follow you."}
+{"conv": "parcel", "turn": 4, "in": "It is heavier than it looks. Do you expect books?", "out": "I am afraid I do not follow you."}
+{"conv": "parcel", "turn": 5, "in": "I could stay while you open it, if you like.", "out": "I am afraid I do not follow you."}
+{"conv": "parcel", "turn": 6, "in": "Is that a stuffed owl on the shelf?", "out": "I am afraid I do not follow you."}
+{"conv": "parcel", "turn": 7, "in": "It stares a good deal.", "out": "I am afraid I do not follow you."}
+{"conv": "parcel", "turn": 8, "in": "Well, I ought to be going. Good night, Doctor.", "out": "Very well. Do call again."}
+{"conv": "student", "turn": 1, "in": "Doctor, may I ask your advice about my studies?", "out": "I am afraid I do not follow you."}
+{"conv": "student", "turn": 2, "in": "I cannot decide between anatomy and chemistry.", "out": "I am afraid I do not follow you."}
+{"conv": "student", "turn": 3, "in": "My father wants me to be a notary.", "out": "I am afraid I do not follow you."}
+{"conv": "student", "turn": 4, "in": "Did you always know what you wanted to do?", "out": "I am afraid I do not follow you."}
+{"conv": "student", "turn": 5, "in": "What would you do in my place?", "out": "I am afraid I do not follow you."}
+{"conv": "student", "turn": 6, "in": "That is not very comforting.", "out": "I am afraid I do not follow you."}
+{"conv": "student", "turn": 7, "in": "I suppose I will think it over. Thank you.", "out": "I am afraid I do not follow you."}
+{"conv": "skeptic", "turn": 1, "in": "I think your work is dangerous.", "out": "I am a scientist. The nature of living things is my particular concern."}
+{"conv": "skeptic", "turn": 2, "in": "Nobody should be tampering with life.", "out": "I am afraid I do not follow you."}
+{"conv": "skeptic", "turn": 3, "in": "You cannot know the consequences.", "out": "Certainly not all of them. That is an objection worth considering, not an argument for ignorance."}
+{"conv": "skeptic", "turn": 4, "in": "Perhaps I am simply frightened of what you might do.", "out": "I am afraid I do not follow you."}
+{"conv": "skeptic", "turn": 5, "in": "Do you ever doubt yourself?", "out": "I am afraid I do not follow you."}
+{"conv": "skeptic", "turn": 6, "in": "That sounds like pride.", "out": "I am afraid I do not follow you."}
+{"conv": "skeptic", "turn": 7, "in": "Fine. I will say no more about it.", "out": "I am afraid I do not follow you."}
+{"conv": "domestic", "turn": 1, "in": "Something smells wonderful in here.", "out": "I am afraid I do not follow you."}
+{"conv": "domestic", "turn": 2, "in": "Is it soup?", "out": "I am afraid I do not follow you."}
+{"conv": "domestic", "turn": 3, "in": "My mother used to make it with barley.", "out": "I am afraid I do not follow you."}
+{"conv": "domestic", "turn": 4, "in": "Do you cook, Doctor?", "out": "I am afraid I do not follow you."}
+{"conv": "domestic", "turn": 5, "in": "I burn everything, myself.", "out": "I am afraid I do not follow you."}
+{"conv": "domestic", "turn": 6, "in": "May I have a little of the bread?", "out": "I am afraid I do not follow you."}
+{"conv": "domestic", "turn": 7, "in": "Thank you. This is the best thing I have eaten all week.", "out": "Not at all."}
+{"conv": "smalltalk", "turn": 1, "in": "It has been a long week.", "out": "I am afraid I do not follow you."}
+{"conv": "smalltalk", "turn": 2, "in": "The trains were late again.", "out": "I am afraid I do not follow you."}
+{"conv": "smalltalk", "turn": 3, "in": "I lost my hat in the wind.", "out": "I am afraid I do not follow you."}
+{"conv": "smalltalk", "turn": 4, "in": "Do you ever travel?", "out": "I am afraid I do not follow you."}
+{"conv": "smalltalk", "turn": 5, "in": "I should like to see Vienna one day.", "out": "I am afraid I do not follow you."}
+{"conv": "smalltalk", "turn": 6, "in": "Have you been?", "out": "I am afraid I do not follow you."}
+{"conv": "smalltalk", "turn": 7, "in": "Perhaps I will go in the spring.", "out": "I am afraid I do not follow you."}

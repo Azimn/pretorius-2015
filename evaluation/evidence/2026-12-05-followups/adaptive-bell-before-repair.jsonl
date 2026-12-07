@@ -1,0 +1,8 @@
+{"elapsed_seconds": 0.001, "input": null, "reply": "Good evening. Do come in.", "trace": {"kind": "opening"}}
+{"elapsed_seconds": 0.941, "input": "I found a little brass bell.", "reply": "Where did you come upon a little brass bell?", "trace": {"kind": "visitor_report", "source": "visitor", "frame": "find", "source_turn": 1}}
+{"elapsed_seconds": 3.374, "input": "Behind a loose brick at the station. Someone had stuffed the bell with cotton.", "reply": "I think I've missed your point.", "trace": {"kind": "native", "case": null, "prior_case": null}}
+{"elapsed_seconds": 5.865, "input": "A curious thing to say after asking where. What do you think the cotton was for?", "reply": "I don't think I have your question quite right. What are you asking me?", "trace": {"kind": "native", "case": null, "prior_case": null}}
+{"elapsed_seconds": 8.87, "input": "Then tell me what I found, at least.", "reply": "I think I've missed your point.", "trace": {"kind": "native", "case": null, "prior_case": null}}
+{"elapsed_seconds": 10.314, "input": "What did I find?", "reply": "You told me you found a little brass bell.", "trace": {"kind": "visitor_recall", "source": "visitor", "frame": "find", "source_turn": 1}}
+{"elapsed_seconds": 12.36, "input": "Before I go, would you ring it or leave it as it is?", "reply": "I don't think I have your question quite right. What are you asking me?", "trace": {"kind": "native", "case": null, "prior_case": null}}
+{"elapsed_seconds": 14.451, "input": "Goodbye.", "reply": "Good night. Mind the step.", "trace": {"kind": "farewell"}}

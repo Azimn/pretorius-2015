@@ -1,0 +1,35 @@
+name: Native pragmatics comparison
+on:
+  push:
+    branches: [research/conversation-pragmatics-02]
+    paths:
+      - 'authored/dialogue/pragmatics/**'
+      - 'evaluation/authored_interview.py'
+      - 'evaluation/pragmatics_cases.json'
+      - '.github/workflows/pragmatics.yml'
+  workflow_dispatch:
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: [scene-batch, pragmatics]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/checkout@v4
+        with:
+          repository: ChatScript/ChatScript
+          ref: 8ff9006b5ddee13a067a39285ba50744f6ba7089
+          path: upstream-chatscript
+          persist-credentials: false
+      - run: python evaluation/authored_interview.py --chatscript upstream-chatscript --output results --${{ matrix.variant }} --probe-file evaluation/pragmatics_cases.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pragmatics-${{ matrix.variant }}
+          path: results/

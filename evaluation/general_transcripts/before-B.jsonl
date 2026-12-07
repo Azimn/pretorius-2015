@@ -1,0 +1,34 @@
+{"conv": "caller", "turn": 1, "in": "Forgive the hour. I saw your light was on.", "out": "I am afraid I do not follow you."}
+{"conv": "caller", "turn": 2, "in": "I am writing a small piece about local eccentrics. May I ask you a few questions?", "out": "I am afraid I do not follow you."}
+{"conv": "caller", "turn": 3, "in": "How long have you lived in this house?", "out": "I am afraid I do not follow you."}
+{"conv": "caller", "turn": 4, "in": "It must be lonely out here.", "out": "I am afraid I do not follow you."}
+{"conv": "caller", "turn": 5, "in": "Do you have any family nearby?", "out": "I am afraid I do not follow you."}
+{"conv": "caller", "turn": 6, "in": "I can see you are busy. I will not stay long.", "out": "I am afraid I do not follow you."}
+{"conv": "caller", "turn": 7, "in": "Might I come again next week?", "out": "I am afraid I do not follow you."}
+{"conv": "pleasant", "turn": 1, "in": "Good morning. Lovely day, is it not?", "out": "I am afraid I do not follow you."}
+{"conv": "pleasant", "turn": 2, "in": "I walked the long way round to enjoy it.", "out": "I am afraid I do not follow you."}
+{"conv": "pleasant", "turn": 3, "in": "The roses by your gate are coming up well.", "out": "I am afraid I do not follow you."}
+{"conv": "pleasant", "turn": 4, "in": "Do you grow them yourself?", "out": "I am afraid I do not follow you."}
+{"conv": "pleasant", "turn": 5, "in": "My aunt swears by eggshells.", "out": "I am afraid I do not follow you."}
+{"conv": "pleasant", "turn": 6, "in": "I would not know the first thing about gardening.", "out": "I am afraid I do not follow you."}
+{"conv": "pleasant", "turn": 7, "in": "Well, goodbye for now.", "out": "Until next time."}
+{"conv": "badnews", "turn": 1, "in": "I am afraid I have some bad news. The shop on Mill Street has burned down.", "out": "I am afraid I do not follow you."}
+{"conv": "badnews", "turn": 2, "in": "Nobody was hurt, thank God.", "out": "Not at all."}
+{"conv": "badnews", "turn": 3, "in": "I thought you ought to hear it from someone.", "out": "I am afraid I do not follow you."}
+{"conv": "badnews", "turn": 4, "in": "Did you ever buy anything there?", "out": "I am afraid I do not follow you."}
+{"conv": "badnews", "turn": 5, "in": "It makes one think about how fragile things are.", "out": "I am afraid I do not follow you."}
+{"conv": "badnews", "turn": 6, "in": "Thank you for listening.", "out": "Not at all."}
+{"conv": "blunt", "turn": 1, "in": "You look dreadful, Doctor.", "out": "I am afraid I do not follow you."}
+{"conv": "blunt", "turn": 2, "in": "Are you eating properly?", "out": "I am afraid I do not follow you."}
+{"conv": "blunt", "turn": 3, "in": "You work too much. Everyone says so.", "out": "I am a scientist. The nature of living things is my particular concern."}
+{"conv": "blunt", "turn": 4, "in": "That is none of my business, I suppose.", "out": "I am afraid I do not follow you."}
+{"conv": "blunt", "turn": 5, "in": "Do not glare at me.", "out": "I am afraid I do not follow you."}
+{"conv": "blunt", "turn": 6, "in": "I only meant to be kind.", "out": "I am afraid I do not follow you."}
+{"conv": "blunt", "turn": 7, "in": "Sorry.", "out": "Think nothing of it."}
+{"conv": "curious", "turn": 1, "in": "What exactly are you working on these days?", "out": "I am a scientist. The nature of living things is my particular concern."}
+{"conv": "curious", "turn": 2, "in": "Is it dangerous?", "out": "I am afraid I do not follow you."}
+{"conv": "curious", "turn": 3, "in": "Could I see it?", "out": "I am afraid I do not follow you."}
+{"conv": "curious", "turn": 4, "in": "I promise not to touch anything.", "out": "I am afraid I do not follow you."}
+{"conv": "curious", "turn": 5, "in": "Why are you smiling like that?", "out": "I am afraid I do not follow you."}
+{"conv": "curious", "turn": 6, "in": "You are rather mysterious, are you not?", "out": "I am afraid I do not follow you."}
+{"conv": "curious", "turn": 7, "in": "Then I shall leave you to your secrets.", "out": "Very well. Do call again."}

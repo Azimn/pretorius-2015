@@ -1,0 +1,96 @@
+{
+  "scope": "Development probes, not held out; baseline and candidate",
+  "cases": [
+    {
+      "id": "teacher",
+      "turns": [
+        "Have you ever had a teacher whose opinion you valued?",
+        "Tell me about a professor of yours.",
+        "What was he like?",
+        "And the worst?",
+        "May I close the window?",
+        "Back to Heller.",
+        "Did your opinion of him change?",
+        "What was the question about the clock?"
+      ]
+    },
+    {
+      "id": "clara",
+      "turns": [
+        "Who is Clara?",
+        "What is she like?",
+        "What do you admire about her?",
+        "And the worst?",
+        "What work did she do?",
+        "Why?",
+        "Let's talk about something else.",
+        "And the worst?"
+      ]
+    },
+    {
+      "id": "practical",
+      "turns": [
+        "I nearly fell. May I sit?",
+        "I'm cold.",
+        "May I open the window?",
+        "I have brought a parcel.",
+        "No.",
+        "Please do not unwrap it.",
+        "May I leave the parcel here until Friday?",
+        "I must go. Thank you."
+      ]
+    },
+    {
+      "id": "ordinary",
+      "turns": [
+        "I misplaced my keys.",
+        "I cannot remember.",
+        "I received a letter.",
+        "I bought a novel.",
+        "I heard a quartet last evening.",
+        "I cannot decide.",
+        "Would you pay the man?",
+        "Good night."
+      ]
+    },
+    {
+      "id": "unseen_transfer",
+      "turns": [
+        "The engraver told me my design was too complicated.",
+        "What would you have said to him?",
+        "My cousin thinks I should abandon it altogether.",
+        "There might be two ways to simplify the design.",
+        "Which is more sensible?",
+        "I wonder if you ever get discouraged.",
+        "What would you like to talk about?",
+        "I should go."
+      ]
+    },
+    {
+      "id": "negative",
+      "turns": [
+        "I have a friend named Heller.",
+        "He is not a teacher.",
+        "What was he like?",
+        "I have no intention of opening the window.",
+        "You look tired.",
+        "I am not tired.",
+        "I heard you were going to leave.",
+        "Goodbye."
+      ]
+    },
+    {
+      "id": "role_and_closure",
+      "turns": [
+        "Tell me about a teacher of yours.",
+        "What was he like?",
+        "I am not tired.",
+        "I heard you intended to leave.",
+        "Let's change the subject.",
+        "And the worst?",
+        "Please don't open my parcel.",
+        "Good night."
+      ]
+    }
+  ]
+}

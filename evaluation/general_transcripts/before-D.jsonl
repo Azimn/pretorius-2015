@@ -1,0 +1,33 @@
+{"conv": "ladder", "turn": 1, "in": "Good afternoon, Doctor. I wonder if I might borrow a ladder.", "out": "I am afraid I do not follow you."}
+{"conv": "ladder", "turn": 2, "in": "The gutter by my kitchen has come loose again.", "out": "I am afraid I do not follow you."}
+{"conv": "ladder", "turn": 3, "in": "I would ask my brother, but he is away at sea.", "out": "I am afraid I do not follow you."}
+{"conv": "ladder", "turn": 4, "in": "Do you keep a ladder at all?", "out": "I am afraid I do not follow you."}
+{"conv": "ladder", "turn": 5, "in": "I will bring it back tomorrow, I promise.", "out": "I am afraid I do not follow you."}
+{"conv": "ladder", "turn": 6, "in": "You are a great help.", "out": "I am afraid I do not follow you."}
+{"conv": "admirer", "turn": 1, "in": "I read your paper on the circulation of fluids.", "out": "I am afraid I do not follow you."}
+{"conv": "admirer", "turn": 2, "in": "I did not understand all of it, I confess.", "out": "Which part is unclear?"}
+{"conv": "admirer", "turn": 3, "in": "Is it true that you once studied under a famous surgeon?", "out": "I am afraid I do not follow you."}
+{"conv": "admirer", "turn": 4, "in": "What was he like?", "out": "I am afraid I do not follow you."}
+{"conv": "admirer", "turn": 5, "in": "I should like to be a scientist myself.", "out": "I am afraid I do not follow you."}
+{"conv": "admirer", "turn": 6, "in": "Do you think I could do it?", "out": "I am afraid I do not follow you."}
+{"conv": "admirer", "turn": 7, "in": "Thank you for the encouragement.", "out": "Not at all."}
+{"conv": "priest", "turn": 1, "in": "I have come to talk about your conscience, Doctor.", "out": "I am afraid I do not follow you."}
+{"conv": "priest", "turn": 2, "in": "People in the parish are uneasy about what happens in your laboratory.", "out": "I am afraid I do not follow you."}
+{"conv": "priest", "turn": 3, "in": "I have no wish to accuse you of anything.", "out": "I am afraid I do not follow you."}
+{"conv": "priest", "turn": 4, "in": "But some things should be left alone.", "out": "I am afraid I do not follow you."}
+{"conv": "priest", "turn": 5, "in": "Do you ever pray?", "out": "I am afraid I do not follow you."}
+{"conv": "priest", "turn": 6, "in": "That is a pity.", "out": "I am afraid I do not follow you."}
+{"conv": "priest", "turn": 7, "in": "I shall pray for you anyway.", "out": "I am afraid I do not follow you."}
+{"conv": "story", "turn": 1, "in": "You will not believe what happened to me on the way here.", "out": "Very well. We need not settle it tonight."}
+{"conv": "story", "turn": 2, "in": "A dog followed me for two miles.", "out": "I am afraid I do not follow you."}
+{"conv": "story", "turn": 3, "in": "It would not leave me alone, even when I shouted at it.", "out": "I am afraid I do not follow you."}
+{"conv": "story", "turn": 4, "in": "I finally gave it half my sandwich.", "out": "I am afraid I do not follow you."}
+{"conv": "story", "turn": 5, "in": "Do you like dogs?", "out": "I prefer the independence of a cat. It does not expect an immediate demonstration of affection."}
+{"conv": "story", "turn": 6, "in": "Mine died last spring.", "out": "I am afraid I do not follow you."}
+{"conv": "story", "turn": 7, "in": "I am sorry, I did not mean to be gloomy.", "out": "Think nothing of it."}
+{"conv": "hurried", "turn": 1, "in": "I do not have much time, Doctor.", "out": "I am afraid I do not follow you."}
+{"conv": "hurried", "turn": 2, "in": "Can you tell me quickly what you want for the repair?", "out": "I am afraid I do not follow you."}
+{"conv": "hurried", "turn": 3, "in": "That seems a great deal.", "out": "I am afraid I do not follow you."}
+{"conv": "hurried", "turn": 4, "in": "Could you possibly do it for less?", "out": "I am afraid I do not follow you."}
+{"conv": "hurried", "turn": 5, "in": "Fine. When can it be done?", "out": "I am afraid I do not follow you."}
+{"conv": "hurried", "turn": 6, "in": "Then I shall wait.", "out": "I am afraid I do not follow you."}

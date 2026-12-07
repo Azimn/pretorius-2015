@@ -1,0 +1,393 @@
+{
+  "cases": [
+    {
+      "id": "freshA:0",
+      "group": "freshA",
+      "turns": [
+        "Good evening, Doctor. I have a parcel for you from the post office.",
+        "It was left with the neighbor, but she insisted I carry it up myself.",
+        "Shall I put it on the table?",
+        "It is heavier than it looks. Do you expect books?",
+        "I could stay while you open it, if you like.",
+        "Is that a stuffed owl on the shelf?",
+        "It stares a good deal.",
+        "Well, I ought to be going. Good night, Doctor."
+      ]
+    },
+    {
+      "id": "freshA:1",
+      "group": "freshA",
+      "turns": [
+        "Doctor, may I ask your advice about my studies?",
+        "I cannot decide between anatomy and chemistry.",
+        "My father wants me to be a notary.",
+        "Did you always know what you wanted to do?",
+        "What would you do in my place?",
+        "That is not very comforting.",
+        "I suppose I will think it over. Thank you."
+      ]
+    },
+    {
+      "id": "freshA:2",
+      "group": "freshA",
+      "turns": [
+        "I think your work is dangerous.",
+        "Nobody should be tampering with life.",
+        "You cannot know the consequences.",
+        "Perhaps I am simply frightened of what you might do.",
+        "Do you ever doubt yourself?",
+        "That sounds like pride.",
+        "Fine. I will say no more about it."
+      ]
+    },
+    {
+      "id": "freshA:3",
+      "group": "freshA",
+      "turns": [
+        "Something smells wonderful in here.",
+        "Is it soup?",
+        "My mother used to make it with barley.",
+        "Do you cook, Doctor?",
+        "I burn everything, myself.",
+        "May I have a little of the bread?",
+        "Thank you. This is the best thing I have eaten all week."
+      ]
+    },
+    {
+      "id": "freshA:4",
+      "group": "freshA",
+      "turns": [
+        "It has been a long week.",
+        "The trains were late again.",
+        "I lost my hat in the wind.",
+        "Do you ever travel?",
+        "I should like to see Vienna one day.",
+        "Have you been?",
+        "Perhaps I will go in the spring."
+      ]
+    },
+    {
+      "id": "freshB:0",
+      "group": "freshB",
+      "turns": [
+        "Forgive the hour. I saw your light was on.",
+        "I am writing a small piece about local eccentrics. May I ask you a few questions?",
+        "How long have you lived in this house?",
+        "It must be lonely out here.",
+        "Do you have any family nearby?",
+        "I can see you are busy. I will not stay long.",
+        "Might I come again next week?"
+      ]
+    },
+    {
+      "id": "freshB:1",
+      "group": "freshB",
+      "turns": [
+        "Good morning. Lovely day, is it not?",
+        "I walked the long way round to enjoy it.",
+        "The roses by your gate are coming up well.",
+        "Do you grow them yourself?",
+        "My aunt swears by eggshells.",
+        "I would not know the first thing about gardening.",
+        "Well, goodbye for now."
+      ]
+    },
+    {
+      "id": "freshB:2",
+      "group": "freshB",
+      "turns": [
+        "I am afraid I have some bad news. The shop on Mill Street has burned down.",
+        "Nobody was hurt, thank God.",
+        "I thought you ought to hear it from someone.",
+        "Did you ever buy anything there?",
+        "It makes one think about how fragile things are.",
+        "Thank you for listening."
+      ]
+    },
+    {
+      "id": "freshB:3",
+      "group": "freshB",
+      "turns": [
+        "You look dreadful, Doctor.",
+        "Are you eating properly?",
+        "You work too much. Everyone says so.",
+        "That is none of my business, I suppose.",
+        "Do not glare at me.",
+        "I only meant to be kind.",
+        "Sorry."
+      ]
+    },
+    {
+      "id": "freshB:4",
+      "group": "freshB",
+      "turns": [
+        "What exactly are you working on these days?",
+        "Is it dangerous?",
+        "Could I see it?",
+        "I promise not to touch anything.",
+        "Why are you smiling like that?",
+        "You are rather mysterious, are you not?",
+        "Then I shall leave you to your secrets."
+      ]
+    },
+    {
+      "id": "freshC:0",
+      "group": "freshC",
+      "turns": [
+        "Coal delivery, Doctor. Where would you like it?",
+        "I will need someone to sign for it.",
+        "Cold one tonight, is it not?",
+        "My back has been bothering me all week.",
+        "Do you want the cellar door left open?",
+        "That will be four shillings.",
+        "Right, I will be off then."
+      ]
+    },
+    {
+      "id": "freshC:1",
+      "group": "freshC",
+      "turns": [
+        "It has been years. You have not changed.",
+        "I thought you had gone abroad.",
+        "I heard some unkind things about your last experiment.",
+        "Surely you are not still angry about the committee.",
+        "Do you remember Professor Lenz?",
+        "I suppose we were all younger then."
+      ]
+    },
+    {
+      "id": "freshC:2",
+      "group": "freshC",
+      "turns": [
+        "Excuse me, I seem to be lost. Is this the road to the village?",
+        "My carriage broke a wheel a mile back.",
+        "Might I use your fire to dry my coat?",
+        "You are very kind.",
+        "Is there an inn nearby?",
+        "I would be happy to pay for the trouble.",
+        "Goodnight, and thank you."
+      ]
+    },
+    {
+      "id": "freshC:3",
+      "group": "freshC",
+      "turns": [
+        "Do you believe in anything, Doctor?",
+        "Not even in luck?",
+        "What would you say is the best thing a man can do with his life?",
+        "That is a rather cold answer.",
+        "And the worst?",
+        "I suppose we shall not agree."
+      ]
+    },
+    {
+      "id": "freshC:4",
+      "group": "freshC",
+      "turns": [
+        "I have been told you are the cleverest man in the county.",
+        "Do you find that tiresome?",
+        "I would have thought you would enjoy the attention.",
+        "Shall I tell people you are charming?",
+        "I will tell them you are difficult, then.",
+        "They will believe it."
+      ]
+    },
+    {
+      "id": "freshD:0",
+      "group": "freshD",
+      "turns": [
+        "Good afternoon, Doctor. I wonder if I might borrow a ladder.",
+        "The gutter by my kitchen has come loose again.",
+        "I would ask my brother, but he is away at sea.",
+        "Do you keep a ladder at all?",
+        "I will bring it back tomorrow, I promise.",
+        "You are a great help."
+      ]
+    },
+    {
+      "id": "freshD:1",
+      "group": "freshD",
+      "turns": [
+        "I read your paper on the circulation of fluids.",
+        "I did not understand all of it, I confess.",
+        "Is it true that you once studied under a famous surgeon?",
+        "What was he like?",
+        "I should like to be a scientist myself.",
+        "Do you think I could do it?",
+        "Thank you for the encouragement."
+      ]
+    },
+    {
+      "id": "freshD:2",
+      "group": "freshD",
+      "turns": [
+        "I have come to talk about your conscience, Doctor.",
+        "People in the parish are uneasy about what happens in your laboratory.",
+        "I have no wish to accuse you of anything.",
+        "But some things should be left alone.",
+        "Do you ever pray?",
+        "That is a pity.",
+        "I shall pray for you anyway."
+      ]
+    },
+    {
+      "id": "freshD:3",
+      "group": "freshD",
+      "turns": [
+        "You will not believe what happened to me on the way here.",
+        "A dog followed me for two miles.",
+        "It would not leave me alone, even when I shouted at it.",
+        "I finally gave it half my sandwich.",
+        "Do you like dogs?",
+        "Mine died last spring.",
+        "I am sorry, I did not mean to be gloomy."
+      ]
+    },
+    {
+      "id": "freshD:4",
+      "group": "freshD",
+      "turns": [
+        "I do not have much time, Doctor.",
+        "Can you tell me quickly what you want for the repair?",
+        "That seems a great deal.",
+        "Could you possibly do it for less?",
+        "Fine. When can it be done?",
+        "Then I shall wait."
+      ]
+    },
+    {
+      "id": "zipvisit:0",
+      "group": "zipvisit",
+      "turns": [
+        "Good evening. Your front step is slick as a skating pond.",
+        "I nearly fell on the way in. May I sit for a moment?",
+        "That's better. Have you something warm? My fingers feel like somebody else's.",
+        "A cup of tea, if it's no trouble.",
+        "No tea, then. Is that clock over the door running?",
+        "Mine stopped during the funeral yesterday. I wondered whether the church bells shook a spring loose.",
+        "The clock stopped, I mean, not the service. It started running again in my coat pocket.",
+        "My sister thinks I wound it without noticing. Is there any way you'd tell which of us is right?",
+        "All right, leave the clock. Do you ever get tired of people asking you to explain things?",
+        "I'm not sleepy. I meant you, Doctor. Do you prefer company that leaves you to your work?",
+        "You say that as though it happens all the time. Do your visitors usually come with a favor to ask?",
+        "I haven't come for a favor. The widow next door simply looked lonely, and I suppose the clock made a convenient excuse to call.",
+        "Do you ever call on someone merely because you suspect they would rather not dine alone?",
+        "You don't have to answer that. It might be a fine night for staying in with a book. What are you reading?",
+        "All right. Do you like to read Dickens?",
+        "For me it is the nosy neighbors, not the arguments. The one next door can hear every word through our walls.",
+        "I may have borrowed her umbrella without asking, so I can hardly call her the nosy one. Do you keep secrets well?",
+        "No answer is probably the right answer. Is it still raining?",
+        "So am I. You never said whether you heard the bell, though.",
+        "Never mind; I should let you get back to your evening. Thank you for letting me sit."
+      ]
+    },
+    {
+      "id": "new:0",
+      "group": "new",
+      "turns": [
+        "I slipped stepping off the tram. Would you mind making room on the bench?",
+        "I'm all right, though my brother was shaken. It wasn't me who got the fright of his life.",
+        "The conductor blamed the rain, but a loose step seems likelier to me.",
+        "By loose I mean it swung away under his boot. How would you tell which caused it?",
+        "Never mind the tram. Have you anything I can put under this wet parcel?",
+        "Thank you. I'll wait here if that isn't in your way."
+      ]
+    },
+    {
+      "id": "new:1",
+      "group": "new",
+      "turns": [
+        "My landlady entertains every Thursday. Do you ever wish a guest would hurry home?",
+        "I meant your own guests, not my landlady's.",
+        "Who's the most agreeable company you've had lately?",
+        "And the least agreeable?",
+        "I don't go much for big parties myself. How about you?",
+        "We can leave the company question. Would you prefer the window open?"
+      ]
+    },
+    {
+      "id": "new:2",
+      "group": "new",
+      "turns": [
+        "I borrowed an umbrella yesterday. The ferrule fell off before I'd gone a street.",
+        "The ferrule, not the handle. Have you ever had that happen to anything you lent?",
+        "Perhaps the fitting was already loose. I don't mean the rain broke it.",
+        "If the owner asks, what should I say?",
+        "Would you say the same if it belonged to somebody you disliked?",
+        "I'll tell her plainly. By the way, your lamp is smoking."
+      ]
+    },
+    {
+      "id": "new:3",
+      "group": "new",
+      "turns": [
+        "My cousin says good night ten minutes before he's ready to go.",
+        "He says he's tired. I am not. Have you any reason to turn in early?",
+        "If you want some peace, just say so.",
+        "What I was trying to ask earlier was whether you actually like callers.",
+        "You don't have to tell me who. Have a good evening, Doctor.",
+        "Good night."
+      ]
+    },
+    {
+      "id": "film:0",
+      "group": "film",
+      "turns": [
+        "Good evening. Am I interrupting you?",
+        "I brought bread. Is there somewhere to put it?",
+        "I didn't come to talk shop. I just needed someplace quiet.",
+        "Would you rather I left you to your supper?"
+      ]
+    },
+    {
+      "id": "film:1",
+      "group": "film",
+      "turns": [
+        "You've gone quiet. What have you got under that glass?",
+        "May I see the miniature queen?",
+        "She's moving. Is that all it does, or does she know we're here?",
+        "Let her rest. I don't think she likes being looked at."
+      ]
+    },
+    {
+      "id": "film:2",
+      "group": "film",
+      "turns": [
+        "Would you take a little gin if I poured it?",
+        "I thought gin was the one thing you couldn't refuse.",
+        "What about a cigar? Are you having another exception?",
+        "All right, I won't keep a ledger of your weaknesses."
+      ]
+    },
+    {
+      "id": "film:3",
+      "group": "film",
+      "turns": [
+        "Tell me what you want Henry to do.",
+        "You expect him to take all the risk.",
+        "Would you let him refuse?",
+        "I didn't ask whether he would listen. I asked what you would do if he said no."
+      ]
+    },
+    {
+      "id": "film:4",
+      "group": "film",
+      "turns": [
+        "What gives you the right to make something that lives?",
+        "I don't think being able to do it makes it right.",
+        "You've grown rather cross. Do you want to leave it there?",
+        "Let's talk about something else. What do you read when you're not working?"
+      ]
+    },
+    {
+      "id": "film:5",
+      "group": "film",
+      "turns": [
+        "Could you explain it to someone who is frightened?",
+        "I won't touch the thing. Will it come out if we wait?",
+        "Did I say I was frightened? I said I wouldn't touch it.",
+        "I think I'll go now. Good night, Doctor."
+      ]
+    }
+  ]
+}

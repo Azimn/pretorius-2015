@@ -1,0 +1,22 @@
+name: Fresh main conversation comparison
+on:
+  push:
+    branches: [evaluation/main-dialogue-2026-12-06]
+permissions:
+  contents: read
+jobs:
+  fresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run actual default and earlier offline control
+        run: python evaluation/main_dialogue_fresh.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fresh-main-dialogue
+          path: dialogue-results/

@@ -1,0 +1,80 @@
+{
+  "built_in": {
+    "turns": 43,
+    "stock_control": 3,
+    "stock_candidate": 0,
+    "empty_candidate": 0,
+    "post_fallback": 3,
+    "multiple_targeted_routes": 0
+  },
+  "freshA": {
+    "turns": 36,
+    "stock_control": 30,
+    "stock_candidate": 0,
+    "empty_candidate": 0,
+    "post_fallback": 2,
+    "multiple_targeted_routes": 2,
+    "empty_imported": 0,
+    "stock_imported": 0
+  },
+  "freshB": {
+    "turns": 34,
+    "stock_control": 28,
+    "stock_candidate": 0,
+    "empty_candidate": 0,
+    "post_fallback": 7,
+    "multiple_targeted_routes": 1,
+    "empty_imported": 0,
+    "stock_imported": 0
+  },
+  "freshC": {
+    "turns": 32,
+    "stock_control": 28,
+    "stock_candidate": 0,
+    "empty_candidate": 0,
+    "post_fallback": 5,
+    "multiple_targeted_routes": 0,
+    "empty_imported": 0,
+    "stock_imported": 0
+  },
+  "freshD": {
+    "turns": 33,
+    "stock_control": 28,
+    "stock_candidate": 0,
+    "empty_candidate": 0,
+    "post_fallback": 24,
+    "multiple_targeted_routes": 0,
+    "empty_imported": 0,
+    "stock_imported": 0
+  },
+  "zipvisit": {
+    "turns": 20,
+    "stock_control": 13,
+    "stock_candidate": 0,
+    "empty_candidate": 0,
+    "post_fallback": 7,
+    "multiple_targeted_routes": 6,
+    "empty_imported": 0,
+    "stock_imported": 0
+  },
+  "new": {
+    "turns": 24,
+    "stock_control": 18,
+    "stock_candidate": 0,
+    "empty_candidate": 0,
+    "post_fallback": 11,
+    "multiple_targeted_routes": 1,
+    "empty_imported": 0,
+    "stock_imported": 0
+  },
+  "film": {
+    "turns": 24,
+    "stock_control": 9,
+    "stock_candidate": 0,
+    "empty_candidate": 0,
+    "post_fallback": 8,
+    "multiple_targeted_routes": 3,
+    "empty_imported": 0,
+    "stock_imported": 0
+  }
+}
