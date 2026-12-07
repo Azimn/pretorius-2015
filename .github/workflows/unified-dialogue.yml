@@ -1,7 +1,7 @@
 name: Unified offline conversation
 on:
   push:
-    branches: ["integration/unified-dialogue-2026-12-07"]
+    branches: ["main", "integration/main-reconciliation-20261207", "integration/unified-dialogue-2026-12-07"]
   pull_request:
     branches: ["main"]
 jobs:
