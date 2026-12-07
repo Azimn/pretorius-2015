@@ -56,6 +56,14 @@ class EverydayPackets(unittest.TestCase):
                     self.assertIsNotNone(alternate)
                     self.assertNotEqual(hit[2], alternate[2])
 
+    def test_bare_answers_require_the_spoken_question(self):
+        from pach_conversation_access import answer_licensed
+        self.assertTrue(answer_licensed("theatre_seen", "No, I haven't.", "Have you seen it?"))
+        self.assertFalse(answer_licensed("theatre_seen", "No, I haven't.", "I like plays."))
+        self.assertFalse(answer_licensed("music_no", "No.", "I particularly enjoy music."))
+        self.assertTrue(answer_licensed("music_no", "No.", "Do you play?"))
+        self.assertTrue(answer_licensed("journey_bad", "The journey was quite tiring.", "Good evening."))
+
     def test_social_recommendation_is_not_delegated_work(self):
         from pach_identity_boundary import inspect
         self.assertIsNone(inspect("Could you recommend a novel?"))
@@ -90,6 +98,8 @@ class EverydayPackets(unittest.TestCase):
                     self.assertEqual(len(visit.history), index)
                     self.assertEqual(visit.history[-1], (prompt, reply))
                     repairs += trace["route"] == "repair"
+                    if trace["route"] == "repair":
+                        print("EVERYDAY UNRESOLVED", visitor, label, index, repr(prompt), repr(reply))
                 totals[label] += repairs
                 print("EVERYDAY DEVELOPMENT", visitor, label, "repairs", repairs, "/", len(prompts))
         self.assertLess(totals["candidate"], totals["baseline"])
