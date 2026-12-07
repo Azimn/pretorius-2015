@@ -1,0 +1,19 @@
+name: Offline visitor replay source
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/visitor-replay-source.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: git archive --format=zip --output=pretorius-source.zip HEAD
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pretorius-offline-replay-source
+          path: pretorius-source.zip
+          retention-days: 7
