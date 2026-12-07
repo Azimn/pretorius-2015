@@ -21,3 +21,11 @@ CONVERSATION_ACCESS = "hybrid-integrated-conversation-access-offline"
 
 class ConversationAccessVisit(ConversationAccessMixin, UnifiedConversationVisit):
     """Newcomer conversational access candidate; unified remains the control."""
+
+
+from pach_initiative import InitiativeMixin
+
+INITIATIVE = "hybrid-integrated-conversation-initiative-offline"
+
+class InitiativeVisit(InitiativeMixin, ConversationAccessVisit):
+    """Optional more active conversational candidate; access remains a control."""
