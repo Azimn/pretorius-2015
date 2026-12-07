@@ -90,6 +90,8 @@ FOCUS = (
 )
 
 from pach_everyday_packets import build, PREVIOUS
+from pach_social_continuations import continuation as social_continuation
+from pach_reviewed_packets import packet_reply
 
 EXTRA_OPEN, EXTRA_FOLLOW = build(rule)
 COMPANY_CLARIFY = FOLLOW[-1]
@@ -190,6 +192,10 @@ class ConversationAccessMixin:
             hit = choose(raw, "company", recent) if COMPANY_CLARIFY[2].fullmatch(normal(raw)) and normal(raw).startswith("i ") else None
         if hit is None and not _QUOTED.search(raw) and not inspect_identity(raw):
             hit = social_intent(normal(raw), previous_reply, recent)
+        if hit is None and not _QUOTED.search(raw) and not inspect_identity(raw):
+            hit = social_continuation(normal(raw), previous_reply, recent)
+        if hit is None and not _QUOTED.search(raw) and not inspect_identity(raw):
+            hit = packet_reply(raw, previous_input, previous_reply, recent)
         if hit and answer_licensed(hit[0], raw, previous_reply):
             key, target, line = hit
             self.access_focus = None if key in {"grief_close", "visitor_departure", "silence_follow"} else target
