@@ -85,3 +85,7 @@ Published opt-in observation, reference and combined individual routes on the Do
 ### 2026-12-06: thirteen film-grounded opinions for the antagonist
 
 Added an opt-in mode linking original opinions and rebuttals to published scene IDs, with scoped follow-ups and boundaries inherited from the individual mode. Focus is on Pretorius's contradictory treatment of Henry as technically indispensable and free to question but not free to decline, and his distinction between making life and controlling its wishes. 241 local tests; 37/41 fully responsive on author-aware film probes vs 6/41 control, unchanged 55/120 broad cohort. No new audiovisual qualification. [Character review, sources and evidence](evaluation/evidence/2026-12-06-film-opinions/README.md).
+
+### 2026-12-06: 500 original opinions
+
+Added an opt-in offline repertory with twenty chapters of twenty-five distinct positions, scoped phrasing alternatives, topic-bound rebuttals and optional follow-through. All 500 verified through two public question forms; 251 tests. Targeted phrasing 32/48 fully responsive versus 1/48; broad 120 unchanged at 55/120. [Plan and results](evaluation/evidence/2026-12-06-opinions500/README.md).
