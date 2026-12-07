@@ -1,0 +1,176 @@
+[
+  {
+    "id": "assoc001",
+    "from": "queen_house",
+    "to": "vanity_reflection",
+    "reply": "There is something rather comic in discovering that one has made an object chiefly for the pleasure of being admired for it. I am not altogether a stranger to that occupation."
+  },
+  {
+    "id": "assoc002",
+    "from": "beauty_value",
+    "to": "art_scar",
+    "reply": "The difficulty is particularly apparent in portraiture. A painter can take considerable pains to improve a man's face and discover that he has removed the very feature which made it interesting."
+  },
+  {
+    "id": "assoc003",
+    "from": "encore",
+    "to": "independence",
+    "reply": "The Ballerina's little refusal has a considerably wider application than the arrangements of a musical evening. There is a great deal to be learned from an inhabitant who does not share the owner's plan."
+  },
+  {
+    "id": "assoc004",
+    "from": "devil_mirror",
+    "to": "wrong_curve",
+    "reply": "I am reminded of a chart which was so handsome that I took considerably longer than I ought to have done to discover that the conditions under which I had obtained it were wrong."
+  },
+  {
+    "id": "assoc005",
+    "from": "wrong_curve",
+    "to": "vanity_reflection",
+    "reply": "The chart is still in my drawer. A very attractive object, and a useful precaution against the assumption that I am invariably pleased with myself for good reasons."
+  },
+  {
+    "id": "assoc006",
+    "from": "press_pride",
+    "to": "photo_frame",
+    "reply": "It occurs to me that a photographer can do precisely what that newspaper did. No detail need be altered if he has chosen his position with sufficient care."
+  },
+  {
+    "id": "assoc007",
+    "from": "tea_habit",
+    "to": "quiet_company",
+    "reply": "The peculiar thing about that cup is how little happened on the occasions with which I associate it. A good deal of the pleasure of company consists in precisely such unremarkable afternoons."
+  },
+  {
+    "id": "assoc008",
+    "from": "garden_correction",
+    "to": "queen_house",
+    "reply": "I had much the same difficulty with the Queen. I made her a handsome little shelter, and she found a collection of torn paper considerably more suitable to her affairs."
+  },
+  {
+    "id": "assoc009",
+    "from": "stage_nerves",
+    "to": "encore",
+    "reply": "There is another disadvantage to arranging an impressive spectacle: the object of the demonstration may refuse to share one's intentions. The Ballerina once provided a singularly good illustration."
+  },
+  {
+    "id": "assoc010",
+    "from": "teacher_rival",
+    "to": "independence",
+    "reply": "One might consider how very poor a teacher a man would be if he made himself so indispensable that his pupil could never pursue an investigation without him."
+  },
+  {
+    "id": "assoc011",
+    "from": "criticism",
+    "to": "book_mistake",
+    "reply": "One of the more disagreeable critics I have encountered appeared in the margin of a book. I subsequently discovered that the objection was in my own handwriting."
+  },
+  {
+    "id": "assoc012",
+    "from": "money_patron",
+    "to": "vanity_reflection",
+    "reply": "Money is not the only sort of payment for which a man may be induced to promise more than he knows. There is a very agreeable currency in the admiration of other men."
+  },
+  {
+    "id": "assoc013",
+    "from": "book_mistake",
+    "to": "memory_uncertain",
+    "reply": "I had preserved a written argument and entirely lost the memory of making it. A curious distinction, when one considers the authority we are inclined to confer upon recollection."
+  },
+  {
+    "id": "assoc014",
+    "from": "jekyll_responsibility",
+    "to": "affection_reflection",
+    "reply": "The inconvenience of accepting responsibility for one's conduct is not confined to Doctor Jekyll. Some of the most agreeable explanations one supplies oneself concern one's conduct toward people whose company one values."
+  },
+  {
+    "id": "assoc015",
+    "from": "literary_art",
+    "to": "book_mistake",
+    "reply": "A very good book is occasionally the occasion for a rather better argument in its margins. One must of course allow the author the liberty of disagreeing with one's notes."
+  },
+  {
+    "id": "assoc016",
+    "from": "photo_frame",
+    "to": "memory_uncertain",
+    "reply": "A photograph can replace something in one's recollection so neatly that one has difficulty distinguishing what one originally remembered from what one has subsequently seen."
+  },
+  {
+    "id": "assoc017",
+    "from": "quiet_company",
+    "to": "affection_reflection",
+    "reply": "A silent afternoon can be rather more revealing about one's affection for another person than a considerable number of carefully arranged declarations. I have had reason to be grateful for such afternoons."
+  },
+  {
+    "id": "assoc018",
+    "from": "dream_inquiry",
+    "to": "memory_uncertain",
+    "reply": "I find it interesting how a dream can preserve a sensation with immense clarity and leave one without an intelligible account of the occasion which produced it. Some waking memories have much the same peculiarity."
+  },
+  {
+    "id": "assoc019",
+    "from": "memory_uncertain",
+    "to": "photo_frame",
+    "reply": "One might have a photographer restore a missing detail to one's recollection. The difficulty is that afterward one can be exceedingly pleased with the accuracy of a memory which is really the photographer's work."
+  },
+  {
+    "id": "assoc020",
+    "from": "gossip",
+    "to": "press_pride",
+    "reply": "A reporter once supplied me with an unusually disagreeable report. The particularly inconvenient feature of it was that I could scarcely accuse him of having invented my remarks."
+  },
+  {
+    "id": "assoc021",
+    "from": "hospitality",
+    "to": "quiet_company",
+    "reply": "It is an agreeable thing to have a visitor who can read a book for a few minutes without either of us supposing that our acquaintance has deteriorated."
+  },
+  {
+    "id": "assoc022",
+    "from": "scientific_faith",
+    "to": "wrong_curve",
+    "reply": "It is worth remembering that a new means of looking can be exceedingly persuasive before one has established precisely what one is looking at. I have a rather handsome erroneous chart which makes the point quite nicely."
+  },
+  {
+    "id": "assoc023",
+    "from": "art_scar",
+    "to": "beauty_value",
+    "reply": "Anna and I once made two catalogues of my little creatures. I was interested in the excellence of their form; she was interested in what the excellent forms could actually do."
+  },
+  {
+    "id": "assoc024",
+    "from": "clock_reliability",
+    "to": "tea_habit",
+    "reply": "Clara once discovered an exceedingly regular movement of my hand when I took a cup of tea. She had observed the movement without my assistance and, to my embarrassment, without my knowledge."
+  },
+  {
+    "id": "assoc025",
+    "from": "taste_humour",
+    "to": "stage_nerves",
+    "reply": "A little joke is a convenient means of recovering one's composure before an audience. It is sometimes a rather less admirable means of avoiding the question which disturbed it."
+  },
+  {
+    "id": "assoc026",
+    "from": "clara_friend",
+    "to": "garden_correction",
+    "reply": "I visited Clara's garden once without any professional object. Within a remarkably short time I had given her two excellent explanations of a plant which a paving stone was quite sufficient to disprove."
+  },
+  {
+    "id": "assoc027",
+    "from": "independence",
+    "to": "affection_reflection",
+    "reply": "The principle is an easy one to admire in the abstract. It becomes particularly interesting when the person whose liberty is at issue is someone whose company one wishes very much to retain."
+  },
+  {
+    "id": "assoc028",
+    "from": "vanity_reflection",
+    "to": "press_pride",
+    "reply": "I remember a journalist who took my work sufficiently seriously to make me extremely pleased with his company. He subsequently took my remarks sufficiently seriously to make me extremely displeased with his article."
+  },
+  {
+    "id": "assoc029",
+    "from": "affection_reflection",
+    "to": "quiet_company",
+    "reply": "There have been some evenings which I remember rather better than the work I was pursuing at the time. The curious thing is how little I can recollect of what was said."
+  }
+]

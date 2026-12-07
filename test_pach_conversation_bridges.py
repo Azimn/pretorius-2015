@@ -4,7 +4,7 @@ from pathlib import Path
 import unittest
 from pach import Individual
 from pach_private_life import PrivateLifeVisit
-from pach_conversation_graphs import GRAPHS,BRIDGES
+from pach_conversation_graphs import GRAPHS,BRIDGES,ASSOCIATIVE
 CASES=json.loads((Path(__file__).resolve().parent/"evaluation"/"bridge_cases.json").read_text(encoding="utf-8"))
 class BridgeTests(unittest.TestCase):
     def new(self):
@@ -82,6 +82,37 @@ class BridgeTests(unittest.TestCase):
         self.open(v,"clock_reliability")
         _,t=v.turn("She should have a choice.")
         self.assertNotIn("bridge_id",t)
+    def test_each_association_after_completion(self):
+        for row in ASSOCIATIVE:
+            with self.subTest(source=row["from"]):
+                v=self.new()
+                self.open(v,row["from"])
+                # Every scene has a literal or regex root repair cue. Use the
+                # first literal alternative, then acknowledge that repair.
+                cue=GRAPHS[row["from"]]["nodes"]["root"][0]["cue"]
+                if cue.startswith("(?:"):
+                    cue=cue[3:-1].split("|")[0]
+                _,t=v.turn(cue+".")
+                self.assertEqual(t.get("graph_act"),"misunderstand")
+                _,t=v.turn("I see what you mean.")
+                self.assertEqual(t.get("graph_node"),"closed")
+                r,t=v.turn("Interesting.")
+                self.assertEqual(t.get("bridge_id"),row["id"])
+                self.assertEqual(t.get("bridge_kind"),"associative")
+                self.assertEqual(v.graphs.active,(row["to"],"root"))
+                self.assertEqual(t["calls"],0)
+    def test_no_association_before_completion(self):
+        v=self.new()
+        self.open(v,"queen_house")
+        _,t=v.turn("Interesting.")
+        self.assertNotEqual(t.get("bridge_kind"),"associative")
+    def test_private_topic_not_associatively_reopened(self):
+        v=self.new()
+        self.open(v,"theodor_choice")
+        v.turn("You never cared for him.")
+        v.turn("I see what you mean.")
+        _,t=v.turn("Interesting.")
+        self.assertNotEqual(t.get("bridge_kind"),"associative")
     def test_three_new_graphs_have_local_paths(self):
         for source,q,reply in (("independence","Have you ever been too controlling?","Thank you for telling me."),
                                ("vanity_reflection","Do you need other people to admire you?","I see."),

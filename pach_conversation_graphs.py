@@ -24,6 +24,11 @@ assert len({p.pattern for p,_ in ENTRY})==len(ENTRY)
 BRIDGES=tuple((rx(r["cue"]),r) for r in json.loads((Path(__file__).resolve().parent/"authored"/"conversation_bridges.json").read_text(encoding="utf-8")))
 assert len({r["id"] for _,r in BRIDGES})==len(BRIDGES)
 assert all(r["from"] in GRAPHS and r["to"] in GRAPHS and r["from"]!=r["to"] and r["gate"]==GRAPHS[r["to"]]["gate"] and r["reply"] for _,r in BRIDGES)
+ASSOCIATIVE=tuple(json.loads((Path(__file__).resolve().parent/"authored"/"conversation_associative.json").read_text(encoding="utf-8")))
+assert len({r["id"] for r in ASSOCIATIVE})==len(ASSOCIATIVE)
+assert len({r["from"] for r in ASSOCIATIVE})==len(ASSOCIATIVE)
+assert all(r["from"] in GRAPHS and r["to"] in GRAPHS and not GRAPHS[r["from"]]["gate"] and not GRAPHS[r["to"]]["gate"] and r["reply"] for r in ASSOCIATIVE)
+ASSOCIATIVE_CUE=rx(r"(?:interesting|how interesting|that is interesting|that's interesting|indeed|quite|do go on|go on|what else comes to mind|does that remind you of anything)")
 # A source may be the actual current graph, a just-completed graph, or a
 # topic in the existing authored initiative/personal repertoire.
 TOPIC_SOURCE={
@@ -49,7 +54,7 @@ PRESS=rx(r"(?:i insist|admit it|tell me now|you owe me an answer|you must tell m
 FAREWELL=rx(r"(?:goodbye|good night|goodnight|i must be going|i should go|i ought to go|farewell|i must be off|i had better be going)")
 
 def inventory():
-    return {"graph_openings":len(GRAPHS),"graph_contextual_edges":sum(len(x) for x in EDGES.values()),"graph_resume_lines":sum(not g["gate"] for g in GRAPHS.values()),"graph_semantic_bridges":len(BRIDGES)}
+    return {"graph_openings":len(GRAPHS),"graph_contextual_edges":sum(len(x) for x in EDGES.values()),"graph_resume_lines":sum(not g["gate"] for g in GRAPHS.values()),"graph_semantic_bridges":len(BRIDGES),"graph_associative_transitions":len(ASSOCIATIVE)}
 
 @dataclass(frozen=True)
 class Bookmark:
@@ -97,7 +102,7 @@ class ConversationGraphs:
         v._quiet_available=False
         v._used_followups.clear()
         r,t=v._emit(raw,line,None,"stateful conversation graph",start)
-        self.last_spoken=(g["id"],len(v.history)) if g and act not in {"closed","pressure","paused"} else None
+        self.last_spoken=(g["id"],len(v.history),act,node) if g and act not in {"closed","pressure","paused","declined"} else None
         t.update(route="conversation_graph",graph_act=act,graph_node=node,
                  retrieved=["graph:"+g["id"]+":"+act] if g else [],
                  suspended_threads=len(self.suspended),covered=[0],unhandled=[])
@@ -107,7 +112,7 @@ class ConversationGraphs:
         if self.active:
             source,node=self.active
         elif self.last_spoken and self.last_spoken[1]==now:
-            source,node=self.last_spoken[0],"completed"
+            source,node=self.last_spoken[0],"completed_revelation" if self.last_spoken[2] in {"revelation_follow","acknowledged"} else "completed"
         elif v.initiative.active:
             source,node=TOPIC_SOURCE.get(v.initiative.active["topic"]),"initiative"
         elif previous:
@@ -116,9 +121,13 @@ class ConversationGraphs:
             source,node=ARCHIVE_SOURCE.get(v.archive_recall.active),"archive"
         if not source or GRAPHS[source]["topic"] in v._blocked:
             return None
-        if GRAPHS[source]["gate"] and v.trust<GRAPHS[source]["gate"]:
+        if GRAPHS[source]["gate"] and (v.trust<GRAPHS[source]["gate"] or (node=="personal" and depth<1)):
             return None
         hits=[r for p,r in BRIDGES if r["from"]==source and r["id"] not in self.used_bridges and p.fullmatch(body)]
+        # The Doctor contributes an association after a genuine completed
+        # public scene, not merely after an unrelated acknowledgment.
+        if not hits and node in {"completed","completed_revelation"} and self.last_spoken and self.last_spoken[3]=="closed" and ASSOCIATIVE_CUE.fullmatch(body):
+            hits=[r for r in ASSOCIATIVE if r["from"]==source and r["id"] not in self.used_bridges]
         if len(hits)!=1:
             return None
         row=hits[0]
@@ -129,7 +138,7 @@ class ConversationGraphs:
         # after earned trust AND an elaborated related thread. No private
         # fact is volunteered from a public root or an unrelated remark.
         if target["gate"]:
-            related=(source=="affection_reflection" and node in {"revelation_after","reveal_deep","completed"}) or (source=="press_pride" and node in {"revelation_after","reveal_deep","completed"})
+            related=(source=="affection_reflection" and node in {"revelation_after","reveal_deep","completed_revelation"}) or (source=="press_pride" and node in {"revelation_after","reveal_deep","completed_revelation"})
             if v.trust<target["gate"] or not related:
                 self.used_bridges.add(row["id"])
                 self.pause(now)
@@ -140,7 +149,7 @@ class ConversationGraphs:
         self.active=(target["id"],"root")
         self.ever=True
         r,t=self.emit(v,raw,target,"bridge",row["reply"],start,"root")
-        t.update(bridge_id=row["id"],bridge_from=source,bridge_to=target["id"])
+        t.update(bridge_id=row["id"],bridge_from=source,bridge_to=target["id"],bridge_kind="associative" if row["id"].startswith("assoc") else "semantic")
         return r,t
 
     def handle(self,v,raw,body,previous,depth,start,bank):
