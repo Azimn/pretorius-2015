@@ -42,7 +42,9 @@ class SocialIntentTests(unittest.TestCase):
                     self.assertIsNotNone(alternate)
                     self.assertNotEqual(hit[2], alternate[2])
                     seen.add(key)
-        self.assertEqual({x.key for x in INTENTS} - {"social_reading_answer"}, seen)
+        from test_consolidated_transfer import CASES as TRANSFER_CASES
+        self.assertEqual({x.key for x in INTENTS} - {"social_reading_answer"},
+                         seen | {key for _, _, key in TRANSFER_CASES})
 
     def test_actual_question_grounding(self):
         for raw in ("Chiefly poetry.", "Mostly fiction, although I also like history."):
