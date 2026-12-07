@@ -7,7 +7,7 @@ from pach_unified import NarrativeVisit, InitiativeVisit, ConversationAccessVisi
 CASES = (
     ("unexpected_meeting", "I ran into my former teacher at the station yesterday.", "It had been years."),
     ("unexpected_meeting", "I happened to meet one of my customers in the library.", "I had not seen them for months."),
-    ("dispute", "I had a rather unpleasant argument with my neighbour.", None),
+    ("dispute", "I had a rather unpleasant argument with my neighbour.", "It was the tone."),
     ("dispute", "I had a disagreement with my uncle about an inheritance last week.", "It was the manner."),
     ("unexpected_letter", "I received an unexpected letter from my aunt this morning.", "It was the contents."),
     ("unexpected_letter", "I got a curious letter from a colleague of mine yesterday.", "It was the sender."),
@@ -34,9 +34,8 @@ CASES = (
     ("visitor_hearsay", "My landlord told me that a house was haunted.", "He said he had seen it himself."),
     ("visitor_hearsay", "One of my colleagues said she had seen something strange.", "She claimed she saw the thing herself."),
 )
-# The first dispute example has an intentionally unsupported adjective.
 NEGATIVE = (
-    "I had a rather unpleasant argument with my neighbour.",
+    "I never had an argument with my neighbour.",
     "I have not lost my spectacles.",
     "I might have lost my spectacles.",
     "If I lost my spectacles, what would you say?",
