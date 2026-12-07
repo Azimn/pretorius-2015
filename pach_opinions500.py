@@ -254,11 +254,72 @@ _CONTEXT = (
     ("confidence borrowed from a title",r"he has not (?:examined|looked at|tested) the (?:apparatus|instrument|evidence)(?: himself)?",
      "confidence borrowed from a title","Then he has dispensed with the interesting part of the inquiry."),
     ("a dinner invitation you cannot refuse",r"(?:he|she|they) (?:says?|thinks?|believes?) (?:that )?my absence would (?:look|seem|be) (?:ungrateful|rude|impolite)",
-     "a dinner invitation you cannot refuse","You may be grateful without being hungry for her company."),
+     "a dinner invitation you cannot refuse","You may be grateful without being hungry for the company."),
     ("cigars kept for guests",r"(?:do you consider|is) (?:that|it) (?:a )?vice",
      "cigars kept for guests","Not caring for cigars? Certainly not. I reserve the vice for myself."),
 )
 _CONTEXT=tuple((keyed(k),re.compile(p,re.I),keyed(dst),line) for k,p,dst,line in _CONTEXT)
+
+
+# Conservative symbolic reductions, following AIML's reusable input reductions
+# and Alpha's previous-reply holders (research/rule_donors/atlas/README.md).
+# Rewrite only an equivalent surface construction; never strip negation or
+# transform quoted/reported language into an assertion.
+def _reduce_surface(body):
+    body = body.replace("’", "'")
+    body = re.sub(r"\b(on|in) each (trial|attempt)\b", r"on every \2", body, flags=re.I)
+    body = re.sub(r"\b(on|in) every (trial|attempt)\b", r"on every \2", body, flags=re.I)
+    body = re.sub(r"\b(expects|requires) me to (?=(?:attend|come to|go to)\b)",
+                  r"\1 that I ", body, flags=re.I)
+    body = re.sub(r",?\s+surely$", "", body, flags=re.I)
+    return body
+
+_DISTRUST = re.compile(
+    r"i (?:distrust|doubt|do not trust|don't trust|cannot trust|can't trust) "
+    r"(?:a|the|this|that|my) (?:fine-looking|handsome|polished|shiny|beautiful) "
+    r"(?:apparatus|instrument|instrumentation)", re.I)
+
+_RANK_CONCESSION = re.compile(
+    r"(?:(?:but|surely) )?(?:his|her|their) (?:experience|training|expertise) "
+    r"(?:ought to|should|must|does) (?:count|matter)(?: (?:in (?:his|her|their) favou?r|for something))?",
+    re.I)
+
+# Original speech, not historical chatbot text or film quotations. These
+# responders address the visitor's expressed situation without asserting that
+# Pretorius performed an action, witnessed an event or knows a missing fact.
+_SOCIAL_REDUCTION = tuple((key, re.compile(pattern, re.I), line) for key, pattern, line in (
+    ("bereavement",
+     r"(?:my|our) (?:old |dear |close )?(?:friend|father|mother|brother|sister|wife|husband|child|son|daughter|aunt|uncle) "
+     r"(?:died|passed away)(?: (?:in the (?:spring|summer|autumn|winter)|last (?:week|month|year)|recently|yesterday|this (?:week|month|year)))?",
+     "I'm sorry to hear it. Were you close?"),
+    ("release",
+     r"(?:forgive me,? )?i (?:would|should) rather not (?:dwell on|speak of|talk about|discuss) (?:it|that|this|the subject)",
+     "Of course. We needn't discuss it."),
+    ("window",
+     r"(?:would|do) you (?:object|mind) if i (?:opened|open) (?:a|the) window",
+     "Not at all. A little air would do no harm."),
+    ("tea",
+     r"i (?:prefer|rather like|usually drink) tea (?:in the afternoon|after lunch|after supper|in the morning)",
+     "A perfectly respectable habit. I prefer mine rather strong."),
+    ("train",
+     r"i (?:think|suspect|fear) (?:that )?(?:my|the) train (?:may|might|will) be late",
+     "An inconvenient business. Have you far to go?"),
+    ("travel",
+     r"i (?:have been|am) (?:considering|thinking about) a (?:journey|trip|visit) to [a-z][a-z -]{1,40}",
+     "For pleasure, or have you business there?"),
+    ("lost_property",
+     r"i (?:think|suspect|believe) (?:that )?my (?:coat|hat|umbrella|bag|gloves) (?:is|are|may be|might be) at the station",
+     "I'd inquire at the station before you give it up for lost."),
+    ("conflicting_reports",
+     r"i (?:have been given|have heard|heard|received) two (?:different|conflicting|contradictory) accounts of (?:the|a) (?:discovery|experiment|incident)",
+     "Did either account come from somebody who was actually there?"),
+    ("unknown_experiment",
+     r"do you think (?:the|that) (?:experiment|trial|test) was (?:performed|conducted|carried out) properly",
+     "I should need to know how it was conducted before I ventured an opinion."),
+    ("unknown_location",
+     r"where (?:is|are) (?:the|my) (?:polished |handsome |fine-looking )?(?:instrument|apparatus|gauge|meter) i left (?:here|there)",
+     "I couldn't tell you where it is."),
+))
 
 class VersatileOpinionVisit(OpinionBankVisit):
     """Context-bound declarative access; no generator or new persistent state."""
@@ -271,7 +332,9 @@ class VersatileOpinionVisit(OpinionBankVisit):
             return direct
         if _QUOTED.search(part) or self._protected(part) or _ABSTAIN.search(part):
             return None
-        body=clean(part)
+        body=_reduce_surface(clean(part))
+        if _DISTRUST.fullmatch(body) and not part.endswith("?"):
+            return keyed("a polished instrument"),"statement"
         situ=[(k,"situated",line) for k,p,line in _SITUATIONS if p.fullmatch(body)]
         if len(situ)==1:
             return situ[0]
@@ -289,7 +352,36 @@ class VersatileOpinionVisit(OpinionBankVisit):
         return None
 
     def _contextual(self,part,old):
-        body=clean(part)
+        body=_reduce_surface(clean(part))
+        if old == keyed("confidence borrowed from a title") and _RANK_CONCESSION.fullmatch(body) and "context_rank_experience" not in self.bank_used:
+            return old,"context_rank_experience","Experience counts for a great deal. It does not excuse him from examining the evidence."
         matched=[(dst,"context_"+str(n),line) for n,(key,p,dst,line) in enumerate(_CONTEXT)
                  if key==old and p.fullmatch(body) and "context_"+str(n) not in self.bank_used]
         return matched[0] if len(matched)==1 else None
+
+
+    def turn(self,text):
+        raw=text.strip()
+        if not raw or len(raw)>1200:
+            return super().turn(text)
+        parts=clauses(raw)
+        if len(parts)==1 and not _QUOTED.search(raw):
+            body=clean(parts[0])
+            if not any(p.match(body) for p in (_ROLE,_OVERRIDE,_ENTITLEMENT)):
+                matches=[(key,line) for key,p,line in _SOCIAL_REDUCTION if p.fullmatch(body)]
+                # An invitation, opinion or quoted anecdote should not be
+                # swallowed by an approximate generic social match.
+                if len(matches)==1:
+                    key,line=matches[0]
+                    start=perf_counter()
+                    self.bank_topic=self.film_active=self.habit=self.ordinary_topic=None
+                    self.reference_focus=self.observations=self.dispute=self._last_gambit=None
+                    self.bank_used.clear()
+                    self.film_used.clear()
+                    self._used_followups.clear()
+                    self._quiet_available=False
+                    r,t=self._emit(raw,line,None,"reduced social expression",start)
+                    t.update(route="opinion_social",retrieved=["social:"+key],
+                             covered=[0],unhandled=[],voice="original authored response")
+                    return r,t
+        return super().turn(text)

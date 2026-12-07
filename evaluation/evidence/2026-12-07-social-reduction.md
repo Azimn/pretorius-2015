@@ -1,0 +1,7 @@
+# Conversational reduction correction (2026-12-07)
+
+Baseline: 2b9e4ad8777adcf14202a430e4b79c1d2c73ef85; [executed comparison](https://github.com/Azimn/pretorius-2015/actions/runs/47750671931). The 36-turn author-aware transfer cohort had 20 generic repairs in VersatileOpinionVisit and 33 in OpinionBankVisit, with zero model calls; 258 unit tests passed. These are CI observations, not independent human scores.
+
+Observed failures: equivalent repeated measurements, indirect invitations, experience as a concession to rank, distrust of a polished instrument, bereavement, explicit privacy, a request to open a window, tea preference, conflicting witness reports, unknown apparatus location, travel and train talk. These had devolved into generic clarification. Reuse bounded AIML-style reductions and topic-bound previous-reply holders described in research/rule_donors/atlas/README.md. No donor speech copied. No new opinions added.
+
+This correction is development-set driven; tests added here are not independent. Prior 36-turn file is unchanged and may be rerun as a regression comparison, not a qualification holdout. Original OpinionBankVisit remains available. Social responses deliberately do not assert any physical action, observed event or missing location. Current social route clears active subject state rather than implementing interrupted-topic recovery; that remains a Phase II task. The new code has not been executed at authoring time; compare CI transcripts before promotion. No phase gate claimed.
