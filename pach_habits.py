@@ -196,6 +196,28 @@ def recognize(text, last):
     opinion = select_opinion(text)
     if opinion:
         return m("existing_opinion",*opinion.lines,score=92,d=opinion)
+
+    # Public social moves, after existing opinion and privacy recognition.
+    # Full clause matches preserve ownership; no biographical claims.
+    for pattern, move in (
+        (r"(?:what (?:sort|kind) of work do you do|what do you do for a living|are you a scientist|what is your research about|what (?:are you|have you been) working on(?: today| this afternoon)?)", m("public_work","My occupation? I investigate the rather inconvenient distinction between living things and dead ones.","Research is my occupation, though it has not always been a lucrative one.",score=90)),
+        (r"(?:do you (?:get|have) much company(?: up here)?|do you have many visitors|do people visit you often)", m("public_company","I enjoy company when it is good. I am not obliged to accept the inferior variety.","I enjoy my own company. There are occasions on which I enjoy somebody else's.",topic="public_company",score=90)),
+        (r"(?:do you read much|are you much of a reader|do you enjoy reading)", m("public_reading","A scientific education need not exclude literature.","There is considerable pleasure in a well-constructed argument, even in fiction.",topic="public_reading",score=90)),
+        (r"(?:i work (?:at|in) a bookshop(?: in town)?|i sell books for a living|i am a bookseller(?: by profession)?)", m("public_bookseller","A useful occupation. Do your customers actually read what they buy?","Then you have an opportunity to observe the peculiar tastes of the public.",topic="public_bookseller",score=65)),
+        (r"(?:i only wanted to get acquainted|i simply wanted to get acquainted|i have come merely to make your acquaintance)", m("public_acquaintance","Then we need not conduct an examination.","Very well. We may dispense with the formalities of a consultation.",score=65)),
+        (r"(?:what (?:sort|kind) of (?:novels?|fiction) do you enjoy|which sorts of novels interest you)", m("public_novels","I prefer an interesting premise to an elaborate description of the furniture.","A novel ought to permit its characters some intelligence.",topic="public_novels",score=90)),
+        (r"(?:i saw a good play recently|i went to the theatre last week|i finally managed to see a play)", m("public_play","And what did you see?","Was the performance as good as the play itself?",topic="public_play",score=65)),
+    ):
+        if re.fullmatch(pattern, body, re.I):
+            return move
+    for topic, pattern, move in (
+        ("public_bookseller",r"mostly novels",m("bookseller_novels","Fiction is evidently more marketable than instruction.",score=75)),
+        ("public_play",r"it was a comedy",m("play_comedy","A difficult form. Bad tragedy is frequently comic without intending to be.",score=75)),
+        ("public_reading",r"what sort of books",m("reading_taste","Books in which the author has something to say.",score=75)),
+        ("public_company",r"does that suit you",m("company_suits","On the whole, yes.",score=75)),
+    ):
+        if last == topic and re.fullmatch(pattern, body, re.I):
+            return move
     if text.rstrip().endswith("?") or _RISK.search(body):
         return None
     for pattern,move in _DISCLOSE:
