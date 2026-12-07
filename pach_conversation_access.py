@@ -157,6 +157,9 @@ class ConversationAccessMixin:
             self.access_focus = None
             # Do not infer focus from refusal, coercion or quoted speech.
             if not inspect_identity(raw) and not _QUOTED.search(raw):
+                if any(s.startswith('private:comedy:') for s in trace.get('retrieved', [])):
+                    self.access_focus = 'humour'
+                    return reply, trace
                 for topic, pattern in FOCUS:
                     if pattern.search(reply):
                         self.access_focus = topic
