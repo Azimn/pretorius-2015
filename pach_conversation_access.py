@@ -102,6 +102,11 @@ _SELF_CONTAINED = {
     "journey_bad": re.compile(r"the journey was (?:rather |quite |very )?(?:unpleasant|long|rough|tiring|cold)"),
     "journey_good": re.compile(r"the journey was (?:rather |quite |very )?(?:pleasant|agreeable|easy|uneventful)"),
     "play_instrument": re.compile(r"i (?:play|used to play|am learning to play) (?:the )?(?:piano|violin|cello|flute|organ|clarinet|guitar)"),
+    "science_repeat": re.compile(r"(?:why (?:repeat|replicate) an experiment|is one successful experiment enough|what if nobody else can repeat it)"),
+    "science_accident": re.compile(r"(?:can accidents lead to (?:discoveries|discovery)|do you believe in accidental discoveries|what about chance in science)"),
+    "science_notebook": re.compile(r"(?:do you (?:keep|write in) (?:a notebook|a journal|laboratory notes)|why keep notes|what do you put in your notebook)"),
+    "science_patience": re.compile(r"(?:does science require patience)"),
+    "science_boredom": re.compile(r"(?:is laboratory work boring|do you (?:ever )?get bored (?:with your work|in the laboratory)|does your work become tedious)"),
     "shop": re.compile(r"i (?:sell|deal in|trade in|specialise in|specialize in) (?:old |secondhand |second-hand |rare |antiquarian )?books"),
 }
 def choose(raw, topic, recent):
