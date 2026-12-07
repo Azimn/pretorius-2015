@@ -84,6 +84,7 @@ FOCUS = (
     ("garden", re.compile(r"\b(?:flowers|plants|garden|roses)\b", re.I)),
     ("journey", re.compile(r"\b(?:journey|walked far|road)\b", re.I)),
     ("grief", re.compile(r"\b(?:death|bereavement|loss of your|sorry to hear of your loss)\b", re.I)),
+    ("life", re.compile(r"\b(?:life|living thing|organism|creature|alive)\b", re.I)),
     ("science", re.compile(r"\b(?:experiment|apparatus|instruments)\b", re.I)),
 )
 
@@ -94,6 +95,14 @@ COMPANY_CLARIFY = FOLLOW[-1]
 OPEN += EXTRA_OPEN
 FOLLOW += EXTRA_FOLLOW
 
+# Explicit statements carry their own referent even when a previous
+# authored answer did not preserve the corresponding topic.
+_SELF_CONTAINED = {
+    "journey_bad": re.compile(r"the journey was (?:rather |quite |very )?(?:unpleasant|long|rough|tiring|cold)"),
+    "journey_good": re.compile(r"the journey was (?:rather |quite |very )?(?:pleasant|agreeable|easy|uneventful)"),
+    "play_instrument": re.compile(r"i (?:play|used to play|am learning to play) (?:the )?(?:piano|violin|cello|flute|organ|clarinet|guitar)"),
+    "shop": re.compile(r"i (?:sell|deal in|trade in|specialise in|specialize in) (?:old |secondhand |second-hand |rare |antiquarian )?books"),
+}
 def choose(raw, topic, recent):
     if _QUOTED.search(raw) or inspect_identity(raw):
         return None
@@ -102,6 +111,9 @@ def choose(raw, topic, recent):
     candidates = [r for r in FOLLOW if PREVIOUS.get(r[0], r[1]) == topic and r[2].fullmatch(body)]
     if not candidates:
         candidates = [r for r in OPEN if r[2].fullmatch(body)]
+    if not candidates:
+        candidates = [r for r in FOLLOW if r[0] in _SELF_CONTAINED and
+                      _SELF_CONTAINED[r[0]].fullmatch(body) and r[2].fullmatch(body)]
     if len(candidates) != 1:
         return None
     key, target, _, lines = candidates[0]
@@ -137,6 +149,7 @@ class ConversationAccessMixin:
         raw = text.strip()
         old = self.access_focus
         previous_reply = self.history[-1][1] if self.history else ""
+        previous_input = self.history[-1][0] if self.history else ""
         reply, trace = super().turn(text)
         if trace.get("route") != "repair" or trace.get("calls") != 0:
             self.access_repairs = 0
@@ -153,6 +166,14 @@ class ConversationAccessMixin:
             return reply, trace
         recent = {spoken for _, spoken in self.history[-7:-1]}
         hit = choose(raw, old, recent)
+        # The sugar question may follow an actual accepted offer whose
+        # spoken answer omits the noun tea. Never reopen a refused offer.
+        if hit is None and old in (None, "tea") and re.fullmatch(r"do you take (?:milk|sugar)(?: in it)?", normal(raw)):
+            offered = any(r[0] == "tea" and r[2].fullmatch(normal(previous_input)) for r in OPEN)
+            accepted = re.search(r"\b(?:yes|thank you|if you please|agreeable|a little)\b", previous_reply, re.I)
+            refused = re.search(r"\b(?:no|not now|no thank you|rather not|don't|do not|decline)\b", previous_reply, re.I)
+            if offered and accepted and not refused:
+                hit = choose(raw, "tea", recent)
         # A clarification can follow an earlier unhandled company question,
         # but only its own fully specified wording is sufficient to reopen it.
         if hit is None and not _QUOTED.search(raw) and not inspect_identity(raw):
