@@ -145,6 +145,9 @@ def resolve(raw, previous="", focus=None, previous_card=None):
                else "challenge" if re.fullmatch(r"(?:i am not persuaded|i'm not persuaded|i cannot agree with that conclusion|i find that difficult to accept)", surface(raw)) else None)
         if act and (previous_card, act) in REJOINDERS:
             return (Hit("opinion_" + act, REJOINDERS[(previous_card, act)], card=previous_card, act=act),)
+    relation = relational_report(raw, previous, focus)
+    if relation:
+        return relation
     parts = clauses(raw)
     if not 1 <= len(parts) <= 2:
         return None
@@ -250,3 +253,55 @@ def domain_follow(raw, previous, focus):
 
 def domain_report(raw, previous, focus):
     return domain_follow(raw,previous,focus) or domain_open(raw)
+
+# Cross-domain relational grammar. Parse the evidence relation independently
+# of the topic and keep reported claims separate from observed facts.
+_NOUN = r"(?:[a-z][a-z'-]{0,23} ){0,3}[a-z][a-z'-]{0,23}"
+_EVIDENCE = re.compile(r"(?:to be clear[, ]+)?(?:the )?only evidence i have is (?:a|the) (?P<medium>picture|photograph|drawing|letter|note|account|report|statement)(?: (?:he|she|they|someone|a stranger) (?:sent|gave|showed|told) me)?(?:,? not (?:a|an) (?:demonstration|observation|experiment|test))?")
+_PHOTO = re.compile(r"(?:the|a) (?P<medium>photograph|picture|drawing|image) (?:shows|depicts) (?:a|an|the) (?P<object>"+_NOUN+r")")
+_PROOF = re.compile(r"(?:what (?:sort|kind) of (?:proof|evidence) would (?:establish|show|prove)|how would you (?:establish|prove|test|verify)) what (?:the|that) (?P<object>"+_NOUN+r") does")
+_COMPARE = re.compile(r"(?:i|we) (?P<verb>printed|tested|tried|used|placed|put|measured|weighed) (?:the )?same (?P<object>"+_NOUN+r"?) (?:side by side )?(?:on|in|with|under) two (?:sorts|kinds|types) of (?P<condition>"+_NOUN+r")")
+_DIFFERENT = re.compile(r"(?:only (?:the|one) (?P<variant>"+_NOUN+r") (?:looked|appeared|became|turned) (?P<attribute>"+_NOUN+r")|(?:the|one) (?P<other>"+_NOUN+r") (?:worked|failed|changed|reacted) (?:but|while) (?:the|one) (?:other|second) (?:did not|didn't))")
+_SOURCE = re.compile(r"(?:i (?:only |merely )?(?:heard|learned|read) (?:that|of) .+? (?:from|in) (?:a|an|my|the) (?P<source>friend|colleague|neighbou?r|letter|newspaper|book|report)|(?:a|my|the) (?P<person>friend|colleague|neighbou?r|witness|customer|visitor|acquaintance) (?:said|claimed|told me) (?:that )?(?P<claim>there (?:was|is) .{1,80}|(?:he|she|they) (?:saw|heard|noticed) .{1,80}))")
+_FIRSTHAND = re.compile(r"(?:i (?:saw|heard|observed|noticed) (?:it|that) myself|yes[, ]+i (?:saw|heard|observed|noticed) (?:it|that) myself)")
+_SECONDHAND = re.compile(r"(?:no[, ]+)?i (?:did not|didn't) (?:see|hear|observe) (?:it|that) myself|(?:he|she|they) (?:only |merely )?told me (?:about it|that)")
+
+def comparable_condition(condition, variant):
+    # The outcome must name the varied medium, not an unrelated object.
+    a, b = condition.split()[-1], variant.split()[-1]
+    return a == b or {a, b} <= {"paper", "sheet", "sheets"} or a.rstrip("s") == b.rstrip("s")
+
+def relational_report(raw, previous, focus):
+    if not safe(raw):
+        return None
+    parts=clauses(raw)
+    if len(parts)==2:
+        a,b=(surface(p) for p in parts)
+        image, proof=_PHOTO.fullmatch(a), _PROOF.fullmatch(b)
+        if image and proof and parts[1].endswith('?') and image['object']==proof['object']:
+            line="A picture tells us how the thing appears, not what it does. I should like to see it operating under conditions that can be repeated."
+            return (Hit('evidence_function',line,Focus('evidence',image['object'],line,'proof'),act='question'),)
+        compare, result=_COMPARE.fullmatch(a),_DIFFERENT.fullmatch(b)
+        if compare and result and comparable_condition(compare['condition'], result['variant'] or result['other']) and not any(p.endswith('?') for p in parts):
+            line="That comparison is worth preserving. You kept one thing the same and obtained a difference. Can you repeat it under the same conditions?"
+            return (Hit('comparative_observation',line,Focus('comparison',compare['object'].removesuffix(" side by side"),line,'repeat')),)
+        return None
+    if len(parts)!=1 or raw.rstrip().endswith('?'):
+        return None
+    body=surface(raw)
+    if focus and focus.spoken==previous and focus.family=='reported_claim':
+        if _FIRSTHAND.fullmatch(body):
+            line="Then distinguish what you actually observed from what you concluded about it. They are not necessarily the same thing."
+            return (Hit('source_firsthand',line,Focus('reported_claim',focus.subject,line,'observed')),)
+        if _SECONDHAND.fullmatch(body):
+            line="Then we have a report, not an observation of our own. I should prefer to hear from the witness."
+            return (Hit('source_secondhand',line,Focus('reported_claim',focus.subject,line,'hearsay')),)
+    evidence=_EVIDENCE.fullmatch(body)
+    if evidence:
+        line="A piece of evidence, certainly. But the medium is not the event itself. What would verify it independently?"
+        return (Hit('evidence_medium',line,Focus('evidence',evidence['medium'],line,'limited')),)
+    source=_SOURCE.fullmatch(body)
+    if source:
+        line="An interesting report. Did you observe it yourself, or are you relying on that account?"
+        return (Hit('source_report',line,Focus('reported_claim',source['source'] or source['person'],line,'provenance')),)
+    return None
