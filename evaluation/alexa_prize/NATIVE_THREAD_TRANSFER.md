@@ -1,0 +1,7 @@
+# Native continuity transfer from the Emora experiments
+
+PR18, run 48102249333: 500/500 opinion labels, zero wrong subjects; 20/20 group target responses; 28/28 new diagnostic transitions, 18/18 intended authored responses vs native 10/18. The broader 84-turn exploratory corpus had 71 Emora abstentions versus 56 native repairs. Standalone replacement is not justified.
+
+This change transfers the demonstrated thread-retention behavior to the native runtime, without a new dependency. The existing complete native route always runs first. Only an actual zero-call repair can be replaced; state is anchored to exact public authored speech and its retrieval trace. Public gate-zero recollections only; protected, blocked, compound, quoted and coercive turns cannot license a continuation. A recognized native drink-request interruption parks the precise public thread. Explicit release or unrelated speech clears it. The next unused authored argument/detail can answer an explicit continuation or resumption, not an arbitrary pronoun. No new beliefs or memories.
+
+A native feature switch permits same-revision paired comparison. Default enabled in this candidate; CI must pass before merging. Replays use prior 44-turn and 28-turn diagnostic sets and 84 exploratory turns. Target retrieval is a diagnostic, not human conversational quality. A full 100-visitor replay and independent interactive evaluation remain required. This is original implementation of the demonstrated behavior, not copied upstream source. The actual Emora comparator stays available separately.

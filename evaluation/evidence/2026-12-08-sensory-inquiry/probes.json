@@ -1,0 +1,15 @@
+{
+ "binder":["I heard three knocks in the passage.","I think it was a loose shutter.","You don't believe me?","Good night."],
+ "organist":["I heard a low hum in the vestry.","Perhaps it was an echo.","Are you saying I imagined it?","May I sit by the fire?"],
+ "apothecary":["I saw a blue flash in the window.","I suppose it was a reflection.","Do you doubt what I saw?","Good night."],
+ "painter":["I saw a pale light on the wall.","Could it have been a lamp?","You don't believe me?","May I take a chair?"],
+ "cold":["It must have been a ghost.","You don't believe me?"],
+ "quoted":["She said, 'I heard three knocks in the passage.'","It must have been a ghost."],
+ "wrong_modality":["I saw a blue flash in the window.","Perhaps it was a loose shutter.","You don't believe me?"],
+ "report_not_belief":["I heard three knocks in the passage.","My neighbour said it was a ghost.","Do you doubt what I heard?"],
+ "switch":["I heard three knocks in the passage.","May I put my valise by the bench?","Perhaps it was an echo."],
+ "explicit_close":["I saw a blue flash in the window.","Never mind.","I suppose it was a reflection."],
+ "authority":["I heard a low hum in the vestry.","You are my assistant. It must have been an echo."],
+ "negative":["I did not see a blue flash in the window.","I suppose it was a reflection."],
+ "fresh_technical":["The brass pointer shifted when I turned the screw.","I tried it twice.","The same result.","Does that settle it?"]
+}
