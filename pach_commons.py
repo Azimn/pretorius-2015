@@ -93,3 +93,74 @@ def resumed_topic(raw, parked, bank, key):
         return None
     subject = key(m["subject"])
     return subject if subject in parked and subject in bank else None
+
+
+# Question types describe the last actual spoken question. A question is not
+# licensed by a topic label, and a bare acknowledgement is not a WH answer.
+from dataclasses import dataclass
+
+@dataclass(frozen=True)
+class SpokenQuestion:
+    text: str
+    kind: str
+
+def spoken_question(speech):
+    pieces = re.findall(r"[^.!?]+\?", speech or "")
+    if not pieces:
+        return None
+    question = pieces[-1].strip()
+    body = surface(question)
+    body = re.sub(r"^(?:well|now|tell me|pray|then)[, ]+", "", body)
+    if re.match(r"^(?:what|who|whom|whose|which|where|when|why|how)\b", body):
+        kind = "open"
+    elif re.match(r"^(?:do|does|did|is|are|am|was|were|have|has|had|can|could|would|will|shall|should|must|may)\b", body):
+        kind = "alternative" if re.search(r"\bor\b", body) else "polar"
+    else:
+        kind = "unknown"
+    return SpokenQuestion(question, kind)
+
+_BARE_ACK = re.compile(r"(?:yes|no|yeah|nope|quite|indeed|right|sure|of course|i see|mm+|hmm+)")
+_CLARIFY = re.compile(r"(?:pardon(?: me)?|come again|what do you mean|i (?:don't|do not) understand|i (?:didn't|did not) catch that|(?:could|can|would) you repeat (?:that|the question))")
+_RELEASE = re.compile(r"(?:please )?(?:stop (?:asking(?: me questions)?|talking|speaking)|no more questions|be quiet|drop (?:it|the subject)|leave (?:it|the subject) alone)")
+_DEPART = re.compile(r"(?:(?:well|anyway)[, ]+)?(?:i (?:must|have to|need to|ought to|should) (?:probably |perhaps )?(?:go|get going|be going|head home|take my leave|leave now)|goodbye|good night|farewell)")
+
+def turn_signal(raw):
+    body = surface(raw)
+    if _CLARIFY.fullmatch(body):
+        return "clarify"
+    if _RELEASE.fullmatch(body):
+        return "release"
+    if _DEPART.fullmatch(body):
+        return "depart"
+    if not raw.rstrip().endswith("?") and _BARE_ACK.fullmatch(body):
+        return "ack"
+    return None
+
+def question_relation(raw, question):
+    if question is None:
+        return "none"
+    signal = turn_signal(raw)
+    if signal in {"release", "depart", "clarify"}:
+        return signal
+    if signal == "ack":
+        return "candidate_polar" if question.kind == "polar" else "insufficient"
+    if raw.rstrip().endswith("?"):
+        return "new_question"
+    return "unclassified"
+
+def clarify_public_question(raw, previous_reply, old_focus, recent):
+    # Only repeat the question from a recognized public conversational
+    # family. Do not echo arbitrary private speech or visitor-provided text.
+    if turn_signal(raw) != "clarify" or old_focus not in {"books", "science", "company", "journey"}:
+        return None
+    question = spoken_question(previous_reply)
+    if not question:
+        return None
+    allowed = {line for _, topic, _, lines in _OPEN if topic == old_focus for line in lines}
+    allowed.update(line for _, topic, _, _, lines in _FOLLOW if topic == old_focus for line in lines)
+    if previous_reply not in allowed:
+        return None
+    line = "I asked you this: " + question.text
+    if line in recent:
+        return None
+    return ("clarify_question", old_focus, line)
