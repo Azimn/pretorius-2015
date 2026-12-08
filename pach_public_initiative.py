@@ -167,6 +167,35 @@ def thread_rejoinder(raw, key, prior):
             return line
     return None
 
+
+# A callback requires an actual earlier public contribution and an explicit
+# bridge in the current visitor turn. No inferred memories or private facts.
+_CALLBACKS = (
+    ("painting", "A man may arrange his expression for the painter. He cannot always arrange his character.",
+     r"(?:can (?:an|a) instrument (?:be misleading|deceive us)|can scientific instruments deceive us|can a measurement be misleading)",
+     "That brings me back to portraits. An instrument can flatter its owner almost as effectively as a painter, if he only reads the figures he likes."),
+    ("theatre", "An audience can mistake conviction for evidence. So can a committee of learned men.",
+     r"(?:does popularity prove anything|is popularity evidence|does a popular theory have to be true)",
+     "Remember our discussion of the theatre? Applause establishes that a performance was successful, not that its propositions were true."),
+    ("natural_history", "Consider the sponge. It has very little of what the ordinary man would call an animal's equipment, yet it contrives to live.",
+     r"(?:must an animal have a nervous system|does every animal need nerves|are nerves essential to animal life)",
+     "Consider our sponge again. It is a useful reminder that the requirements of one animal need not be the requirements of another."),
+)
+_CALLBACKS = tuple((k,p,re.compile(rx,re.I),line) for k,p,rx,line in _CALLBACKS)
+
+def public_callback(raw, history, declined):
+    if _QUOTED.search(raw) or len(clauses(raw)) != 1 or len(history)<4:
+        return None
+    body=clean(raw.replace("’","'"))
+    # history includes the current parent answer; exclude it and the last
+    # two completed turns, so this is a return rather than a rejoinder.
+    older={line for _,line in history[:-3]}
+    spoken={line for _,line in history[:-1]}
+    for key,prior,rx,line in _CALLBACKS:
+        if key not in declined and prior in older and line not in spoken and rx.fullmatch(body):
+            return key,line
+    return None
+
 class PublicInitiativeMixin:
     def __init__(self,*args,**kwargs):
         super().__init__(*args,**kwargs)
@@ -201,7 +230,14 @@ class PublicInitiativeMixin:
                                       self._initiative_used | self._gambits_used | self._declined,
                                       n-self._initiative_last)
         if move is None:
-            return reply,trace
+            callback=public_callback(raw,self.history,self._declined) if route=="repair" and n-self._initiative_last>=3 else None
+            if callback is None:
+                return reply,trace
+            key,line=callback
+            self.history[-1]=(raw,line)
+            self._initiative_last=n
+            trace.update(route="authored_initiative",retrieved=["callback:"+key],superseded_route=route,reason="explicit public subject bridge",covered=[0],unhandled=[],initiative_kind="callback")
+            return line,trace
         key,line,follow=move
         if route!="repair":
             if follow or reply.endswith("?"):
