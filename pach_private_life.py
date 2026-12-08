@@ -102,6 +102,13 @@ REMARKS = (
     ("old_age", r"(?:i am getting old|i'm getting old|getting old is difficult)"),
     ("conventionality", r"(?:people are so conventional|i dislike social conventions|respectability is overrated)"),
 )
+# Explicit public disclosures can invite an anecdote without a question.
+PUBLIC_ANECDOTE_CUES = (
+    ("painting", r"i (?:painted|have painted|tried painting) (?:a |the )?(?:garden|landscape|garden wall)(?: today| yesterday)?"),
+    ("glassware", r"i (?:bought|found|have bought) (?:a |some )?(?:old glass|coloured glass|colored glass|glassware)(?: today| yesterday)?"),
+    ("stagecraft", r"i (?:worked|have worked|used to work) (?:backstage|behind the scenes)(?: at the theatre| at the theater)?"),
+    ("concert", r"i (?:went to|attended|have been to) (?:a |the )?(?:concert|chamber music concert)(?: last night| yesterday)?"),
+)
 DATES = {
     "hotel": ("Somewhere in the eighties, I think. I may be confusing two journeys.", "I cannot put a year to it. The bakery is much more distinct."),
     "forgotten_affection": ("It was a long time ago. Before the turn of the season, I think, but I couldn't tell you which year.", "I should have to remember which concert it was first."),
@@ -231,6 +238,20 @@ class PrivateLifeVisit(OpinionBankVisit):
                 if re.fullmatch(pattern, body, re.I):
                     card = BANK[target]
                     break
+        volunteered = False
+        if not card and not raw.endswith("?"):
+            for target, pattern in PUBLIC_ANECDOTE_CUES:
+                candidate = BANK[target]
+                if (candidate.gate == 0 and not candidate.private
+                        and target not in self._blocked
+                        and not self._story_tellings.get(target)
+                        and re.fullmatch(pattern, body, re.I)):
+                    card = candidate
+                    volunteered = True
+                    break
+        if volunteered:
+            return self._speak_private(raw, card, "detail",
+                                       self._line(card, "detail", card.detail), start, 1)
         follow = previous and (FOLLOW.fullmatch(body) or DATE.fullmatch(body))
         if not card and not follow:
             return super().turn(raw)
