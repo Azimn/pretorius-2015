@@ -68,6 +68,9 @@ jobs:
       - name: Extended Pretorius conversation using actual Emora
         if: matrix.engine == 'emora'
         run: python evaluation/alexa_prize/extended_replay.py emora-extended.json
+      - name: Full repertoire compact Emora experiment
+        if: matrix.engine == 'emora'
+        run: python evaluation/alexa_prize/compact_replay.py emora-compact.json
       - name: Run upstream Emora tests
         if: matrix.engine == 'emora'
         working-directory: upstream/emora_stdm/test_state_transition_dialogue_manager
@@ -80,3 +83,4 @@ jobs:
             upstream-result.json
             upstream-tests.xml
             emora-extended.json
+            emora-compact.json
