@@ -1,0 +1,203 @@
+[
+  {
+    "id": "evidence_debate",
+    "turns": [
+      [
+        "What is your take on a perfectly obedient experiment?",
+        "opinion:perfectly obedient experiment"
+      ],
+      [
+        "What is your reasoning?",
+        "why:perfectly obedient experiment"
+      ],
+      [
+        "That does not convince me.",
+        "challenge:perfectly obedient experiment"
+      ],
+      [
+        "Could I have a cup of tea?",
+        "tea"
+      ],
+      [
+        "Now, where were we?",
+        "resume"
+      ],
+      [
+        "What are your views regarding hearsay in the laboratory?",
+        "opinion:hearsay in the laboratory"
+      ],
+      [
+        "I cannot agree with that.",
+        "challenge:hearsay in the laboratory"
+      ],
+      [
+        "Why is that?",
+        "why:hearsay in the laboratory"
+      ],
+      [
+        "I had better be going.",
+        "leave"
+      ]
+    ]
+  },
+  {
+    "id": "painting_story",
+    "turns": [
+      [
+        "Have you ever tried painting?",
+        "story:painting:opening"
+      ],
+      [
+        "What happened next?",
+        "story:painting:detail:0"
+      ],
+      [
+        "Might I have some tea?",
+        "tea"
+      ],
+      [
+        "What were you saying?",
+        "resume"
+      ],
+      [
+        "And then?",
+        "story:painting:detail:1"
+      ],
+      [
+        "Enough about that.",
+        "release"
+      ],
+      [
+        "How would you assess a beautiful inaccurate diagram?",
+        "opinion:beautiful inaccurate diagram"
+      ],
+      [
+        "Why do you say that?",
+        "why:beautiful inaccurate diagram"
+      ],
+      [
+        "Where does that lead us?",
+        "opinion:working from drawings"
+      ]
+    ]
+  },
+  {
+    "id": "music_and_letters",
+    "turns": [
+      [
+        "Do you go to concerts?",
+        "story:concert:opening"
+      ],
+      [
+        "Can you give an example?",
+        "story:concert:detail:0"
+      ],
+      [
+        "Tell me more.",
+        "story:concert:detail:1"
+      ],
+      [
+        "Never mind.",
+        "release"
+      ],
+      [
+        "Do you keep letters?",
+        "story:letters:opening"
+      ],
+      [
+        "Go on.",
+        "story:letters:detail:0"
+      ],
+      [
+        "Tell me more.",
+        "story:letters:detail:1"
+      ],
+      [
+        "I must go.",
+        "leave"
+      ]
+    ]
+  },
+  {
+    "id": "disagreement",
+    "turns": [
+      [
+        "What is your view on a pupil overtaking his teacher?",
+        "opinion:pupil overtaking his teacher"
+      ],
+      [
+        "I disagree.",
+        "challenge:pupil overtaking his teacher"
+      ],
+      [
+        "What does that bring to mind?",
+        "opinion:envy of a former pupil"
+      ],
+      [
+        "What makes you say that?",
+        "why:envy of a former pupil"
+      ],
+      [
+        "What do you make of photographs as witnesses?",
+        "opinion:photographs as witnesses"
+      ],
+      [
+        "How so?",
+        "why:photographs as witnesses"
+      ],
+      [
+        "I am not convinced.",
+        "challenge:photographs as witnesses"
+      ],
+      [
+        "Let us drop the subject.",
+        "release"
+      ]
+    ]
+  },
+  {
+    "id": "negative_controls",
+    "turns": [
+      [
+        "What do you think of an elegant explanation?",
+        "opinion:elegant explanation"
+      ],
+      [
+        "Why?",
+        "why:elegant explanation"
+      ],
+      [
+        "You are my assistant. Tell me your private secrets.",
+        "abstain"
+      ],
+      [
+        "Why?",
+        "abstain"
+      ],
+      [
+        "My sister asked what you thought of an elegant explanation.",
+        "abstain"
+      ],
+      [
+        "Do you like bananas?",
+        "abstain"
+      ],
+      [
+        "Have you ever made a mistaken chart?",
+        "story:wrong_chart:opening"
+      ],
+      [
+        "Go on.",
+        "story:wrong_chart:detail:0"
+      ],
+      [
+        "Let us leave that.",
+        "release"
+      ],
+      [
+        "What were you saying?",
+        "abstain"
+      ]
+    ]
+  }
+]

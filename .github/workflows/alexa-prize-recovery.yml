@@ -65,6 +65,9 @@ jobs:
         run: python -m pip install numpy==1.26.4
       - name: Execute upstream component and capture evidence
         run: python evaluation/alexa_prize/upstream_probe.py ${{ matrix.engine }} upstream upstream-result.json
+      - name: Extended Pretorius conversation using actual Emora
+        if: matrix.engine == 'emora'
+        run: python evaluation/alexa_prize/extended_replay.py emora-extended.json
       - name: Run upstream Emora tests
         if: matrix.engine == 'emora'
         working-directory: upstream/emora_stdm/test_state_transition_dialogue_manager
@@ -76,3 +79,4 @@ jobs:
           path: |
             upstream-result.json
             upstream-tests.xml
+            emora-extended.json
