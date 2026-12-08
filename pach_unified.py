@@ -100,6 +100,7 @@ from pach_grounding import resolve as ground_public, verified_card, safe, Hit, F
 from pach_narration import interpret as interpret_narration
 from pach_donor_access import propose as donor_propose
 from pach_response_selection import choose_public
+from pach_public_thread import observe as observe_thread, propose as propose_thread
 
 RECOLLECTION = "hybrid-integrated-conversation-recollection-offline"
 
@@ -107,13 +108,61 @@ class RecollectionVisit(RecollectionMixin, NarrativeVisit):
     """Existing public biography plus bounded public grounding after all established routes."""
 
     public_competition = False
+    public_thread_continuity = True
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         self.grounding_focus = None
         self.grounding_card = None
+        self.public_thread = None
 
     def turn(self, text):
+        if not self.public_thread_continuity:
+            return self._turn_native(text)
+        raw=text.strip()
+        previous=self.history[-1][1] if self.history else ""
+        old,self.public_thread=self.public_thread,None
+        reply,trace=self._turn_native(text)
+        if trace.get("calls")!=0 or not self.history or self.history[-1]!=(raw,reply):
+            return reply,trace
+        blocked=getattr(self,"_blocked",set())
+        self.public_thread=observe_thread(raw,reply,trace,old,blocked)
+        if trace.get("route")!="repair":
+            return reply,trace
+        recent={s for _,s in self.history[-8:-1]}
+        move=propose_thread(raw,previous,old,recent,blocked)
+        if not move:
+            return reply,trace
+        self.history[-1]=(raw,move.speech)
+        self.public_thread=move.thread
+        self.access_repairs=0
+        self.access_focus=None
+        self.grounding_focus=self.grounding_card=None
+        self.initiative.clear()
+        self._initiative_focus=None
+        self._quiet_available=False
+        self._used_followups.clear()
+        self.reference_focus=self.observations=self.dispute=self._last_gambit=None
+        self.film_active=self.habit=self.ordinary_topic=None
+        if move.thread.kind=="opinion":
+            self.private_focus=None
+            self.private_depth=0
+            self.bank_topic=move.key
+            self.bank_used=set(move.thread.used)
+            self.grounding_card=move.key
+        else:
+            self.bank_topic=None
+            self.bank_used.clear()
+            self.private_focus=move.key
+            self.private_depth=len(move.thread.used)-1
+        trace.update(route="public_thread",superseded_route="repair",
+                     reason="actual spoken public thread continuation",
+                     retrieved=["thread:"+move.key+":"+move.act],
+                     thread_kind=move.thread.kind,thread_key=move.key,thread_act=move.act,
+                     covered=[0],unhandled=[])
+        return move.speech,trace
+
+    def _turn_native(self, text):
         raw = text.strip()
         previous = self.history[-1][1] if self.history else ""
         focus, self.grounding_focus = self.grounding_focus, None
