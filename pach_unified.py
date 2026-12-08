@@ -136,7 +136,7 @@ class RecollectionVisit(RecollectionMixin, NarrativeVisit):
         trace.update(route="grounded_public", superseded_route="repair",
                      reason="compositional public language grounding",
                      retrieved=[("grounding:" + h.key + ":" + h.card) if h.card else ("grounding:" + h.key) for h in hits],
-                     covered=list(range(len(hits))), unhandled=[],
+                     covered=list(range(len(clauses(raw)))), unhandled=[],
                      grounding_acts=[h.act for h in hits],
                      grounding_subject=self.grounding_focus.subject if self.grounding_focus else None,
                      grounding_provenance="visitor report" if self.grounding_focus else "authored public opinion")
