@@ -36,7 +36,7 @@ TEA = ('may i have some tea', 'could i have a cup of tea', 'might i have some te
 LEAVE = ('i must go', 'i had better be going', 'i should leave now', 'i have to go')
 # A strict exact sequence of literal words, not an unbounded keyword match.
 def natex(phrases):
-    return '[!{' + ', '.join(phrases) + '}]'
+    return '[!{' + ', '.join(json.dumps(p,ensure_ascii=False) for p in phrases) + '}]'
 
 def opinion_phrases(key):
     topic = BANK[key].topic
@@ -78,14 +78,15 @@ class Experiment:
         active=[s for states in op_states.values() for s in states.values()]+[s for states in story_states.values() for s in states]
         states=['root']+active+['paused_'+s for s in active]+['end']
         for s in states:
-            self.flow.add_state(s)
+            if not self.flow.has_state(s):
+                self.flow.add_state(s)
         self.flow.add_state('unknown')
         self.flow.add_system_transition('unknown','root','"ABSTAIN"')
         self.outputs['unknown']=(None,'abstain')
         # Scope is deliberately small. A topic may interrupt any current
         # activity; explicit new topic selection supersedes a suspended topic.
         for s in states:
-            self.flow.update_state_settings(s,error_successor='unknown')
+            self.flow.set_error_successor(s,'unknown')
             if s=='end':
                 continue
             for i,key in enumerate(OPINIONS):
