@@ -10,6 +10,7 @@ from pach_character import DISPOSITIONS
 from pach_gambit import GAMBITS
 from pach_identity_boundary import inspect as inspect_identity
 from pach_partner_observation import PartnerLedger
+from pach_commons import spoken_question, question_relation, turn_signal
 
 _ACK=re.compile(r"(?:yes|quite|quite so|i see|indeed|very well|right|fair enough|mm+|hmm+|of course)[.!]?",re.I)
 _QUIET=re.compile(r"(?:i (?:would|should) rather (?:not (?:talk|speak|discuss)(?: (?:it|that|the subject))?|sit in silence)|"
@@ -62,6 +63,7 @@ class LiveConversation:
         self.floor_interjected=False
         self.interrupt_allowed=True
         self.open_question=False
+        self.spoken_question=None
         self.inquiry_pending=None
         self.inquiry_answers=0
 
@@ -76,7 +78,11 @@ class LiveConversation:
         self.events.append(event)
         if event.speech:
             self.last_speech=event.speech
-            self.open_question=event.speech.rstrip().endswith("?")
+            self.spoken_question=spoken_question(event.speech)
+            self.open_question=self.spoken_question is not None
+        if event.trace.get("route") in {"idle_departure", "social_silence"}:
+            self.spoken_question=None
+            self.open_question=False
         return event
 
     def _speak(self,speech,route,raw=None,kind="initiative",**extra):
@@ -128,12 +134,18 @@ class LiveConversation:
         self.idle_spoken=False
         self.idle_stage=0
         boundary=inspect_identity(raw)
+        signal=turn_signal(raw) if not boundary else None
+        relation=question_relation(raw,self.spoken_question)
         previous_claim=self.partner.claim
         clue=self.partner.observe(raw)
         prior_encounters=self.partner.encounters
         self.ledger.save()
         if clue=="identity_probe":
             self.probes+=1
+        if signal in {"release", "depart"}:
+            self.inquiry_pending=None
+            self.spoken_question=None
+            self.open_question=False
         if _REQUEST_QUIET.fullmatch(raw) and not boundary:
             self.interrupt_allowed=False
             return self._speak("By all means. Finish what you were saying.","yield_floor",
@@ -161,7 +173,7 @@ class LiveConversation:
         # it. Do not treat a new question, request or quoted passage as an answer.
         if not boundary and self.inquiry_pending is not None and not clue:
             index=self.inquiry_pending
-            if not raw.endswith("?") and re.match(r"^(?:yes\b|no\b|i (?:can|cannot|can't|do|don't|am|have|remember|learn|think|decide|was|would)\b|my (?:answers|creator|memory|conclusions|instructions)\b|they (?:are|were)\b)",raw,re.I):
+            if relation not in {"insufficient", "release", "depart", "clarify", "new_question"} and not raw.endswith("?") and re.match(r"^(?:yes\b|no\b|i (?:can|cannot|can't|do|don't|am|have|remember|learn|think|decide|was|would)\b|my (?:answers|creator|memory|conclusions|instructions)\b|they (?:are|were)\b)",raw,re.I):
                 self.inquiry_answers+=1
                 self.inquiry_pending=None
                 if self.inquiry_answers>=2:
@@ -199,7 +211,7 @@ class LiveConversation:
             # visitor turn still opens a new conversation naturally.
             self.quiet=False
         self.active=True
-        if _QUIET.fullmatch(raw):
+        if _QUIET.fullmatch(raw) or signal=="release":
             self.quiet=True
         elif not boundary:
             self.quiet=False
@@ -215,10 +227,17 @@ class LiveConversation:
         else:
             event=SocialEvent("visitor_turn",raw,reply,{**trace,"public":True,
                 "visitor_interruption":bool(_INTERRUPT.match(raw))})
-        if _PARTING.search(raw) and not boundary and "?" not in raw:
+        if (signal=="depart" or _PARTING.search(raw)) and not boundary and "?" not in raw:
             self.active=False
             self.quiet=True
-        return self._record(event)
+        if signal in {"release", "depart"}:
+            self.quiet=True
+        event.trace["question_relation"]=relation
+        result=self._record(event)
+        if signal in {"release", "depart"}:
+            self.spoken_question=None
+            self.open_question=False
+        return result
 
     def poll(self,now):
         now=self._time(now)

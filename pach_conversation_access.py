@@ -8,7 +8,7 @@ import re
 from pach_identity_boundary import inspect as inspect_identity
 from pach_observation import _QUOTED
 from pach_social_intents import social_intent
-from pach_commons import recover, resumed_topic
+from pach_commons import recover, resumed_topic, clarify_public_question, turn_signal
 from pach_opinions500 import BANK, topic_key
 
 def normal(text):
@@ -167,6 +167,8 @@ class ConversationAccessMixin:
         # priority parent handled only another clause. Never modify guarded
         # or substantive private/evidence routes.
         route = trace.get("route")
+        if turn_signal(raw) in {"release", "depart"} and not inspect_identity(raw):
+            self.access_public_topics.clear()
         if route == "opinion500" and self.bank_topic in BANK:
             key = self.bank_topic
             self.access_public_topics = ([k for k in self.access_public_topics if k != key] + [key])[-8:]
@@ -254,7 +256,7 @@ class ConversationAccessMixin:
                              superseded_route="repair")
                 return line, trace
         if hit is None and not inspect_identity(raw) and not _QUOTED.search(raw):
-            hit = recover(raw, previous_reply, old, recent)
+            hit = clarify_public_question(raw, previous_reply, old, recent) or recover(raw, previous_reply, old, recent)
             if hit:
                 key, target, line = hit
                 self.access_focus = target

@@ -1,0 +1,5 @@
+# Commons transfer, tranche 2: obligations and repair
+
+The existing live adapter now derives typed question state from actual spoken speech, including questions followed by an observation. A polar answer is a candidate, not proof of relevance; a bare acknowledgment cannot satisfy an open or alternative question. The existing partner inquiry must not advance on those insufficient answers. The public access fallback can repeat a known public question after an explicit clarification request; no private speech or arbitrary text is echoed. Explicit release and departure clear public parked topics and suppress autonomous idle speech in the live adapter.
+
+This is a bounded transfer of the Commons obligation, repair and floor-control mechanisms, not a full dialogue-act taxonomy or general question answering. The fixed turn API still preserves the existing parent routes and does not replace a successful response. Six new tests cover question types, scope, closure, and live inquiry. Further work: typed answer slots for additional authored question families, contextual correction and subject continuity, expanded donor matcher and evaluation on withheld conversations.
