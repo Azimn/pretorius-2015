@@ -96,7 +96,8 @@ class NarrativeVisit(NarrativeMixin, InitiativeVisit):
 
 
 from pach_recollection import RecollectionMixin
-from pach_grounding import resolve as ground_public, verified_card
+from pach_grounding import resolve as ground_public, verified_card, safe, Hit, Focus
+from pach_narration import interpret as interpret_narration
 
 RECOLLECTION = "hybrid-integrated-conversation-recollection-offline"
 
@@ -120,6 +121,11 @@ class RecollectionVisit(RecollectionMixin, NarrativeVisit):
         if not self.history or self.history[-1] != (raw, reply):
             return reply, trace
         hits = ground_public(raw, previous, focus, card)
+        if not hits and safe(raw):
+            narrated = interpret_narration(raw, previous, focus)
+            if narrated:
+                hits = (Hit("narration:" + narrated.relation, narrated.speech,
+                            Focus("narration:" + narrated.relation, narrated.subject, narrated.speech, narrated.stage)),)
         if not hits:
             return reply, trace
         spoken = " ".join(h.speech for h in hits)
