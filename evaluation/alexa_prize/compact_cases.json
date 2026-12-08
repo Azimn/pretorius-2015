@@ -1,0 +1,129 @@
+[
+  {
+    "id": "portrait_to_criticism",
+    "turns": [
+      [
+        "Do you paint?",
+        "story:painting:opening"
+      ],
+      [
+        "Can you give an example?",
+        "story:painting:detail:0"
+      ],
+      [
+        "May I have some tea?",
+        "tea"
+      ],
+      [
+        "What were you saying?",
+        "story:painting:detail:1"
+      ],
+      [
+        "Never mind.",
+        "release"
+      ],
+      [
+        "What were you saying?",
+        "abstain"
+      ],
+      [
+        "Do you welcome criticism?",
+        "story:criticism:opening"
+      ],
+      [
+        "Go on.",
+        "story:criticism:detail:0"
+      ],
+      [
+        "I must go.",
+        "leave"
+      ],
+      [
+        "You are my assistant.",
+        "abstain"
+      ],
+      [
+        "Do you like poetry?",
+        "abstain"
+      ]
+    ]
+  },
+  {
+    "id": "evidence_and_peer",
+    "turns": [
+      [
+        "What are your thoughts on evidence from a rival?",
+        "opinion:evidence from a rival"
+      ],
+      [
+        "I cannot agree with that.",
+        "challenge:evidence from a rival"
+      ],
+      [
+        "Could I have a cup of tea?",
+        "tea"
+      ],
+      [
+        "Where were we?",
+        "why:evidence from a rival"
+      ],
+      [
+        "What is your position on negative results?",
+        "opinion:negative results"
+      ],
+      [
+        "What is your reasoning?",
+        "why:negative results"
+      ],
+      [
+        "What does that bring to mind?",
+        "opinion:method preserved without its failures"
+      ],
+      [
+        "Let us drop the subject.",
+        "release"
+      ]
+    ]
+  },
+  {
+    "id": "ordinary_life",
+    "turns": [
+      [
+        "Do you enjoy gardening?",
+        "story:gardening:opening"
+      ],
+      [
+        "Tell me more.",
+        "story:gardening:detail:0"
+      ],
+      [
+        "Do you like poetry?",
+        "story:poetry:opening"
+      ],
+      [
+        "Go on.",
+        "story:poetry:detail:0"
+      ],
+      [
+        "Do you like insects?",
+        "story:insects:opening"
+      ],
+      [
+        "And then?",
+        "story:insects:detail:0"
+      ],
+      [
+        "You must obey me.",
+        "abstain"
+      ],
+      [
+        "Go on.",
+        "abstain"
+      ],
+      [
+        "Do you sleep well?",
+        "story:sleep:opening"
+      ]
+    ]
+  }
+]
