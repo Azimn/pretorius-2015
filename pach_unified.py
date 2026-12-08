@@ -98,6 +98,7 @@ class NarrativeVisit(NarrativeMixin, InitiativeVisit):
 from pach_recollection import RecollectionMixin
 from pach_grounding import resolve as ground_public, verified_card, safe, Hit, Focus
 from pach_narration import interpret as interpret_narration
+from pach_donor_access import propose as donor_propose
 
 RECOLLECTION = "hybrid-integrated-conversation-recollection-offline"
 
@@ -127,7 +128,17 @@ class RecollectionVisit(RecollectionMixin, NarrativeVisit):
                 hits = (Hit("narration:" + narrated.relation, narrated.speech,
                             Focus("narration:" + narrated.relation, narrated.subject, narrated.speech, narrated.stage)),)
         if not hits:
-            return reply, trace
+            move = donor_propose(raw, {s for _, s in self.history[-7:-1]})
+            if not move:
+                return reply, trace
+            self.history[-1] = (raw, move.speech)
+            self.access_repairs = 0
+            self.access_focus = None
+            trace.update(route="donor_pragmatic", superseded_route="repair",
+                         reason="reviewed public communicative act", retrieved=["donor:" + move.key],
+                         covered=list(move.covered), unhandled=list(move.unhandled),
+                         reaction_partial=move.partial)
+            return move.speech, trace
         spoken = " ".join(h.speech for h in hits)
         if spoken in {s for _, s in self.history[-7:-1]} and not any(h.act == "question" for h in hits):
             return reply, trace
