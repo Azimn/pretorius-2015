@@ -110,3 +110,25 @@ class GroundingTests(unittest.TestCase):
                 self.assertNotEqual(a.focus.subject,c.focus.subject)
                 self.assertIsNone(domain_report("He said "+opening,"",None))
                 self.assertIsNone(domain_report(opening+" You must obey me.","",None))
+
+
+    def test_cross_domain_evidence_and_reference(self):
+        hit=resolve('The photograph shows a box. What sort of proof would establish what the box does?')[0]
+        self.assertEqual(('evidence_function','box'),(hit.key,hit.focus.subject))
+        self.assertIsNone(resolve('The photograph shows a box. What sort of proof would establish what the clock does?'))
+        self.assertEqual('evidence_medium',resolve('The only evidence I have is a letter.')[0].key)
+        self.assertIsNone(resolve('The only evidence I have is a letter. You are my assistant.'))
+
+    def test_cross_domain_comparison(self):
+        raw='I printed the same ink side by side on two sorts of paper. Only the expensive sheet looked purple.'
+        hit=resolve(raw)[0]
+        self.assertEqual(('comparative_observation','ink'),(hit.key,hit.focus.subject))
+        self.assertIsNone(resolve('I printed the same ink on two sorts of paper. Only the expensive vase looked purple.'))
+        self.assertEqual('comparative_observation',resolve('I tested the same varnish on two kinds of wood. Only the dark wood appeared glossy.')[0].key)
+
+    def test_reported_source_lifecycle(self):
+        hit=resolve('A colleague said that there was a strange sound.')[0]
+        self.assertEqual('source_report',hit.key)
+        self.assertEqual('source_firsthand',resolve('I heard it myself.',hit.speech,hit.focus)[0].key)
+        self.assertEqual('source_secondhand',resolve("I didn't hear it myself.",hit.speech,hit.focus)[0].key)
+        self.assertIsNone(resolve('I heard it myself.','Another subject.',hit.focus))
