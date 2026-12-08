@@ -311,6 +311,13 @@ class ConversationAccessMixin:
             hit = social_continuation(normal(raw), previous_reply, recent)
         if hit is None and not _QUOTED.search(raw) and not inspect_identity(raw):
             hit = packet_reply(raw, previous_input, previous_reply, recent)
+        # A subject invitation spoken during an actual repair streak owns its
+        # immediate answer. Preserve that contextual response before general
+        # genre recognition; ordinary reading questions retain the broad bank.
+        if hit is None and self.access_repairs >= 2:
+            reading = compound_reading_reply(raw, previous_reply)
+            if reading and reading not in recent:
+                hit = ("follow_own_reading_question", "books", reading)
         if hit is None:
             hit = reading_reply(raw, previous_reply) or taste_reply(raw, previous_reply)
         if hit is None:
