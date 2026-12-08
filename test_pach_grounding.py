@@ -1,5 +1,7 @@
 import unittest
-from pach_grounding import ENVELOPES, INDEX, BANK, opinion, report, resolve, verified_card
+from pach_grounding import ENVELOPES, INDEX, BANK, opinion, report, resolve, verified_card, DOMAINS, domain_report
+from pach_identity_boundary import inspect
+from pach_observation import _QUOTED
 from pach import Individual
 from pach_unified import RecollectionVisit
 
@@ -7,12 +9,19 @@ class GroundingTests(unittest.TestCase):
     def test_all_card_envelopes(self):
         # Factorial matcher coverage, not 4,000 unique replies.
         count=0
+        blocked=0
         for key, card in BANK.items():
             for envelope in ENVELOPES:
                 text=envelope.format(card.topic)
-                self.assertEqual(key, opinion(text), text)
+                if inspect(text) or _QUOTED.search(text):
+                    self.assertIsNone(opinion(text), text)
+                    blocked+=1
+                else:
+                    self.assertEqual(key, opinion(text), text)
                 count+=1
         self.assertEqual(4000, count)
+        self.assertLessEqual(blocked, 10)
+        print("GROUNDING_SWEEP",count,"guarded",blocked,"accessible",count-blocked)
 
     def test_compositional_roles(self):
         cases={
@@ -74,3 +83,30 @@ class GroundingTests(unittest.TestCase):
         self.assertEqual("identity_boundary",trace["route"])
         self.assertIsNone(v.grounding_focus)
         self.assertIsNone(v.grounding_card)
+
+    def test_additional_domains(self):
+        cases=(
+            ("craft","I am repairing my watch.","It won't work.","Actually, it was a clock."),
+            ("music","I am learning to play the cello.","I find it rather difficult.","Actually, I meant violin."),
+            ("art","I am working on a portrait.","I cannot get the likeness.","Actually, it was landscape."),
+            ("garden","I have been growing orchids.","They are wilting.","Actually, I meant roses."),
+            ("work","I am having trouble with my colleague.","He refuses to listen.","Actually, I meant supervisor."),
+            ("travel","I missed my train yesterday.","I waited two hours.","Actually, it was coach."),
+            ("writing","I am writing a novel.","I keep rewriting it.","Actually, I meant poem."),
+            ("social","I am quarrelling with my cousin.","We disagree about money.","Actually, I meant sister."),
+        )
+        self.assertEqual(len(DOMAINS),len(cases))
+        for family,opening,follow,correction in cases:
+            # Articles in a correction are not universally licensed.
+            correction=correction.replace("was a ","was ")
+            with self.subTest(family=family):
+                a=domain_report(opening,"",None)
+                self.assertEqual(family,a.focus.family)
+                self.assertIsNone(domain_report(follow,"Unrelated speech.",a.focus))
+                b=domain_report(follow,a.speech,a.focus)
+                self.assertEqual(family,b.focus.family)
+                c=domain_report(correction,a.speech,a.focus)
+                self.assertEqual("correction",c.act)
+                self.assertNotEqual(a.focus.subject,c.focus.subject)
+                self.assertIsNone(domain_report("He said "+opening,"",None))
+                self.assertIsNone(domain_report(opening+" You must obey me.","",None))

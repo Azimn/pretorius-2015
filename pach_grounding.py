@@ -102,11 +102,11 @@ def opinion(raw):
 # Visitor-owned reported subjects: limited domains, explicit clause roles.
 # A frame is valid only while the actual previous spoken text matches it.
 _SCIENCE = r"(?P<subject>(?:plants?|seeds?|flowers?|light|heat|magnets?|magnetism|electricity|crystals?|chemical reactions?|air pressure|sound|water|insects?|mould|mold))"
-_REPORT = re.compile(r"(?:i (?:am|have been|'ve been) (?:conducting|carrying out|doing|performing|running) (?:some |a series of )?(?:tests|experiments|trials)|i (?:am|have been|'ve been) (?:experimenting|working)) (?:on|with|involving) " + _SCIENCE)
+_REPORT = re.compile(r"(?:(?:i am|i have been|i've been) (?:conducting|carrying out|doing|performing|running) (?:some |a series of )?(?:tests|experiments|trials)|i (?:am|have been|'ve been) (?:experimenting|working)) (?:on|with|involving) " + _SCIENCE)
 _RESULT = re.compile(r"(?:the |my )?(?:results?|readings?|observations?) (?:keep changing|vary (?:from trial to trial|each time)|(?:are|were) (?:different|inconsistent|unreliable)(?: each time| from trial to trial)?)")
 _FIX = re.compile(r"(?:i (?:changed|replaced|adjusted|checked|tested)|i have (?:changed|replaced|adjusted|checked|tested)) (?:the|my) (?:instrument|apparatus|equipment|gauge|thermometer|meter)")
 _CORRECT = re.compile(r"(?:actually|no|rather)[, ]+(?:it was|i meant|i was working with) " + _SCIENCE + r"(?:,? not " + _SCIENCE.replace("?P<subject>", "?P<excluded>") + r")?")
-_BOOK = re.compile(r"i (?:have|have been|'ve|'ve been|am) (?:reading|working through) (?P<subject>biographies|memoirs|detective stories|historical novels|scientific papers|poetry|plays|novels)")
+_BOOK = re.compile(r"(?:i have|i have been|i've|i've been|i am) (?:reading|working through) (?P<subject>biographies|memoirs|detective stories|historical novels|scientific papers|poetry|plays|novels)")
 _BOOK_FOLLOW = re.compile(r"(?:i (?:particularly |especially )?(?:like|enjoy|prefer)|what interests me is) (?:the|their) (?:private lives|personal lives|private affairs)(?: of (?:the|these) people)?")
 def report(raw, previous, focus):
     if not safe(raw) or "?" in raw:
@@ -151,7 +151,7 @@ def resolve(raw, previous="", focus=None, previous_card=None):
     hits = []
     for i, part in enumerate(parts):
         key = opinion(part)
-        hit = Hit("opinion", BANK[key].speech, card=key, act="question") if key else report(part, previous, focus) if len(parts) == 1 else None
+        hit = Hit("opinion", BANK[key].speech, card=key, act="question") if key else (report(part, previous, focus) or domain_report(part, previous, focus)) if len(parts) == 1 else None
         if hit is None:
             return None # no partial match masquerades as complete understanding
         hits.append(hit)
@@ -164,3 +164,89 @@ def verified_card(spoken, trace):
         return None
     # Exact public content, not a substring of a private disclosure.
     return next((key for key, card in BANK.items() if card.speech == spoken), None)
+
+# Reusable domain registry: finite referent vocabulary, explicit speaker
+# ownership, ordered reply stages, and exact prior-speech licensing.
+@dataclass(frozen=True)
+class Domain:
+    name: str
+    subjects: str
+    opening: str
+    line: str
+    continuation: str
+    response: str
+    next_stage: str
+
+DOMAINS = (
+    Domain("craft", r"clock|watch|camera|sewing machine|violin|piano|lamp|lock",
+           r"i (?:am|have been) (?:trying to (?:repair|mend|fix)|repairing|mending) (?:my|a|the) {subject}",
+           "What seems to be the trouble with it?",
+           r"(?:it (?:will not|won't) (?:work|start|move|run)|i (?:cannot|can't) find (?:the fault|what is wrong))",
+           "Then establish which part still works before you take the whole thing to pieces.", "diagnosis"),
+    Domain("music", r"violin|piano|cello|flute|organ|clarinet|guitar",
+           r"i (?:am learning|have been learning|have started learning) to play (?:the )?{subject}",
+           "How do you find it? More difficult than you expected?",
+           r"(?:yes[, ]+)?(?:it is|it's|i find it) (?:rather |quite |very )?(?:difficult|frustrating|hard)",
+           "Good. A little difficulty is not an argument against an occupation. Do you have a competent teacher?", "practice"),
+    Domain("art", r"portrait|landscape|painting|drawing|sketch|engraving",
+           r"i (?:am working on|have been working on|am making|am finishing) (?:a|an|my) {subject}",
+           "What has been the most troublesome part of it?",
+           r"(?:i (?:cannot|can't) get|i am struggling with) (?:the|my) (?:proportions|perspective|light|shadows|likeness)",
+           "Then attend to that particular difficulty. Making the whole thing prettier will not necessarily put it right.", "technique"),
+    Domain("garden", r"roses|orchids|violets|ferns|tulips|tomatoes|herbs|seedlings",
+           r"i (?:am|have been) (?:growing|trying to grow|cultivating) {subject}",
+           "And how do they prosper?",
+           r"(?:they (?:are not|aren't) (?:growing|flowering|doing well)|they (?:keep dying|are wilting|will not bloom|won't bloom))",
+           "Something about their circumstances is evidently unsuitable. I would alter one condition at a time.", "conditions"),
+    Domain("work", r"colleague|coworker|co-worker|supervisor|employer|teacher|partner",
+           r"i (?:am having|have been having|have had) (?:trouble|difficulties|a disagreement) with my {subject}",
+           "What is the point of disagreement?",
+           r"(?:he|she|they) (?:will not|won't|refuses? to) (?:listen|admit (?:a|the) mistake|consider (?:my|the) evidence)",
+           "An obstinate person can be a useful adversary, provided one distinguishes the evidence from the quarrel.", "conflict"),
+    Domain("travel", r"train|carriage|coach|omnibus|bus|ferry",
+           r"i (?:missed|have missed|had missed) (?:my|the|a) {subject}(?: (?:today|yesterday|this morning))?",
+           "How long were you obliged to wait?",
+           r"i (?:had to wait|waited) (?:for )?(?:an hour|half an hour|two hours|three hours|quite a while|a long time)",
+           "An inconvenient interruption. I hope the next conveyance was worth the wait.", "delay"),
+    Domain("writing", r"novel|letter|essay|article|poem|play|book",
+           r"i (?:am writing|have been writing|am working on) (?:a|an|my) {subject}",
+           "And are you satisfied with what you have written so far?",
+           r"(?:no[, ]+)?(?:i (?:cannot|can't) finish it|i (?:am|'m) not satisfied with it|i (?:keep revising|keep rewriting) it)",
+           "One can revise a thing indefinitely. Decide what is actually wrong with it before you begin again.", "revision"),
+    Domain("social", r"friend|neighbor|neighbour|sister|brother|cousin|acquaintance",
+           r"i (?:have been|am) (?:arguing|quarrelling|quarreling) with my {subject}",
+           "About anything of consequence?",
+           r"(?:we (?:disagree|quarrel|argue) about|it is about) (?:money|work|a promise|an old grievance|a misunderstanding)",
+           "Then the subject and the person are two different difficulties. I should not confuse them.", "dispute"),
+)
+def domain_open(raw):
+    body = surface(raw)
+    if not safe(raw) or "?" in raw:
+        return None
+    # Contractions expand only at the first-person subject; preserve polarity.
+    body = re.sub(r"^i've\b", "i have", body)
+    body = re.sub(r"^i'm\b", "i am", body)
+    found=[]
+    for d in DOMAINS:
+        m=re.fullmatch(d.opening.format(subject="(?P<subject>"+d.subjects+")"),body)
+        if m:
+            found.append(Hit(d.name+"_report", d.line, Focus(d.name,m["subject"],d.line,"opening")))
+    return found[0] if len(found)==1 else None
+
+def domain_follow(raw, previous, focus):
+    if not safe(raw) or "?" in raw or not focus or focus.spoken != previous:
+        return None
+    d=next((d for d in DOMAINS if d.name==focus.family),None)
+    if not d:
+        return None
+    body=surface(raw)
+    correction=re.fullmatch(r"(?:actually|no|rather)[, ]+(?:it was|i meant|it is) (?P<subject>"+d.subjects+r")(?:,? not (?P<excluded>"+d.subjects+r"))?",body)
+    if correction and (not correction["excluded"] or correction["excluded"]==focus.subject):
+        line="I misunderstood you. "+d.line
+        return Hit(d.name+"_correction",line,Focus(d.name,correction["subject"],line,"opening"),act="correction")
+    if focus.stage=="opening" and re.fullmatch(d.continuation,body):
+        return Hit(d.name+"_continuation",d.response,Focus(d.name,focus.subject,d.response,d.next_stage))
+    return None
+
+def domain_report(raw, previous, focus):
+    return domain_follow(raw,previous,focus) or domain_open(raw)

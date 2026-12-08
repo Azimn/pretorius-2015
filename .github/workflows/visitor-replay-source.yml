@@ -1,8 +1,8 @@
 name: Offline visitor replay source
 on:
   push:
-    branches: [main]
-    paths: ['.github/workflows/visitor-replay-source.yml']
+    branches: [main, "integration/commons-grounding-20261207"]
+    paths: ['.github/workflows/visitor-replay-source.yml', 'pach_grounding.py', 'pach_unified.py']
   workflow_dispatch:
 permissions:
   contents: read
