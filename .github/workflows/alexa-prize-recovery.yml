@@ -21,11 +21,14 @@ jobs:
           python-version: '3.11'
       - run: python -m unittest discover -q
       - run: python evaluation/alexa_prize/paired.py alexa-native.json
+      - run: python evaluation/alexa_prize/native_thread_replay.py native-thread.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: alexa-native
-          path: alexa-native.json
+          path: |
+            alexa-native.json
+            native-thread.json
   upstream:
     runs-on: ubuntu-latest
     timeout-minutes: 15

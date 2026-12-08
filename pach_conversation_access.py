@@ -5,8 +5,9 @@ parent routes, trust gates, or persistent knowledge. Patterns are original
 development material, not film quotations.
 """
 import re
-from pach_identity_boundary import inspect as inspect_identity
+from pach_identity_boundary import inspect as inspect_identity, qualified_taste
 from pach_observation import _QUOTED
+from pach_habits import clauses
 from pach_social_intents import social_intent
 from pach_commons import recover, resumed_topic, clarify_public_question, turn_signal
 from pach_opinions500 import BANK, topic_key
@@ -149,6 +150,57 @@ def answer_licensed(key, raw, previous_reply):
     cue = _ANSWER_CUES.get(key)
     return cue is None or bool(re.search(cue, previous_reply, re.I))
 
+# A question volunteered during a genuine repair buys one chance to pick
+# up the visitor's answer. Do not infer a book from a passing mention.
+_READING_PROMPT = re.compile(r"\b(?:do you read much|what (?:do you ordinarily|do you like to) read)\?", re.I)
+_READING_REPLY = re.compile(
+    r"(?:(?:for pleasure,? )?i (?:read|like reading|prefer reading)(?: (?:mostly|chiefly))? |"
+    r"(?:mostly|chiefly|principally|usually) )?"
+    r"(?P<kind>detective stories|mysteries|mystery novels|ghost stories|poetry|poems|"
+    r"scripts|plays|stage directions|exhibition catalogues|exhibition catalogs|"
+    r"catalogues|catalogs)(?:,? (?:if i can stay awake|for pleasure|for a living|at the moment))?",
+    re.I,
+)
+_READING_NO = re.compile(r"(?:not much|very little|hardly at all|no(?:,? i (?:don't|do not))?|i (?:don't|do not) read much)", re.I)
+_READING_RETURN = re.compile(
+    r"what (?:are you reading(?: at the moment| just now)?|do you (?:usually|ordinarily) read)|"
+    r"what do you like reading|what about you|is that what you meant|do you enjoy that", re.I,
+)
+_READING_VOICE = (
+    ({"detective stories", "mysteries", "mystery novels"}, "I prefer a mystery that gives the reader the evidence before offering the explanation. One likes a fair chance of being wrong."),
+    ({"ghost stories"}, "I like a ghost story best when there remains some doubt about the ghost."),
+    ({"poetry", "poems"}, "A poet can be wonderfully exact where a scientist with half a page to spare is merely verbose."),
+    ({"scripts", "plays", "stage directions"}, "There are things a good actor can do with a pause that no amount of ink in the margin will accomplish."),
+    ({"exhibition catalogues", "exhibition catalogs", "catalogues", "catalogs"}, "An exhibition catalogue is most useful after one has looked. I dislike being told what I am about to admire."),
+)
+
+def compound_reading_reply(raw, previous):
+    last = re.split(r"(?<=[.!?])\s+", previous.strip())[-1]
+    if not _READING_PROMPT.search(last) or _QUOTED.search(raw) or inspect_identity(raw):
+        return None
+    parts = clauses(raw)
+    groups = {m["kind"] for p in parts if not p.endswith("?") and
+              (m := _READING_REPLY.fullmatch(normal(p)))}
+    if len(groups) != 1:
+        if not groups and len(parts) == 1 and _READING_NO.fullmatch(normal(raw)) and not raw.endswith("?"):
+            return "No obligation. A book is poor company when one reads it to satisfy somebody else."
+        return None
+    questions = [normal(p) for p in parts if p.endswith("?")]
+    if any(not _READING_RETURN.fullmatch(q) for q in questions):
+        return None
+    kind = next(iter(groups))
+    line = next(line for names, line in _READING_VOICE if kind in names)
+    if "is that what you meant" in questions:
+        line = "Yes, precisely. " + line
+    if any(q not in {"is that what you meant", "do you enjoy that"} for q in questions):
+        line += " For my own pleasure, I keep returning to Hoffmann."
+    return line
+
+def taste_answer(request):
+    if request["medium"].casefold() == "play":
+        return ("theatre", "I don't know a play that answers to that description. I should hate to recommend one on the evidence of its title.")
+    return ("books", "I can't think of a book to suit that description. I should rather disappoint you here than send you home with the wrong book.")
+
 class ConversationAccessMixin:
     """One actual turn per input; replace only a proven unspoken repair."""
     def __init__(self, *args, **kwargs):
@@ -175,7 +227,8 @@ class ConversationAccessMixin:
         elif route in {"identity_boundary", "private_discretion", "opinion500_release"}:
             self.access_public_topics.clear()
         if (route in {"habit", "opinion_social", "opinion500", "ordinary_reaction"}
-                and trace.get("calls") == 0 and self.history and self.history[-1] == (raw, reply)):
+                and not trace.get("segment_basis") and trace.get("calls") == 0
+                and self.history and self.history[-1] == (raw, reply)):
             omitted = trace.get("unhandled", [])
             recent = {s for _, s in self.history[-7:-1]}
             recovered = independent_moves(raw, omitted, recent)
@@ -184,7 +237,6 @@ class ConversationAccessMixin:
                 # Remove only a known stock disclaimer, and only when all
                 # previously unhandled questions are now covered.
                 covered = set(trace.get("covered", [])) | {i for i, _, _ in recovered}
-                from pach_habits import clauses
                 parts = clauses(raw)
                 remaining = [i for i in range(len(parts)) if i not in covered]
                 if not any(parts[i].endswith("?") for i in remaining):
@@ -198,6 +250,23 @@ class ConversationAccessMixin:
                 self.history[-1] = (raw, reply)
                 trace.update(covered=sorted(covered), unhandled=remaining,
                              composed_public_moves=[k for _, k, _ in recovered])
+        # Releasing one subject is not a refusal to hear a new, explicit
+        # question. Fulfil only a new request whose exact clause is uncovered.
+        if (trace.get("route") == "habit" and trace.get("calls") == 0
+                and trace.get("retrieved") == ["habit:release"] and trace.get("unhandled") == [1]
+                and not _QUOTED.search(raw) and not inspect_identity(raw)):
+            parts = clauses(raw)
+            request = qualified_taste(parts[1]) if len(parts) == 2 else None
+            tail = " As to the other question, I haven't an answer for you."
+            if request and reply.endswith(tail) and self.history and self.history[-1] == (raw, reply):
+                self.access_focus, answer = taste_answer(request)
+                self.access_repairs = 0
+                line = reply[:-len(tail)] + " " + answer
+                self.history[-1] = (raw,line)
+                trace.update(route="conversation_access", reason="release and explicit qualified taste request",
+                             retrieved=["habit:release","access:qualified_taste"],
+                             covered=[0,1], unhandled=[], superseded_route="habit")
+                return line, trace
         if trace.get("route") != "repair" or trace.get("calls") != 0:
             self.access_repairs = 0
             self.access_focus = None
@@ -230,15 +299,30 @@ class ConversationAccessMixin:
         if hit is None and not _QUOTED.search(raw) and not inspect_identity(raw):
             hit = choose(raw, "company", recent) if COMPANY_CLARIFY[2].fullmatch(normal(raw)) and normal(raw).startswith("i ") else None
         if hit is None and not _QUOTED.search(raw) and not inspect_identity(raw):
+            parts = clauses(raw)
+            request = qualified_taste(parts[-1])
+            if request and len(parts) > 1 and not taste_reply(raw, previous_reply) and all(_READING_REPLY.fullmatch(normal(p)) for p in parts[:-1]):
+                topic, line = taste_answer(request)
+                if line not in recent:
+                    hit = ("qualified_taste", topic, line)
+        if hit is None and not _QUOTED.search(raw) and not inspect_identity(raw):
             hit = social_intent(normal(raw), previous_reply, recent)
         if hit is None and not _QUOTED.search(raw) and not inspect_identity(raw):
             hit = social_continuation(normal(raw), previous_reply, recent)
         if hit is None and not _QUOTED.search(raw) and not inspect_identity(raw):
             hit = packet_reply(raw, previous_input, previous_reply, recent)
         if hit is None:
+            if self.access_repairs >= 2:
+                reading = compound_reading_reply(raw, previous_reply)
+                if reading and reading not in recent:
+                    hit = ("follow_own_reading_question", "books", reading)
+        if hit is None:
             hit = reading_reply(raw, previous_reply) or taste_reply(raw, previous_reply)
+        if hit is None:
+            reading = compound_reading_reply(raw, previous_reply)
+            if reading and reading not in recent:
+                hit = ("follow_own_reading_question", "books", reading)
         if hit is None and not inspect_identity(raw) and not _QUOTED.search(raw):
-            from pach_habits import clauses
             parts = clauses(raw)
             recovered = independent_moves(raw, range(len(parts)), recent)
             if recovered:

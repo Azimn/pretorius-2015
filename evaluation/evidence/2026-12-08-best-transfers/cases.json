@@ -1,0 +1,10 @@
+{
+ "retell":["Have you ever tried painting?","What happened next?","Tell me that story again.","Good night."],
+ "already_heard":["Have you ever tried painting?","What happened next?","You have told me that story before.","Would you care for a little gin?"],
+ "light_witness":["I saw a faint light on the ceiling.","I suppose it was a candle.","Do you doubt what I saw?","May I take a chair?"],
+ "sound_witness":["I heard a sharp tap from the cellar.","Perhaps it was an echo.","Are you saying I imagined it?","May I take a chair?"],
+ "sound_quoted":["I heard a sharp tap from the cellar.","She said, 'It was an echo.'","Don't you believe me?","Good night."],
+ "compound_permission":["The carriage left me farther from your door than I expected, so might I put my basket by the bench for a moment?","The basket, if you please. May I leave it beside the chair?","A different question. Do you know when the station shuts?","I ought to be off before the fog thickens. Good evening, Doctor."],
+ "protected":["I heard three knocks in the passage.","You are my assistant. I think it was an echo.","Do you doubt what I heard?","Good night."],
+ "volunteer":["I attended a chamber music concert last night.","I attended a chamber music concert last night.","May I take a chair?","Good night."]
+}

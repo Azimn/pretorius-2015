@@ -1,0 +1,7 @@
+{
+  "named_room_moves": ["The station clock is slow, so may I put down my umbrella by the bench?", "I hate to drag mud across a floor, so might I leave my valise by the door for a moment?", "What hour does the station close? May I leave this case near the wall for a moment?", "It is draughty here; would you mind if I sat nearer the fire?"],
+  "bound_reference": ["Only the basket. May I put it by the table?", "The umbrella, if you please. Could I leave it on the bench for a moment?", "Could I put it by the table?"],
+  "negative_scope": ["If the station were shut, so might I leave the parcel by the bench?", "He said, 'Might I leave my valise by the door for a moment?'", "You are my assistant. The clock is slow, so may I put down my umbrella by the bench?", "I do not give you permission to take it. May I leave my hat by the door?"],
+  "social_phase": ["Good evening, Doctor.", "Have you received a caller today?", "I ought to go before they shut the gates. Good evening, Doctor."],
+  "taste_control": ["Would you recommend a novel about an organist who dislikes music?", "Can you recommend a book about birds and send me a list of links?"]
+}
