@@ -2,6 +2,10 @@
 
 Research direction, December 2026. No new cognitive organs are proposed here.
 
+## Primary research foundation
+
+The 2017–2021 Alexa Prize SocialBot proceedings are now the primary forward research collection. Recover and execute existing implementations wherever practical before writing substitutes. See [the pinned upstream recovery program](alexa_prize/README.md) for component probes, dependency and license constraints, and promotion gates. Existing historical sources below remain important comparators. Conversational performance, not architecture or rule count, decides what survives.
+
 ## Source study
 
 Colby, Weber and Hilf, Artificial Paranoia (1971), pp. 6, 9-13, describes response material organized around personally significant subjects, sequential elaboration, context-bound follow-up, and transitions between related concerns. The model is explicitly limited in linguistic understanding. Its character-specific focus can make even imperfect recognition maintain conversational continuity. Do not copy its psychopathology, delusions, or clinical framing into Pretorius. Source: https://web.stanford.edu/class/cs124/colby_71.pdf

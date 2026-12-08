@@ -99,11 +99,14 @@ from pach_recollection import RecollectionMixin
 from pach_grounding import resolve as ground_public, verified_card, safe, Hit, Focus
 from pach_narration import interpret as interpret_narration
 from pach_donor_access import propose as donor_propose
+from pach_response_selection import choose_public
 
 RECOLLECTION = "hybrid-integrated-conversation-recollection-offline"
 
 class RecollectionVisit(RecollectionMixin, NarrativeVisit):
     """Existing public biography plus bounded public grounding after all established routes."""
+
+    public_competition = False
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
@@ -121,14 +124,21 @@ class RecollectionVisit(RecollectionMixin, NarrativeVisit):
             return reply, trace
         if not self.history or self.history[-1] != (raw, reply):
             return reply, trace
-        hits = ground_public(raw, previous, focus, card)
-        if not hits and safe(raw):
-            narrated = interpret_narration(raw, previous, focus)
-            if narrated:
-                hits = (Hit("narration:" + narrated.relation, narrated.speech,
-                            Focus("narration:" + narrated.relation, narrated.subject, narrated.speech, narrated.stage)),)
+        recent = {s for _, s in self.history[-7:-1]}
+        move = None
+        if self.public_competition:
+            hits, move, audit = choose_public(raw, previous, focus, card, recent)
+            trace['public_candidates'] = audit
+        else:
+            hits = ground_public(raw, previous, focus, card)
+            if not hits and safe(raw):
+                narrated = interpret_narration(raw, previous, focus)
+                if narrated:
+                    hits = (Hit("narration:" + narrated.relation, narrated.speech,
+                                Focus("narration:" + narrated.relation, narrated.subject, narrated.speech, narrated.stage)),)
+            if not hits:
+                move = donor_propose(raw, recent)
         if not hits:
-            move = donor_propose(raw, {s for _, s in self.history[-7:-1]})
             if not move:
                 return reply, trace
             self.history[-1] = (raw, move.speech)
