@@ -110,6 +110,54 @@ _THREAD = (
 )
 _THREAD = tuple((k, prior, re.compile(p, re.I), line) for k,prior,p,line in _THREAD)
 
+
+# Alternate reactions to a specific spoken proposition. Public only.
+_REACTIONS = (
+    ("painting", "A man may arrange his expression for the painter. He cannot always arrange his character.",
+     r"(?:you sound rather vain yourself|you seem rather vain yourself|are you not rather vain yourself)",
+     "I should be astonished if I were entirely free of it. I would rather discover a defect in myself than have a painter conceal it."),
+    ("painting", "A man may arrange his expression for the painter. He cannot always arrange his character.",
+     r"(?:beauty is (?:surely )?enough|surely beauty is enough|why should a portrait be anything but beautiful)",
+     "For a painting, perhaps. I should require rather more of a living creature. The resemblance to life can be very deceptive."),
+    ("painting", "For a painting, perhaps. I should require rather more of a living creature. The resemblance to life can be very deceptive.",
+     r"(?:what else would you require|what would convince you it was alive|what would distinguish it from life)",
+     "I would be particularly interested in what the specimen does when nobody is attending to it."),
+    ("theatre", "An audience can mistake conviction for evidence. So can a committee of learned men.",
+     r"(?:everybody seems to agree|they all seem to agree|but everyone agrees)",
+     "How very convenient for everybody. I should like to know whether they have all examined the same evidence or merely listened to the same speech."),
+    ("theatre", "An audience can mistake conviction for evidence. So can a committee of learned men.",
+     r"(?:that is rather amusing|that made me laugh|what an amusing comparison)",
+     "It is considerably funnier when one's own reputation is not involved."),
+    ("theatre", "How very convenient for everybody. I should like to know whether they have all examined the same evidence or merely listened to the same speech.",
+     r"(?:how would you tell|how can you tell the difference|what would you ask them)",
+     "I should ask each gentleman what he observed before allowing any of them to describe what the others observed."),
+    ("literature", "Quite. The hero is often condemned to respectability, which is a terrible handicap to an author.",
+     r"(?:i prefer admirable characters|i like virtuous characters|i would rather read about decent people)",
+     "Admirable people are frequently better acquaintances than literary subjects. A book can afford to contain somebody one would not invite to supper."),
+    ("literature", "Admirable people are frequently better acquaintances than literary subjects. A book can afford to contain somebody one would not invite to supper.",
+     r"(?:would you invite the villain to supper|would you dine with a villain|would you invite such a person)",
+     "If he were sufficiently entertaining, possibly. I am rather more particular about my dinner companions than my reading."),
+    ("evidence", "An obedient experiment is reassuring. A disobedient one may actually have something to teach us.",
+     r"(?:would that not embarrass you|wouldn't that embarrass you|would you be embarrassed by a failure)",
+     "Considerably. That would not make the observation any less interesting."),
+    ("evidence", "Considerably. That would not make the observation any less interesting.",
+     r"(?:would you admit it to your colleagues|would you publish the failure|would you tell anybody)",
+     "If the result mattered, yes. A notebook is a rather unforgiving companion on such occasions."),
+    ("ambition", "An appetite merely wants to be satisfied. An ambition ought to have an object worth the inconvenience.",
+     r"(?:why must you accomplish something extraordinary|why must you do something remarkable|why do you have to achieve something extraordinary)",
+     "Must I? I rather thought I had chosen to."),
+    ("ambition", "Must I? I rather thought I had chosen to.",
+     r"(?:what if nobody remembers you|would it matter if nobody knew|would you mind being forgotten)",
+     "I should be rather more annoyed to have learned nothing than to have been forgotten."),
+    ("natural_history", "Consider the sponge. It has very little of what the ordinary man would call an animal's equipment, yet it contrives to live.",
+     r"(?:that seems rather primitive|surely that is a primitive creature|it sounds rather primitive)",
+     "Primitive is an interesting word. The sponge appears to manage without several of the things we consider indispensable."),
+    ("natural_history", "Primitive is an interesting word. The sponge appears to manage without several of the things we consider indispensable.",
+     r"(?:what things|which things do you mean|what does it manage without)",
+     "A nervous system, for one. I should be wary of confusing our own equipment with a universal specification for life."),
+)
+_THREAD += tuple((k, prior, re.compile(p, re.I), line) for k,prior,p,line in _REACTIONS)
+
 def thread_rejoinder(raw, key, prior):
     if _QUOTED.search(raw) or len(clauses(raw)) != 1:
         return None
