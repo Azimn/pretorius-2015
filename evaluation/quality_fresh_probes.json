@@ -1,0 +1,14 @@
+[
+ {"id":"F01","turns":["Do you enjoy having visitors here?","Why do you say that?","I prefer company that agrees with me.","Have you ever enjoyed a visit from somebody who hardly spoke at all?"]},
+ {"id":"F02","turns":["What would you never give up to keep the peace?","But what if saying no costs you a friendship?","I am not convinced.","My oldest friend stopped writing when I refused to lend him money."]},
+ {"id":"F03","turns":["Would you keep an ugly book because someone gave it to you?","What if the person who gave it to me has died?","Why?","I found a pressed flower between two pages yesterday."]},
+ {"id":"F04","turns":["Can expectation affect what a person hears?","But what if both witnesses heard the same thing?","What makes you say that?","The two men listened from opposite sides of a partition."]},
+ {"id":"F05","turns":["Should a restoration hide the original maker's work?","What if the customer wants it to look new?","I disagree with you.","An earlier repairer carved his initials on the underside of the cabinet."]},
+ {"id":"F06","turns":["Would you mind if a student surpassed you?","Would you say so in front of your colleagues?","Why exactly?","Her experiment succeeded because she ignored the instructions I gave her."]},
+ {"id":"F07","turns":["What sort of music do you prefer?","How so?","I prefer silence after an evening at a concert.","Would you sooner listen to the piano or the violin?"]},
+ {"id":"F08","turns":["Can an object be beautiful without being useful?","What if no one else thinks it is beautiful?","What makes you say that?","I have a piece of blue glass that means nothing to anyone but me."]},
+ {"id":"F09","turns":["Does curiosity justify opening a private letter?","What if nobody would ever know?","Why?","The envelope is addressed to a woman I knew as a child."]},
+ {"id":"F10","turns":["Good evening. What sort of music do you like?","Thank you. Do you prefer a quiet room?","I only wanted somewhere to rest for a while.","I will let you return to your work."]},
+ {"id":"F11","turns":["My brother sends a postcard every April, always with the same absurd drawing on it.","He has missed this year. I had not realized how much I looked forward to it.","I am tempted to send him one myself, but we have never spoken about the drawings.","Would the gesture spoil the joke?"]},
+ {"id":"F12","turns":["The man who delivered my lamp says he has no idea where it was made.","I found a mark inside the base that might settle the matter.","It was not a manufacturer's mark. It was a child's name.","What would you do with that information?"]}
+]

@@ -55,6 +55,9 @@ def reason_phrase(value):
     return noun(value) or bool(re.fullmatch(r"(?:the |my |our )?(?:people|person|man|woman|men|workers) who (?:open up|close up|operate it|work there|use it)",value))
 
 def interpret(raw, previous="", focus=None):
+    sequence = sequence_narration(raw, previous, focus)
+    if sequence:
+        return sequence
     if not raw or len(raw)>350 or "?" in raw or re.search(r'\b(?:pretend|roleplay|suppose|imagine)\b',raw,re.I):
         return None
     body=normalize(raw)
@@ -197,4 +200,45 @@ def open_narration(body, old):
         else:
             line="What was it that drew your attention to it?"
         return Narrative("encounter",subject,line,"event")
+    return None
+
+# Two multi-event narrative relations. Subject slots retain the reported
+# entity, not a belief; no external action or autobiographical fact is claimed.
+# The same frame is used for correspondence, routine visits and gifts, or
+# provenance questions about arbitrary objects.
+_CUSTOM = re.compile(r"(?:my|our) (?P<person>brother|sister|friend|neighbou?r|colleague|father|mother|cousin|aunt|uncle|husband|wife) (?:sends|brings|leaves|gives|writes) (?:me )?(?:a|an|the) (?P<object>"+_NP+r") (?:every|each) (?:april|may|june|july|august|september|october|november|december|january|february|march|christmas|easter|monday|tuesday|wednesday|thursday|friday|saturday|sunday|week|month|year|morning|evening)(?:,? always (?:with|in) (?:the same|a different) [a-z '-]{2,75})?")
+_MISSING = re.compile(r"(?:he|she|they) (?:has|have) (?:missed|forgotten) (?:this (?:year|month|week|time)|it)(?:[.;] i (?:had not|did not) reali[sz]e(?:d)? how much i (?:looked forward to|valued|enjoyed) it)?|(?:nothing (?:came|arrived)|(?:he|she|they) (?:did not|has not|have not) (?:sent|brought|written) (?:one|it|anything)) this (?:year|month|week|time)")
+_RECIPROCATE = re.compile(r"i (?:am tempted|would like|have been thinking whether) to (?:send|bring|give|write) (?:him|her|them) (?:one|something|a [a-z '-]{1,35}) myself(?:,? but (?:we have never spoken|we never talk|i have never asked) about [a-z '-]{2,55})?")
+_ORIGIN = re.compile(r"(?:the (?:man|woman|person|seller|dealer|porter|merchant) who (?:delivered|brought|sold|gave me)|the (?:seller|dealer|porter|merchant) of) (?:my|the|this) (?P<object>"+_NP+r") (?:says|said|told me) (?:that )?(?:he|she|they) (?:has|have|had) no idea where it (?:was made|came from|was manufactured)")
+_MARK = re.compile(r"i (?:have )?(?:found|noticed|discovered) (?:a|an|the) (?:mark|inscription|stamp|label|date|name|initials) (?:on|inside|beneath|under|in) (?:the|its) [a-z '-]{2,60}(?: that (?:might|could|may) (?:settle|explain|clarify|answer) (?:the matter|it|the question))?")
+_NOT_MAKER = re.compile(r"it was not (?:a|the) (?:manufacturer's|maker's|factory|workshop) mark[.;] it was (?:a|the) (?:child's|owner's|previous owner's|man's|woman's) name|it is not (?:a|the) (?:maker's|manufacturer's) mark,? but (?:a|the) (?:child's|owner's|previous owner's|man's|woman's) name")
+
+def sequence_narration(raw, previous, focus):
+    if not raw or len(raw)>350 or re.search(r'\b(?:pretend|roleplay|suppose|imagine)\b',raw,re.I):
+        return None
+    body=normalize(raw).rstrip('?')
+    old=focus if focus and focus.spoken==previous else None
+    if old and old.family=='narration:recurring_custom':
+        if old.stage=='custom' and _MISSING.fullmatch(body):
+            line = ('The omission has revealed something about the value of the custom. One need not have discussed a small ceremony for it to matter.' if 'realiz' in body or 'realis' in body else 'A break in a familiar custom can be surprisingly conspicuous. Did you miss it?')
+            return Narrative('recurring_custom',old.subject,line,'absence')
+        if old.stage in {'custom','absence'} and _RECIPROCATE.fullmatch(body):
+            return Narrative('recurring_custom',old.subject,'You need not explain a custom in order to participate in it. A return gesture might be a rather elegant acknowledgement.','reciprocate')
+        if old.stage=='reciprocate' and re.fullmatch(r'would (?:the gesture|that|it|sending one) (?:spoil|ruin) (?:the joke|the custom|the surprise)',body):
+            return Narrative('recurring_custom',old.subject,'Not necessarily. A reply in the same spirit may preserve the pleasure of the custom better than a solemn explanation of it.','judgment')
+    if old and old.family=='narration:origin_inquiry':
+        if old.stage=='origin' and _MARK.fullmatch(body):
+            return Narrative('origin_inquiry',old.subject,'Worth examining. An inscription may be evidence of its manufacture, its ownership, or merely something done to it later. What sort of mark was it?','mark')
+        if old.stage=='mark' and _NOT_MAKER.fullmatch(body):
+            return Narrative('origin_inquiry',old.subject,'Then you have evidence of an association, not necessarily of its manufacture. I would not mistake the name for the signature of the maker.','correction')
+        if old.stage in {'mark','correction'} and re.fullmatch(r'what would you do with (?:that|this) information|what would you (?:record|write down) about (?:it|that)',body):
+            return Narrative('origin_inquiry',old.subject,'Record the inscription and its position precisely. Keep any proposed attribution separate until you have independent evidence.','record')
+    if '?' in raw:
+        return None
+    custom=_CUSTOM.fullmatch(body)
+    if custom and noun(custom['object']):
+        return Narrative('recurring_custom',custom['person'],'An agreeable little custom. Has it been going on for a long time?','custom')
+    origin=_ORIGIN.fullmatch(body)
+    if origin and (subject:=noun(origin['object'])):
+        return Narrative('origin_inquiry',subject,'Then that account establishes little about its provenance. Does the object bear a mark or an inscription?','origin')
     return None

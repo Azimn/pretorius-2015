@@ -99,6 +99,7 @@ from pach_recollection import RecollectionMixin
 from pach_grounding import resolve as ground_public, verified_card, safe, Hit, Focus
 from pach_narration import interpret as interpret_narration
 from pach_donor_access import propose as donor_propose
+from pach_quality import propose as quality_propose, existing_key as quality_existing
 from pach_response_selection import choose_public
 
 RECOLLECTION = "hybrid-integrated-conversation-recollection-offline"
@@ -112,14 +113,39 @@ class RecollectionVisit(RecollectionMixin, NarrativeVisit):
         super().__init__(*args, **kwargs)
         self.grounding_focus = None
         self.grounding_card = None
+        self.quality_focus = None
 
     def turn(self, text):
         raw = text.strip()
         previous = self.history[-1][1] if self.history else ""
         focus, self.grounding_focus = self.grounding_focus, None
         card, self.grounding_card = self.grounding_card, None
+        old_quality, self.quality_focus = self.quality_focus, None
         reply, trace = super().turn(text)
         self.grounding_card = verified_card(reply, trace)
+        self.quality_focus = quality_existing(reply, trace)
+        # A greeting or harmless practical exchange may leave an independent
+        # question unresolved. Never override a successful private or guarded route.
+        if trace.get("calls") == 0 and trace.get("route") == "habit" and trace.get("unhandled") and safe(raw):
+            if not any(any(k in key for k in ("privacy", "loss", "parting", "family_news", "concern")) for key in trace.get("retrieved", [])):
+                parts = clauses(raw)
+                omitted = [i for i in trace["unhandled"] if i < len(parts) and parts[i].endswith("?")]
+                move = quality_propose(raw, {s for _,s in self.history[-7:-1]}, indexes=omitted) if omitted else None
+                if move and self.history and self.history[-1] == (raw,reply):
+                    covered = sorted(set(trace.get("covered", [])) | set(move.covered))
+                    remaining = [i for i in range(len(parts)) if i not in covered]
+                    if not any(parts[i].endswith("?") for i in remaining):
+                        for suffix in (" I can't answer that question as it stands.", " I haven't an answer to the other question.", " As to the other question, I haven't an answer for you."):
+                            if reply.endswith(suffix):
+                                reply = reply[:-len(suffix)]
+                                break
+                    spoken = reply + " " + move.speech
+                    self.history[-1] = (raw,spoken)
+                    self.quality_focus = move.focus
+                    trace.update(route="quality_completion", superseded_route="habit", covered=covered,
+                                 unhandled=remaining, reaction_partial=bool(remaining),
+                                 retrieved=list(trace.get("retrieved", [])) + ["quality:"+k for k in move.keys])
+                    return spoken, trace
         if trace.get("route") != "repair" or trace.get("calls") != 0:
             return reply, trace
         if not self.history or self.history[-1] != (raw, reply):
@@ -135,12 +161,27 @@ class RecollectionVisit(RecollectionMixin, NarrativeVisit):
                 narrated = interpret_narration(raw, previous, focus)
                 if narrated:
                     hits = (Hit("narration:" + narrated.relation, narrated.speech,
-                                Focus("narration:" + narrated.relation, narrated.subject, narrated.speech, narrated.stage)),)
+                                Focus("narration:" + narrated.relation, narrated.subject, narrated.speech, narrated.stage),
+                                act="question" if raw.rstrip().endswith("?") else "statement"),)
             if not hits:
                 move = donor_propose(raw, recent)
         if not hits:
             if not move:
-                return reply, trace
+                quality = quality_propose(raw, {s for _,s in self.history[-7:-1]}, previous, old_quality)
+                if not quality:
+                    return reply, trace
+                spoken = quality.speech
+                parts = clauses(raw)
+                if any(parts[i].endswith("?") for i in quality.unhandled):
+                    spoken += " I haven't an answer to your other question."
+                self.history[-1] = (raw,spoken)
+                self.quality_focus = quality.focus
+                self.access_repairs = 0
+                self.access_focus = None
+                trace.update(route="quality_public", superseded_route="repair",
+                             reason="direct public judgment or licensed rejoinder", retrieved=["quality:"+k for k in quality.keys],
+                             covered=list(quality.covered), unhandled=list(quality.unhandled), reaction_partial=bool(quality.unhandled))
+                return spoken, trace
             self.history[-1] = (raw, move.speech)
             self.access_repairs = 0
             self.access_focus = None
