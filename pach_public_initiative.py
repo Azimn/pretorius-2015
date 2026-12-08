@@ -242,7 +242,13 @@ class PublicInitiativeMixin:
         if route!="repair":
             if follow or reply.endswith("?"):
                 return reply,trace
-            line=reply+" "+("Tell me, what occupies your time?" if safe_acquaintance else line)
+            # Retain the affirmative response while avoiding the duplicate
+            # "A good performance" in this observed preference/gambit pair.
+            if key=="theatre" and reply=="I do too. A good performance is well worth an evening." and line.startswith("A good performance"):
+                reply_prefix="I do too."
+            else:
+                reply_prefix=reply
+            line=reply_prefix+" "+("Tell me, what occupies your time?" if safe_acquaintance else line)
         if line in {s for _,s in self.history[:-1]}:
             return reply,trace
         self.history[-1]=(raw,line)
