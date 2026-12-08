@@ -6,6 +6,7 @@ from time import perf_counter
 from types import MappingProxyType
 
 from pach_film_opinions import FilmOpinionVisit
+from pach_commons import opinion_surface
 from pach_habits import clauses, recognize
 from pach_individual import _ENTITLEMENT, _OVERRIDE, _ROLE
 from pach_observation import _BOUNDARY, _QUOTED, clean
@@ -428,7 +429,10 @@ class VersatileOpinionVisit(OpinionBankVisit):
         situ=[(k,"situated",line) for k,p,line in _SITUATIONS if p.fullmatch(body)]
         if len(situ)==1:
             return situ[0]
-        if part.endswith("?") or _REPORTED.search(body):
+        if part.endswith("?"):
+            subject = opinion_surface(part, BANK, topic_key)
+            return (subject, "exact") if subject else None
+        if _REPORTED.search(body):
             return None
         m=_STANCE.fullmatch(body)
         if not m:

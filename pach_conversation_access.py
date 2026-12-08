@@ -8,6 +8,8 @@ import re
 from pach_identity_boundary import inspect as inspect_identity
 from pach_observation import _QUOTED
 from pach_social_intents import social_intent
+from pach_commons import recover, resumed_topic
+from pach_opinions500 import BANK, topic_key
 
 def normal(text):
     body = re.sub(r"\s+", " ", text.casefold().replace("’", "'")).strip(" .?!")
@@ -153,6 +155,7 @@ class ConversationAccessMixin:
         super().__init__(*args, **kwargs)
         self.access_focus = None
         self.access_repairs = 0
+        self.access_public_topics = []
 
     def turn(self, text):
         raw = text.strip()
@@ -164,6 +167,11 @@ class ConversationAccessMixin:
         # priority parent handled only another clause. Never modify guarded
         # or substantive private/evidence routes.
         route = trace.get("route")
+        if route == "opinion500" and self.bank_topic in BANK:
+            key = self.bank_topic
+            self.access_public_topics = ([k for k in self.access_public_topics if k != key] + [key])[-8:]
+        elif route in {"identity_boundary", "private_discretion", "opinion500_release"}:
+            self.access_public_topics.clear()
         if (route in {"habit", "opinion_social", "opinion500", "ordinary_reaction"}
                 and trace.get("calls") == 0 and self.history and self.history[-1] == (raw, reply)):
             omitted = trace.get("unhandled", [])
@@ -244,6 +252,28 @@ class ConversationAccessMixin:
                              retrieved=["access:composed:" + k for _, k, _ in recovered],
                              covered=sorted(covered), unhandled=remaining,
                              superseded_route="repair")
+                return line, trace
+        if hit is None and not inspect_identity(raw) and not _QUOTED.search(raw):
+            hit = recover(raw, previous_reply, old, recent)
+            if hit:
+                key, target, line = hit
+                self.access_focus = target
+                self.access_repairs = 0
+                self.history[-1] = (raw, line)
+                trace.update(route="conversation_access", reason="Commons-inspired bounded act or rejoinder",
+                             retrieved=["commons:" + key], superseded_route="repair")
+                if key == "quiet":
+                    self.access_public_topics.clear()
+                return line, trace
+            resumed = resumed_topic(raw, self.access_public_topics, BANK, topic_key)
+            if resumed:
+                line = BANK[resumed].speech
+                self.bank_topic = resumed
+                self.bank_used.clear()
+                self.access_repairs = 0
+                self.history[-1] = (raw, line)
+                trace.update(route="opinion500", reason="explicit return to previously spoken public opinion",
+                             retrieved=[BANK[resumed].id + ":resumed"], superseded_route="repair")
                 return line, trace
         if hit and answer_licensed(hit[0], raw, previous_reply):
             key, target, line = hit
