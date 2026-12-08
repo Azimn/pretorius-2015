@@ -96,8 +96,48 @@ class NarrativeVisit(NarrativeMixin, InitiativeVisit):
 
 
 from pach_recollection import RecollectionMixin
+from pach_grounding import resolve as ground_public, verified_card
 
 RECOLLECTION = "hybrid-integrated-conversation-recollection-offline"
 
 class RecollectionVisit(RecollectionMixin, NarrativeVisit):
-    """Existing public biography recalled during visitor-led conversation."""
+    """Existing public biography plus bounded public grounding after all established routes."""
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.grounding_focus = None
+        self.grounding_card = None
+
+    def turn(self, text):
+        raw = text.strip()
+        previous = self.history[-1][1] if self.history else ""
+        focus, self.grounding_focus = self.grounding_focus, None
+        card, self.grounding_card = self.grounding_card, None
+        reply, trace = super().turn(text)
+        self.grounding_card = verified_card(reply, trace)
+        if trace.get("route") != "repair" or trace.get("calls") != 0:
+            return reply, trace
+        if not self.history or self.history[-1] != (raw, reply):
+            return reply, trace
+        hits = ground_public(raw, previous, focus, card)
+        if not hits:
+            return reply, trace
+        spoken = " ".join(h.speech for h in hits)
+        if spoken in {s for _, s in self.history[-7:-1]} and not any(h.act == "question" for h in hits):
+            return reply, trace
+        self.history[-1] = (raw, spoken)
+        self.grounding_focus = hits[-1].focus
+        self.grounding_card = hits[-1].card if len(hits) == 1 and hits[-1].act == "question" else None
+        self.access_repairs = 0
+        self.access_focus = None
+        if self.grounding_card:
+            self.bank_topic = self.grounding_card
+            self.bank_used.clear()
+        trace.update(route="grounded_public", superseded_route="repair",
+                     reason="compositional public language grounding",
+                     retrieved=[("grounding:" + h.key + ":" + h.card) if h.card else ("grounding:" + h.key) for h in hits],
+                     covered=list(range(len(hits))), unhandled=[],
+                     grounding_acts=[h.act for h in hits],
+                     grounding_subject=self.grounding_focus.subject if self.grounding_focus else None,
+                     grounding_provenance="visitor report" if self.grounding_focus else "authored public opinion")
+        return spoken, trace
