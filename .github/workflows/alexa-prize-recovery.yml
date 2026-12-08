@@ -67,7 +67,8 @@ jobs:
         run: python evaluation/alexa_prize/upstream_probe.py ${{ matrix.engine }} upstream upstream-result.json
       - name: Run upstream Emora tests
         if: matrix.engine == 'emora'
-        run: python -m pytest upstream/emora_stdm/test_state_transition_dialogue_manager/test_natex_nlu.py upstream/emora_stdm/test_state_transition_dialogue_manager/test_dialogue_flow.py -q --junitxml=upstream-tests.xml
+        working-directory: upstream/emora_stdm/test_state_transition_dialogue_manager
+        run: python -m pytest test_natex_nlu.py test_dialogue_flow.py -q --junitxml=../../../upstream-tests.xml
       - uses: actions/upload-artifact@v4
         if: always()
         with:

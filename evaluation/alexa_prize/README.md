@@ -25,3 +25,7 @@ Run locally without external dependencies: python -m unittest discover -q; pytho
 ## Promotion gate
 
 First require reproducible source, license and actual execution; then paired semantic/intent accuracy (including false positives and abstention); then frozen regression and independent fresh interactive conversations, with blinded judgments where possible of relevance, continuity, initiative, depth, voice and naturalness. Treat repair counts as diagnostic only. Do not force the Doctor into an assistant or mutate his beliefs to improve engagement. Reject unused or inferior mechanisms rather than preserve them because we built them.
+
+## First measured result
+
+See [first upstream execution](FIRST_EXECUTION.md) for the actual CI results and the fixture-path correction. All three component probes executed; Emora's initial accuracy tied the native comparator. Production replacement is not warranted by the initial diagnostic.
