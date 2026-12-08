@@ -4,7 +4,8 @@ Research comparator only. No generated character speech, private material,
 external calls, or changes to the default runtime.
 """
 import json
-from emora_stdm import DialogueFlow
+from emora_stdm import DialogueFlow, Ngrams
+from emora_stdm.state_transition_dialogue_manager.macros_common import Normalize
 from pach_opinions500 import BANK, REJOINDERS, BRIDGES, topic_key
 from pach_private_life import BANK as LIFE
 from pach_grounding import safe
@@ -36,7 +37,12 @@ TEA = ('may i have some tea', 'could i have a cup of tea', 'might i have some te
 LEAVE = ('i must go', 'i had better be going', 'i should leave now', 'i have to go')
 # A strict exact sequence of literal words, not an unbounded keyword match.
 def natex(phrases):
-    return '[!{' + ', '.join(json.dumps(p,ensure_ascii=False) for p in phrases) + '}]'
+    normalized=[]
+    for phrase in phrases:
+        variables={}
+        Normalize().run(Ngrams(phrase,n=4),variables,[])
+        normalized.append(variables['__user_utterance__'])
+    return '[!{' + ', '.join(json.dumps(p,ensure_ascii=False) for p in dict.fromkeys(normalized)) + '}]'
 
 def opinion_phrases(key):
     topic = BANK[key].topic
