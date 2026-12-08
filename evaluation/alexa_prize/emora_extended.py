@@ -81,6 +81,7 @@ class Experiment:
             if not self.flow.has_state(s):
                 self.flow.add_state(s)
         self.flow.add_state('unknown')
+        self.flow.set_error_successor('unknown','unknown')
         self.flow.add_system_transition('unknown','root','"ABSTAIN"')
         self.outputs['unknown']=(None,'abstain')
         # Scope is deliberately small. A topic may interrupt any current

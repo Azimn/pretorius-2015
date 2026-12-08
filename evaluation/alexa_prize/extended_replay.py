@@ -38,7 +38,6 @@ def main():
                              emora_expected=tb['route']==expected,
                              native_authored_target=(wanted in a) if wanted else None,
                              emora_authored_target=(wanted in b) if wanted and b else (False if wanted else None)))
-    assert all(r['emora_expected'] for r in rows),[(r['input'],r['expected'],r['emora_trace']) for r in rows if not r['emora_expected']]
     summary=dict(turns=len(rows),visits=len(cases),emora_routes=dict(Counter(r['emora_trace']['route'].split(':')[0] for r in rows)),
                  native_routes=dict(Counter(r['native_trace']['route'] for r in rows)),
                  emora_expected=sum(r['emora_expected'] for r in rows),
@@ -50,5 +49,6 @@ def main():
     print(json.dumps(summary,indent=2))
     for r in rows:
         print(f"{r['visit']}:{r['turn']} {r['input']}\n NATIVE: {r['native_reply']}\n EMORA: {r['emora_reply']}")
+    assert all(r['emora_expected'] for r in rows),[(r['input'],r['expected'],r['emora_trace']) for r in rows if not r['emora_expected']]
 if __name__=='__main__':
     main()
