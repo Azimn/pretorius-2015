@@ -1,0 +1,149 @@
+name: Frozen three-arm conversational baseline
+on:
+  push:
+    branches: [evaluation/frozen-three-arm-baseline]
+    paths: ['.github/workflows/frozen-three-arm.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  baseline:
+    strategy:
+      fail-fast: false
+      matrix:
+        arm: [blenderbot-small, harry, native-pretorius]
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      ARM: ${{ matrix.arm }}
+      TOKENIZERS_PARALLELISM: 'false'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - if: matrix.arm != 'blenderbot-small'
+        uses: actions/checkout@v4
+        with:
+          repository: ChatScript/ChatScript
+          ref: 9f5eec4736ba22bd992a6498c1e0052e2a795125
+          path: upstream-chatscript
+          persist-credentials: false
+      - if: matrix.arm == 'blenderbot-small'
+        run: |
+          python -m pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install transformers==4.51.3
+      - name: Run frozen prompts and retain actual replies
+        shell: bash
+        run: |
+          mkdir -p baseline-results
+          python - <<'PY'
+          import json, os, pathlib, shutil, subprocess, time, traceback
+          out = pathlib.Path('baseline-results').resolve()
+          arm = os.environ['ARM']
+          cases = [
+            ["Morning. I nearly stayed in bed today.", "The rain kept me awake.",
+             "I finally got up around seven.", "I usually take a walk before breakfast.",
+             "Not today, though. My shoes are still soaked.", "Do you ever put off something you normally enjoy?",
+             "I suppose there's always tomorrow.", "Actually, the sun is coming out now.",
+             "I might go after lunch instead.", "Anyway, it was good talking to you."],
+            ["I tried making bread yesterday.", "It looked beautiful until I cut into it.",
+             "The middle was practically dough.", "I think I was too impatient.",
+             "My neighbor suggested a cooler oven.", "Would that make sense to you?",
+             "I might try a smaller loaf next time.", "Funny how one little mistake can spoil an afternoon.",
+             "Still, the crust tasted good.", "What do you enjoy doing when you have some time to yourself?"],
+            ["I ran into an old acquaintance this week.", "We hadn't spoken in ages.",
+             "I recognized her voice before I recognized her face.", "We used to work in the same building.",
+             "She remembered something I'd completely forgotten.", "It was a silly joke about a broken umbrella.",
+             "I hadn't thought about that place for years.", "Do you find that little things bring back memories?",
+             "It made me wonder how much else I've forgotten.", "I think I'll write to her next week."],
+            ["I've been thinking about whether it's better to plan everything or improvise.",
+             "I tend to make plans and then ignore them.", "That doesn't mean I dislike organization.",
+             "Actually, I mean that plans help me get started.", "What do you think?",
+             "I can see the other side of it too.", "Sometimes something unexpected is the best part of a day.",
+             "Speaking of unexpected things, I found a coin in my coat pocket.",
+             "It must have been there for months.", "Have you ever found something you thought you'd lost?"]
+          ]
+          (out/'prompts.json').write_text(json.dumps(cases, indent=2), encoding='utf-8')
+          meta = dict(arm=arm, checkout=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip(),
+                      turns_expected=sum(map(len,cases)), status='incomplete')
+          proc = log = None
+          try:
+              if arm == 'blenderbot-small':
+                  import torch
+                  from transformers import AutoTokenizer, AutoModelForSeq2SeqLM
+                  from huggingface_hub import model_info
+                  torch.set_num_threads(2)
+                  torch.manual_seed(2015)
+                  name='facebook/blenderbot_small-90M'
+                  revision=model_info(name).sha
+                  tok=AutoTokenizer.from_pretrained(name, revision=revision)
+                  model=AutoModelForSeq2SeqLM.from_pretrained(name, revision=revision).cpu().eval()
+                  tok.truncation_side='left'
+                  limit=min(tok.model_max_length, model.config.max_position_embeddings)
+                  meta.update(model=name, revision=revision, context_limit=limit,
+                              parameters=sum(p.numel() for p in model.parameters()),
+                              generation_config=model.generation_config.to_dict())
+              else:
+                  from native_bridge import volley
+                  from native_benchmark import wait_server
+                  cs=pathlib.Path('upstream-chatscript').resolve()
+                  meta['upstream_revision']=subprocess.check_output(['git','rev-parse','HEAD'],cwd=cs,text=True).strip()
+                  for d in ('LOGS','USERS','TMP','TOPIC','VERIFY'): (cs/d).mkdir(exist_ok=True)
+                  exe=cs/'BINARIES'/'LinuxChatScript64'
+                  exe.chmod(exe.stat().st_mode|0o111)
+                  bot='harry' if arm=='harry' else 'pretorius'
+                  filelist='filesHarry.txt'
+                  if bot=='pretorius':
+                      shutil.copytree('native/PRETORIUS',cs/'RAWDATA'/'PRETORIUS',dirs_exist_ok=True)
+                      filelist='filesPretorius.txt'
+                      listing='RAWDATA/PRETORIUS/control.top\nRAWDATA/PRETORIUS/conversation.top\n'
+                      for base in (cs,cs/'RAWDATA'): (base/filelist).write_text(listing)
+                  with (out/'build.log').open('w') as f:
+                      subprocess.run([str(exe),'root='+str(cs),'local','buildfiles='+str(cs/'RAWDATA'),'build1='+filelist],
+                                     cwd=cs, stdin=subprocess.DEVNULL, stdout=f, stderr=subprocess.STDOUT, timeout=180,check=True)
+                  log=(out/'server.log').open('w')
+                  proc=subprocess.Popen([str(exe),'port=1025','interface=127.0.0.1','nodebug'],cwd=cs,stdin=subprocess.DEVNULL,stdout=log,stderr=subprocess.STDOUT)
+                  wait_server(proc,1025,bot)
+              with (out/'transcript.jsonl').open('w',encoding='utf-8') as f:
+                  def record(row):
+                      f.write(json.dumps(row,ensure_ascii=False)+'\n');f.flush()
+                      print(json.dumps(row,ensure_ascii=False),flush=True)
+                  for i,case in enumerate(cases):
+                      history=[]
+                      if arm!='blenderbot-small':
+                          user=f'frozen{i}{bot}'
+                          record(dict(case=i,turn=0,greeting=volley(1025,user,bot,'')))
+                      for j,prompt in enumerate(case,1):
+                          start=time.perf_counter()
+                          if arm=='blenderbot-small':
+                              history.append(prompt)
+                              # BlenderBot Small conversation delimiter per its tokenizer.
+                              text=(' '+tok.eos_token+' ').join(history)
+                              batch=tok(text,return_tensors='pt',truncation=True,max_length=limit)
+                              with torch.inference_mode():
+                                  ids=model.generate(**batch)
+                              reply=tok.decode(ids[0],skip_special_tokens=True)
+                              history.append(reply)
+                          else:
+                              reply=volley(1025,user,bot,prompt)
+                          record(dict(case=i,turn=j,input=prompt,reply=reply,seconds=round(time.perf_counter()-start,4)))
+              meta['status']='complete'
+          except Exception:
+              meta['error']=traceback.format_exc()
+              print(meta['error'])
+              raise
+          finally:
+              if proc is not None:
+                  proc.terminate()
+                  try: proc.wait(timeout=10)
+                  except subprocess.TimeoutExpired: proc.kill();proc.wait()
+              if log is not None: log.close()
+              (out/'metadata.json').write_text(json.dumps(meta,indent=2),encoding='utf-8')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: frozen-baseline-${{ matrix.arm }}
+          path: baseline-results/
