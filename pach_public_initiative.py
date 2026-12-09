@@ -1,5 +1,5 @@
 import re
-from pach_gambit import GAMBITS, _REFUSAL
+from pach_gambit import GAMBITS, _REFUSAL, _CHANGE
 from pach_observation import clean, _QUOTED
 from pach_habits import clauses
 
@@ -254,7 +254,7 @@ class PublicInitiativeMixin:
             topics={k for k,_,_,line in _THREAD if line==prior}
             if len(topics)==1:
                 closing_topic=next(iter(topics))
-        if closing_topic and _REFUSAL.fullmatch(raw):
+        if closing_topic and (_REFUSAL.fullmatch(raw) or _CHANGE.fullmatch(raw)):
             self._declined.add(closing_topic)
             if route=="repair":
                 line="Very well. We shall leave it there."
