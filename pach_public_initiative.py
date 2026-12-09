@@ -82,6 +82,9 @@ def initiative_candidate(raw, previous, used, gap):
 # not unlock biography, infer visitor beliefs, or re-open a refused subject.
 # Each edge deliberately responds to the preceding proposition.
 _THREAD = (
+    ("theatre", "Remember our discussion of the theatre? Applause establishes that a performance was successful, not that its propositions were true.",
+     r"(?:what would count as evidence|what would convince you|what would prove it)",
+     "An observation that can be repeated without the assistance of an appreciative audience."),
     ("experimental_ethics", "Those who understand the consequences ought to be heard first. A title or a popular vote does not settle a scientific question.",
      r"(?:but what about the people affected|should the people affected have a say|what about the people who bear the risk)",
      "They have a rather obvious claim to be heard. I did not say that expertise confers ownership of other people."),
@@ -286,6 +289,8 @@ class PublicInitiativeMixin:
             key,line=callback
             self.history[-1]=(raw,line)
             self._initiative_last=n
+            self._initiative_focus=key
+            self._initiative_depth=1
             trace.update(route="authored_initiative",retrieved=["callback:"+key],superseded_route=route,reason="explicit public subject bridge",covered=[0],unhandled=[],initiative_kind="callback")
             return line,trace
         key,line,follow=move
