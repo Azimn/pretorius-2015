@@ -1,5 +1,5 @@
 import re
-from pach_gambit import GAMBITS
+from pach_gambit import GAMBITS, _REFUSAL
 from pach_observation import clean, _QUOTED
 from pach_habits import clauses
 
@@ -14,8 +14,8 @@ _OPENINGS = (
      "A good performance can make an absurd proposition quite convincing. A useful thing to remember outside the theatre, too."),
     ("literature", r"i (?:rather |quite )?(?:like|enjoy) (?:reading|novels|fiction)",
      GAMBITS["literature"][0]),
-    ("evidence", r"i (?:find|think) (?:the )?(?:distinction between life and death|question of what makes something alive) (?:very |rather |quite )?interesting",
-     GAMBITS["evidence"][0]),
+    ("life", r"(?:i (?:find|think) (?:the )?(?:distinction between life and death|question of what makes something alive) (?:very |rather |quite )?interesting|i(?: am|'m) (?:particularly |rather |quite )?interested in (?:what makes something alive|the distinction between living and nonliving things)|i (?:often )?wonder what makes (?:a thing|something) alive)",
+     "There is more to life than animation. A clock moves, but it has no means of repairing itself."),
     ("acquaintance", r"i (?:only|simply|merely) (?:wanted|came) to (?:get acquainted|make your acquaintance)",
      "Good. I have had quite enough of examinations. Tell me, what occupies your time?"),
 )
@@ -38,6 +38,10 @@ _FOLLOW = {
     "literature": (
         (r"(?:yes|quite|often|sometimes)(?:,? i do)?", "Quite. The hero is often condemned to respectability, which is a terrible handicap to an author."),
         (r"(?:no|not particularly|not usually)", "Then you have perhaps had better heroes than I have encountered in fiction.")),
+    "life": (
+        (r"(?:why|why is that|how so|what do you mean|what makes (?:a thing|something) alive)", "A living thing maintains itself, alters itself and sometimes reproduces itself. Motion alone is a most inadequate criterion."),
+        (r"(?:where would you draw the line|where do you draw the line|how would you draw the distinction)", "Provisionally, and in pencil. Nature is not particularly considerate of our definitions."),
+        (r"(?:but (?:a|the) clock can be repaired|surely a clock can be repaired|a clock can be repaired)", "By somebody else. That is a rather consequential distinction.")),
     "evidence": (
         (r"(?:why|why is that|how so)", "An obedient experiment is reassuring. A disobedient one may actually have something to teach us."),),
     "ambition": (
@@ -71,6 +75,18 @@ def initiative_candidate(raw, previous, used, gap):
 # not unlock biography, infer visitor beliefs, or re-open a refused subject.
 # Each edge deliberately responds to the preceding proposition.
 _THREAD = (
+    ("life", "A living thing maintains itself, alters itself and sometimes reproduces itself. Motion alone is a most inadequate criterion.",
+     r"(?:but (?:a|the) machine can move|a machine can move too|surely machines can move)",
+     "Precisely. Motion is what the observer sees. I am interested in what maintains it."),
+    ("life", "Provisionally, and in pencil. Nature is not particularly considerate of our definitions.",
+     r"(?:why in pencil|why provisionally|surely there must be a definitive answer)",
+     "A satisfactory answer would be welcome. I have no wish to mistake a convenient definition for a discovery."),
+    ("life", "By somebody else. That is a rather consequential distinction.",
+     r"(?:what if a machine could repair itself|what if the machine repaired itself|suppose a machine could repair itself)",
+     "Then I should be very interested in examining it. One exception can be worth an afternoon of definitions."),
+    ("life", "Precisely. Motion is what the observer sees. I am interested in what maintains it.",
+     r"(?:what maintains it then|what would you look for|what would you examine)",
+     "The means by which the thing sustains its own activity. That is a better beginning than an impressive display of movement."),
     ("natural_history", "Consider the sponge. It has very little of what the ordinary man would call an animal's equipment, yet it contrives to live.",
      r"(?:does (?:it|a sponge) (?:even )?have a brain|how does it live without a brain|it has no brain(?: at all)?)",
      "No brain in the ordinary sense. It feeds and grows nevertheless. We have rather extravagant notions of what an animal ought to possess."),
@@ -215,6 +231,24 @@ class PublicInitiativeMixin:
         if trace.get("calls")!=0 or not self.history or self.history[-1]!=(raw,reply):
             return reply,trace
         route=trace.get("route")
+        # Honor release even on the terminal rejoinder, when focus has
+        # already been cleared but the last spoken public edge is known.
+        closing_topic=previous
+        if closing_topic is None and depth==3:
+            topics={k for k,_,_,line in _THREAD if line==prior}
+            if len(topics)==1:
+                closing_topic=next(iter(topics))
+        if closing_topic and _REFUSAL.fullmatch(raw):
+            self._declined.add(closing_topic)
+            if route=="repair":
+                line="Very well. We shall leave it there."
+                self.history[-1]=(raw,line)
+                trace.update(route="initiative_release",superseded_route=route,
+                             reason="visitor declined the actual public subject",
+                             retrieved=["initiative_release:"+closing_topic],
+                             covered=[0],unhandled=[])
+                return line,trace
+            return reply,trace
         # Never replace substantive or guarded responses. A positive taste
         # response can be augmented, not discarded. Unknown inputs abstain.
         safe_acquaintance = route=="habit" and trace.get("retrieved")==["habit:public_acquaintance"] and not trace.get("unhandled")
