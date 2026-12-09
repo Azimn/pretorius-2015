@@ -42,6 +42,8 @@ class ExperimentalEthics(unittest.TestCase):
             self.assertEqual([t["route"] for _, t in exchanges],
                              ["authored_initiative", "initiative_rejoinder", "initiative_rejoinder"])
             self.assertTrue(all(t["calls"] == 0 for _, t in exchanges))
+            self.assertEqual([t["initiative_kind"] for _, t in exchanges],
+                             ["reactive", "followup", "followup"])
             self.assertIn("consequences", exchanges[1][0])
             self.assertIn("ownership of other people", exchanges[2][0])
             self.assertEqual(len(set(s for s, _ in exchanges)), 3)
