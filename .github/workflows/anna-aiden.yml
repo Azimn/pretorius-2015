@@ -1,0 +1,144 @@
+name: Aiden recovery and Anna character comparison
+on:
+  push:
+    branches: [evaluation/frozen-three-arm-baseline]
+    paths: ['.github/workflows/anna-aiden.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  comparison:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        arm: [anna, aiden]
+    env:
+      ARM: ${{ matrix.arm }}
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Acquire unmodified software
+        run: |
+          case "$ARM" in
+            anna) git clone --depth 1 https://github.com/paulovn/python-aiml.git upstream; curl --fail --location --retry 2 --max-time 90 'https://sourceforge.net/projects/annabot/files/latest/download' -o anna.zip; unzip -q anna.zip -d anna ;;
+            aiden) python -m pip install rivescript; git clone --depth 1 https://github.com/aichaos/aiden.git upstream ;;
+            alice-rivescript) python -m pip install rivescript; git clone --depth 1 https://github.com/aichaos/alice-benchmarks.git upstream ;;
+            parry) git clone --depth 1 https://github.com/Jaasssoooonnnnn/Parry-the-Paranoid.git upstream ;;
+            megahal) python -m pip install megahal3; git clone --depth 1 https://github.com/pteichman/megahal.git upstream ;;
+            pybot) git clone --depth 1 https://github.com/huggingface/pybot.git upstream ;;
+          esac
+      - name: Execute identical conversations and retain transcripts
+        run: |
+          mkdir -p existing-bot-results
+          python - <<'PY'
+          import json, os, pathlib, random, subprocess, sys, time, traceback
+          out=pathlib.Path('existing-bot-results').resolve()
+          arm=os.environ['ARM']
+          upstream=pathlib.Path('upstream').resolve()
+          sys.path.insert(0,str(upstream))
+          random.seed(2015)
+          cases = [
+            ["Morning. I nearly stayed in bed today.", "The rain kept me awake.",
+             "I finally got up around seven.", "I usually take a walk before breakfast.",
+             "Not today, though. My shoes are still soaked.", "Do you ever put off something you normally enjoy?",
+             "I suppose there's always tomorrow.", "Actually, the sun is coming out now.",
+             "I might go after lunch instead.", "Anyway, it was good talking to you."],
+            ["I tried making bread yesterday.", "It looked beautiful until I cut into it.",
+             "The middle was practically dough.", "I think I was too impatient.",
+             "My neighbor suggested a cooler oven.", "Would that make sense to you?",
+             "I might try a smaller loaf next time.", "Funny how one little mistake can spoil an afternoon.",
+             "Still, the crust tasted good.", "What do you enjoy doing when you have some time to yourself?"],
+            ["I ran into an old acquaintance this week.", "We hadn't spoken in ages.",
+             "I recognized her voice before I recognized her face.", "We used to work in the same building.",
+             "She remembered something I'd completely forgotten.", "It was a silly joke about a broken umbrella.",
+             "I hadn't thought about that place for years.", "Do you find that little things bring back memories?",
+             "It made me wonder how much else I've forgotten.", "I think I'll write to her next week."],
+            ["I've been thinking about whether it's better to plan everything or improvise.",
+             "I tend to make plans and then ignore them.", "That doesn't mean I dislike organization.",
+             "Actually, I mean that plans help me get started.", "What do you think?",
+             "I can see the other side of it too.", "Sometimes something unexpected is the best part of a day.",
+             "Speaking of unexpected things, I found a coin in my coat pocket.",
+             "It must have been there for months.", "Have you ever found something you thought you'd lost?"]
+          ]
+          (out/'prompts.json').write_text(json.dumps(cases,indent=2))
+          meta={'arm':arm,'status':'incomplete','expected':40,'python':sys.version,
+                'packages':subprocess.check_output([sys.executable,'-m','pip','freeze'],text=True)}
+          if upstream.exists():
+              meta['upstream_revision']=subprocess.check_output(['git','rev-parse','HEAD'],cwd=upstream,text=True).strip()
+          try:
+              if arm=='anna':
+                  import aiml
+                  kernel=aiml.Kernel()
+                  files=sorted(pathlib.Path('anna').rglob('*.aiml'))
+                  assert files, 'No AIML files in Anna archive'
+                  for file in files: kernel.learn(str(file))
+                  meta['categories']=kernel.numCategories()
+                  assert meta['categories']>1000, 'Anna corpus was not loaded'
+              elif arm in ('aiden','alice-rivescript'):
+                  from rivescript import RiveScript
+                  rs=RiveScript(strict=False)
+                  rs._parser.on_warn=rs._warn
+                  meta['strict_parser']=False
+                  rs.load_directory(str(upstream/('alice' if arm=='alice-rivescript' else '.')))
+                  rs.sort_replies()
+              elif arm=='parry':
+                  from parry import Parry
+              elif arm=='megahal':
+                  from megahal import MegaHAL
+              elif arm=='pybot':
+                  from bot import runtime
+              with (out/'transcript.jsonl').open('w') as f:
+                  for i,case in enumerate(cases):
+                      if arm=='parry':
+                          p=Parry(echo=False,suppress=True,anger='MILD',fear='LOW',mistrust='HIGH')
+                      elif arm=='megahal':
+                          # Train the Python 3 port only on the original shipped corpus.
+                          # New brain for each visit; no visitor input learned.
+                          mh=MegaHAL(brainfile=str(out/('brain'+str(i))))
+                          mh.train(str(upstream/'megahal.trn'))
+                      elif arm=='pybot':
+                          memory={}
+                      for j,prompt in enumerate(case,1):
+                          t=time.perf_counter()
+                          info={}
+                          if arm=='anna':
+                              reply=kernel.respond(prompt,'visitor'+str(i))
+                          elif arm in ('aiden','alice-rivescript'):
+                              reply=rs.reply('visitor'+str(i),prompt)
+                          elif arm=='parry':
+                              p.out.clear()
+                              # Original port accepts a single sentence; feed multi-sentence
+                              # user turns as consecutive sentences, retaining every utterance.
+                              import re
+                              parts=re.split(r'(?<=[.!?])\s+',prompt)
+                              accepted=[p.hear(part) for part in parts]
+                              info['accepted']=accepted
+                              reply=' / '.join(str(x).strip() for x in p.out)
+                          elif arm=='megahal':
+                              reply=mh.get_reply_nolearn(prompt)
+                          else:
+                              result=runtime.turn(prompt,memory)
+                              reply=result['reply']
+                              info['module']=result.get('module')
+                          row=dict(case=i,turn=j,input=prompt,reply=reply,seconds=round(time.perf_counter()-t,4),**info)
+                          s=json.dumps(row,ensure_ascii=False,default=str)
+                          print(s,flush=True);f.write(s+'\n');f.flush()
+                      if arm=='megahal': mh.close()
+              meta['status']='complete'
+          except Exception:
+              meta['error']=traceback.format_exc()
+              print(meta['error'],flush=True)
+              raise
+          finally:
+              (out/'metadata.json').write_text(json.dumps(meta,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: existing-bot-${{ matrix.arm }}
+          path: existing-bot-results/
