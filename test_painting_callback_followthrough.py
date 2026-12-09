@@ -28,3 +28,34 @@ class PaintingCallbackFollowthrough(unittest.TestCase):
             v = self.prepare()
             self.assertNotEqual(v.turn(phrase)[1].get("initiative_kind"), "followup")
             self.assertNotEqual(v.turn("How can you avoid that?")[1].get("initiative_kind"), "followup")
+
+
+class NaturalHistoryCallbackFollowthrough(unittest.TestCase):
+    def prepare(self):
+        v = Visit()
+        for utterance in ("We sell books on natural history.", "Which creatures?",
+                          "What is the time?", "I have a blue coat.",
+                          "Must an animal have a nervous system?"):
+            reply, trace = v.turn(utterance)
+        self.assertEqual(trace.get("initiative_kind"), "callback")
+        return v
+
+    def test_followthrough(self):
+        for phrase in ("How does it manage without nerves?",
+                       "How can it live without nerves?",
+                       "How does a sponge live without a nervous system?"):
+            v = self.prepare()
+            reply, trace = v.turn(phrase)
+            self.assertEqual(trace.get("initiative_kind"), "followup")
+            self.assertEqual(trace.get("calls"), 0)
+            self.assertIn("cells", reply)
+
+    def test_controls(self):
+        for phrase in ('He asked, "How can it live without nerves?"',
+                       "I am not asking how it can live without nerves.",
+                       "My brother wonders how it can live without nerves.",
+                       "I'd rather not discuss it."):
+            v = self.prepare()
+            self.assertNotEqual(v.turn(phrase)[1].get("initiative_kind"), "followup")
+            self.assertNotEqual(v.turn("How can it live without nerves?")[1].get("initiative_kind"), "followup")
+        self.assertNotEqual(Visit().turn("How can it live without nerves?")[1].get("initiative_kind"), "followup")
