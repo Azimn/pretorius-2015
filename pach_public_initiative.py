@@ -311,6 +311,7 @@ class PublicInitiativeMixin:
         trace.update(route="initiative_rejoinder" if follow else "authored_initiative",
                      retrieved=["initiative:"+key],superseded_route=route,
                      reason="bounded public conversational opportunity",
-                     covered=[0],unhandled=[],initiative_kind="followup" if follow else "requested" if requested else "volunteered",
+                     covered=[0],unhandled=[],initiative_kind=("followup" if follow else "requested" if requested else
+                                      "reactive" if key == "experimental_ethics" else "volunteered"),
                      public_initiative_depth=self._initiative_depth)
         return line,trace
