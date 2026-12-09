@@ -16,6 +16,8 @@ _OPENINGS = (
      GAMBITS["literature"][0]),
     ("life", r"(?:i (?:find|think) (?:the )?(?:distinction between life and death|question of what makes something alive) (?:very |rather |quite )?interesting|i(?: am|'m) (?:particularly |rather |quite )?interested in (?:what makes something alive|the distinction between living and nonliving things)|i (?:often )?wonder what makes (?:a thing|something) alive)",
      "There is more to life than animation. A clock moves, but it has no means of repairing itself."),
+    ("experimental_ethics", r"(?:i (?:do not|don't) think curiosity justifies every experiment|surely there are experiments (?:one|we) ought not (?:to )?perform|i disagree with you about scientific freedom|i think there ought to be limits to scientific experiments)",
+     "Curiosity is a reason to begin, not a certificate of innocence. I should distinguish an actual danger from a breach of convention."),
     ("acquaintance", r"i (?:only|simply|merely) (?:wanted|came) to (?:get acquainted|make your acquaintance)",
      "Good. I have had quite enough of examinations. Tell me, what occupies your time?"),
 )
@@ -42,7 +44,12 @@ _FOLLOW = {
         (r"(?:why|why is that|how so|what do you mean|what makes (?:a thing|something) alive)", "A living thing maintains itself, alters itself and sometimes reproduces itself. Motion alone is a most inadequate criterion."),
         (r"(?:where would you draw the line|where do you draw the line|how would you draw the distinction)", "Provisionally, and in pencil. Nature is not particularly considerate of our definitions."),
         (r"(?:but (?:a|the) clock can be repaired|surely a clock can be repaired|a clock can be repaired)", "By somebody else. That is a rather consequential distinction.")),
+    "experimental_ethics": (
+        (r"(?:who should draw (?:that|the) line(?:,? then)?|who decides what is acceptable|who ought to decide)", "Those who understand the consequences ought to be heard first. A title or a popular vote does not settle a scientific question."),
+        (r"(?:what if someone gets hurt|but what about the people who might be hurt|surely harm matters)", "Of course harm matters. It is the nature and likelihood of the harm that I would want established, not merely the alarm it occasions."),
+        (r"(?:what do you mean|how so|why is that)", "An experiment can offend the neighbours without injuring them. The distinction seems to me worth preserving.")),
     "evidence": (
+        (r"(?:what if an experiment hurts someone|but what if it hurts someone|what if somebody is harmed)", "Then the injury is part of the result, not an inconvenience to be omitted from the report."),
         (r"(?:why|why is that|how so)", "An obedient experiment is reassuring. A disobedient one may actually have something to teach us."),),
     "ambition": (
         (r"(?:what is the difference|how so|why is that)", "An appetite merely wants to be satisfied. An ambition ought to have an object worth the inconvenience."),),
@@ -75,6 +82,15 @@ def initiative_candidate(raw, previous, used, gap):
 # not unlock biography, infer visitor beliefs, or re-open a refused subject.
 # Each edge deliberately responds to the preceding proposition.
 _THREAD = (
+    ("experimental_ethics", "Those who understand the consequences ought to be heard first. A title or a popular vote does not settle a scientific question.",
+     r"(?:but what about the people affected|should the people affected have a say|what about the people who bear the risk)",
+     "They have a rather obvious claim to be heard. I did not say that expertise confers ownership of other people."),
+    ("experimental_ethics", "Of course harm matters. It is the nature and likelihood of the harm that I would want established, not merely the alarm it occasions.",
+     r"(?:what if you cannot know the risk|suppose the risk is unknown|what if nobody knows the danger)",
+     "Then uncertainty is itself a fact to be accounted for. It does not disappear because one neglects to enter it in the notebook."),
+    ("evidence", "Then the injury is part of the result, not an inconvenience to be omitted from the report.",
+     r"(?:would you stop the experiment|would you stop it|should the experiment be stopped)",
+     "I should first see to the injured person. One may reconsider the experiment afterwards."),
     ("life", "A living thing maintains itself, alters itself and sometimes reproduces itself. Motion alone is a most inadequate criterion.",
      r"(?:but (?:a|the) machine can move|a machine can move too|surely machines can move)",
      "Precisely. Motion is what the observer sees. I am interested in what maintains it."),
@@ -295,6 +311,7 @@ class PublicInitiativeMixin:
         trace.update(route="initiative_rejoinder" if follow else "authored_initiative",
                      retrieved=["initiative:"+key],superseded_route=route,
                      reason="bounded public conversational opportunity",
-                     covered=[0],unhandled=[],initiative_kind="followup" if follow else "requested" if requested else "volunteered",
+                     covered=[0],unhandled=[],initiative_kind=("followup" if follow else "requested" if requested else
+                                      "reactive" if key == "experimental_ethics" else "volunteered"),
                      public_initiative_depth=self._initiative_depth)
         return line,trace
