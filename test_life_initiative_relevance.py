@@ -48,6 +48,27 @@ class LifeInitiativeRelevance(unittest.TestCase):
             self.assertIsNone(v._initiative_focus)
             self.assertIsNone(thread_rejoinder("A machine can move too.", "life", "A different subject."))
 
+    def test_refusal_after_last_rejoinder(self):
+        for factory in (Visit, lambda: RecollectionVisit(Individual(), "visitor")):
+            v = factory()
+            for visitor in (OPENERS[0], "How so?", "A machine can move too.", "What would you look for?"):
+                v.turn(visitor)
+            line, trace = v.turn("I'd rather not discuss it.")
+            self.assertEqual(trace.get("calls"), 0)
+            self.assertNotEqual(trace.get("route"), "repair")
+            self.assertFalse(line.endswith("?"), line)
+            self.assertIsNone(v._initiative_focus)
+            self.assertIn("life", v._declined)
+            self.assertIsNone(initiative_candidate(OPENERS[0], None, v._declined, 99))
+
+    def test_refusal_during_open_thread(self):
+        v=Visit()
+        v.turn(OPENERS[0])
+        line, trace=v.turn("I'd rather not discuss that.")
+        self.assertEqual(trace["route"], "initiative_release")
+        self.assertIn("life", v._declined)
+        self.assertFalse(line.endswith("?"))
+
     def test_native_runtime_diagnostic(self):
         # Full candidate may take a stronger established route. Log speech
         # rather than claiming selector matches are conversational quality.

@@ -1,5 +1,5 @@
 import re
-from pach_gambit import GAMBITS
+from pach_gambit import GAMBITS, _REFUSAL
 from pach_observation import clean, _QUOTED
 from pach_habits import clauses
 
@@ -231,6 +231,24 @@ class PublicInitiativeMixin:
         if trace.get("calls")!=0 or not self.history or self.history[-1]!=(raw,reply):
             return reply,trace
         route=trace.get("route")
+        # Honor release even on the terminal rejoinder, when focus has
+        # already been cleared but the last spoken public edge is known.
+        closing_topic=previous
+        if closing_topic is None and depth==3:
+            topics={k for k,_,_,line in _THREAD if line==prior}
+            if len(topics)==1:
+                closing_topic=next(iter(topics))
+        if closing_topic and _REFUSAL.fullmatch(raw):
+            self._declined.add(closing_topic)
+            if route=="repair":
+                line="Very well. We shall leave it there."
+                self.history[-1]=(raw,line)
+                trace.update(route="initiative_release",superseded_route=route,
+                             reason="visitor declined the actual public subject",
+                             retrieved=["initiative_release:"+closing_topic],
+                             covered=[0],unhandled=[])
+                return line,trace
+            return reply,trace
         # Never replace substantive or guarded responses. A positive taste
         # response can be augmented, not discarded. Unknown inputs abstain.
         safe_acquaintance = route=="habit" and trace.get("retrieved")==["habit:public_acquaintance"] and not trace.get("unhandled")
