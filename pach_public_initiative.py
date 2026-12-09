@@ -82,6 +82,9 @@ def initiative_candidate(raw, previous, used, gap):
 # not unlock biography, infer visitor beliefs, or re-open a refused subject.
 # Each edge deliberately responds to the preceding proposition.
 _THREAD = (
+    ("natural_history", "Consider our sponge again. It is a useful reminder that the requirements of one animal need not be the requirements of another.",
+     r"(?:how does it manage without nerves|how can it live without nerves|how does a sponge live without a nervous system)",
+     "Its cells respond to their surroundings without a central nervous system. Coordination need not imply a commander."),
     ("painting", "That brings me back to portraits. An instrument can flatter its owner almost as effectively as a painter, if he only reads the figures he likes.",
      r"(?:how can you avoid that|how would you prevent that|how do you guard against that)",
      "Record what was observed before deciding what it ought to mean. The inconvenient figures deserve a place in the notebook too."),
