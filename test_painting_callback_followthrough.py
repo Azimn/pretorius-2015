@@ -90,3 +90,36 @@ class TheatreCallbackFollowthrough(unittest.TestCase):
             self.assertNotEqual(v.turn(phrase)[1].get("initiative_kind"), "followup")
             self.assertNotEqual(v.turn("What would convince you?")[1].get("initiative_kind"), "followup")
         self.assertNotEqual(Visit().turn("What would convince you?")[1].get("initiative_kind"), "followup")
+
+
+class CallbackOwnershipRegression(unittest.TestCase):
+    """A reported or rejected bridge must not activate an earlier subject."""
+    def prepared(self):
+        v = Visit()
+        for utterance in ("I enjoy the theatre.", "What do you mean?",
+                          "What is the time?", "I have a blue coat."):
+            v.turn(utterance)
+        return v
+
+    def test_bridge_ownership(self):
+        for phrase in ('He asked, "Is popularity evidence?"',
+                       "My brother wonders whether popularity is evidence.",
+                       "I am not asking whether popularity is evidence.",
+                       "Is popularity evidence? I would rather not discuss it."):
+            with self.subTest(phrase=phrase):
+                v = self.prepared()
+                self.assertNotEqual(v.turn(phrase)[1].get("initiative_kind"), "callback")
+                self.assertNotEqual(v.turn("What would convince you?")[1].get("initiative_kind"), "followup")
+
+    def test_direct_bridge_and_followup(self):
+        for phrase in ("Does popularity prove anything?",
+                       "Does a popular theory have to be true?"):
+            with self.subTest(phrase=phrase):
+                v = self.prepared()
+                reply, trace = v.turn(phrase)
+                self.assertEqual(trace.get("initiative_kind"), "callback")
+                self.assertIn("Applause", reply)
+                reply, trace = v.turn("What would convince you?")
+                self.assertEqual(trace.get("initiative_kind"), "followup")
+                self.assertEqual(trace.get("calls"), 0)
+                self.assertIn("repeated", reply)
