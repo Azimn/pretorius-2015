@@ -1,0 +1,16 @@
+{
+ "S1":["I heard a faint tap from the cellar.","Perhaps it was an echo.","Would bare shelves change what I heard?","It sounded sharper with the shelves empty."],
+ "S2":["I heard two knocks in the passage.","Could it have been an echo?","Would curtains make a difference?","It sounded duller with the curtains drawn."],
+ "S3":["I heard a strange noise in the hall.","I think it was an echo.","Could the carpet soften the echo?","It was much fainter with the carpet down."],
+ "L1":["I saw a pale light in the window.","Perhaps it was a reflection.","Would moving sideways make a difference?","It shifted when I moved."],
+ "L2":["I saw a blue flash on the wall.","Could it have been a reflection?","What if I changed where I stood?","It stayed in the same place."],
+ "L3":["I saw a red flash in the doorway.","I think it was a reflection.","Would changing my angle alter what I saw?","It moved as I stepped aside."],
+ "N1":["Would curtains make a difference?","It shifted when I moved."],
+ "N2":["I heard two knocks in the passage.","Perhaps it was an echo.","May I take a chair?","Would curtains make a difference?"],
+ "N3":["I saw a pale light in the window.","Perhaps it was a lamp.","Would moving sideways make a difference?"],
+ "N4":["I heard two knocks in the passage.","Perhaps it was an echo.","She asked, 'Would curtains make a difference?'","Would curtains make a difference?"],
+ "N5":["I saw a pale light in the window.","Perhaps it was a reflection.","Would moving sideways make a difference?","My sister said it shifted when she moved."],
+ "N6":["I heard two knocks in the passage.","Perhaps it was an echo.","Would curtains make a difference?","It didn't sound duller with the curtains drawn."],
+ "N7":["I heard two knocks in the passage.","Perhaps it was an echo.","Would curtains make a difference? May I take a chair?"],
+ "N8":["I saw a pale light in the window.","Perhaps it was a reflection.","Would moving sideways make a difference?","I'd rather talk about books.","It shifted when I moved."]
+}

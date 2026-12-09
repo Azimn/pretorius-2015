@@ -89,3 +89,5 @@ Added an opt-in mode linking original opinions and rebuttals to published scene 
 ### 2026-12-06: 500 original opinions
 
 Added an opt-in offline repertory with twenty chapters of twenty-five distinct positions, scoped phrasing alternatives, topic-bound rebuttals and optional follow-through. All 500 verified through two public question forms; 251 tests. Targeted phrasing 32/48 fully responsive versus 1/48; broad 120 unchanged at 55/120. [Plan and results](evaluation/evidence/2026-12-06-opinions500/README.md).
+
+2026-12-09 (isolated daily branch): tested matched experimental-control follow-through for sound and reflection. 25→10 repairs over 53 frozen targeted turns; six-turn improvised comparison 3→1 on the final matched replay, with the continuous-hum correction still missed. 272 tests passed and 360 historical control turns per arm were unchanged, zero model calls. Original rejoinders with source and abstention details in evaluation/evidence/2026-12-09-sensory-followthrough. No promotion or audiovisual/human qualification. Next: consume a corrective result without mistaking disagreement for a fresh topic or a new world fact.
