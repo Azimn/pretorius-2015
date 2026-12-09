@@ -82,6 +82,9 @@ def initiative_candidate(raw, previous, used, gap):
 # not unlock biography, infer visitor beliefs, or re-open a refused subject.
 # Each edge deliberately responds to the preceding proposition.
 _THREAD = (
+    ("painting", "That brings me back to portraits. An instrument can flatter its owner almost as effectively as a painter, if he only reads the figures he likes.",
+     r"(?:how can you avoid that|how would you prevent that|how do you guard against that)",
+     "Record what was observed before deciding what it ought to mean. The inconvenient figures deserve a place in the notebook too."),
     ("theatre", "Remember our discussion of the theatre? Applause establishes that a performance was successful, not that its propositions were true.",
      r"(?:what would count as evidence|what would convince you|what would prove it)",
      "An observation that can be repeated without the assistance of an appreciative audience."),
