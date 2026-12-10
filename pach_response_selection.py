@@ -31,7 +31,7 @@ def choose_public(raw, previous, focus, card, recent):
         repeated = speech in recent or bool(hits and any(h.speech in recent for h in hits))
         # Same repetition guard as legacy for public opinions. The difference
         # is that rejecting one proposal no longer vetoes all other proposals.
-        rejected = repeated and not (hits and all(h.act == 'question' for h in hits))
+        rejected = repeated
         audit.append({'source': source, 'priority': priority,
                       'rejected': 'repeated' if rejected else None})
         if not rejected:
