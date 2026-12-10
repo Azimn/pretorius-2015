@@ -1,0 +1,44 @@
+"""Regression for public proposal repetition, not a live conversation rating."""
+import unittest
+from unittest.mock import patch
+from pach_grounding import Hit
+from pach_response_selection import choose_public
+
+class PublicRepetitionTest(unittest.TestCase):
+    def select(self, hits, recent, raw="What else?", alternative=None, allowed=True):
+        with patch("pach_response_selection.safe", return_value=allowed), \
+             patch("pach_response_selection.ground_public", return_value=hits), \
+             patch("pach_response_selection.interpret_narration", return_value=None), \
+             patch("pach_response_selection.donor_propose", return_value=alternative):
+            return choose_public(raw, "", None, None, recent)
+
+    def test_compound_repeat_is_rejected(self):
+        old = Hit("old", "An experiment must be repeatable.")
+        new = Hit("new", "An audience is not evidence.")
+        hits, move, audit = self.select((old, new), [old.speech])
+        self.assertIsNone(hits)
+        self.assertIsNone(move)
+        self.assertEqual(audit[0]["rejected"], "repeated")
+
+    def test_fresh_followup_remains_eligible(self):
+        new = Hit("new", "An audience is not evidence.")
+        hits, _, audit = self.select((new,), ["An experiment must be repeatable."])
+        self.assertEqual(hits, (new,))
+        self.assertIsNone(audit[0]["rejected"])
+
+    def test_rejection_does_not_veto_alternative(self):
+        from types import SimpleNamespace
+        old = Hit("old", "An experiment must be repeatable.")
+        alternative = SimpleNamespace(speech="Let us examine the observations.", partial=False)
+        hits, move, audit = self.select((old,), [old.speech], alternative=alternative)
+        self.assertIsNone(hits)
+        self.assertIs(move, alternative)
+
+    def test_boundary_abstention_precedes_proposals(self):
+        for raw in ('He said "What else?"', "Do not tell me your private affairs."):
+            with self.subTest(raw=raw):
+                self.assertEqual(self.select((Hit("x", "Private material"),), [], raw, allowed=False),
+                                 (None, None, []))
+
+if __name__ == "__main__":
+    unittest.main()
