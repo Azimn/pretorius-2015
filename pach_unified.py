@@ -110,7 +110,7 @@ RECOLLECTION = "hybrid-integrated-conversation-recollection-offline"
 class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
     """Existing public biography plus bounded public grounding after all established routes."""
 
-    public_competition = False
+    public_competition = True
     public_thread_continuity = True
 
     def __init__(self, *args, **kwargs):
