@@ -40,5 +40,25 @@ class PublicRepetitionTest(unittest.TestCase):
                 self.assertEqual(self.select((Hit("x", "Private material"),), [], raw, allowed=False),
                                  (None, None, []))
 
+    def test_question_does_not_exempt_repeated_statement(self):
+        old = Hit("old", "An experiment must be repeatable.")
+        question = Hit("q", "What did you observe?", act="question")
+        hits, _, audit = self.select((old, question), [old.speech])
+        self.assertIsNone(hits)
+        self.assertEqual(audit[0]["rejected"], "repeated")
+
+    def test_pure_question_retains_existing_exception(self):
+        question = Hit("q", "What did you observe?", act="question")
+        hits, _, audit = self.select((question,), [question.speech])
+        self.assertEqual(hits, (question,))
+        self.assertIsNone(audit[0]["rejected"])
+
+    def test_fresh_mixed_proposal_remains_eligible(self):
+        hits = (Hit("new", "An audience is not evidence."),
+                Hit("q", "What did you observe?", act="question"))
+        selected, _, audit = self.select(hits, ["An experiment must be repeatable."])
+        self.assertEqual(selected, hits)
+        self.assertIsNone(audit[0]["rejected"])
+
 if __name__ == "__main__":
     unittest.main()
