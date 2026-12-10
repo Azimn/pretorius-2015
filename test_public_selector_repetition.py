@@ -47,9 +47,25 @@ class PublicRepetitionTest(unittest.TestCase):
         self.assertIsNone(hits)
         self.assertEqual(audit[0]["rejected"], "repeated")
 
-    def test_pure_question_retains_existing_exception(self):
+    def test_repeated_pure_question_is_consumed(self):
         question = Hit("q", "What did you observe?", act="question")
         hits, _, audit = self.select((question,), [question.speech])
+        self.assertIsNone(hits)
+        self.assertEqual(audit[0]["rejected"], "repeated")
+
+    def test_repeated_question_yields_to_fresh_alternative(self):
+        from types import SimpleNamespace
+        question = Hit("q", "What did you observe?", act="question")
+        alternative = SimpleNamespace(speech="The conditions matter as much as the result.", partial=False)
+        hits, move, audit = self.select((question,), [question.speech],
+                                        raw="The solution turned blue.", alternative=alternative)
+        self.assertIsNone(hits)
+        self.assertIs(move, alternative)
+        self.assertEqual(audit[0]["rejected"], "repeated")
+
+    def test_fresh_standalone_question_remains_eligible(self):
+        question = Hit("q", "What did you observe?", act="question")
+        hits, _, audit = self.select((question,), ["How did you prepare it?"])
         self.assertEqual(hits, (question,))
         self.assertIsNone(audit[0]["rejected"])
 
