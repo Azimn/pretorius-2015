@@ -25,11 +25,12 @@ from pach_evidence_return import EVIDENCE_RETURN, EvidenceReturnVisit
 from pach_errand_reconsider import ERRAND_RECONSIDER, ErrandReconsiderVisit
 from pach_sensory_inquiry import SENSORY_INQUIRY, SensoryInquiryVisit
 from pach_sensory_followthrough import SENSORY_FOLLOWTHROUGH, SensoryFollowthroughVisit
+from pach_acoustic_correction import ACOUSTIC_CORRECTION, AcousticCorrectionVisit
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE, OFFLINE, ORDINARY, HABITS, OBSERVATION, REFERENCE, INDIVIDUAL, FILM_OPINIONS, OPINIONS500, EVIDENCE_RETURN, ERRAND_RECONSIDER, SENSORY_INQUIRY, SENSORY_FOLLOWTHROUGH), required=True)
+    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE, OFFLINE, ORDINARY, HABITS, OBSERVATION, REFERENCE, INDIVIDUAL, FILM_OPINIONS, OPINIONS500, EVIDENCE_RETURN, ERRAND_RECONSIDER, SENSORY_INQUIRY, SENSORY_FOLLOWTHROUGH, ACOUSTIC_CORRECTION), required=True)
     parser.add_argument("--model", default="gemma2:2b")
     parser.add_argument("--model-port", type=int, default=11434)
     parser.add_argument("--native-port", type=int, default=1025)
@@ -54,7 +55,8 @@ def main():
                            CharacterVisit if args.mode == CHARACTER_MODE else
                            ContinuityVisit if args.mode == CONTINUITY_MODE else
                            ComposedVisit if args.mode in COMPOSED_MODES else Visit)
-            visit = (SensoryFollowthroughVisit(Individual(), visitor) if args.mode == SENSORY_FOLLOWTHROUGH else
+            visit = (AcousticCorrectionVisit(Individual(), visitor) if args.mode == ACOUSTIC_CORRECTION else
+                     SensoryFollowthroughVisit(Individual(), visitor) if args.mode == SENSORY_FOLLOWTHROUGH else
                      SensoryInquiryVisit(Individual(), visitor) if args.mode == SENSORY_INQUIRY else
                      ErrandReconsiderVisit(Individual(), visitor) if args.mode == ERRAND_RECONSIDER else
                      EvidenceReturnVisit(Individual(), visitor) if args.mode == EVIDENCE_RETURN else
