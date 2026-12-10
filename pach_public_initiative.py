@@ -125,6 +125,9 @@ _THREAD = (
      r"(?:you mean the painter was paid to flatter him|do you mean the sitter paid for flattery|would you pay for a flattering portrait)",
      "I should prefer to spend the money on a good picture of somebody else."),
     ("theatre", "An audience can mistake conviction for evidence. So can a committee of learned men.",
+     r"(?:what would count as evidence|what would convince you|what would prove it|what would persuade you)",
+     "An observation that can be repeated without the assistance of an appreciative audience."),
+    ("theatre", "An audience can mistake conviction for evidence. So can a committee of learned men.",
      r"(?:surely scientists require evidence|but scientists ought to know better|do scientists really do that)",
      "They ought to. A degree is not a vaccination against vanity. I should like to see a bad result announced with the same ceremony as a good one."),
     ("theatre", "They ought to. A degree is not a vaccination against vanity. I should like to see a bad result announced with the same ceremony as a good one.",
@@ -291,7 +294,26 @@ class PublicInitiativeMixin:
         if move is None:
             callback=public_callback(raw,self.history,self._declined) if route=="repair" and n-self._initiative_last>=3 else None
             if callback is None:
-                return reply,trace
+                # A direct question deserves an answer even when the earlier
+                # theatre contribution was never actually spoken.
+                if route != "repair" or _QUOTED.search(raw) or len(clauses(raw)) != 1:
+                    return reply,trace
+                if "theatre" in self._declined:
+                    return reply,trace
+                pattern = next(rx for k, _, rx, _ in _CALLBACKS if k == "theatre")
+                if not pattern.fullmatch(clean(raw.replace("’", "'"))):
+                    return reply,trace
+                line = "An audience can mistake conviction for evidence. So can a committee of learned men."
+                if line in {s for _, s in self.history[:-1]}:
+                    return reply,trace
+                self.history[-1]=(raw,line)
+                self._initiative_focus="theatre"
+                self._initiative_depth=1
+                self._initiative_last=n
+                trace.update(route="authored_initiative", retrieved=["initiative:theatre"],
+                             superseded_route=route, reason="direct public evidence question",
+                             covered=[0], unhandled=[], initiative_kind="reactive")
+                return line,trace
             key,line=callback
             self.history[-1]=(raw,line)
             self._initiative_last=n
