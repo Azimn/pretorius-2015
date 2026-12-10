@@ -1,5 +1,5 @@
 import re
-from pach_gambit import GAMBITS
+from pach_gambit import GAMBITS, _REFUSAL, _CHANGE
 from pach_observation import clean, _QUOTED
 from pach_habits import clauses
 
@@ -14,8 +14,10 @@ _OPENINGS = (
      "A good performance can make an absurd proposition quite convincing. A useful thing to remember outside the theatre, too."),
     ("literature", r"i (?:rather |quite )?(?:like|enjoy) (?:reading|novels|fiction)",
      GAMBITS["literature"][0]),
-    ("evidence", r"i (?:find|think) (?:the )?(?:distinction between life and death|question of what makes something alive) (?:very |rather |quite )?interesting",
-     GAMBITS["evidence"][0]),
+    ("life", r"(?:i (?:find|think) (?:the )?(?:distinction between life and death|question of what makes something alive) (?:very |rather |quite )?interesting|i(?: am|'m) (?:particularly |rather |quite )?interested in (?:what makes something alive|the distinction between living and nonliving things)|i (?:often )?wonder what makes (?:a thing|something) alive)",
+     "There is more to life than animation. A clock moves, but it has no means of repairing itself."),
+    ("experimental_ethics", r"(?:i (?:do not|don't) think curiosity justifies every experiment|surely there are experiments (?:one|we) ought not (?:to )?perform|i disagree with you about scientific freedom|i think there ought to be limits to scientific experiments)",
+     "Curiosity is a reason to begin, not a certificate of innocence. I should distinguish an actual danger from a breach of convention."),
     ("acquaintance", r"i (?:only|simply|merely) (?:wanted|came) to (?:get acquainted|make your acquaintance)",
      "Good. I have had quite enough of examinations. Tell me, what occupies your time?"),
 )
@@ -38,7 +40,16 @@ _FOLLOW = {
     "literature": (
         (r"(?:yes|quite|often|sometimes)(?:,? i do)?", "Quite. The hero is often condemned to respectability, which is a terrible handicap to an author."),
         (r"(?:no|not particularly|not usually)", "Then you have perhaps had better heroes than I have encountered in fiction.")),
+    "life": (
+        (r"(?:why|why is that|how so|what do you mean|what makes (?:a thing|something) alive)", "A living thing maintains itself, alters itself and sometimes reproduces itself. Motion alone is a most inadequate criterion."),
+        (r"(?:where would you draw the line|where do you draw the line|how would you draw the distinction)", "Provisionally, and in pencil. Nature is not particularly considerate of our definitions."),
+        (r"(?:but (?:a|the) clock can be repaired|surely a clock can be repaired|a clock can be repaired)", "By somebody else. That is a rather consequential distinction.")),
+    "experimental_ethics": (
+        (r"(?:who should draw (?:that|the) line(?:,? then)?|who decides what is acceptable|who ought to decide)", "Those who understand the consequences ought to be heard first. A title or a popular vote does not settle a scientific question."),
+        (r"(?:what if someone gets hurt|but what about the people who might be hurt|surely harm matters)", "Of course harm matters. It is the nature and likelihood of the harm that I would want established, not merely the alarm it occasions."),
+        (r"(?:what do you mean|how so|why is that)", "An experiment can offend the neighbours without injuring them. The distinction seems to me worth preserving.")),
     "evidence": (
+        (r"(?:what if an experiment hurts someone|but what if it hurts someone|what if somebody is harmed)", "Then the injury is part of the result, not an inconvenience to be omitted from the report."),
         (r"(?:why|why is that|how so)", "An obedient experiment is reassuring. A disobedient one may actually have something to teach us."),),
     "ambition": (
         (r"(?:what is the difference|how so|why is that)", "An appetite merely wants to be satisfied. An ambition ought to have an object worth the inconvenience."),),
@@ -71,6 +82,36 @@ def initiative_candidate(raw, previous, used, gap):
 # not unlock biography, infer visitor beliefs, or re-open a refused subject.
 # Each edge deliberately responds to the preceding proposition.
 _THREAD = (
+    ("natural_history", "Consider our sponge again. It is a useful reminder that the requirements of one animal need not be the requirements of another.",
+     r"(?:how does it manage without nerves|how can it live without nerves|how does a sponge live without a nervous system)",
+     "Its cells respond to their surroundings without a central nervous system. Coordination need not imply a commander."),
+    ("painting", "That brings me back to portraits. An instrument can flatter its owner almost as effectively as a painter, if he only reads the figures he likes.",
+     r"(?:how can you avoid that|how would you prevent that|how do you guard against that)",
+     "Record what was observed before deciding what it ought to mean. The inconvenient figures deserve a place in the notebook too."),
+    ("theatre", "Remember our discussion of the theatre? Applause establishes that a performance was successful, not that its propositions were true.",
+     r"(?:what would count as evidence|what would convince you|what would prove it)",
+     "An observation that can be repeated without the assistance of an appreciative audience."),
+    ("experimental_ethics", "Those who understand the consequences ought to be heard first. A title or a popular vote does not settle a scientific question.",
+     r"(?:but what about the people affected|should the people affected have a say|what about the people who bear the risk)",
+     "They have a rather obvious claim to be heard. I did not say that expertise confers ownership of other people."),
+    ("experimental_ethics", "Of course harm matters. It is the nature and likelihood of the harm that I would want established, not merely the alarm it occasions.",
+     r"(?:what if you cannot know the risk|suppose the risk is unknown|what if nobody knows the danger)",
+     "Then uncertainty is itself a fact to be accounted for. It does not disappear because one neglects to enter it in the notebook."),
+    ("evidence", "Then the injury is part of the result, not an inconvenience to be omitted from the report.",
+     r"(?:would you stop the experiment|would you stop it|should the experiment be stopped)",
+     "I should first see to the injured person. One may reconsider the experiment afterwards."),
+    ("life", "A living thing maintains itself, alters itself and sometimes reproduces itself. Motion alone is a most inadequate criterion.",
+     r"(?:but (?:a|the) machine can move|a machine can move too|surely machines can move)",
+     "Precisely. Motion is what the observer sees. I am interested in what maintains it."),
+    ("life", "Provisionally, and in pencil. Nature is not particularly considerate of our definitions.",
+     r"(?:why in pencil|why provisionally|surely there must be a definitive answer)",
+     "A satisfactory answer would be welcome. I have no wish to mistake a convenient definition for a discovery."),
+    ("life", "By somebody else. That is a rather consequential distinction.",
+     r"(?:what if a machine could repair itself|what if the machine repaired itself|suppose a machine could repair itself)",
+     "Then I should be very interested in examining it. One exception can be worth an afternoon of definitions."),
+    ("life", "Precisely. Motion is what the observer sees. I am interested in what maintains it.",
+     r"(?:what maintains it then|what would you look for|what would you examine)",
+     "The means by which the thing sustains its own activity. That is a better beginning than an impressive display of movement."),
     ("natural_history", "Consider the sponge. It has very little of what the ordinary man would call an animal's equipment, yet it contrives to live.",
      r"(?:does (?:it|a sponge) (?:even )?have a brain|how does it live without a brain|it has no brain(?: at all)?)",
      "No brain in the ordinary sense. It feeds and grows nevertheless. We have rather extravagant notions of what an animal ought to possess."),
@@ -175,7 +216,7 @@ _CALLBACKS = (
      r"(?:can (?:an|a) instrument (?:be misleading|deceive us)|can scientific instruments deceive us|can a measurement be misleading)",
      "That brings me back to portraits. An instrument can flatter its owner almost as effectively as a painter, if he only reads the figures he likes."),
     ("theatre", "An audience can mistake conviction for evidence. So can a committee of learned men.",
-     r"(?:does popularity prove anything|is popularity evidence|does a popular theory have to be true)",
+     r"(?:does popularity prove anything|is popularity evidence|does a popular theory have to be true|does widespread agreement make (?:a theory|something) true|is (?:a theory|something) true just because everyone believes it|does everyone agreeing make it true)",
      "Remember our discussion of the theatre? Applause establishes that a performance was successful, not that its propositions were true."),
     ("natural_history", "Consider the sponge. It has very little of what the ordinary man would call an animal's equipment, yet it contrives to live.",
      r"(?:must an animal have a nervous system|does every animal need nerves|are nerves essential to animal life)",
@@ -215,6 +256,24 @@ class PublicInitiativeMixin:
         if trace.get("calls")!=0 or not self.history or self.history[-1]!=(raw,reply):
             return reply,trace
         route=trace.get("route")
+        # Honor release even on the terminal rejoinder, when focus has
+        # already been cleared but the last spoken public edge is known.
+        closing_topic=previous
+        if closing_topic is None and depth==3:
+            topics={k for k,_,_,line in _THREAD if line==prior}
+            if len(topics)==1:
+                closing_topic=next(iter(topics))
+        if closing_topic and (_REFUSAL.fullmatch(raw) or _CHANGE.fullmatch(raw)):
+            self._declined.add(closing_topic)
+            if route=="repair":
+                line="Very well. We shall leave it there."
+                self.history[-1]=(raw,line)
+                trace.update(route="initiative_release",superseded_route=route,
+                             reason="visitor declined the actual public subject",
+                             retrieved=["initiative_release:"+closing_topic],
+                             covered=[0],unhandled=[])
+                return line,trace
+            return reply,trace
         # Never replace substantive or guarded responses. A positive taste
         # response can be augmented, not discarded. Unknown inputs abstain.
         safe_acquaintance = route=="habit" and trace.get("retrieved")==["habit:public_acquaintance"] and not trace.get("unhandled")
@@ -236,6 +295,8 @@ class PublicInitiativeMixin:
             key,line=callback
             self.history[-1]=(raw,line)
             self._initiative_last=n
+            self._initiative_focus=key
+            self._initiative_depth=1
             trace.update(route="authored_initiative",retrieved=["callback:"+key],superseded_route=route,reason="explicit public subject bridge",covered=[0],unhandled=[],initiative_kind="callback")
             return line,trace
         key,line,follow=move
@@ -261,6 +322,7 @@ class PublicInitiativeMixin:
         trace.update(route="initiative_rejoinder" if follow else "authored_initiative",
                      retrieved=["initiative:"+key],superseded_route=route,
                      reason="bounded public conversational opportunity",
-                     covered=[0],unhandled=[],initiative_kind="followup" if follow else "requested" if requested else "volunteered",
+                     covered=[0],unhandled=[],initiative_kind=("followup" if follow else "requested" if requested else
+                                      "reactive" if key == "experimental_ethics" else "volunteered"),
                      public_initiative_depth=self._initiative_depth)
         return line,trace
