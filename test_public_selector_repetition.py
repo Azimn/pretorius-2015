@@ -76,5 +76,21 @@ class PublicRepetitionTest(unittest.TestCase):
         self.assertEqual(selected, hits)
         self.assertIsNone(audit[0]["rejected"])
 
+    def test_previous_compound_consumes_its_question(self):
+        question = Hit("q", "What did you observe?", act="question")
+        hits, _, audit = self.select((question,), ["The conditions matter. What did you observe?"])
+        self.assertIsNone(hits)
+        self.assertEqual(audit[0]["rejected"], "repeated")
+
+    def test_fresh_question_after_compound(self):
+        question = Hit("q", "How did you prepare it?", act="question")
+        hits, _, audit = self.select((question,), ["The conditions matter. What did you observe?"])
+        self.assertEqual(hits, (question,))
+
+    def test_new_session_does_not_consume_question(self):
+        question = Hit("q", "What did you observe?", act="question")
+        hits, _, _ = self.select((question,), [])
+        self.assertEqual(hits, (question,))
+
 if __name__ == "__main__":
     unittest.main()
