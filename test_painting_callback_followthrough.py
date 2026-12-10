@@ -123,3 +123,29 @@ class CallbackOwnershipRegression(unittest.TestCase):
                 self.assertEqual(trace.get("initiative_kind"), "followup")
                 self.assertEqual(trace.get("calls"), 0)
                 self.assertIn("repeated", reply)
+
+
+    def test_consensus_paraphrases(self):
+        for phrase in ("Does widespread agreement make a theory true?",
+                       "Is something true just because everyone believes it?",
+                       "Does everyone agreeing make it true?"):
+            with self.subTest(phrase=phrase):
+                v = self.prepared()
+                reply, trace = v.turn(phrase)
+                self.assertEqual(trace.get("initiative_kind"), "callback")
+                self.assertIn("Applause", reply)
+                reply, trace = v.turn("What would count as evidence?")
+                self.assertEqual(trace.get("initiative_kind"), "followup")
+                self.assertIn("repeated", reply)
+                self.assertEqual(trace.get("calls"), 0)
+
+    def test_consensus_paraphrase_controls(self):
+        for phrase in ('He asked, "Does everyone agreeing make it true?"',
+                       "I am not asking whether widespread agreement makes a theory true.",
+                       "My brother wonders if everyone agreeing makes it true.",
+                       "Does everyone agreeing make it true? I would rather not discuss it."):
+            with self.subTest(phrase=phrase):
+                v = self.prepared()
+                self.assertNotEqual(v.turn(phrase)[1].get("initiative_kind"), "callback")
+                self.assertNotEqual(v.turn("What would count as evidence?")[1].get("initiative_kind"), "followup")
+        self.assertNotEqual(Visit().turn("Does everyone agreeing make it true?")[1].get("initiative_kind"), "callback")
