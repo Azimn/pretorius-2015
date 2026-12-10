@@ -216,7 +216,7 @@ _CALLBACKS = (
      r"(?:can (?:an|a) instrument (?:be misleading|deceive us)|can scientific instruments deceive us|can a measurement be misleading)",
      "That brings me back to portraits. An instrument can flatter its owner almost as effectively as a painter, if he only reads the figures he likes."),
     ("theatre", "An audience can mistake conviction for evidence. So can a committee of learned men.",
-     r"(?:does popularity prove anything|is popularity evidence|does a popular theory have to be true)",
+     r"(?:does popularity prove anything|is popularity evidence|does a popular theory have to be true|does widespread agreement make (?:a theory|something) true|is (?:a theory|something) true just because everyone believes it|does everyone agreeing make it true)",
      "Remember our discussion of the theatre? Applause establishes that a performance was successful, not that its propositions were true."),
     ("natural_history", "Consider the sponge. It has very little of what the ordinary man would call an animal's equipment, yet it contrives to live.",
      r"(?:must an animal have a nervous system|does every animal need nerves|are nerves essential to animal life)",
