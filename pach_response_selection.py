@@ -28,7 +28,7 @@ def choose_public(raw, previous, focus, card, recent):
     audit, eligible = [], []
     for source, hits, move, priority in proposals:
         speech = ' '.join(h.speech for h in hits) if hits else move.speech
-        repeated = speech in recent
+        repeated = speech in recent or bool(hits and any(h.speech in recent for h in hits))
         # Same repetition guard as legacy for public opinions. The difference
         # is that rejecting one proposal no longer vetoes all other proposals.
         rejected = repeated and not (hits and any(h.act == 'question' for h in hits))
