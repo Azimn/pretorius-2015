@@ -89,7 +89,7 @@ _THREAD = (
      r"(?:how can you avoid that|how would you prevent that|how do you guard against that)",
      "Record what was observed before deciding what it ought to mean. The inconvenient figures deserve a place in the notebook too."),
     ("theatre", "Remember our discussion of the theatre? Applause establishes that a performance was successful, not that its propositions were true.",
-     r"(?:what would count as evidence|what would convince you|what would prove it)",
+     r"(?:what would count as evidence|what would convince you|what would prove it|what would persuade you)",
      "An observation that can be repeated without the assistance of an appreciative audience."),
     ("experimental_ethics", "Those who understand the consequences ought to be heard first. A title or a popular vote does not settle a scientific question.",
      r"(?:but what about the people affected|should the people affected have a say|what about the people who bear the risk)",
