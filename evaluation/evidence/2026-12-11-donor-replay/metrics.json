@@ -1,0 +1,66 @@
+{
+  "harry": {
+    "turns": 40,
+    "within_visit_transitions": 36,
+    "adjacent_repeats": 1,
+    "any_earlier_exact_repeat": 1,
+    "unique_across_visits": 15,
+    "repair_routes": null
+  },
+  "pybot": {
+    "turns": 40,
+    "within_visit_transitions": 36,
+    "adjacent_repeats": 0,
+    "any_earlier_exact_repeat": 2,
+    "unique_across_visits": 36,
+    "repair_routes": null
+  },
+  "lexical-current": {
+    "turns": 40,
+    "within_visit_transitions": 36,
+    "adjacent_repeats": 0,
+    "any_earlier_exact_repeat": 0,
+    "unique_across_visits": 40,
+    "repair_routes": null
+  },
+  "lexical-history": {
+    "turns": 40,
+    "within_visit_transitions": 36,
+    "adjacent_repeats": 2,
+    "any_earlier_exact_repeat": 2,
+    "unique_across_visits": 31,
+    "repair_routes": null
+  },
+  "learned-current": {
+    "turns": 40,
+    "within_visit_transitions": 36,
+    "adjacent_repeats": 0,
+    "any_earlier_exact_repeat": 0,
+    "unique_across_visits": 40,
+    "repair_routes": null
+  },
+  "learned-history": {
+    "turns": 40,
+    "within_visit_transitions": 36,
+    "adjacent_repeats": 24,
+    "any_earlier_exact_repeat": 26,
+    "unique_across_visits": 14,
+    "repair_routes": null
+  },
+  "daily": {
+    "turns": 40,
+    "within_visit_transitions": 36,
+    "adjacent_repeats": 0,
+    "any_earlier_exact_repeat": 28,
+    "unique_across_visits": 3,
+    "repair_routes": 40
+  },
+  "main": {
+    "turns": 40,
+    "within_visit_transitions": 36,
+    "adjacent_repeats": 0,
+    "any_earlier_exact_repeat": 16,
+    "unique_across_visits": 7,
+    "repair_routes": 39
+  }
+}
