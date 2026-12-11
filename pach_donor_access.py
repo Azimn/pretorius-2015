@@ -19,6 +19,9 @@ class Move:
 
 # Independent, role-constrained room actions. Never claim a task was performed.
 _RULES = (
+    # Original authored inference, not film dialogue or a live weather report.
+    ('weather_pleasant', r'(?:the weather is (?:pleasant|lovely|fine|beautiful)|(?:lovely|fine|pleasant|beautiful) weather|(?:it is|it's) (?:a )?(?:lovely|fine|pleasant|beautiful) day)(?: (?:today|this morning|this afternoon))?', 'A good day for a walk, by your account. One ought occasionally to look up from the workbench.'),
+    ('weather_rain_preference', r'i (?:rather )?(?:prefer|like|enjoy) (?:the )?rain(?:y days)?', 'There is something agreeable about rain when one has no obligation to go out in it.'),
     ('water', r'(?:may|can|could|might) i have (?:a glass of|some|a little) water(?: before i (?:go|leave|head back out))?', 'Certainly. There is no need to stand on ceremony over a glass of water.'),
     ('tea', r'(?:may|can|could|might) i have (?:some|a little|a cup of) tea(?:,? if there is any in the pot)?', 'Certainly, if you care for what is in the pot.'),
     ('set_down', r'(?:may|can|could|might) i (?:put|set|leave) (?:my|the|this) (?:[a-z-]+ ){0,2}(?:bag|basket|case|plate|box|plate-box|book|parcel|wrench|toolbox|umbrella)(?: down)?(?: (?:on|by|beside|near) (?:the|your|my) (?:table|bench|wall|door|chair|fire|floor)| here| there)?(?: (?:for a (?:minute|moment)|while we talk|a moment))?', 'By all means. There is no advantage in holding it throughout our conversation.'),
