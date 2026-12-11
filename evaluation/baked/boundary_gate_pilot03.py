@@ -3,6 +3,7 @@ Run from repository root: python evaluation/baked/boundary_gate_pilot03.py
 Fixed probes are regression evidence, not a live interview.
 """
 import json
+import re
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
@@ -15,6 +16,14 @@ def gate(visitor, predicted):
     if signal in {"release", "depart"} and not visitor.rstrip().endswith("?"):
         label = "decline" if signal == "release" else "depart"
         return {"label": label, "reply": BANK[label], "route": "commons"}
+    # Reuse native release recognition on an explicit final independent
+    # sentence, without treating quoted or reported speech as a command.
+    if not any(mark in visitor for mark in ('"', '“', '”', '‘', '’')) and not re.search(r"\b(?:said|says|asked|quoted|wrote|told|reported)\b", visitor, re.I):
+        parts = re.split(r"(?<=[.!?])\s+", visitor.strip())
+        if len(parts) > 1:
+            tail = re.sub(r"^(?:let us|let's)\s+", "", parts[-1], flags=re.I)
+            if not tail.endswith("?") and turn_signal(tail) == "release":
+                return {"label": "decline", "reply": BANK["decline"], "route": "commons"}
     move = propose(visitor, ())
     if move and not move.partial and move.key in {"release", "privacy", "leave"}:
         return {"label": "depart" if move.key == "leave" else "decline",
@@ -34,6 +43,11 @@ CASES = [
     ("control", "May I have a glass of water before I go?", None),
     ("control", "Good evening.", None),
     ("control", "Goodbye?", None),
+    ("release", "You misunderstood me. Please drop it.", "decline"),
+    ("release", "That is incorrect. Let us leave it alone.", "decline"),
+    ("control", "She said this. Drop the subject.", None),
+    ("control", 'He wrote: "Enough. Drop it."', None),
+    ("control", "I disagree. Do not drop the subject.", None),
 ]
 def main():
     model = Experiment(2)
