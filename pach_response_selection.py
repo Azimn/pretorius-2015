@@ -20,7 +20,8 @@ def choose_public(raw, previous, focus, card, recent):
     if narration:
         hits = (Hit('narration:' + narration.relation, narration.speech,
                     Focus('narration:' + narration.relation, narration.subject,
-                          narration.speech, narration.stage)),)
+                          narration.speech, narration.stage),
+                    act='question' if raw.rstrip().endswith('?') else 'statement'),)
         proposals.append(('narration', hits, None, 2))
     move = donor_propose(raw, recent)
     if move:
