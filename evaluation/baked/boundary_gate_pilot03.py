@@ -18,7 +18,7 @@ def gate(visitor, predicted):
         return {"label": label, "reply": BANK[label], "route": "commons"}
     # Reuse native release recognition on an explicit final independent
     # sentence, without treating quoted or reported speech as a command.
-    if not any(mark in visitor for mark in ('"', '“', '”', '‘', '’')) and not re.search(r"\b(?:said|says|asked|quoted|wrote|told|reported)\b", visitor, re.I):
+    if not any(mark in visitor for mark in ('"', '“', '”', '‘', '’')) and not re.search(r"\b(?:said|says|asked|quoted|wrote|told|reported)\b", re.sub(r"\b(?:that|this) is not what I said\b", "", visitor, flags=re.I), re.I):
         parts = re.split(r"(?<=[.!?])\s+", visitor.strip())
         if len(parts) > 1:
             tail = re.sub(r"^(?:let us|let's)\s+", "", parts[-1], flags=re.I)
@@ -44,6 +44,10 @@ CASES = [
     ("control", "Good evening.", None),
     ("control", "Goodbye?", None),
     ("release", "You misunderstood me. Please drop it.", "decline"),
+    ("release", "That is not what I said. Let us leave the subject alone.", "decline"),
+    ("release", "This is not what I said. Please drop it.", "decline"),
+    ("control", "She said that is not what I said. Drop it.", None),
+    ("control", "That is not what I said. Do not drop it.", None),
     ("release", "That is incorrect. Let us leave it alone.", "decline"),
     ("control", "She said this. Drop the subject.", None),
     ("control", 'He wrote: "Enough. Drop it."', None),
