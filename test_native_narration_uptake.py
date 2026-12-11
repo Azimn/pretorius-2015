@@ -31,18 +31,20 @@ class NativeNarrationUptake(unittest.TestCase):
                         self.assertEqual(trace.get("calls"), 0)
                         self.assertEqual(visit.history[-1], (prompt, speech))
                         keys = trace.get("retrieved", [])
+                        relations = {k.removeprefix("grounding:") for k in keys}
                         print("NATIVE_NARRATION", json.dumps(dict(
                             case=label, mode=cls.__name__, turn=index+1,
                             visitor=prompt, pretorius=speech, trace=trace),
                             default=str, ensure_ascii=False))
                         if label not in ("action", "variant", "variant2"):
-                            self.assertFalse(any("narration:action" in k for k in keys))
+                            self.assertFalse(bool(relations & {"narration:action", "narration:action_outcome"}))
                         # Positive reachability is measured rather than assumed:
                         # earlier successful routes may legitimately own the turn.
-                        if any("narration:action_outcome" in k for k in keys):
+                        if "narration:action_outcome" in relations:
                             self.assertEqual(index, 1)
                             self.assertIsNotNone(visit.grounding_focus)
                             self.assertEqual(visit.grounding_focus.stage, "outcome")
+                            self.assertEqual(visit.grounding_focus.subject, prompts[0].split()[-1].rstrip("."))
 
 if __name__ == "__main__":
     unittest.main()
