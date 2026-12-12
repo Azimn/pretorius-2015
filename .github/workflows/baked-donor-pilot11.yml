@@ -1,0 +1,35 @@
+name: Baked donor relevance execution
+on:
+  push:
+    branches: [evaluation/pilot09-donor-relevance-20261211]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install scikit-learn==1.8.0
+      - name: Run paired comparisons
+        shell: bash
+        run: |
+          set +e
+          python evaluation/baked/boundary_gate_pilot03.py > boundary.log 2>&1
+          a=$?
+          python evaluation/baked/donor_relevance_pilot09.py > donor.log 2>&1
+          b=$?
+          cat boundary.log donor.log
+          echo "boundary=$a donor=$b"
+          test "$a" = 0 && test "$b" = 0
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: donor-comparison-evidence
+          path: |
+            boundary.log
+            donor.log
