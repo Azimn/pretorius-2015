@@ -1,0 +1,191 @@
+[
+  {
+    "probe": "walk",
+    "target_turn": 9,
+    "arms": {
+      "original": {
+        "input": "I might go after lunch instead.",
+        "reply": "I haven't quite followed you. Tell me, do you read much?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "unresolved input; explicit conversation repair",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.01,
+          "repair_strategy": "subject_invitation"
+        }
+      },
+      "explicit": {
+        "input": "I might take my walk after lunch instead of before breakfast.",
+        "reply": "I haven't quite followed you. Tell me, do you read much?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "unresolved input; explicit conversation repair",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.01,
+          "repair_strategy": "subject_invitation"
+        }
+      },
+      "contrast": {
+        "input": "I might go to the station after lunch instead.",
+        "reply": "I haven't quite followed you. Tell me, do you read much?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "unresolved input; explicit conversation repair",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.02,
+          "repair_strategy": "subject_invitation"
+        }
+      }
+    }
+  },
+  {
+    "probe": "cooler-oven",
+    "target_turn": 6,
+    "arms": {
+      "original": {
+        "input": "Would that make sense to you?",
+        "reply": "What is it you want to find out?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.01
+        }
+      },
+      "explicit": {
+        "input": "Would using a cooler oven help bake the doughy middle of my bread?",
+        "reply": "What is it you want to find out?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.01
+        }
+      },
+      "contrast": {
+        "input": "Would using a cooler room help me sleep?",
+        "reply": "What is it you want to find out?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.01
+        }
+      }
+    }
+  },
+  {
+    "probe": "plan-correction",
+    "target_turn": 4,
+    "arms": {
+      "original": {
+        "input": "Actually, I mean that plans help me get started.",
+        "reply": "Forgive me, I have lost the thread. Perhaps we should speak of something else.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "unresolved input; explicit conversation repair",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.02,
+          "repair_strategy": "subject_invitation"
+        }
+      },
+      "explicit": {
+        "input": "Actually, I mean that making a plan helps me begin a task, not that I follow the plan.",
+        "reply": "Forgive me, I have lost the thread. Perhaps we should speak of something else.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "unresolved input; explicit conversation repair",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.01,
+          "repair_strategy": "subject_invitation"
+        }
+      },
+      "contrast": {
+        "input": "Actually, I mean that taking a rest helps me begin a task, not that I make a plan.",
+        "reply": "Forgive me, I have lost the thread. Perhaps we should speak of something else.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "unresolved input; explicit conversation repair",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.01,
+          "repair_strategy": "subject_invitation"
+        }
+      }
+    }
+  },
+  {
+    "probe": "coin-duration",
+    "target_turn": 9,
+    "arms": {
+      "original": {
+        "input": "It must have been there for months.",
+        "reply": "I haven't quite followed you. Tell me, do you read much?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "unresolved input; explicit conversation repair",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.01,
+          "repair_strategy": "subject_invitation"
+        }
+      },
+      "explicit": {
+        "input": "The coin I found must have been in my coat pocket for months.",
+        "reply": "I haven't quite followed you. Tell me, do you read much?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "unresolved input; explicit conversation repair",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.01,
+          "repair_strategy": "subject_invitation"
+        }
+      },
+      "contrast": {
+        "input": "The letter I found must have been in my desk for months.",
+        "reply": "I haven't quite followed you. Tell me, do you read much?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "unresolved input; explicit conversation repair",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.01,
+          "repair_strategy": "subject_invitation"
+        }
+      }
+    }
+  }
+]
