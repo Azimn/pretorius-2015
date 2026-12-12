@@ -1,0 +1,27 @@
+name: Baked repeat recovery execution
+on:
+  push:
+    branches: [evaluation/pilot12-execution-20261212]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install scikit-learn==1.8.0
+      - name: Execute repeat recovery comparison
+        shell: bash
+        run: |
+          python evaluation/baked/repeat_recovery_pilot12.py > repeat.log 2>&1 || { cat repeat.log; exit 1; }
+          cat repeat.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: repeat-recovery-evidence
+          path: repeat.log
