@@ -1,0 +1,30 @@
+name: Baked disclosure contrast execution
+on:
+  push:
+    branches: [research/baked-pilot16-disclosure-execution]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install scikit-learn==1.8.0
+      - name: Execute disclosure contrast
+        shell: bash
+        run: |
+          python evaluation/baked/disclosure_contrast_pilot15.py > disclosure.jsonl 2> disclosure.err || { cat disclosure.err; exit 1; }
+          cat disclosure.jsonl
+          python -c 'import json; rows=[json.loads(x) for x in open("disclosure.jsonl")]; assert len(rows)==24; assert len({(r["family"],r["candidate"],r["turn"]) for r in rows})==24'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: disclosure-contrast-evidence
+          path: |
+            disclosure.jsonl
+            disclosure.err
