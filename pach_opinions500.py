@@ -177,6 +177,10 @@ class OpinionBankVisit(FilmOpinionVisit):
                 reason=_DISAGREEMENT_REASON.fullmatch(clean(raw))
                 if reason and not raw.endswith("?"):
                     contextual=self._contextual(reason["reason"],old)
+                    if not contextual and "clarify_reason" not in self.bank_used:
+                        # Unknown relevance is not evidence of an irrelevant argument.
+                        # Ask for the missing connection once, retaining the topic.
+                        contextual=(old,"clarify_reason","How does that bear on the matter?")
             if contextual:
                 key,mode,line=contextual
                 found=[(0,key,mode,line)]
