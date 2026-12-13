@@ -1,0 +1,22 @@
+name: Baked closure alternative pilot 20
+on:
+  push:
+    branches: ['research/pilot20-closure-alternative-20261213']
+  workflow_dispatch:
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install scikit-learn==1.8.0
+      - run: |
+          set -o pipefail
+          python evaluation/baked/closure_alternative_pilot20.py | tee pilot20.jsonl
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: pilot20
+          path: pilot20.jsonl
