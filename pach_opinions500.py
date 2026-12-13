@@ -215,6 +215,14 @@ class OpinionBankVisit(FilmOpinionVisit):
                             found=[(0,old,action,line)]
                     if found:
                         break
+                # Cardinal opinion2 solicits a reason as a distinct action.
+                # Once grounded arguments are exhausted, invite the visitor's
+                # objection once, rather than repeating or abandoning the topic.
+                if (not found and move=="challenge" and not raw.endswith("?")
+                        and "solicit_reason" not in self.bank_used):
+                    line="What is your objection, precisely?"
+                    if line not in recent:
+                        found=[(0,old,"solicit_reason",line)]
         if not found:
             return super().turn(raw)
         out=found[:2]
