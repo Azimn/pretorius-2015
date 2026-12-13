@@ -33,6 +33,13 @@ _RELATED=re.compile(r"(?:and what else|tell me something related|what does that 
                     r"where does that lead us|go on about that)",re.I)
 _CLOSED=re.compile(r"^(?:never mind|let(?: us|'s) (?:leave|drop)\s|(?:please )?(?:leave|drop) (?:that|it|the subject))",re.I)
 
+# Adapted behavioral distinction from Stanford Chirpy Cardinal opinion2
+# utils.py and opinion_response_generator.py, upstream a43f0cf3cc21c406a4acd60428d53c44c15f5947.
+# See evaluation/baked/donors/CARDINAL_SALVAGE.md for provenance and AGPL review.
+_DISAGREEMENT_REASON=re.compile(
+    r"i (?:disagree(?: with you)?|don't agree(?: with you)?|do not agree(?: with you)?)"
+    r",? (?:because|since|cause) (?P<reason>.+)",re.I)
+
 def topic_key(text):
     body=re.sub(r"[^a-z0-9 ']+"," ",text.lower().replace("’","'"))
     body=re.sub(r"\s+"," ",body).strip()
@@ -162,6 +169,14 @@ class OpinionBankVisit(FilmOpinionVisit):
         found=[]
         if old and len(parts)==1 and not _QUOTED.search(raw):
             contextual=self._contextual(raw,old)
+            if not contextual:
+                # Cardinal opinion2 distinguishes an opinion from the reason
+                # already supplied for it (utils.py: LikeRegex/DislikeRegex).
+                # Only pass a direct disagreement's reason to the existing
+                # topic-bound recognizer. Never guess at an unknown reason.
+                reason=_DISAGREEMENT_REASON.fullmatch(clean(raw))
+                if reason and not raw.endswith("?"):
+                    contextual=self._contextual(reason["reason"],old)
             if contextual:
                 key,mode,line=contextual
                 found=[(0,key,mode,line)]
@@ -180,12 +195,26 @@ class OpinionBankVisit(FilmOpinionVisit):
             b=clean(raw)
             move=("why" if _WHY.fullmatch(b) else "challenge" if _CHALLENGE.fullmatch(b) else
                   "related" if _RELATED.fullmatch(b) else None)
-            if not found and move and move not in self.bank_used:
-                if move=="related" and old in BRIDGES:
-                    dst=BRIDGES[old]
-                    found=[(0,dst,"related",BANK[dst].speech)]
-                elif (old,move) in REJOINDERS:
-                    found=[(0,old,move,REJOINDERS[(old,move)])]
+            # Adapt Cardinal opinion2's action-space filtering and used
+            # reason exclusion to the native bank; no new sentiment store.
+            # A fresh grounded explanation can answer a bare challenge
+            # when a dedicated challenge line is unavailable or spent.
+            if move:
+                recent={spoken for _,spoken in self.history[-6:]}
+                actions=[move, "why"] if move=="challenge" else [move]
+                for action in actions:
+                    if action in self.bank_used:
+                        continue
+                    if action=="related" and old in BRIDGES:
+                        dst=BRIDGES[old]
+                        if BANK[dst].speech not in recent:
+                            found=[(0,dst,"related",BANK[dst].speech)]
+                    elif (old,action) in REJOINDERS:
+                        line=REJOINDERS[(old,action)]
+                        if line not in recent:
+                            found=[(0,old,action,line)]
+                    if found:
+                        break
         if not found:
             return super().turn(raw)
         out=found[:2]
