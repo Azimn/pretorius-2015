@@ -27,6 +27,28 @@ class CardinalOpinionActions(unittest.TestCase):
         self.assertEqual(trace["route"], "opinion500")
         self.assertNotEqual(self.speak(v, "I disagree.")[0], reply)
 
+    def test_exhausted_challenge_solicits_once_and_retains_topic(self):
+        v = self.visit(RecollectionVisit)
+        self.speak(v, "What do you think of mistaking precision for accuracy?")
+        self.speak(v, "I disagree.")
+        reply, trace = self.speak(v, "I'm not convinced.")
+        self.assertEqual(reply, "What is your objection, precisely?")
+        self.assertIn("solicit_reason", trace["retrieved"][0])
+        reply, trace = self.speak(v, "My gauge gives the same reading every time.")
+        self.assertIn("another instrument", reply)
+        self.assertEqual(trace["route"], "opinion500")
+
+    def test_solicitation_does_not_loop_or_survive_release(self):
+        for interruption in ("I disagree.", "Please drop the subject.", "May I open the window?"):
+            v = self.visit(RecollectionVisit)
+            self.speak(v, "What do you think of mistaking precision for accuracy?")
+            self.speak(v, "I disagree.")
+            self.speak(v, "I disagree.")
+            reply, _ = self.speak(v, interruption)
+            self.assertNotEqual(reply, "What is your objection, precisely?")
+            reply, _ = self.speak(v, "I disagree.")
+            self.assertNotEqual(reply, "What is your objection, precisely?")
+
     def test_reason_in_disagreement_reaches_existing_contextual_rejoinder(self):
         v = self.visit()
         self.speak(v, "What do you think of using the same apparatus twice?")
