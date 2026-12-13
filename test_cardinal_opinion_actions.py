@@ -1,0 +1,68 @@
+"""Fixed development regression cases for Cardinal opinion action salvage.
+These are not a fresh response-conditioned conversation.
+"""
+import unittest
+from pach import Individual
+from pach_opinions500 import VersatileOpinionVisit, REJOINDERS, keyed
+from pach_unified import RecollectionVisit
+
+
+class CardinalOpinionActions(unittest.TestCase):
+    def visit(self, cls=VersatileOpinionVisit):
+        return cls(Individual(), "cardinal-opinion-test")
+
+    def speak(self, v, text):
+        n = len(v.history)
+        reply, trace = v.turn(text)
+        self.assertEqual(len(v.history), n + 1)
+        self.assertEqual(v.history[-1], (text, reply))
+        self.assertEqual(trace["calls"], 0)
+        return reply, trace
+
+    def test_challenge_uses_available_authored_explanation_once(self):
+        v = self.visit()
+        self.speak(v, "What do you think of mistaking precision for accuracy?")
+        reply, trace = self.speak(v, "I disagree.")
+        self.assertEqual(reply, REJOINDERS[keyed("mistaking precision for accuracy"), "why"])
+        self.assertEqual(trace["route"], "opinion500")
+        self.assertNotEqual(self.speak(v, "I disagree.")[0], reply)
+
+    def test_reason_in_disagreement_reaches_existing_contextual_rejoinder(self):
+        v = self.visit()
+        self.speak(v, "What do you think of using the same apparatus twice?")
+        reply, trace = self.speak(v, "I disagree because repetition is evidence.")
+        self.assertEqual(reply, "Certainly. It is evidence of consistency. I should still like to know what the instrument is consistent about.")
+        self.assertEqual(trace["route"], "opinion500")
+        self.assertIn("context_", trace["retrieved"][0])
+        why, trace = self.speak(v, "Why?")
+        self.assertEqual(why, REJOINDERS[keyed("using the same apparatus twice"), "why"])
+
+    def test_no_generic_rejoinder_for_unrecognized_or_reported_reason(self):
+        for text in ("I disagree because my shoes are uncomfortable.",
+                     "She said, 'I disagree because repetition is evidence.'",
+                     "I disagree because repetition is evidence?"):
+            with self.subTest(text=text):
+                v = self.visit()
+                self.speak(v, "What do you think of using the same apparatus twice?")
+                _, trace = self.speak(v, text)
+                self.assertFalse(any("context_" in key for key in trace.get("retrieved", [])))
+
+    def test_release_and_unrelated_turns_do_not_reactivate_opinion(self):
+        for interruption in ("Please drop the subject.", "May I open the window?"):
+            with self.subTest(interruption=interruption):
+                v = self.visit()
+                self.speak(v, "What do you think of mistaking precision for accuracy?")
+                self.speak(v, interruption)
+                reply, trace = self.speak(v, "I disagree.")
+                self.assertNotEqual(reply, REJOINDERS[keyed("mistaking precision for accuracy"), "why"])
+
+    def test_combined_candidate_uses_native_opinion_path(self):
+        v = self.visit(RecollectionVisit)
+        self.speak(v, "What do you think of mistaking precision for accuracy?")
+        reply, trace = self.speak(v, "I disagree.")
+        self.assertEqual(reply, REJOINDERS[keyed("mistaking precision for accuracy"), "why"])
+        self.assertEqual(trace["route"], "opinion500")
+
+
+if __name__ == "__main__":
+    unittest.main()
