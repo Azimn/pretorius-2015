@@ -78,6 +78,25 @@ class CardinalOpinionActions(unittest.TestCase):
                 reply, trace = self.speak(v, "I disagree.")
                 self.assertNotEqual(reply, REJOINDERS[keyed("mistaking precision for accuracy"), "why"])
 
+    def test_clarification_recovers_grounded_reason_or_releases(self):
+        for objection in ("I disagree because the room is cold.",
+                          "I disagree because my shoes are uncomfortable."):
+            v = self.visit(RecollectionVisit)
+            self.speak(v, "What do you think of using the same apparatus twice?")
+            reply, trace = self.speak(v, objection)
+            self.assertEqual(reply, "How does that bear on the matter?")
+            self.assertIn("clarify_reason", trace["retrieved"][0])
+            reply, trace = self.speak(v, "Repetition is evidence.")
+            self.assertIn("evidence of consistency", reply)
+            self.assertEqual(trace["route"], "opinion500")
+        for interruption in ("Please drop the subject.", "May I open the window?"):
+            v = self.visit(RecollectionVisit)
+            self.speak(v, "What do you think of using the same apparatus twice?")
+            self.speak(v, "I disagree because my shoes are uncomfortable.")
+            self.speak(v, interruption)
+            _, trace = self.speak(v, "Repetition is evidence.")
+            self.assertFalse(any("context_" in key for key in trace.get("retrieved", [])))
+
     def test_combined_candidate_uses_native_opinion_path(self):
         v = self.visit(RecollectionVisit)
         self.speak(v, "What do you think of mistaking precision for accuracy?")
