@@ -334,6 +334,13 @@ class HabitVisit(OrdinaryVisit):
                 i+=1
                 continue
             move=recognize(part,last)
+            # Bind an elliptical reason request to the actual preceding reply,
+            # not merely the window topic (opening and shutting share it).
+            if (move is None and last == "window" and len(pieces) == 1
+                    and self.history and not _QUOTE.search(raw)
+                    and re.fullmatch(r"(?:why|why only a little|why not all the way)\?", raw, re.I)
+                    and self.history[-1][1] == "Certainly. Open it a little."):
+                move = m("air_open_reason", "A little fresh air will do. I have no desire for a draught.", score=90)
             if move:
                 proposed.append((i,move,(i,)))
             elif i and not _QUOTE.search(raw):
