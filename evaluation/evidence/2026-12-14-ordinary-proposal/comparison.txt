@@ -1,0 +1,5 @@
+broad 120 pairs, unchanged
+old-1 120 pairs, unchanged
+old-2 120 pairs, unchanged
+fixed 41 pairs, changed [('fit/elliptical', 4), ('fit/explicit', 4), ('fit/other_words', 4), ('fit/compact', 2)]
+adaptive matched replay 7 pairs, unchanged
