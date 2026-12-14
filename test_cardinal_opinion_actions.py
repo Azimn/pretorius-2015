@@ -115,6 +115,45 @@ class CardinalOpinionActions(unittest.TestCase):
                 self.assertEqual(trace["route"], "opinion500")
                 self.assertNotEqual(self.speak(v, question)[0], reply)
 
+    def test_indirect_argument_reuses_existing_reason_family(self):
+        topic = keyed("using the same apparatus twice")
+        for argument, question in (
+            ("My friend believes identical measurements establish its accuracy.", "Would you agree with her?"),
+            ("He says matching figures confirm that our gauge is reliable.", "What do you make of his claim?"),
+            ("They think consistent results demonstrate the meter is correct.", "Do you agree with them?"),
+            ("My colleague thinks repeated readings prove the instrument is sound.", "Would you agree with him?"),
+        ):
+            # The report itself is never rewritten in recorded history.
+            with self.subTest(argument=argument):
+                v = self.visit(RecollectionVisit)
+                self.speak(v, "What do you think of using the same apparatus twice?")
+                reply, trace = self.speak(v, argument)
+                self.assertIn("evidence of consistency", reply)
+                self.assertIn("context_1", trace["retrieved"][0])
+                self.assertEqual(v.bank_topic, topic)
+                reply, trace = self.speak(v, question)
+                self.assertEqual(reply, REJOINDERS[topic, "why"])
+
+    def test_indirect_argument_scope_and_negation(self):
+        for argument in (
+            "He says matching readings do not prove the instrument is accurate.",
+            "She thinks repeated readings might prove the instrument is sound.",
+            "My colleague believes identical measurements prove the train is late.",
+            "She never said repeated readings prove the instrument is sound.",
+            "If he says matching readings confirm the gauge is reliable.",
+            "My friend believes matching results show the instrument is accurate, but I lost my father.",
+        ):
+            with self.subTest(argument=argument):
+                v = self.visit(RecollectionVisit)
+                self.speak(v, "What do you think of using the same apparatus twice?")
+                _, trace = self.speak(v, argument)
+                self.assertFalse(any("context_1" in k for k in trace.get("retrieved", [])))
+        v = self.visit(RecollectionVisit)
+        self.speak(v, "What do you think of using the same apparatus twice?")
+        self.speak(v, "Please drop the subject.")
+        _, trace = self.speak(v, "He says matching readings prove the gauge is accurate.")
+        self.assertFalse(any("context_1" in k for k in trace.get("retrieved", [])))
+
     def test_ownership_correction_requires_previous_delivered_argument(self):
         for interruption in ("Please drop the subject.", "May I open the window?",
                              "She never said repetition is evidence."):

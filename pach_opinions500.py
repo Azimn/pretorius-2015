@@ -175,7 +175,7 @@ class OpinionBankVisit(FilmOpinionVisit):
             prior_argument = any(dst == old and speech == previous_reply
                                  for _, _, dst, speech in _CONTEXT)
             prior_report = bool(re.match(
-                r"(?:he|she|they|my colleague|my friend) (?:said|says|thinks|believes)\b",
+                r"(?:he|she|they|my colleague|my friend) (?:said|says?|thinks?|believes?)\b",
                 previous_input, re.I))
             prior_direct = bool(_DISAGREEMENT_REASON.fullmatch(clean(previous_input)))
             body = clean(raw).replace("’", "'")
@@ -226,7 +226,7 @@ class OpinionBankVisit(FilmOpinionVisit):
         # Cardinal acknowledgment/complaint behavior, locally adapted; see inventory.
         if old and not found and not raw.endswith("?") and not self._protected(raw):
             report = re.fullmatch(
-                r"(?:he|she|they|my colleague|my friend) (?:said|says|thinks|believes)"
+                r"(?:he|she|they|my colleague|my friend) (?:said|says?|thinks?|believes?)"
                 r",? (?:that )?['\"]?(?:i disagree because )?(.+?)['\"]?[.!]?",
                 raw.replace("’", "'"), re.I)
             if report and not re.search(r"\b(?:not|never|unless|if|pretend|roleplay)\b", report[1], re.I):
@@ -344,7 +344,7 @@ _SITUATIONS=tuple((keyed(k),re.compile(p,re.I),line) for k,p,line in _SITUATIONS
 _CONTEXT = (
     ("mistaking precision for accuracy",r"(?:the|my|this) (?:instrument|apparatus|gauge|meter) (?:gives?|gave|shows?|showed) (?:me )?(?:the )?same (?:reading|figure|result) (?:each time|every time|on every (?:attempt|trial))",
      "using the same apparatus twice","Then try another instrument. The first may be faithfully repeating its own mistake."),
-    ("using the same apparatus twice",r"(?:but |surely |but surely )?(?:agreement|consistency|repetition|the same result) (?:is worth something|counts for something|must count for something|is evidence)",
+    ("using the same apparatus twice",r"(?:but |surely |but surely )?(?:(?:agreement|consistency|repetition|the same result) (?:is worth something|counts for something|must count for something|is evidence)|(?:repeated|identical|consistent|matching) (?:readings|results|measurements|figures) (?:prove|show|establish|demonstrate|confirm) (?:that )?(?:(?:the|this|our) (?:instrument|apparatus|gauge|meter) (?:is|must be) (?:sound|accurate|reliable|correct)|(?:the|its) (?:accuracy|reliability|correctness)))",
      "using the same apparatus twice","Certainly. It is evidence of consistency. I should still like to know what the instrument is consistent about."),
     ("confidence borrowed from a title",r"he has not (?:examined|looked at|tested) the (?:apparatus|instrument|evidence)(?: himself)?",
      "confidence borrowed from a title","Then he has dispensed with the interesting part of the inquiry."),
