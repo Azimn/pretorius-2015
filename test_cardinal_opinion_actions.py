@@ -61,13 +61,28 @@ class CardinalOpinionActions(unittest.TestCase):
 
     def test_no_generic_rejoinder_for_unrecognized_or_reported_reason(self):
         for text in ("I disagree because my shoes are uncomfortable.",
-                     "She said, 'I disagree because repetition is evidence.'",
                      "I disagree because repetition is evidence?"):
             with self.subTest(text=text):
                 v = self.visit()
                 self.speak(v, "What do you think of using the same apparatus twice?")
                 _, trace = self.speak(v, text)
                 self.assertFalse(any("context_" in key for key in trace.get("retrieved", [])))
+
+    def test_reported_reason_reuses_grounded_reply_without_rewriting_history(self):
+        for statement in ("She said, 'I disagree because repetition is evidence.'",
+                          "My colleague thinks consistency is evidence."):
+            v = self.visit(RecollectionVisit)
+            self.speak(v, "What do you think of using the same apparatus twice?")
+            reply, trace = self.speak(v, statement)
+            self.assertIn("evidence of consistency", reply)
+            self.assertEqual(trace["route"], "opinion500")
+            self.assertIn("faithful", self.speak(v, "Why?")[0])
+        for statement in ("She never said repetition is evidence.",
+                          "My colleague said the train was late."):
+            v = self.visit(RecollectionVisit)
+            self.speak(v, "What do you think of using the same apparatus twice?")
+            _, trace = self.speak(v, statement)
+            self.assertFalse(any("context_" in k for k in trace.get("retrieved", [])))
 
     def test_release_and_unrelated_turns_do_not_reactivate_opinion(self):
         for interruption in ("Please drop the subject.", "May I open the window?"):
