@@ -1,7 +1,7 @@
 name: Cardinal opinion actions pilot
 on:
   push:
-    branches: [research/cardinal-opinion-actions-20261213, research/cardinal-reported-speech-probes-20261214]
+    branches: [research/cardinal-opinion-actions-20261213, research/cardinal-reported-speech-probes-20261214, research/cardinal-reported-grounded-20261214-1030]
 permissions:
   contents: read
 jobs:
@@ -21,11 +21,13 @@ jobs:
           (cd /tmp/cardinal-opinion-control && PYTHONPATH=. python "$GITHUB_WORKSPACE/evaluation/cardinal_opinion_transfer.py") > dialogue-results/cardinal-before.jsonl
           PYTHONPATH=. python evaluation/cardinal_opinion_transfer.py > dialogue-results/cardinal-after.jsonl
           cat dialogue-results/cardinal-before.jsonl dialogue-results/cardinal-after.jsonl
-      - name: Capture reported speech baseline
-        if: github.ref_name == 'research/cardinal-reported-speech-probes-20261214'
+      - name: Capture reported speech candidate and baseline
+        if: github.ref_name != 'research/cardinal-opinion-actions-20261213'
         run: |
           PYTHONPATH=. python -m evaluation.cardinal_reported_speech_probe > dialogue-results/reported-speech.jsonl
-          cat dialogue-results/reported-speech.jsonl
+          git worktree add --detach /tmp/cardinal-reported-control ae42bc55371c66fe4f7d754e50972863d660e0a2
+          (cd /tmp/cardinal-reported-control && PYTHONPATH=. python -m evaluation.cardinal_reported_speech_probe) > dialogue-results/reported-speech-before.jsonl
+          cat dialogue-results/reported-speech-before.jsonl dialogue-results/reported-speech.jsonl
       - run: python -m unittest -v test_cardinal_opinion_actions test_pach_opinions500 test_pach_unified
       - uses: actions/upload-artifact@v4
         if: always()
