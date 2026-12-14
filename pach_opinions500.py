@@ -184,6 +184,22 @@ class OpinionBankVisit(FilmOpinionVisit):
             if contextual:
                 key,mode,line=contextual
                 found=[(0,key,mode,line)]
+        # Reported arguments are not visitor beliefs. Reuse only a grounded
+        # contextual rejoinder, without passing the quote to stance handling.
+        # Cardinal acknowledgment/complaint behavior, locally adapted; see inventory.
+        if old and not found and not raw.endswith("?") and not self._protected(raw):
+            report = re.fullmatch(
+                r"(?:he|she|they|my colleague|my friend) (?:said|says|thinks|believes)"
+                r",? (?:that )?['\"]?(?:i disagree because )?(.+?)['\"]?[.!]?",
+                raw.replace("’", "'"), re.I)
+            if report and not re.search(r"\b(?:not|never|unless|if|pretend|roleplay)\b", report[1], re.I):
+                claim = report[1].rstrip("'\".! ")
+                contextual = self._contextual(claim, old)
+                if contextual:
+                    key, mode, line = contextual
+                    if line not in {spoken for _, spoken in self.history[-6:]}:
+                        found = [(0, key, mode, line)]
+                        parts = [raw]
         for i,part in enumerate(parts):
             if found and len(parts)==1:
                 break
