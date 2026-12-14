@@ -84,6 +84,58 @@ class CardinalOpinionActions(unittest.TestCase):
             _, trace = self.speak(v, statement)
             self.assertFalse(any("context_" in k for k in trace.get("retrieved", [])))
 
+    def test_argument_ownership_correction_preserves_actual_topic(self):
+        topic = keyed("using the same apparatus twice")
+        for correction in ("No, that was her argument, not mine.",
+                           "Actually, it was his view, not mine.",
+                           "That is their claim, not mine."):
+            with self.subTest(correction=correction):
+                v = self.visit(RecollectionVisit)
+                self.speak(v, "What do you think of using the same apparatus twice?")
+                self.speak(v, "I disagree because repetition is evidence.")
+                reply, trace = self.speak(v, correction)
+                self.assertIn("not take it for your opinion", reply)
+                self.assertIn("ownership_correction", trace["retrieved"][0])
+                self.assertEqual(v.bank_topic, topic)
+                reply, trace = self.speak(v, "What do you think of it?")
+                self.assertEqual(reply, REJOINDERS[topic, "why"])
+                self.assertEqual(trace["route"], "opinion500")
+
+    def test_reported_argument_verdict_reuses_unused_reason(self):
+        topic = keyed("using the same apparatus twice")
+        for question in ("What do you make of her argument?",
+                         "Would you agree with her?",
+                         "What do you think of that?"):
+            with self.subTest(question=question):
+                v = self.visit(RecollectionVisit)
+                self.speak(v, "What do you think of using the same apparatus twice?")
+                self.speak(v, "She said, 'I disagree because repetition is evidence.'")
+                reply, trace = self.speak(v, question)
+                self.assertEqual(reply, REJOINDERS[topic, "why"])
+                self.assertEqual(trace["route"], "opinion500")
+                self.assertNotEqual(self.speak(v, question)[0], reply)
+
+    def test_ownership_correction_requires_previous_delivered_argument(self):
+        for interruption in ("Please drop the subject.", "May I open the window?",
+                             "She never said repetition is evidence."):
+            with self.subTest(interruption=interruption):
+                v = self.visit(RecollectionVisit)
+                self.speak(v, "What do you think of using the same apparatus twice?")
+                self.speak(v, "I disagree because repetition is evidence.")
+                self.speak(v, interruption)
+                _, trace = self.speak(v, "No, that was her argument, not mine.")
+                self.assertFalse(any("ownership_correction" in k for k in trace.get("retrieved", [])))
+        for statement in ("She said, 'That was her argument, not mine.'",
+                          "Suppose that was her argument, not mine.",
+                          "Was that her argument, not mine?",
+                          "No, that was my argument, not hers."):
+            with self.subTest(statement=statement):
+                v = self.visit(RecollectionVisit)
+                self.speak(v, "What do you think of using the same apparatus twice?")
+                self.speak(v, "I disagree because repetition is evidence.")
+                _, trace = self.speak(v, statement)
+                self.assertFalse(any("ownership_correction" in k for k in trace.get("retrieved", [])))
+
     def test_release_and_unrelated_turns_do_not_reactivate_opinion(self):
         for interruption in ("Please drop the subject.", "May I open the window?"):
             with self.subTest(interruption=interruption):

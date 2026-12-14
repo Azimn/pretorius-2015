@@ -167,7 +167,44 @@ class OpinionBankVisit(FilmOpinionVisit):
                     return r,t
                 return super().turn(raw)
         found=[]
-        if old and len(parts)==1 and not _QUOTED.search(raw):
+        # Repair the ownership of an argument without inventing a visitor belief.
+        # Only a genuinely delivered contextual rejoinder licenses this action.
+        # Cardinal complaint / clarification distinction; no classifier imported.
+        if old and self.history and not _QUOTED.search(raw):
+            previous_input, previous_reply = self.history[-1]
+            prior_argument = any(dst == old and speech == previous_reply
+                                 for _, _, dst, speech in _CONTEXT)
+            prior_report = bool(re.match(
+                r"(?:he|she|they|my colleague|my friend) (?:said|says|thinks|believes)\b",
+                previous_input, re.I))
+            prior_direct = bool(_DISAGREEMENT_REASON.fullmatch(clean(previous_input)))
+            body = clean(raw).replace("’", "'")
+            correction = (not raw.endswith("?") and re.fullmatch(
+                r"(?:(?:no|actually|sorry),? )?(?:that|it) (?:was|is) "
+                r"(?:his|her|their|my (?:colleague|friend)'s) "
+                r"(?:argument|opinion|view|position|claim),? not mine",
+                body, re.I))
+            acknowledgment = "I beg your pardon. I shall not take it for your opinion."
+            if (correction and prior_argument and (prior_direct or prior_report)
+                    and "ownership_correction" not in self.bank_used):
+                found = [(0, old, "ownership_correction", acknowledgment)]
+                parts = [raw]
+            # The visitor may request a verdict on the same argument rather
+            # than restating it. Use a fresh authored reason, not a new bank.
+            elif (raw.endswith("?") and
+                  ((prior_argument and prior_report) or
+                   (previous_reply == acknowledgment and "ownership_correction" in self.bank_used)) and
+                  re.fullmatch(
+                      r"(?:what do you (?:think|make) of (?:it|that|(?:his|her|their) (?:argument|claim|opinion|view))"
+                      r"|(?:do|would) you agree with (?:him|her|them))", body, re.I)):
+                recent = {spoken for _, spoken in self.history[-6:]}
+                for action in ("why", "challenge"):
+                    line = REJOINDERS.get((old, action))
+                    if line and action not in self.bank_used and line not in recent:
+                        found = [(0, old, action, line)]
+                        parts = [raw]
+                        break
+        if not found and old and len(parts)==1 and not _QUOTED.search(raw):
             contextual=self._contextual(raw,old)
             if not contextual:
                 # Cardinal opinion2 distinguishes an opinion from the reason
