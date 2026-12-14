@@ -97,6 +97,31 @@ class CardinalOpinionActions(unittest.TestCase):
             _, trace = self.speak(v, "Repetition is evidence.")
             self.assertFalse(any("context_" in key for key in trace.get("retrieved", [])))
 
+    def test_selected_window_reason_and_expiry(self):
+        for question in ("Why?", "Why only a little?", "Why not all the way?"):
+            v = self.visit(RecollectionVisit)
+            self.speak(v, "What do you think of mistaking precision for accuracy?")
+            self.speak(v, "May I open the window?")
+            reply, trace = self.speak(v, question)
+            self.assertEqual(reply, "A little fresh air will do. I have no desire for a draught.")
+            self.assertIn("habit:air_open_reason", trace["retrieved"])
+            _, trace = self.speak(v, "Why?")
+            self.assertNotIn("habit:air_open_reason", trace.get("retrieved", []))
+        for opening, question in (
+            ("May I close the window?", "Why?"),
+            ("May I open the window?", "She asked, 'Why?'"),
+            ("May I open the window?", "Why is precision not accuracy?"),
+        ):
+            v = self.visit(RecollectionVisit)
+            self.speak(v, opening)
+            _, trace = self.speak(v, question)
+            self.assertNotIn("habit:air_open_reason", trace.get("retrieved", []))
+        v = self.visit(RecollectionVisit)
+        self.speak(v, "May I open the window?")
+        self.speak(v, "Do you enjoy music?")
+        _, trace = self.speak(v, "Why?")
+        self.assertNotIn("habit:air_open_reason", trace.get("retrieved", []))
+
     def test_combined_candidate_uses_native_opinion_path(self):
         v = self.visit(RecollectionVisit)
         self.speak(v, "What do you think of mistaking precision for accuracy?")
