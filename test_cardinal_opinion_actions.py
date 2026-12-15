@@ -240,12 +240,26 @@ class CardinalOpinionActions(unittest.TestCase):
             self.assertIn(BY_KEY["reading_now"].speech, move.speech)
             self.assertFalse(move.speech.startswith(("Historical novels?", "Detective fiction?", "Books?")))
         self.assertIn("inconvenient facts", reciprocal("I prefer historical novels. What about you?", previous, set()).speech)
-        for raw in ("He prefers historical novels. And you?",
+        for raw in ("He does not prefer historical novels. And you?",
                     "I do not like novels. And you?",
                     "I prefer opera. And you?",
                     "I prefer novels. And you? Please stop."):
             self.assertIsNone(reciprocal(raw, previous, set()))
         self.assertIsNone(reciprocal("I prefer novels. And you?", "Very well.", set()))
+
+    def test_reported_preference_return_question(self):
+        from pach_quality import reciprocal, BY_KEY
+        previous = "Tell me, do you read much?"
+        for raw in ("He prefers historical novels. And you?",
+                    "She enjoys detective fiction. What about you?",
+                    "They read books. How about you?"):
+            move = reciprocal(raw, previous, set())
+            self.assertIsNotNone(move)
+            self.assertEqual(move.covered, (0, 1))
+            self.assertEqual(move.speech, "I see. " + BY_KEY["reading_now"].speech)
+        for raw in ("He prefers opera. And you?", "She does not read books. And you?",
+                    "He said he prefers novels. And you?"):
+            self.assertIsNone(reciprocal(raw, previous, set()))
 
     def test_reciprocal_resolution_depends_on_actual_question(self):
         from pach_quality import reciprocal, BY_KEY

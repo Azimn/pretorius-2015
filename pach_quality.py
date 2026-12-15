@@ -200,6 +200,16 @@ def reciprocal(raw, previous, recent):
         "reading_now": r"i (?:rather |quite )?(?:like|enjoy|prefer|read) (?:historical |detective |adventure |gothic |mystery |romantic )?(?:novels|fiction|books|stories)",
         "music": r"i (?:rather |quite )?(?:like|enjoy|prefer|listen to) (?:classical music|opera|chamber music|folk music|jazz|piano music|string quartets)",
     }[card.key]
+    # A reported preference is not the visitor's preference, but the
+    # explicit return question remains answerable. Keep ownership explicit.
+    reported = re.fullmatch(r"(he|she|they) (.+)", body)
+    if reported:
+        verb = re.sub(r"^(likes|enjoys|prefers|reads|listens)\b",
+                      lambda m: m.group(0)[:-1], reported.group(2))
+        if not re.fullmatch(pattern, "i " + verb):
+            return None
+        return QualityMove("I see. " + card.speech,
+                           (card.key,), (0, 1), (), card.key)
     if not re.fullmatch(pattern, body):
         return None
     # Acknowledge the actual preference, not a guessed shared taste.
