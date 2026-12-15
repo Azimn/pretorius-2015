@@ -228,6 +228,23 @@ class CardinalOpinionActions(unittest.TestCase):
         _, trace = self.speak(v, "Why?")
         self.assertNotIn("habit:air_open_reason", trace.get("retrieved", []))
 
+    def test_compound_reciprocity_preserves_disclosure(self):
+        from pach_quality import reciprocal, BY_KEY
+        previous = "Tell me, do you read much?"
+        for raw in ("I prefer historical novels. What about you?",
+                    "I enjoy detective fiction. And you?",
+                    "I read books. How about you?"):
+            move = reciprocal(raw, previous, set())
+            self.assertIsNotNone(move)
+            self.assertEqual(move.covered, (0, 1))
+            self.assertIn(BY_KEY["reading_now"].speech, move.speech)
+        for raw in ("He prefers historical novels. And you?",
+                    "I do not like novels. And you?",
+                    "I prefer opera. And you?",
+                    "I prefer novels. And you? Please stop."):
+            self.assertIsNone(reciprocal(raw, previous, set()))
+        self.assertIsNone(reciprocal("I prefer novels. And you?", "Very well.", set()))
+
     def test_reciprocal_resolution_depends_on_actual_question(self):
         from pach_quality import reciprocal, BY_KEY
         from pach_gambit import GAMBITS

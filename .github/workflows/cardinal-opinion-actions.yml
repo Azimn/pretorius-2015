@@ -35,6 +35,13 @@ jobs:
           (cd /tmp/cardinal-reciprocal-control && PYTHONPATH=. python "$GITHUB_WORKSPACE/evaluation/cardinal_reciprocal_probe.py") > dialogue-results/reciprocal-before.jsonl
           PYTHONPATH=. python -m evaluation.cardinal_reciprocal_probe > dialogue-results/reciprocal-after.jsonl
           cat dialogue-results/reciprocal-before.jsonl dialogue-results/reciprocal-after.jsonl
+      - name: Compound reciprocal comparison
+        if: github.ref_name == 'research/cardinal-reported-grounded-20261214-1030'
+        run: |
+          git worktree add --detach /tmp/cardinal-compound-control 01a4f48ca13b8cd3d4c8ae5b6c5571c38adbfdb4
+          (cd /tmp/cardinal-compound-control && PYTHONPATH=. python "$GITHUB_WORKSPACE/evaluation/cardinal_compound_reciprocal.py") > dialogue-results/compound-before.jsonl
+          PYTHONPATH=. python -m evaluation.cardinal_compound_reciprocal > dialogue-results/compound-after.jsonl
+          cat dialogue-results/compound-before.jsonl dialogue-results/compound-after.jsonl
       - run: python -m unittest -v test_cardinal_opinion_actions test_pach_opinions500 test_pach_unified
       - uses: actions/upload-artifact@v4
         if: always()

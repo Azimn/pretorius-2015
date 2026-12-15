@@ -176,9 +176,10 @@ _RETURN_QUESTIONS = {
 }
 
 def reciprocal(raw, previous, recent):
-    if not safe(raw) or not raw.rstrip().endswith("?") or len(clauses(raw)) != 1:
+    if not safe(raw) or not raw.rstrip().endswith("?"):
         return None
-    if not _RETURN.fullmatch(clean_clause(raw)):
+    parts = clauses(raw)
+    if len(parts) not in (1, 2) or not _RETURN.fullmatch(clean_clause(parts[-1])):
         return None
     # Match a complete terminal question, not a keyword somewhere in history.
     # "Tell me, do you read much?" is a known authored repair/gambit question.
@@ -190,7 +191,22 @@ def reciprocal(raw, previous, recent):
     card = BY_KEY[matches[0]]
     if any(card.speech in line for line in recent) or card.speech in previous:
         return None
-    return QualityMove(card.speech, (card.key,), (0,), (), card.key)
+    if len(parts) == 1:
+        return QualityMove(card.speech, (card.key,), (0,), (), card.key)
+    # Only direct, bounded preference disclosures in the same subject.
+    # Preserve the visitor's contribution without inventing agreement.
+    body = clean_clause(parts[0])
+    pattern = {
+        "reading_now": r"i (?:rather |quite )?(?:like|enjoy|prefer|read) (?:historical |detective |adventure |gothic |mystery |romantic )?(?:novels|fiction|books|stories)",
+        "music": r"i (?:rather |quite )?(?:like|enjoy|prefer|listen to) (?:classical music|opera|chamber music|folk music|jazz|piano music|string quartets)",
+    }[card.key]
+    if not re.fullmatch(pattern, body):
+        return None
+    # Acknowledge the actual preference, not a guessed shared taste.
+    # The public answer remains the existing authored card.
+    preference = re.sub(r"^i (?:rather |quite )?(?:like|enjoy|prefer|read|listen to) ", "", body)
+    speech = preference[0].upper() + preference[1:] + "? " + card.speech
+    return QualityMove(speech, (card.key,), (0, 1), (), card.key)
 
 # Complete previously unanswered public questions as well as failed turns.
 # The caller must check authority and prior route. Other clauses remain visible.
