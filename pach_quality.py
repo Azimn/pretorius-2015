@@ -189,28 +189,37 @@ def reciprocal(raw, previous, recent):
     if len(matches) != 1:
         return None
     card = BY_KEY[matches[0]]
-    if any(card.speech in line for line in recent) or card.speech in previous:
-        return None
     if len(parts) == 1:
+        if any(card.speech in line for line in recent) or card.speech in previous:
+            return None
         return QualityMove(card.speech, (card.key,), (0,), (), card.key)
     # Only direct, bounded preference disclosures in the same subject.
     # Preserve the visitor's contribution without inventing agreement.
     body = clean_clause(parts[0])
-    pattern = {
+    patterns = {
         "reading_now": r"i (?:rather |quite )?(?:like|enjoy|prefer|read) (?:historical |detective |adventure |gothic |mystery |romantic )?(?:novels|fiction|books|stories)",
         "music": r"i (?:rather |quite )?(?:like|enjoy|prefer|listen to) (?:classical music|opera|chamber music|folk music|jazz|piano music|string quartets)",
-    }[card.key]
+    }
+    pattern = patterns[card.key]
     # A reported preference is not the visitor's preference, but the
     # explicit return question remains answerable. Keep ownership explicit.
     reported = re.fullmatch(r"(he|she|they) (.+)", body)
     if reported:
+        if any(card.speech in line for line in recent) or card.speech in previous:
+            return None
         verb = re.sub(r"^(likes|enjoys|prefers|reads|listens)\b",
                       lambda m: m.group(0)[:-1], reported.group(2))
         if not re.fullmatch(pattern, "i " + verb):
             return None
         return QualityMove("I see. " + card.speech,
                            (card.key,), (0, 1), (), card.key)
-    if not re.fullmatch(pattern, body):
+    # An explicit first-person preference can redirect the return question.
+    # Bare returns still require the actual preceding question; reports do not redirect.
+    subjects = [key for key, pat in patterns.items() if re.fullmatch(pat, body)]
+    if len(subjects) != 1:
+        return None
+    card = BY_KEY[subjects[0]]
+    if any(card.speech in line for line in recent) or card.speech in previous:
         return None
     # Acknowledge the actual preference, not a guessed shared taste.
     # The public answer remains the existing authored card.

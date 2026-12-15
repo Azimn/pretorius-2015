@@ -242,10 +242,25 @@ class CardinalOpinionActions(unittest.TestCase):
         self.assertIn("inconvenient facts", reciprocal("I prefer historical novels. What about you?", previous, set()).speech)
         for raw in ("He does not prefer historical novels. And you?",
                     "I do not like novels. And you?",
-                    "I prefer opera. And you?",
                     "I prefer novels. And you? Please stop."):
             self.assertIsNone(reciprocal(raw, previous, set()))
         self.assertIsNone(reciprocal("I prefer novels. And you?", "Very well.", set()))
+
+    def test_explicit_preference_redirects_return_question(self):
+        from pach_quality import reciprocal, BY_KEY
+        previous = "Tell me, do you read much?"
+        for raw in ("I prefer opera. And you?", "I enjoy jazz. What about you?",
+                    "I listen to string quartets. How about you?"):
+            move = reciprocal(raw, previous, set())
+            self.assertIsNotNone(move)
+            self.assertEqual(move.focus, "music")
+            self.assertEqual(move.covered, (0, 1))
+            self.assertIn(BY_KEY["music"].speech, move.speech)
+            self.assertIsNone(reciprocal(raw, previous, {move.speech}))
+        for raw in ("I do not like opera. And you?", "He prefers opera. And you?",
+                    "I prefer tea. And you?"):
+            self.assertIsNone(reciprocal(raw, previous, set()))
+        self.assertIsNone(reciprocal("I prefer opera. And you?", "Very well.", set()))
 
     def test_reported_preference_return_question(self):
         from pach_quality import reciprocal, BY_KEY
