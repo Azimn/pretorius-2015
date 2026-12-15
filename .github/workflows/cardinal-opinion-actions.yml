@@ -42,6 +42,14 @@ jobs:
           (cd /tmp/cardinal-compound-control && PYTHONPATH=. python "$GITHUB_WORKSPACE/evaluation/cardinal_compound_reciprocal.py") > dialogue-results/compound-before.jsonl
           PYTHONPATH=. python -m evaluation.cardinal_compound_reciprocal > dialogue-results/compound-after.jsonl
           cat dialogue-results/compound-before.jsonl dialogue-results/compound-after.jsonl
+      - name: Cross-domain semantic topic comparison
+        if: github.ref_name == 'research/cardinal-reported-grounded-20261214-1030'
+        run: |
+          git worktree add --detach /tmp/cardinal-semantic-control 19b7ad812a4e3c90b657ae5bd306f5ec6290d9b4
+          (cd /tmp/cardinal-semantic-control && PYTHONPATH=. python "$GITHUB_WORKSPACE/evaluation/cardinal_semantic_topic_probe.py") > dialogue-results/semantic-before.jsonl
+          PYTHONPATH=. python -m evaluation.cardinal_semantic_topic_probe > dialogue-results/semantic-after.jsonl
+          cat dialogue-results/semantic-before.jsonl dialogue-results/semantic-after.jsonl
+          python -m unittest -v test_pach_semantic_topics
       - run: python -m unittest -v test_cardinal_opinion_actions test_pach_opinions500 test_pach_unified
       - uses: actions/upload-artifact@v4
         if: always()
