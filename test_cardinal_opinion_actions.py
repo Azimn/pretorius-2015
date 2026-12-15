@@ -238,6 +238,8 @@ class CardinalOpinionActions(unittest.TestCase):
             self.assertIsNotNone(move)
             self.assertEqual(move.covered, (0, 1))
             self.assertIn(BY_KEY["reading_now"].speech, move.speech)
+            self.assertFalse(move.speech.startswith(("Historical novels?", "Detective fiction?", "Books?")))
+        self.assertIn("inconvenient facts", reciprocal("I prefer historical novels. What about you?", previous, set()).speech)
         for raw in ("He prefers historical novels. And you?",
                     "I do not like novels. And you?",
                     "I prefer opera. And you?",

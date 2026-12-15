@@ -205,7 +205,17 @@ def reciprocal(raw, previous, recent):
     # Acknowledge the actual preference, not a guessed shared taste.
     # The public answer remains the existing authored card.
     preference = re.sub(r"^i (?:rather |quite )?(?:like|enjoy|prefer|read|listen to) ", "", body)
-    speech = preference[0].upper() + preference[1:] + "? " + card.speech
+    # A contrast or observation is more useful than repeating the noun.
+    # These are original public judgments, not claims about the visitor.
+    acknowledgment = {
+        "historical novels": "History gives a novelist some particularly inconvenient facts to contend with.",
+        "detective fiction": "A good mystery ought to permit the reader to notice what the detective notices.",
+        "detective novels": "A good mystery ought to permit the reader to notice what the detective notices.",
+        "opera": "Opera asks a great deal of both the singer and the audience.",
+    }.get(preference)
+    if acknowledgment is None:
+        acknowledgment = "Our tastes may differ."
+    speech = acknowledgment + " " + card.speech
     return QualityMove(speech, (card.key,), (0, 1), (), card.key)
 
 # Complete previously unanswered public questions as well as failed turns.
