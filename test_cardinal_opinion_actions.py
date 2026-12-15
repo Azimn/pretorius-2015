@@ -228,6 +228,28 @@ class CardinalOpinionActions(unittest.TestCase):
         _, trace = self.speak(v, "Why?")
         self.assertNotIn("habit:air_open_reason", trace.get("retrieved", []))
 
+    def test_reciprocal_resolution_depends_on_actual_question(self):
+        from pach_quality import reciprocal, BY_KEY
+        from pach_gambit import GAMBITS
+        for previous, key in (
+            ("I haven't quite followed you. Tell me, do you read much?", "reading_now"),
+            (GAMBITS["literature"][1], "reading_now"),
+            (GAMBITS["music"][1], "music"),
+        ):
+            for question in ("And you?", "What about you?", "How about you?"):
+                move = reciprocal(question, previous, set())
+                self.assertIsNotNone(move)
+                self.assertEqual(move.speech, BY_KEY[key].speech)
+                self.assertEqual(move.focus, key)
+                self.assertIsNone(reciprocal(question, previous, {move.speech}))
+        for previous in ("Certainly. Open it a little.",
+                         "Do you read much? We need not discuss it.",
+                         "Were you close?", "What is your objection, precisely?"):
+            self.assertIsNone(reciprocal("And you?", previous, set()))
+        for question in ("She asked, 'And you?'", "I did not ask about you.",
+                         "And you? Please drop the subject.", "And you have my coat?"):
+            self.assertIsNone(reciprocal(question, GAMBITS["music"][1], set()))
+
     def test_combined_candidate_uses_native_opinion_path(self):
         v = self.visit(RecollectionVisit)
         self.speak(v, "What do you think of mistaking precision for accuracy?")

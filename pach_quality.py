@@ -166,6 +166,32 @@ FOLLOW = (
 FOLLOW = tuple((k,re.compile(p),s) for k,p,s in FOLLOW)
 
 
+# Cardinal return-question recognition, locally adapted: only an actual final
+# public question can license a reciprocal answer. No topic guess, private
+# disclosure, neural dependency, or generic answer to a bare "you".
+_RETURN = re.compile(r"(?:and you|what about you|how about you|yourself|and yourself|what about yourself)")
+_RETURN_QUESTIONS = {
+    "do you read much?": "reading_now",
+    "what do you like to hear?": "music",
+}
+
+def reciprocal(raw, previous, recent):
+    if not safe(raw) or not raw.rstrip().endswith("?") or len(clauses(raw)) != 1:
+        return None
+    if not _RETURN.fullmatch(clean_clause(raw)):
+        return None
+    # Match a complete terminal question, not a keyword somewhere in history.
+    # "Tell me, do you read much?" is a known authored repair/gambit question.
+    matches = [key for question, key in _RETURN_QUESTIONS.items()
+               if re.search(r"(?:^|[.!?]\s+|tell me,\s+)" + re.escape(question) + r"$",
+                            previous.strip(), re.I)]
+    if len(matches) != 1:
+        return None
+    card = BY_KEY[matches[0]]
+    if any(card.speech in line for line in recent) or card.speech in previous:
+        return None
+    return QualityMove(card.speech, (card.key,), (0,), (), card.key)
+
 # Complete previously unanswered public questions as well as failed turns.
 # The caller must check authority and prior route. Other clauses remain visible.
 def propose(raw, recent, previous='', prior_key=None, indexes=None):

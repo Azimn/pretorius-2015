@@ -28,6 +28,13 @@ jobs:
           git worktree add --detach /tmp/cardinal-reported-control ae42bc55371c66fe4f7d754e50972863d660e0a2
           (cd /tmp/cardinal-reported-control && PYTHONPATH=. python -m evaluation.cardinal_reported_speech_probe) > dialogue-results/reported-speech-before.jsonl
           cat dialogue-results/reported-speech-before.jsonl dialogue-results/reported-speech.jsonl
+      - name: Capture actual reciprocal question probes
+        if: github.ref_name == 'research/cardinal-reported-grounded-20261214-1030'
+        run: |
+          git worktree add --detach /tmp/cardinal-reciprocal-control 10f7aa41e0e43e8dcf7b278db7c4777b9ff84899
+          (cd /tmp/cardinal-reciprocal-control && PYTHONPATH=. python "$GITHUB_WORKSPACE/evaluation/cardinal_reciprocal_probe.py") > dialogue-results/reciprocal-before.jsonl
+          PYTHONPATH=. python -m evaluation.cardinal_reciprocal_probe > dialogue-results/reciprocal-after.jsonl
+          cat dialogue-results/reciprocal-before.jsonl dialogue-results/reciprocal-after.jsonl
       - run: python -m unittest -v test_cardinal_opinion_actions test_pach_opinions500 test_pach_unified
       - uses: actions/upload-artifact@v4
         if: always()

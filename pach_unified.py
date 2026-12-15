@@ -99,7 +99,7 @@ from pach_recollection import RecollectionMixin
 from pach_grounding import resolve as ground_public, verified_card, safe, Hit, Focus
 from pach_narration import interpret as interpret_narration
 from pach_donor_access import propose as donor_propose
-from pach_quality import propose as quality_propose, existing_key as quality_existing
+from pach_quality import propose as quality_propose, existing_key as quality_existing, reciprocal as quality_reciprocal
 from pach_response_selection import choose_public
 from pach_public_thread import observe as observe_thread, propose as propose_thread
 from pach_sensory_inquiry import SensoryInquiryMixin
@@ -206,7 +206,10 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
             return reply, trace
         recent = {s for _, s in self.history[-7:-1]}
         move = None
-        if self.public_competition:
+        reciprocal = quality_reciprocal(raw, previous, recent)
+        if reciprocal:
+            hits = ()
+        elif self.public_competition:
             hits, move, audit = choose_public(raw, previous, focus, card, recent)
             trace['public_candidates'] = audit
         else:
@@ -221,7 +224,7 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
                 move = donor_propose(raw, recent)
         if not hits:
             if not move:
-                quality = quality_propose(raw, {s for _,s in self.history[-7:-1]}, previous, old_quality)
+                quality = reciprocal or quality_propose(raw, {s for _,s in self.history[-7:-1]}, previous, old_quality)
                 if not quality:
                     return reply, trace
                 spoken = quality.speech
@@ -233,7 +236,8 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
                 self.access_repairs = 0
                 self.access_focus = None
                 trace.update(route="quality_public", superseded_route="repair",
-                             reason="direct public judgment or licensed rejoinder", retrieved=["quality:"+k for k in quality.keys],
+                             reason="reciprocal question grounded in actual preceding speech" if reciprocal else "direct public judgment or licensed rejoinder", retrieved=["quality:"+k for k in quality.keys],
+                             reciprocal_question=bool(reciprocal),
                              covered=list(quality.covered), unhandled=list(quality.unhandled), reaction_partial=bool(quality.unhandled))
                 return spoken, trace
             self.history[-1] = (raw, move.speech)
