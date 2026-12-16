@@ -53,6 +53,8 @@ class SensoryReport:
 class SensoryInquiryMixin:
     """Accept only a short, adjacent sequence; never store a world fact."""
 
+    report_rules = _REPORTS
+
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         self._sensory = None
@@ -75,7 +77,7 @@ class SensoryInquiryMixin:
         line = None
         stage = None
         if not raw.endswith("?"):
-            for kind, rule in _REPORTS:
+            for kind, rule in self.report_rules:
                 m = rule.fullmatch(body)
                 if m:
                     found = SensoryReport(kind, (m["detail"] or m.groupdict().get("noise")).lower())

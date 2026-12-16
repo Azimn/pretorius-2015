@@ -1,0 +1,4 @@
+Fixed real CLI: 24 matched turns; repair 22 -> 14; 8 improved routes. No model calls, cause confirmations, or false activations; the post-expiry repair wording changed.
+Historical control: 360 matched replies/non-timing traces unchanged.
+Response-conditioned cellar: before, repair 4/5
+Response-conditioned cellar: after, repair 1/5

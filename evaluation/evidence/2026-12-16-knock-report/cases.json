@@ -1,0 +1,12 @@
+{
+ "passage": ["I heard a faint knock from the passage, Doctor.", "Perhaps it was an echo, Doctor.", "Would a carpet soften the echo, Doctor?", "It sounded fainter with the carpet laid, Doctor."],
+ "landing": ["I heard a knock on the door.", "Maybe it was a loose shutter.", "Do you doubt what I heard?"],
+ "negated": ["I did not hear a faint knock from the passage, Doctor.", "Perhaps it was an echo."],
+ "quoted": ["She said \"I heard a knock from the passage.\"", "Perhaps it was an echo."],
+ "compound": ["I heard a faint knock from the passage. May I take a chair?", "Perhaps it was an echo."],
+ "foreign place": ["I heard a knock in a place I cannot name.", "Perhaps it was an echo."],
+ "question": ["I heard a faint knock from the passage, Doctor?", "Perhaps it was an echo."],
+ "expiry": ["I heard a knock in the hall.", "May I take a chair?", "Perhaps it was an echo."],
+ "other witness": ["Edith heard a knock in the hall.", "Perhaps it was an echo."],
+ "declared source": ["I heard a knock in the hall from a loose shutter.", "Perhaps it was an echo."]
+}
