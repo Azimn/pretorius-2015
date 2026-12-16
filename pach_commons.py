@@ -101,6 +101,16 @@ def recover(raw, previous_reply, old_focus, recent):
             hits = [("literary_change", "books", (
                 "Not necessarily. A man may remain quite himself while the circumstances in which we see him alter considerably.",
             ))]
+    # Concede the possibility without abandoning the preceding claim.
+    if not hits and old_focus == "books" and previous_reply == (
+        "Not necessarily. A man may remain quite himself while the circumstances in which we see him alter considerably."
+    ):
+        if raw.rstrip().endswith("?") and re.fullmatch(
+            r"(?:but )?(?:surely )?(?:can |could )?(?:circumstances|events|experience) (?:can |could )?(?:change|alter) (?:a man's|a person's|his|one's) (?:convictions|beliefs|principles)", body
+        ):
+            hits = [("literary_concession", "books", (
+                "Certainly. I did not say that a man cannot change, only that a novelist need not insist upon it.",
+            ))]
     if len(hits) != 1:
         return None
     key, topic, lines = hits[0]
