@@ -90,6 +90,17 @@ def recover(raw, previous_reply, old_focus, recent):
                 "A character is most interesting when his conduct surprises us without ceasing to be credible.",
                 "The author who sets out to defend his subject is often the most revealing of all.",
             ))]
+    # A challenge to the delivered literary judgment, not a general
+    # keyword match on character or change. No private or reported speech.
+    if not hits and old_focus == "books" and previous_reply == (
+        "A character is most interesting when his conduct surprises us without ceasing to be credible."
+    ):
+        if raw.rstrip().endswith("?") and re.fullmatch(
+            r"(?:must|does|do) (?:a character|characters|the protagonist|the hero) (?:have to )?(?:change|develop|evolve) (?:to be|to remain) (?:interesting|compelling|worth reading about)", body
+        ):
+            hits = [("literary_change", "books", (
+                "Not necessarily. A man may remain quite himself while the circumstances in which we see him alter considerably.",
+            ))]
     if len(hits) != 1:
         return None
     key, topic, lines = hits[0]
