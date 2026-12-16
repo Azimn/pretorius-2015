@@ -65,6 +65,15 @@ class LiteraryContextRegression(unittest.TestCase):
         self.assertEqual((raw, reply), v.history[-1])
 
 
+        # Chosen after observing the actual third reply in run 49846526430.
+        # Reconstructed prefix, not a fresh uninterrupted interview.
+        raw = "But surely circumstances can change a man's convictions?"
+        reply, trace = v.turn(raw)
+        print("LITERARY_CONVICTION_PROBE", repr(raw), repr(reply), repr(trace), flush=True)
+        self.assertEqual(0, trace["calls"])
+        self.assertEqual((raw, reply), v.history[-1])
+
+
     def test_literary_change_scope(self):
         previous = "A character is most interesting when his conduct surprises us without ceasing to be credible."
         for raw in ("Must a character change to be interesting?",
