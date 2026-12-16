@@ -125,14 +125,16 @@ def propose(raw,previous,old,recent,blocked=frozenset()):
         return None
     if old.kind=="opinion":
         key=old.key
-        act="why" if resume or WHY.fullmatch(b) else "challenge" if CHALLENGE.fullmatch(b) else None
+        # All broad elaboration forms share the same reason-first ordering.
+        elaborate = b in {"go on", "tell me more", "do go on"}
+        act="why" if resume or elaborate or WHY.fullmatch(b) else "challenge" if CHALLENGE.fullmatch(b) else None
         if act and act not in old.used and (key,act) in REJOINDERS:
             line=REJOINDERS[key,act]
             if line not in recent:
                 return Proposal(Thread("opinion",key,old.used|{act},line),line,act,key)
         # Broad elaboration may use an authored topic bridge after a reason
         # is unavailable or spent. A specific causal question must not.
-        if (RELATED.fullmatch(b) or b in {"go on", "tell me more", "do go on"}) and key in BRIDGES:
+        if (RELATED.fullmatch(b) or elaborate) and key in BRIDGES:
             target=BRIDGES[key]
             line=BANK[target].speech
             if line not in recent:

@@ -127,3 +127,31 @@ class PublicThreadTests(unittest.TestCase):
             self.assertEqual(trace["calls"], 0)
             self.assertEqual(v.history[-1][1], reply)
             print("BRIDGE_REFERENT", repr(opening), repr(reply), flush=True)
+
+    def test_polite_elaboration_preserves_reason_before_topic_shift(self):
+        from pach_opinions500 import BRIDGES
+        key = "negative results"
+        opening = BANK[key].speech
+        reason = REJOINDERS[key, "why"]
+        target = BANK[BRIDGES[key]].speech
+        focus = observe("What do you think of negative results?", opening,
+                        {"route":"opinion500","retrieved":[BANK[key].id+":exact"]}, None)
+        for phrase in ("Do go on.", "Go on.", "Tell me more."):
+            move = propose(phrase, opening, focus, {opening})
+            self.assertEqual(move.speech, reason)
+            self.assertEqual(move.act, "why")
+            follow = propose(phrase, reason, move.thread, {opening, reason})
+            self.assertEqual(follow.speech, target)
+            self.assertEqual(follow.act, "related")
+        for phrase in ("He said do go on.", "Don't go on.", "Do go on. Where is Paris?", "Never mind."):
+            self.assertIsNone(propose(phrase, opening, focus, {opening}))
+        v = RecollectionVisit(Individual(), "polite-elaboration")
+        first, _ = v.turn("What do you think of negative results?")
+        second, trace = v.turn("Do go on.")
+        self.assertEqual(first, opening)
+        self.assertEqual(second, reason)
+        self.assertEqual(trace["calls"], 0)
+        third, trace = v.turn("Do go on.")
+        self.assertEqual(third, target)
+        self.assertEqual(trace["calls"], 0)
+        print("POLITE_ELABORATION", repr(first), repr(second), repr(third), flush=True)
