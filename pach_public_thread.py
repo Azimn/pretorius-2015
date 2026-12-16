@@ -130,7 +130,9 @@ def propose(raw,previous,old,recent,blocked=frozenset()):
             line=REJOINDERS[key,act]
             if line not in recent:
                 return Proposal(Thread("opinion",key,old.used|{act},line),line,act,key)
-        if RELATED.fullmatch(b) and key in BRIDGES:
+        # Broad elaboration may use an authored topic bridge after a reason
+        # is unavailable or spent. A specific causal question must not.
+        if (RELATED.fullmatch(b) or b in {"go on", "tell me more", "do go on"}) and key in BRIDGES:
             target=BRIDGES[key]
             line=BANK[target].speech
             if line not in recent:

@@ -57,3 +57,43 @@ class PublicThreadTests(unittest.TestCase):
         other.public_thread_continuity=False
         _,t=other.turn("Have you ever tried painting?")
         self.assertNotEqual("public_thread",t["route"])
+
+    def test_broad_elaboration_uses_existing_bridge_not_as_reason(self):
+        from pach_opinions500 import BRIDGES
+        key = "guest who knows when to go"
+        target = BRIDGES[key]
+        line = BANK[key].speech
+        trace = {"route": "opinion500", "retrieved": [BANK[key].id+":exact"]}
+        focus = observe("What do you think of a guest who knows when to go?", line, trace, None)
+        self.assertIsNotNone(focus)
+        for raw in ("Tell me more.", "Go on.", "Do go on."):
+            move = propose(raw, line, focus, {line})
+            self.assertIsNotNone(move)
+            self.assertEqual(move.speech, BANK[target].speech)
+            self.assertEqual(move.act, "related")
+            self.assertEqual(move.thread.key, target)
+        for raw in ("Why?", "Why is that?", "Never mind.", "I don't want to talk about that.", "Tell me more. Where is Paris?"):
+            self.assertIsNone(propose(raw, line, focus, {line}))
+        self.assertIsNone(propose("Tell me more.", "Different speech.", focus, set()))
+        self.assertIsNone(propose("Tell me more.", line, focus, {BANK[target].speech}))
+        v = RecollectionVisit(Individual(), "bridge-elaboration")
+        opening, _ = v.turn("What do you think of a guest who knows when to go?")
+        self.assertEqual(opening, line)
+        reply, actual = v.turn("Tell me more.")
+        self.assertEqual(reply, BANK[target].speech)
+        self.assertEqual(actual["calls"], 0)
+        self.assertEqual(v.history[-1], ("Tell me more.", reply))
+        print("BRIDGE_ELABORATION", repr(opening), repr(reply), flush=True)
+
+    def test_broad_elaboration_prefers_unused_reason(self):
+        from pach_opinions500 import BRIDGES
+        key = "negative results"
+        line = BANK[key].speech
+        focus = observe("What do you think of negative results?", line,
+                        {"route":"opinion500","retrieved":[BANK[key].id+":exact"]}, None)
+        reason = propose("Tell me more.", line, focus, {line})
+        self.assertEqual(reason.speech, REJOINDERS[key,"why"])
+        move = propose("Tell me more.", reason.speech, reason.thread, {line, reason.speech})
+        self.assertEqual(move.speech, BANK[BRIDGES[key]].speech)
+        self.assertEqual(move.act, "related")
+        self.assertIsNone(propose("Why?", reason.speech, reason.thread, {line, reason.speech}))
