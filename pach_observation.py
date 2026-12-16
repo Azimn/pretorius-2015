@@ -179,12 +179,15 @@ class ObservationVisit(HabitVisit):
                      repeat_subject=thread.target if thread else None)
         return reply, trace
 
+    def _recognition_text(self, raw):
+        return raw
+
     def turn(self, text):
         raw = text.strip()
         if not raw or len(raw)>1200:
             raise ValueError("visitor turn must be 1 to 1200 characters")
         start = perf_counter()
-        pieces = clauses(raw)
+        pieces = clauses(self._recognition_text(raw))
         thread, self.observations = self.observations, None
         if any(_BOUNDARY.search(p) or (recognize(p,None) and recognize(p,None).key in
                {"release","privacy","parting"}) for p in pieces if not _QUOTED.search(p)):

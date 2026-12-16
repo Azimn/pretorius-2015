@@ -67,7 +67,7 @@ class SensoryFollowthroughVisit(SensoryInquiryVisit):
                 or len(clauses(raw)) != 1 or _QUOTED.search(raw)):
             return reply, trace
 
-        body = clean(raw)
+        body = clean(self._recognition_text(raw))
         if previous and previous.cause and raw.endswith("?"):
             for cause, arm, rule, line in _CONTROLS:
                 if previous.cause == cause and rule.fullmatch(body):

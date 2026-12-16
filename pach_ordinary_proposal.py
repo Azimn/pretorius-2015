@@ -56,7 +56,7 @@ class OrdinaryProposalVisit(AcousticCorrectionVisit):
                 or len(clauses(raw)) != 1):
             return reply, trace
 
-        body = clean(raw)
+        body = clean(self._recognition_text(raw))
         if not raw.endswith("?"):
             if _INTRO(body):
                 self._baking = raw
@@ -91,3 +91,19 @@ class OrdinaryProposalVisit(AcousticCorrectionVisit):
                      proposal_source="visitor", observation=observation,
                      proposed_change=proposed_change, cause_confirmed=False)
         return line, trace
+
+
+VOCATIVE = "hybrid-integrated-vocative-recognition-offline"
+_DIRECT_ADDRESS = re.compile(r"(?P<body>[^,.!?\r\n]+), Doctor(?P<end>[.!?])", re.I)
+
+
+class VocativeVisit(OrdinaryProposalVisit):
+    """Expose a narrow match view; never replace the submitted utterance."""
+
+    def _recognition_text(self, raw):
+        if _QUOTED.search(raw) or any(q in raw for q in ('"', '‘', '’', '“', '”')):
+            return raw
+        match = _DIRECT_ADDRESS.fullmatch(raw)
+        if not match or not match["body"].strip():
+            return raw
+        return match["body"] + match["end"]

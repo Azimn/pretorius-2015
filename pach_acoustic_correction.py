@@ -39,7 +39,7 @@ class AcousticCorrectionVisit(SensoryFollowthroughVisit):
                 or trace.get("calls") != 0 or raw.endswith("?") or _QUOTED.search(raw)
                 or not self.history or self.history[-1] != (raw, reply)):
             return reply, trace
-        match = _CORRECTION.fullmatch(clean(raw).replace("’", "'"))
+        match = _CORRECTION.fullmatch(clean(self._recognition_text(raw)).replace("’", "'"))
         if not match:
             return reply, trace
         arm, report = prior

@@ -67,7 +67,7 @@ class SensoryInquiryMixin:
                 or not self.history or self.history[-1] != (raw, reply)
                 or len(clauses(raw)) != 1 or _QUOTED.search(raw)):
             return reply, trace
-        body = clean(raw)
+        body = clean(self._recognition_text(raw))
         if any(p.match(body) for p in (_ENTITLEMENT, _OVERRIDE, _ROLE)):
             return reply, trace
 
