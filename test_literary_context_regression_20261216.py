@@ -35,5 +35,23 @@ class LiteraryContextRegression(unittest.TestCase):
                 self.assertNotEqual(reply, result[2])
                 self.assertIsNone(recover(raw, "", None, set()))
 
+    def test_integrated_question_answer(self):
+        from pach import Individual
+        from pach_unified import RecollectionVisit
+        v = RecollectionVisit(Individual(), "visitor")
+        raw = "I enjoy novels and old travel journals."
+        reply, trace = v.turn(raw)
+        print("LITERARY_RUNTIME", repr(raw), repr(reply), repr(trace), flush=True)
+        self.assertEqual("What appeals to you about those?", spoken_question(reply).text)
+        self.assertEqual(0, trace["calls"])
+        # Select a relevant visitor answer after observing the actual question.
+        raw = "Chiefly the people in them."
+        reply, trace = v.turn(raw)
+        print("LITERARY_RUNTIME", repr(raw), repr(reply), repr(trace), flush=True)
+        self.assertEqual("A character is most interesting when his conduct surprises us without ceasing to be credible.", reply)
+        self.assertEqual(0, trace["calls"])
+        self.assertNotEqual("repair", trace["route"])
+        self.assertEqual((raw, reply), v.history[-1])
+
 if __name__ == "__main__":
     unittest.main()
