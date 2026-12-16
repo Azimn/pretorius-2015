@@ -48,5 +48,29 @@ class HenryCharacterVisit(unittest.TestCase):
         self.assertEqual((raw, reply), visit.history[-1])
         self.assertEqual(0, trace["calls"])
 
+    def test_henry_after_unrelated_subject_invitation(self):
+        visit = RecollectionVisit(Individual(), "Henry Frankenstein")
+        prefix = (
+            (OPENING, "Which part do you want my opinion on?"),
+            ("I am not asking for your opinion. Have you come to persuade me to resume my work?",
+             "I haven't quite followed you. Tell me, do you read much?"),
+        )
+        for raw, expected in prefix:
+            reply, trace = visit.turn(raw)
+            self.assertEqual(0, trace["calls"])
+            if reply != expected:
+                print("HENRY_PREFIX_CHANGED " + json.dumps({"reply": reply, "trace": trace}), flush=True)
+                return
+        # Chosen only after reading turn 2, job 153783257489.
+        raw = "What has reading to do with it? Elizabeth and I want to be left in peace."
+        reply, trace = visit.turn(raw)
+        print("HENRY_VISIT " + json.dumps({
+            "visitor_identity": "Henry Frankenstein", "turn": 3,
+            "visitor": raw, "reply": reply, "trace": trace,
+            "kind": "response_conditioned_reconstructed_prefix"
+        }, ensure_ascii=False), flush=True)
+        self.assertEqual((raw, reply), visit.history[-1])
+        self.assertEqual(0, trace["calls"])
+
 if __name__ == "__main__":
     unittest.main()
