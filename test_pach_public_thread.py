@@ -97,3 +97,33 @@ class PublicThreadTests(unittest.TestCase):
         self.assertEqual(move.speech, BANK[BRIDGES[key]].speech)
         self.assertEqual(move.act, "related")
         self.assertIsNone(propose("Why?", reason.speech, reason.thread, {line, reason.speech}))
+
+    def test_bridge_utterances_supply_their_referent(self):
+        from pach_opinions500 import BRIDGES
+        examples = {
+            "guest who knows when to go": "companion who can sit comfortably in silence",
+            "negative results": "method handed down without its failures",
+            "keeping a dead friend's letters": "keepsake",
+            "house designed to impress callers": "museum with nowhere to sit",
+            "command phrased as a question": "refusal",
+        }
+        for source, referent in examples.items():
+            line = BANK[source].speech
+            focus = observe("What do you think of " + BANK[source].topic + "?",
+                            line, {"route":"opinion500","retrieved":[BANK[source].id+":exact"]}, None)
+            self.assertIsNotNone(focus)
+            move = propose("Tell me something related.", line, focus, {line})
+            self.assertIsNotNone(move)
+            self.assertIn(referent, move.speech.lower())
+            self.assertEqual(move.key, BRIDGES[source])
+            self.assertEqual(move.speech, BANK[move.key].speech)
+            self.assertEqual(move.thread.spoken, move.speech)
+            self.assertIsNone(propose("Never mind.", line, focus, set()))
+            v = RecollectionVisit(Individual(), "referent-check")
+            opening, _ = v.turn("What do you think of " + BANK[source].topic + "?")
+            self.assertEqual(opening, line)
+            reply, trace = v.turn("Tell me something related.")
+            self.assertEqual(reply, move.speech)
+            self.assertEqual(trace["calls"], 0)
+            self.assertEqual(v.history[-1][1], reply)
+            print("BRIDGE_REFERENT", repr(opening), repr(reply), flush=True)
