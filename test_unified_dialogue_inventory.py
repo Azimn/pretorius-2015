@@ -56,6 +56,14 @@ class UnifiedDialogueInventoryTests(unittest.TestCase):
                 path = BANK / "source-snapshots/private_life-3702a744.json"
             if key == ("authored/opinions500/rejoinders.tsv", "1b29702a215965b28e0e63b7968bc08a5e5cdb43"):
                 path = BANK / "source-snapshots/opinion-rejoinders-1b29702a.tsv"
+            if key == ("authored/opinions500/02-conflict-creation.txt", "963b060ae4476751f2b6bce5bc7572579baa589b"):
+                path = ROOT / "authored/unified/source-snapshots/02-conflict-creation-963b060a.txt"
+            if key == ("authored/opinions500/03-spectacle-company.txt", "84b141ef534af7b5c19b387c967f1cbf82baf9fb"):
+                path = ROOT / "authored/unified/source-snapshots/03-spectacle-company-84b141ef.txt"
+            if key == ("authored/opinions500/04-arts-daily.txt", "ff2c68a6bb26581682afbe97682974861821fb36"):
+                path = ROOT / "authored/unified/source-snapshots/04-arts-daily-ff2c68a6.txt"
+            if key == ("authored/opinions500/05-inward-legacy.txt", "35d4d933a80ed54ead16320091d24dd42053bd3a"):
+                path = ROOT / "authored/unified/source-snapshots/05-inward-legacy-35d4d933.txt"
             self.assertTrue(path.is_file(), row["source"])
             # Git may convert LF to CRLF on Windows checkouts.
             content = path.read_bytes()
