@@ -53,5 +53,15 @@ class LiteraryContextRegression(unittest.TestCase):
         self.assertNotEqual("repair", trace["route"])
         self.assertEqual((raw, reply), v.history[-1])
 
+        # Development probe chosen after reading the actual CI reply in
+        # 49822827867, job 153509634445. This reconstructs the two-turn
+        # prefix; it is not an uninterrupted fresh interview.
+        raw = "Must a character change to be interesting?"
+        reply, trace = v.turn(raw)
+        print("LITERARY_NEXT_PROBE", repr(raw), repr(reply), repr(trace), flush=True)
+        self.assertEqual(0, trace["calls"])
+        self.assertEqual((raw, reply), v.history[-1])
+
+
 if __name__ == "__main__":
     unittest.main()
