@@ -370,10 +370,14 @@ class ConversationAccessMixin:
                          retrieved=["access:" + key], superseded_route="repair")
             return line, trace
         self.access_repairs += 1
-        # An unresolved explicit question is not consent to change subjects.
+        # An unresolved explicit question, including one in the immediately
+        # preceding repair turn, is not consent to change subjects.
         # Keep the repair honest and avoid assuming who initiated the visit.
         # This is a repair, not an answer or a successful conversational act.
-        if (self.access_repairs >= 2 and any(p.endswith("?") for p in clauses(raw))
+        if (self.access_repairs >= 2 and (
+                any(p.endswith("?") for p in clauses(raw))
+                or (not _QUOTED.search(previous_input) and not inspect_identity(previous_input)
+                    and any(p.endswith("?") for p in clauses(previous_input))))
                 and not inspect_identity(raw) and not _QUOTED.search(raw)):
             line = next((s for s in (
                 "Forgive me. I have not answered your question.",
