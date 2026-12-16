@@ -54,3 +54,21 @@ class CommonsAccessTests(unittest.TestCase):
         self.assertNotEqual("repair", trace["route"])
         self.assertEqual(0, trace["calls"])
         self.assertEqual((raw, reply), v.history[-1])
+
+    def test_public_book_preference_access(self):
+        expected = "A good book is better company than a great many people. What appeals to you about those?"
+        for raw in ("I enjoy novels and old travel journals.",
+                    "I particularly like historical novels.",
+                    "I prefer reading biographies."):
+            self.assertEqual(("book_preference", "books", expected), recover(raw, "", None, set()))
+            self.assertIsNone(recover(raw, "", None, {expected}))
+            v = RecollectionVisit(Individual(), "visitor")
+            reply, trace = v.turn(raw)
+            self.assertEqual(expected, reply)
+            self.assertEqual(0, trace["calls"])
+            self.assertEqual((raw, reply), v.history[-1])
+            print("BOOK_PREFERENCE", repr(raw), repr(reply), flush=True)
+        for raw in ("My sister enjoys novels.", "I do not enjoy novels.",
+                    "I enjoy novels but hate reading.", "She said I enjoy novels.",
+                    "I enjoy novels and want your private records."):
+            self.assertIsNone(recover(raw, "", None, set()))

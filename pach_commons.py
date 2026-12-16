@@ -38,6 +38,8 @@ _OPEN = (
      ("A fortunate coincidence. How are things in the village?", "Then I need not accuse you of making a special expedition.")),
     ("reading", "books", r"i (?:have|have been|'ve|'ve been) reading (?:rather a lot|a great deal|quite a lot|much more) lately",
      ("What sort of books have you been reading?", "Anything worth recommending?")),
+    ("book_preference", "books", r"i (?:rather |quite |particularly |really )?(?:like|enjoy|prefer|love) (?:reading )?(?:(?:historical |detective |gothic |old )?(?:novels|fiction|travel journals|travel books|biographies|mysteries|detective stories))(?: and (?:old |historical |detective )?(?:novels|fiction|travel journals|travel books|biographies|mysteries|detective stories))?",
+     ("A good book is better company than a great many people. What appeals to you about those?",)),
     ("biography", "books", r"(?:do you find|do you consider|are) biographies interesting(?: to you)?",
      ("Sometimes. The author who sets out to defend his subject is often the most revealing of all.",)),
     ("author", "books", r"(?:do you have|have you) a favou?rite author",
