@@ -82,6 +82,14 @@ def recover(raw, previous_reply, old_focus, recent):
         hits = [(key, topic, lines) for key, topic, cue, pattern, lines in _FOLLOW
                 if old_focus == topic and re.search(cue, previous_reply, re.I)
                 and re.fullmatch(pattern, body)]
+    if not hits and old_focus == "books" and previous_reply in {line for key, _, _, lines in _OPEN if key == "book_preference" for line in lines}:
+        if not raw.rstrip().endswith("?") and re.fullmatch(
+            r"(?:i (?:like|enjoy) (?:seeing how )?the characters(?: change)?|(?:mostly |chiefly )?the (?:characters|people in them))", body
+        ):
+            hits = [("literary_character", "books", (
+                "A character is most interesting when his conduct surprises us without ceasing to be credible.",
+                "The author who sets out to defend his subject is often the most revealing of all.",
+            ))]
     if len(hits) != 1:
         return None
     key, topic, lines = hits[0]
