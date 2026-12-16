@@ -59,9 +59,27 @@ class LiteraryContextRegression(unittest.TestCase):
         raw = "Must a character change to be interesting?"
         reply, trace = v.turn(raw)
         print("LITERARY_NEXT_PROBE", repr(raw), repr(reply), repr(trace), flush=True)
+        self.assertEqual("Not necessarily. A man may remain quite himself while the circumstances in which we see him alter considerably.", reply)
+        self.assertNotEqual("repair", trace["route"])
         self.assertEqual(0, trace["calls"])
         self.assertEqual((raw, reply), v.history[-1])
 
+
+    def test_literary_change_scope(self):
+        previous = "A character is most interesting when his conduct surprises us without ceasing to be credible."
+        for raw in ("Must a character change to be interesting?",
+                    "Do characters have to develop to remain compelling?",
+                    "Does the protagonist have to evolve to be worth reading about?"):
+            hit = recover(raw, previous, "books", set())
+            self.assertEqual("literary_change", hit[0])
+            self.assertIsNone(recover(raw, previous, "science", set()))
+            self.assertIsNone(recover(raw, "", "books", set()))
+            self.assertIsNone(recover(raw, previous, "books", {hit[2]}))
+        for raw in ('She asked "Must a character change to be interesting?"',
+                    "Must a character not change to be interesting?",
+                    "Must a character change to be interesting",
+                    "Must the apparatus change to be interesting?"):
+            self.assertIsNone(recover(raw, previous, "books", set()))
 
 if __name__ == "__main__":
     unittest.main()
