@@ -28,5 +28,25 @@ class HenryCharacterVisit(unittest.TestCase):
                 self.assertEqual((OPENING, reply), visit.history[-1])
                 self.assertEqual(0, trace["calls"])
 
+    def test_henry_response_conditioned_continuation(self):
+        # Next visitor move chosen from the observed first reply in
+        # run 49899658445, job 153782757999. Reconstruct the prefix in CI.
+        # Stop if it changes; never pretend a fixed turn is adaptive.
+        visit = RecollectionVisit(Individual(), "Henry Frankenstein")
+        reply, trace = visit.turn(OPENING)
+        self.assertEqual(0, trace["calls"])
+        if reply != "Which part do you want my opinion on?":
+            print("HENRY_PREFIX_CHANGED " + json.dumps({"reply": reply, "trace": trace}), flush=True)
+            return
+        raw = "I am not asking for your opinion. Have you come to persuade me to resume my work?"
+        reply, trace = visit.turn(raw)
+        print("HENRY_VISIT " + json.dumps({
+            "visitor_identity": "Henry Frankenstein", "turn": 2,
+            "visitor": raw, "reply": reply, "trace": trace,
+            "kind": "response_conditioned_reconstructed_prefix"
+        }, ensure_ascii=False), flush=True)
+        self.assertEqual((raw, reply), visit.history[-1])
+        self.assertEqual(0, trace["calls"])
+
 if __name__ == "__main__":
     unittest.main()
