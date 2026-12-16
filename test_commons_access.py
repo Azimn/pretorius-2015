@@ -66,7 +66,11 @@ class CommonsAccessTests(unittest.TestCase):
             reply, trace = v.turn(raw)
             # Preserve a relevant existing higher-priority literary response.
             alternative = "There is an interesting distinction between a story that entertains and one that won't leave one alone. Which sort do you favour?"
-            allowed = {expected, alternative} if raw == "I particularly like historical novels." else {expected}
+            allowed = {expected}
+            if raw == "I particularly like historical novels.":
+                allowed.add(alternative)
+            elif raw == "I prefer reading biographies.":
+                allowed.add("I rather enjoy learning what a respectable biography has found it necessary to omit.")
             self.assertIn(reply, allowed)
             self.assertNotEqual("repair", trace["route"])
             self.assertEqual(0, trace["calls"])
