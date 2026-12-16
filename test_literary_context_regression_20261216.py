@@ -70,6 +70,8 @@ class LiteraryContextRegression(unittest.TestCase):
         raw = "But surely circumstances can change a man's convictions?"
         reply, trace = v.turn(raw)
         print("LITERARY_CONVICTION_PROBE", repr(raw), repr(reply), repr(trace), flush=True)
+        self.assertEqual("Certainly. I did not say that a man cannot change, only that a novelist need not insist upon it.", reply)
+        self.assertNotEqual("repair", trace["route"])
         self.assertEqual(0, trace["calls"])
         self.assertEqual((raw, reply), v.history[-1])
 
@@ -88,6 +90,23 @@ class LiteraryContextRegression(unittest.TestCase):
                     "Must a character not change to be interesting?",
                     "Must a character change to be interesting",
                     "Must the apparatus change to be interesting?"):
+            self.assertIsNone(recover(raw, previous, "books", set()))
+
+
+    def test_concession_scope(self):
+        previous = "Not necessarily. A man may remain quite himself while the circumstances in which we see him alter considerably."
+        for raw in ("But surely circumstances can change a man's convictions?",
+                    "Could events alter his beliefs?",
+                    "Surely experience can change one's principles?"):
+            hit = recover(raw, previous, "books", set())
+            self.assertEqual("literary_concession", hit[0])
+            self.assertIsNone(recover(raw, previous, "science", set()))
+            self.assertIsNone(recover(raw, "", "books", set()))
+            self.assertIsNone(recover(raw, previous, "books", {hit[2]}))
+        for raw in ("Circumstances cannot change his beliefs?",
+                    'She asked "Could events alter his beliefs?"',
+                    "Could events alter his beliefs? Drop the subject.",
+                    "Could events alter his beliefs"):
             self.assertIsNone(recover(raw, previous, "books", set()))
 
 if __name__ == "__main__":
