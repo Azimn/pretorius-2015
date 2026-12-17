@@ -11,6 +11,7 @@ from pach_identity_boundary import inspect as inspect_identity
 from pach_observation import _QUOTED
 from pach_narrative_reactions import specific_reaction, LOAN_PURPOSE
 from pach import _REPORT
+from pach_narration import noun
 
 PERSON = r"(?:my (?:old |former |young )?(?:friend|neighbou?r|brother|sister|father|mother|uncle|aunt|cousin|colleague|teacher|employer|landlord|wife|husband|son|daughter|doctor)|a (?:friend|neighbou?r|colleague|teacher|doctor|bookseller|merchant|gentleman|lady) (?:of mine|i know)|one of my (?:friends|colleagues|neighbou?rs|customers|relatives))"
 PLACE = r"(?:the (?:station|market|theatre|theater|shop|library|church|inn|hotel|museum|hospital|university|village|garden|post office|concert|exhibition)|a (?:station|market|theatre|shop|library|church|hotel|museum|concert|exhibition))"
@@ -139,6 +140,19 @@ def recognize_story(raw, pending, recent, admitted_loan=False):
     line = next((s for s in selected.replies if s not in recent), None)
     return (selected, line, 1) if line else None
 
+def grounded_loan_question(item, recent):
+    """Reuse the admitted entity and the existing open-purpose speech act."""
+    # Only an explicit noun phrase with an article is safe to re-reference.
+    # This is not entity classification, and the report stays unverified.
+    match = re.fullmatch(r"(?:a|an|the) (.+)", item, re.I)
+    if not match or noun(match[1].casefold()) is None:
+        return None
+    referent = "the " + match[1]
+    return next((line for line in (
+        f"What did you need {referent} for?",
+        f"What use had you in mind for {referent}?",
+    ) if line not in recent), None)
+
 class NarrativeMixin:
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
@@ -166,6 +180,8 @@ class NarrativeMixin:
         if hit is None:
             return reply, trace
         selected, spoken, stage = hit
+        if admitted_loan and selected.key == "visitor_borrow" and stage == 1:
+            spoken = grounded_loan_question(report.item, recent) or spoken
         self.history[-1] = (raw, spoken)
         self.access_repairs = 0
         self.access_focus = None
