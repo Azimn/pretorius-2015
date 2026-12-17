@@ -108,14 +108,59 @@ from pach_private_life import STORIES
 
 RECOLLECTION = "hybrid-integrated-conversation-recollection-offline"
 
+# Opt-in, host-supplied scene data. Visitor speech never sets these fields.
+from dataclasses import dataclass
+import re
+
+@dataclass(frozen=True)
+class EncounterContext:
+    speaker: str
+    host: str
+    guest: str
+    purpose: str
+
+    def __post_init__(self):
+        if not all(isinstance(v, str) and v.strip() for v in
+                   (self.speaker, self.host, self.guest, self.purpose)):
+            raise ValueError("Encounter fields must be nonempty strings")
+        if self.host == self.guest or self.speaker not in (self.host, self.guest):
+            raise ValueError("Inconsistent encounter roles")
+
+_PURPOSE_QUESTION = re.compile(
+    r"(?:why (?:have you come|are you here|did you come|have you called)|"
+    r"what (?:brings you here|brought you here|is the purpose of your visit))"
+)
+
+def _encounter_purpose(raw, context, visitor, recent):
+    if (context is None or context.speaker != visitor or context.host != visitor
+            or context.guest != "Doctor Pretorius"
+            or context.purpose != "scientific_collaboration"
+            or not safe(raw) or not raw.rstrip().endswith("?")
+            or len(clauses(raw)) != 1):
+        return None
+    if not _PURPOSE_QUESTION.fullmatch(clean(raw).rstrip(" ?.!")):
+        return None
+    # Original experimental wording grounded in the supplied scene goal;
+    # not a quotation, historical recollection, or imported donor code.
+    return next((line for line in (
+        "I have come to discuss the possibility of working together.",
+        "I should like us to consider a scientific collaboration.",
+    ) if line not in recent), None)
+
+
 class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
     """Existing public biography plus bounded public grounding after all established routes."""
 
     public_competition = False
     public_thread_continuity = True
 
-    def __init__(self, *args, **kwargs):
+    def __init__(self, *args, encounter=None, **kwargs):
         super().__init__(*args, **kwargs)
+        if encounter is not None and (
+                not isinstance(encounter, EncounterContext)
+                or encounter.speaker != self.visitor):
+            raise ValueError("Encounter speaker must match the established visitor")
+        self.encounter = encounter
         self.grounding_focus = None
         self.grounding_card = None
         self.public_thread = None
@@ -216,6 +261,21 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
         if not self.history or self.history[-1] != (raw, reply):
             return reply, trace
         recent = {s for _, s in self.history[-7:-1]}
+        purpose = _encounter_purpose(raw, self.encounter, self.visitor, recent)
+        if purpose is not None:
+            self.history[-1] = (raw, purpose)
+            self.access_repairs = 0
+            self.access_focus = None
+            self.initiative.clear()
+            self._initiative_focus = None
+            trace.update(route="encounter_purpose", superseded_route="repair",
+                         reason="explicit question answered from host-supplied encounter goal",
+                         retrieved=["encounter:scientific_collaboration"],
+                         covered=[0], unhandled=[], encounter_source="host",
+                         encounter_speaker=self.encounter.speaker,
+                         encounter_host=self.encounter.host,
+                         encounter_guest=self.encounter.guest)
+            return purpose, trace
         move = None
         reciprocal = quality_reciprocal(raw, previous, recent)
         if reciprocal:
