@@ -138,7 +138,7 @@ def _encounter_purpose(raw, context, visitor, recent):
             or not safe(raw) or not raw.rstrip().endswith("?")
             or len(clauses(raw)) != 1):
         return None
-    if not _PURPOSE_QUESTION.fullmatch(clean(raw).rstrip(" ?.!")):
+    if not _PURPOSE_QUESTION.fullmatch(clean(raw).casefold()):
         return None
     # Original experimental wording grounded in the supplied scene goal;
     # not a quotation, historical recollection, or imported donor code.
