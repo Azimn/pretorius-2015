@@ -7,6 +7,11 @@ from pach_visitor_narrative import FRAMES, recognize_story
 from pach_unified import NarrativeVisit, RecollectionVisit
 
 GROUPS = (
+    ("visitor_borrow", "I borrowed a magnifying glass.", (
+        ("To study a map.", "loan_reading"),
+        ("I needed it to inspect a stamp.", "loan_examination"),
+        ("To fix a clasp.", "loan_repair"),
+    )),
     ("visitor_attempt", "I have been trying to learn Italian lately.", (
         ("It is quite interesting.", "learning_interest"),
         ("I find it rather difficult.", "learning_difficulty"),
@@ -77,7 +82,8 @@ class NarrativeReactionTests(unittest.TestCase):
         seen = set()
         for key, opening, cases in GROUPS:
             for raw, expected in cases:
-                visit = NarrativeVisit(Individual(), "visitor")
+                cls = RecollectionVisit if key == "visitor_borrow" else NarrativeVisit
+                visit = cls(Individual(), "visitor")
                 visit.turn(opening)
                 reply, trace = visit.turn(raw)
                 self.assertEqual("visitor_narrative", trace["route"])
