@@ -20,8 +20,15 @@ class Link:
     opening: int
     detail: int
     follow: str
+    reaction: str | None = None
 
 LINKS = (
+    # Scientific comparison may call to mind an already-authored account
+    # of an unreliable measurement. The loan alone cannot license it.
+    Link("visitor_borrow", r"\b(?:microscope|thermometer|barometer|calipers|callipers)$",
+         "wrong_chart", 0, 0,
+         r"what happened to the chart|what happened on the second reading|what was wrong with the thermometer|what was wrong with the curve",
+         reaction="loan_examination"),
     Link("unexpected_meeting", r"\b(?:teacher|colleague|doctor|friend|gentleman)\b", "forgotten_colleague", 1, 0, r"who do you remember|can you give an example|which colleague"),
     Link("unexpected_letter", r"\bletter\b", "letters", 2, 1, r"what sort of letters|what sort of notes|which letters do you keep"),
     Link("found_item", r"\b(?:photograph|diary|journal|notebook|portrait)\b", "misremembering", 2, 0, r"can you give an example|when did that happen to you|what did you misremember"),
@@ -54,8 +61,10 @@ def validate_links():
 
 validate_links()
 
-def related(frame, source):
-    matches = [link for link in LINKS if link.frame == frame and re.search(link.cue, normal(source))]
+def related(frame, source, reaction=None):
+    matches = [link for link in LINKS if link.frame == frame
+               and (link.reaction is None or link.reaction == reaction)
+               and re.search(link.cue, normal(source))]
     return matches[0] if len(matches) == 1 else None
 
 class RecollectionMixin:
@@ -103,7 +112,7 @@ class RecollectionMixin:
             return reply, trace
         frame = next((s.split(":", 1)[1] for s in trace.get("retrieved", []) if s.startswith("narrative:")), None)
         source = self.history[-2][0]
-        link = related(frame, source)
+        link = related(frame, source, trace.get("narrative_reaction"))
         if link is None:
             return reply, trace
         card = BANK[link.card]
