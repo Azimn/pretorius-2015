@@ -26,13 +26,13 @@ from pach_errand_reconsider import ERRAND_RECONSIDER, ErrandReconsiderVisit
 from pach_sensory_inquiry import SENSORY_INQUIRY, SensoryInquiryVisit
 from pach_sensory_followthrough import SENSORY_FOLLOWTHROUGH, SensoryFollowthroughVisit
 from pach_acoustic_correction import ACOUSTIC_CORRECTION, AcousticCorrectionVisit
-from pach_knock_report import KNOCK_REPORT, KnockReportVisit
+from pach_knock_report import KNOCK_NEGATIVE, KNOCK_REPORT, KnockNegativeVisit, KnockReportVisit
 from pach_ordinary_proposal import ORDINARY_PROPOSAL, VOCATIVE, OrdinaryProposalVisit, VocativeVisit
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE, OFFLINE, ORDINARY, HABITS, OBSERVATION, REFERENCE, INDIVIDUAL, FILM_OPINIONS, OPINIONS500, EVIDENCE_RETURN, ERRAND_RECONSIDER, SENSORY_INQUIRY, SENSORY_FOLLOWTHROUGH, ACOUSTIC_CORRECTION, ORDINARY_PROPOSAL, VOCATIVE, KNOCK_REPORT), required=True)
+    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE, OFFLINE, ORDINARY, HABITS, OBSERVATION, REFERENCE, INDIVIDUAL, FILM_OPINIONS, OPINIONS500, EVIDENCE_RETURN, ERRAND_RECONSIDER, SENSORY_INQUIRY, SENSORY_FOLLOWTHROUGH, ACOUSTIC_CORRECTION, ORDINARY_PROPOSAL, VOCATIVE, KNOCK_REPORT, KNOCK_NEGATIVE), required=True)
     parser.add_argument("--model", default="gemma2:2b")
     parser.add_argument("--model-port", type=int, default=11434)
     parser.add_argument("--native-port", type=int, default=1025)
@@ -57,7 +57,8 @@ def main():
                            CharacterVisit if args.mode == CHARACTER_MODE else
                            ContinuityVisit if args.mode == CONTINUITY_MODE else
                            ComposedVisit if args.mode in COMPOSED_MODES else Visit)
-            visit = (KnockReportVisit(Individual(), visitor) if args.mode == KNOCK_REPORT else
+            visit = (KnockNegativeVisit(Individual(), visitor) if args.mode == KNOCK_NEGATIVE else
+                     KnockReportVisit(Individual(), visitor) if args.mode == KNOCK_REPORT else
                      VocativeVisit(Individual(), visitor) if args.mode == VOCATIVE else
                      OrdinaryProposalVisit(Individual(), visitor) if args.mode == ORDINARY_PROPOSAL else
                      AcousticCorrectionVisit(Individual(), visitor) if args.mode == ACOUSTIC_CORRECTION else
