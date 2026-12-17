@@ -50,6 +50,8 @@ _RESULTS = {arm: tuple((re.compile(pattern, re.I), response) for pattern, respon
 class SensoryFollowthroughVisit(SensoryInquiryVisit):
     """Preserve all parent speech except a matched, adjacent repair."""
 
+    result_rules = _RESULTS
+
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         self._pending_control = None
@@ -75,7 +77,7 @@ class SensoryFollowthroughVisit(SensoryInquiryVisit):
                     return self._record(raw, line, trace, "control", arm, previous)
         if pending and not raw.endswith("?"):
             arm, report = pending
-            for rule, line in _RESULTS[arm]:
+            for rule, line in self.result_rules[arm]:
                 if rule.fullmatch(body):
                     return self._record(raw, line, trace, "reported_result", arm, report)
         return reply, trace
