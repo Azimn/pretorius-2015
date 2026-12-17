@@ -110,6 +110,9 @@ class Ollama:
 
 
 class Visit:
+    # The experimental unified candidate opts in; historical controls stay intact.
+    acknowledge_report_corrections = False
+
     def __init__(self, individual, visitor, mode, generator=None, native=None):
         if mode not in MODES:
             raise ValueError(mode)
@@ -186,6 +189,13 @@ class Visit:
                 reply = (f"You told me that you borrowed {prior.item}." if prior
                          else "I don't recollect what you borrowed.")
                 trace["reason"] = "exact recall, visitor-scoped"
+            elif (self.mode == "hybrid-offline" and self.acknowledge_report_corrections
+                  and prior is not None and saved is not None and _CORRECT.fullmatch(text)
+                  and prior.item.casefold() != saved.item.casefold()):
+                route = "procedural_memory"
+                reply = f"I see. You meant {saved.item}, then."
+                trace["reason"] = "explicit correction of this visitor's report acknowledged"
+                trace["retrieved"].append(saved.id)
             elif self.mode.startswith("hybrid") and authored and not (
                     self.history and self.history[-1][1] == authored.words):
                 route, reply = "authored", authored.words

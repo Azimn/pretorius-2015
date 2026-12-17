@@ -111,6 +111,7 @@ RECOLLECTION = "hybrid-integrated-conversation-recollection-offline"
 class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
     """Existing public biography plus bounded public grounding after all established routes."""
 
+    acknowledge_report_corrections = True
     public_competition = False
     public_thread_continuity = True
 
