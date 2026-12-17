@@ -9,7 +9,8 @@ from dataclasses import dataclass
 from pach_conversation_access import normal
 from pach_identity_boundary import inspect as inspect_identity
 from pach_observation import _QUOTED
-from pach_narrative_reactions import specific_reaction
+from pach_narrative_reactions import specific_reaction, LOAN_PURPOSE
+from pach import _REPORT
 
 PERSON = r"(?:my (?:old |former |young )?(?:friend|neighbou?r|brother|sister|father|mother|uncle|aunt|cousin|colleague|teacher|employer|landlord|wife|husband|son|daughter|doctor)|a (?:friend|neighbou?r|colleague|teacher|doctor|bookseller|merchant|gentleman|lady) (?:of mine|i know)|one of my (?:friends|colleagues|neighbou?rs|customers|relatives))"
 PLACE = r"(?:the (?:station|market|theatre|theater|shop|library|church|inn|hotel|museum|hospital|university|village|garden|post office|concert|exhibition)|a (?:station|market|theatre|shop|library|church|hotel|museum|concert|exhibition))"
@@ -28,6 +29,13 @@ def frame(key, pattern, replies, follow, followups):
     return Frame(key, re.compile(pattern), tuple(replies), re.compile(follow), tuple(followups))
 
 FRAMES = (
+    # The existing report admission path, not a second memory recognizer,
+    # must authorize this frame. Historical NarrativeVisit remains unchanged.
+    frame("visitor_borrow", _REPORT.pattern.removesuffix(r"\."),
+          ("Indeed? What did you need it for?",
+           "I am curious. What use had you in mind for it?"),
+          LOAN_PURPOSE,
+          ("I hope it answers the purpose.", "A useful thing, if it serves your purpose.")),
     frame("unexpected_meeting", rf"i (?:ran into|came across|encountered|met|happened to meet) (?P<person>{PERSON})(?: (?:at|in|outside) {PLACE})?{TIME}",
           ("A chance meeting can be considerably more interesting than an appointment. Had you seen this person recently?",
            "What an agreeable interruption, I hope. Had it been a long time since you last met?"),
@@ -114,7 +122,7 @@ FRAMES = (
            "That improves the proximity of the evidence. It does not necessarily improve the interpretation of it.")),
 )
 
-def recognize_story(raw, pending, recent):
+def recognize_story(raw, pending, recent, admitted_loan=False):
     if "?" in raw or _QUOTED.search(raw) or inspect_identity(raw):
         return None
     body = normal(raw)
@@ -123,7 +131,8 @@ def recognize_story(raw, pending, recent):
         pool = reaction.lines if reaction else pending.followups
         line = next((s for s in pool if s not in recent), None)
         return (pending, line, 2) if line else None
-    matches = [f for f in FRAMES if f.pattern.fullmatch(body)]
+    matches = [f for f in FRAMES if f.pattern.fullmatch(body)
+               and (f.key != "visitor_borrow" or admitted_loan)]
     if len(matches) != 1:
         return None
     selected = matches[0]
@@ -149,7 +158,11 @@ class NarrativeMixin:
         if not self.history or self.history[-1] != (raw, reply):
             return reply, trace
         recent = {s for _, s in self.history[-7:-1]}
-        hit = recognize_story(raw, pending, recent)
+        report = self.individual.visitor_reports.get(self.visitor)
+        admitted_loan = bool(getattr(self, "acknowledge_report_corrections", False)
+                             and report is not None and trace.get("recorded") == report.id
+                             and _REPORT.fullmatch(raw))
+        hit = recognize_story(raw, pending, recent, admitted_loan=admitted_loan)
         if hit is None:
             return reply, trace
         selected, spoken, stage = hit
@@ -164,6 +177,8 @@ class NarrativeMixin:
                      retrieved=["narrative:" + selected.key],
                      narrative_stage=stage, narrative_provenance="visitor report",
                      narrative_unverified=True)
+        if selected.key == "visitor_borrow" and stage == 1:
+            trace["retrieved"].append(report.id)
         if reaction:
             trace["narrative_reaction"] = reaction.key
         return spoken, trace
