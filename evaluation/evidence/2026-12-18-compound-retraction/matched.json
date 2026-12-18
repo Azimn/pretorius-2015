@@ -1,0 +1,145 @@
+{
+  "old": [
+    {
+      "input": "I lost my wallet.",
+      "reply": "Oh, how unfortunate. Where did you last have it?",
+      "trace": {
+        "kind": "native"
+      }
+    },
+    {
+      "input": "It was under the stair. Actually, it was on the shelf.",
+      "reply": "Under the stair. That is where I should begin, not where I should conclude.",
+      "trace": {
+        "kind": "pending_answer",
+        "question": "location",
+        "record": "visitor_report"
+      }
+    },
+    {
+      "input": "I lost my purse.",
+      "reply": "Oh, how unfortunate. Where did you last have it?",
+      "trace": {
+        "kind": "native"
+      }
+    },
+    {
+      "input": "It was inside the drawer. I checked the hall already.",
+      "reply": "Inside the drawer. That is where I should begin, not where I should conclude.",
+      "trace": {
+        "kind": "pending_answer",
+        "question": "location",
+        "record": "visitor_report"
+      }
+    },
+    {
+      "input": "No, on the shelf. I am not sure.",
+      "reply": "On the shelf, then. I had the place wrong.",
+      "trace": {
+        "kind": "pending_correction",
+        "question": "location"
+      }
+    },
+    {
+      "input": "I lost my wallet.",
+      "reply": "Oh, how unfortunate. Where did you last have it?",
+      "trace": {
+        "kind": "native"
+      }
+    },
+    {
+      "input": "It was under the stair.",
+      "reply": "Under the stair. That is where I should begin, not where I should conclude.",
+      "trace": {
+        "kind": "pending_answer",
+        "question": "location",
+        "record": "visitor_report"
+      }
+    },
+    {
+      "input": "No, on the shelf.",
+      "reply": "On the shelf, then. I had the place wrong.",
+      "trace": {
+        "kind": "pending_correction",
+        "question": "location"
+      }
+    },
+    {
+      "input": "Do you like chamber music?",
+      "reply": "Music can be delightful. Repetition does not invariably improve it.",
+      "trace": {
+        "kind": "native"
+      }
+    }
+  ],
+  "new": [
+    {
+      "input": "I lost my wallet.",
+      "reply": "Oh, how unfortunate. Where did you last have it?",
+      "trace": {
+        "kind": "native"
+      }
+    },
+    {
+      "input": "It was under the stair. Actually, it was on the shelf.",
+      "reply": "I am afraid I do not follow you.",
+      "trace": {
+        "kind": "native"
+      }
+    },
+    {
+      "input": "I lost my purse.",
+      "reply": "Oh, how unfortunate. Where did you last have it?",
+      "trace": {
+        "kind": "native"
+      }
+    },
+    {
+      "input": "It was inside the drawer. I checked the hall already.",
+      "reply": "Inside the drawer. That is where I should begin, not where I should conclude.",
+      "trace": {
+        "kind": "pending_answer",
+        "question": "location",
+        "record": "visitor_report"
+      }
+    },
+    {
+      "input": "No, on the shelf. I am not sure.",
+      "reply": "I am afraid I do not follow you.",
+      "trace": {
+        "kind": "native"
+      }
+    },
+    {
+      "input": "I lost my wallet.",
+      "reply": "Oh, how unfortunate. Where did you last have it?",
+      "trace": {
+        "kind": "native"
+      }
+    },
+    {
+      "input": "It was under the stair.",
+      "reply": "Under the stair. That is where I should begin, not where I should conclude.",
+      "trace": {
+        "kind": "pending_answer",
+        "question": "location",
+        "record": "visitor_report"
+      }
+    },
+    {
+      "input": "No, on the shelf.",
+      "reply": "On the shelf, then. I had the place wrong.",
+      "trace": {
+        "kind": "pending_correction",
+        "question": "location"
+      }
+    },
+    {
+      "input": "Do you like chamber music?",
+      "reply": "Yes, provided it is performed for the pleasure of hearing it and not the obligation of being seen to hear it.",
+      "trace": {
+        "kind": "native"
+      }
+    }
+  ]
+}
