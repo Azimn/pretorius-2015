@@ -88,7 +88,9 @@ class RecollectionMixin:
             return reply, trace
         recent = {s for _, s in self.history[-8:-1]}
 
-        if pending and trace.get("route") == "repair":
+        if (pending and len(self.history) >= 2
+                and BANK[pending.card].opening[pending.opening] in self.history[-2][1]
+                and trace.get("route") == "repair"):
             card = BANK[pending.card]
             spoken = card.detail[pending.detail]
             if self._recollection_allowed(card) and re.fullmatch(pending.follow, normal(raw)) and spoken not in recent:
