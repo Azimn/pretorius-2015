@@ -1,0 +1,86 @@
+--- a/pending_answers.py
++++ b/pending_answers.py
+@@ -10,6 +10,9 @@
+ _OBJECT = r"[a-z][a-z '-]{0,75}"
+ _LOCATION = re.compile(rf"(?:(?:it|that) was |i (?:last )?(?:saw|had|left) it )?(?P<place>(?:{_PREP}) (?:a|an|the|my|some) {_OBJECT})", re.I)
+ _SIGHT = re.compile(rf"(?:i saw|there was|there were) (?P<thing>(?:a|an|the|two|three|some) {_OBJECT})", re.I)
++# A second clause that explicitly retracts the first is not a new fact.
++# This is a bounded abstention check, not a parser for arbitrary narratives.
++_LATER_REVISION = re.compile(r"(?:[.!;]\s*|,\s*)(?:actually|rather|correction|on second thought|i take that back|i mean|no(?=,))\b", re.I)
+ _CORRECTION = re.compile(r"(?:no|actually|rather),\s*(.+)", re.I)
+ _UNCERTAIN = re.compile(r"\b(?:might|maybe|perhaps|probably|possibly|guess|think|believe|suppose|if|could|may|said|says|apparently)\b", re.I)
+ _NEGATIVE = re.compile(r"\b(?:no|not|never|none|nothing|n't)\b|n[’']t\b", re.I)
+@@ -53,13 +56,18 @@
+     def answer(self, text):
+         pending, self.pending = self.pending, None
+         prior, self.previous = self.previous, None
+-        if len(text) > 240 or "?" in text:
++        if len(text) > 240 or "?" in text or _LATER_REVISION.search(text):
+             return None
+         first = _first_statement(text)
+         if not first:
+             return None
+         correction = _CORRECTION.fullmatch(first)
+         if correction and prior == "location":
++            # Exclude the initial "No," marker from negation detection,
++            # but never let a correction bypass the evidence guards.
++            correction_body = text.lstrip()[correction.start(1):]
++            if _UNCERTAIN.search(correction_body) or _NEGATIVE.search(correction_body):
++                return None
+             value = _phrase(_LOCATION.fullmatch(correction[1]), "place")
+             if value:
+                 return (f"{_cap(_visitor_view(value))}, then. I had the place wrong.",
+--- /dev/null
++++ b/test_pending_turn_boundaries.py
+@@ -0,0 +1,51 @@
++"""Bounded speech-act controls for the opt-in answer route."""
++import unittest
++
++from pending_answers import PendingAnswers
++
++
++class PendingTurnBoundaryTests(unittest.TestCase):
++    def test_later_revision_does_not_confirm_first_location(self):
++        for text in (
++            "It was under the stair. Actually, it was on the shelf.",
++            "It was under the stair; rather, on the shelf.",
++            "It was under the stair, no, on the shelf.",
++        ):
++            with self.subTest(text=text):
++                handler = PendingAnswers()
++                handler.observe("Where did you last have it?")
++                self.assertIsNone(handler.answer(text))
++                self.assertIsNone(handler.answer("No, on the shelf."))
++
++    def test_correction_cannot_bypass_evidence_guards(self):
++        for text in (
++            "No, on the shelf. I am not sure.",
++            "No, on the shelf. Perhaps.",
++            "Actually, on the shelf. He said so.",
++            "No, on the shelf. I did not see it there.",
++            "No, on the shelf. Actually, under the stairs.",
++        ):
++            with self.subTest(text=text):
++                handler = PendingAnswers()
++                handler.observe("Where did you last have it?")
++                self.assertIsNotNone(handler.answer("It was in the drawer."))
++                self.assertIsNone(handler.answer(text))
++                self.assertIsNone(handler.answer("No, on the shelf."))
++
++    def test_clean_answer_and_correction_survive(self):
++        handler = PendingAnswers()
++        handler.observe("Where did you last have it?")
++        self.assertIn("Inside your drawer", handler.answer(
++            "It was inside my drawer. I checked the hall already.")[0])
++        self.assertEqual(handler.answer("No, on the shelf.")[1]["kind"],
++                         "pending_correction")
++
++    def test_sighting_can_have_independent_second_sentence(self):
++        handler = PendingAnswers()
++        handler.observe("What did you see? Something good, I hope.")
++        self.assertIn("A woman in a blue veil", handler.answer(
++            "I saw a woman in a blue veil. The pit applauded.")[0])
++
++
++if __name__ == "__main__":
++    unittest.main()
