@@ -1,0 +1,18 @@
+The capital of France is 'Paris, the capital of France. The' 8 13.066762785773415
+Visitor: Good evening, Doctor. May I come in?
+Doctor Pretorius: 'Yes, Doctor Pretorius. Good evening, Doctor Pretorius. Good evening, Doctor Pretor' 24 11.922006921161445
+1599256
+Would you like some tea? [-3.199490785598755, -3.3281238079071045] 0 0
+Do you enjoy gardening? [-4.614721775054932, -3.1202006340026855] 1 1
+Who was your pupil? [-3.609299659729004, -6.008031845092773] 0 0
+Who noticed your favourite cup? [-4.763175010681152, -5.605994701385498] 0 1
+Did Henry teach you? [-2.341425657272339, -1.8521255254745483] 1 0
+Did you teach Henry? [-1.9055685997009277, -1.2834603786468506] 1 1
+Doctor: Do you mean the plant or my explanation?
+Visitor: The plant. [-6.3310136795043945, -3.8566272258758545] 1 0
+Doctor: Do you mean the plant or my explanation?
+Visitor: Your explanation. [-6.331153869628906, -3.3615005016326904] 1 1
+Please stop asking questions. [-4.347541332244873, -3.344820022583008] 1 0
+Please ask me a question. [-4.3657026290893555, -3.218449115753174] 1 1
+Clara broke the cup. Who broke it? [-3.9440879821777344, -5.7387261390686035] 0 0
+Henry broke the cup. Who broke it? [-6.2991180419921875, -3.770495891571045] 1 1
