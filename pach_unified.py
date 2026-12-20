@@ -101,7 +101,8 @@ from pach_narration import interpret as interpret_narration
 from pach_donor_access import propose as donor_propose
 from pach_quality import propose as quality_propose, existing_key as quality_existing
 from pach_response_selection import choose_public
-from pach_public_thread import observe as observe_thread, propose as propose_thread, propose_scene
+from pach_public_thread import (observe as observe_thread, propose as propose_thread, propose_scene,
+                                eligible as thread_eligible, released as thread_released)
 from pach_conversation_graphs import GRAPHS
 from pach_sensory_inquiry import SensoryInquiryMixin
 from pach_private_life import STORIES
@@ -113,6 +114,7 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
 
     public_competition = False
     public_thread_continuity = True
+    general_public_rejoinders = True
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
@@ -120,6 +122,10 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
         self.grounding_card = None
         self.public_thread = None
         self.quality_focus = None
+
+    def _general_rejoinder_eligible(self, raw):
+        return (self.public_thread_continuity and self.general_public_rejoinders
+                and thread_eligible(raw) and not thread_released(raw))
 
     def _last_turn_scene(self, raw):
         # The graph handles lifecycle and exact authored edges first.
@@ -148,6 +154,10 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
             return reply,trace
         recent={s for _,s in self.history[-8:-1]}
         move=propose_thread(raw,previous,old,recent,blocked)
+        generalized=False
+        if not move and self.general_public_rejoinders:
+            move=propose_thread(raw,previous,old,recent,blocked,general_acts=True)
+            generalized=bool(move)
         if not move:
             return reply,trace
         self.history[-1]=(raw,move.speech)
@@ -180,6 +190,8 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
                      retrieved=["thread:"+move.key+":"+move.act],
                      thread_kind=move.thread.kind,thread_key=move.key,thread_act=move.act,
                      covered=[0],unhandled=[])
+        if generalized:
+            trace.update(dialogue_act=move.act, dialogue_method="licensed authored card")
         return move.speech,trace
 
     def _turn_native(self, text):

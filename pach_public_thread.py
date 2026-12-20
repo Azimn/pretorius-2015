@@ -6,6 +6,7 @@ No upstream dependency or private material is imported.
 """
 from dataclasses import dataclass, replace
 import re
+from dialogue_acts import detect
 from pach_commons import turn_signal
 from pach_grounding import safe, INDEX, subject_key
 from pach_habits import clauses
@@ -246,7 +247,7 @@ def observe(raw, speech, trace, old, blocked=frozenset()):
                 return Thread("story",key,used|{speech},speech)
     return None
 
-def propose(raw,previous,old,recent,blocked=frozenset()):
+def propose(raw,previous,old,recent,blocked=frozenset(),general_acts=False):
     if not eligible(raw) or released(raw):
         return None
     b=body(raw)
@@ -270,9 +271,12 @@ def propose(raw,previous,old,recent,blocked=frozenset()):
         return None
     if resume and not old.paused:
         return None
+    detected=detect(raw) if general_acts else None
     if old.kind=="opinion":
         key=old.key
         act="why" if resume or WHY.fullmatch(b) else "challenge" if CHALLENGE.fullmatch(b) else None
+        if not act:
+            act={"reason":"why", "disagree":"challenge"}.get(detected)
         if act and act not in old.used and (key,act) in REJOINDERS:
             line=REJOINDERS[key,act]
             if line not in recent:
@@ -286,7 +290,7 @@ def propose(raw,previous,old,recent,blocked=frozenset()):
             line="We were speaking of "+BANK[key].topic+"."
             if line not in recent:
                 return Proposal(replace(old,spoken=line,paused=False),line,"resume",key)
-    if old.kind=="story" and (resume or DETAIL.fullmatch(b)):
+    if old.kind=="story" and (resume or DETAIL.fullmatch(b) or detected=="continue"):
         key=old.key
         card=PUBLIC[key]
         line=next((s for s in card.detail if s not in old.used and s not in recent),None)
