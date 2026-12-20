@@ -189,10 +189,10 @@ class ConversationGraphs:
         # All legacy edges, bridges, entries and guards have priority. This
         # is the last graph-level chance before broader matching.
         eligible=getattr(v,"_general_rejoinder_eligible",None)
-        if not eligible or not eligible(raw):
-            return None
         spoken=self.last_spoken
         adjacent=bool(spoken and v.history and spoken[1]==now and spoken[4]==v.history[-1][1])
+        if not eligible or not eligible(raw):
+            return None
         recent={line for _,line in v.history[-7:]}
         named=named_move(raw,PUBLIC_LABELS.get)
         if named:
@@ -229,7 +229,7 @@ class ConversationGraphs:
                 or spoken[0]!=gid or spoken[3]!=node):
             return None
         act=detect(raw)
-        if not act:
+        if not act and spoken[2] != "rejoin_clarify":
             return None
         if act=="pause":
             self.pause(now)
@@ -237,13 +237,27 @@ class ConversationGraphs:
             t.update(dialogue_act=act, dialogue_method="whole clause")
             return r,t
         if spoken[2]=="rejoin_clarify":
+            if gid == "photo_frame" and spoken[4] == "Do you mean what the camera records, or what the frame leaves out?":
+                # Explicit bounded answer to the actual delivered clarification.
+                # A supplementary question is not silently marked as answered.
+                choice = surface(raw)
+                if re.fullmatch(r"(?:i mean |i meant )?(?:the part |what is )?(?:outside the frame|left outside the frame|what the frame leaves out)", choice):
+                    return self.emit(v,raw,graph,"photo_referent",
+                                     "What is absent may be important to the occasion.",start,node)
+                if re.fullmatch(r"(?:i mean |i meant )?(?:what the camera records|the part inside the frame|what is inside the frame)", choice):
+                    return self.emit(v,raw,graph,"photo_referent",
+                                     "A truthful picture can be taken from an uninformative position.",start,node)
             return None  # Do not repeat a clarification or assume its answer.
+        if not act:
+            return None
         edge=licensed_edges(EDGES[gid,node],act,_edge_acts)
         # The request to clarify does not answer which referent is intended.
         # A bare disagreement does not license the graph's authored rebuttal
         # to a specific objection; ask for the point rather than invent it.
         clarifier={"ambiguous_reference":"Which part would you like me to be more precise about?",
                    "disagree":"On which point do you differ with me?"}.get(act)
+        if gid == "photo_frame" and act == "ambiguous_reference":
+            clarifier = "Do you mean what the camera records, or what the frame leaves out?"
         if clarifier and not edge and clarifier not in recent:
             r,t=self.emit(v,raw,graph,"rejoin_clarify",clarifier,start,node)
             t.update(dialogue_act=act, dialogue_method="whole clause", covered=[],unhandled=[0])

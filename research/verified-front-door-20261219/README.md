@@ -1,0 +1,11 @@
+# Verified front door research, 2026-12-19
+
+Base: integrated evening lab commit 22c939dcc12018cfc964ea58b6b8f860bfd668d3. The supplied generalized rejoinders patch is preserved in the first research commit. This second experiment adds 11 public card annotations and a lexical shortlist followed by a separate closed question-family verifier. Only safe, one-clause, positive question forms with completely consumed role and subject slots may authorize a candidate. Similarity cannot authorize speech. Existing native routes have precedence. No external runtime dependency or model call is introduced.
+
+The verifier is a narrow pilot, not a general semantic parser. The 52-turn fixture previously described as independent is now development material because its inputs were inspected during design. The added tests are author-written transfer and negative contrasts, not a sealed independent evaluation. No human enjoyment claim is made.
+
+Replay results relative to the supplied rejoinders patch: 52 to 42 repairs on the 52-turn development corpus; 16 to 14 on the 39-turn response-conditioned visit (fixed input replay, not another adaptive visit). All 15 adversarial lures remain repair routes, not factual endorsements or successful specific corrections. All 374 remaining fixed replay turns have identical replies and compared route fields (252 historical quality/transfer/Dec 6/Dec 7, 19 scene controls, 103 frozen development). All 465 turns have zero model calls. The attached raw traces are generated from the supplied evidence bundle's reproduce.py and research/live_visit.py scripts. Timings vary by machine.
+
+The photograph clarification now offers two referents, recognizes the supplied referent, and marks an extra independent clause as unhandled. The explicit no-questions request persists for this visit until the visitor explicitly lifts it. Question suppression does not claim coverage of omitted input. No long human role-play or sealed fixture has been conducted; this is not a release candidate.
+
+Run python -m unittest (581 tests), then reproduce with the supplied evidence bundle's scripts against the first and second research commits. The comparison here uses the supplied candidate replay as the reference.

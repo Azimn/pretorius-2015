@@ -106,6 +106,10 @@ from pach_public_thread import (observe as observe_thread, propose as propose_th
 from pach_conversation_graphs import GRAPHS
 from pach_sensory_inquiry import SensoryInquiryMixin
 from pach_private_life import STORIES
+from pach_front_door import authorize as authorize_front, proposal as front_proposal
+from pach_commons import surface
+from time import perf_counter
+import re
 
 RECOLLECTION = "hybrid-integrated-conversation-recollection-offline"
 
@@ -115,6 +119,7 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
     public_competition = False
     public_thread_continuity = True
     general_public_rejoinders = True
+    verified_front_door = True
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
@@ -122,6 +127,42 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
         self.grounding_card = None
         self.public_thread = None
         self.quality_focus = None
+        self.no_questions = False
+
+    def turn(self, text):
+        raw = text.strip()
+        body = surface(raw)
+        if self.verified_front_door and re.fullmatch(
+                r"(?:please )?(?:no more questions|do not ask me any more questions|don't ask me any more questions|stop asking me questions)(?: (?:tonight|this evening|for now))?(?:,? please)?", body):
+            self.no_questions = True
+            self.graphs.clear(True)
+            self.public_thread = self.grounding_focus = self.grounding_card = None
+            self.access_focus = self.quality_focus = self.private_focus = None
+            self.bank_topic = self._initiative_focus = self._social_focus = None
+            self.initiative.clear()
+            self._quiet_available = False
+            self.archive_recall.clear()
+            reply, trace = self._emit(raw, "Certainly. We needn't fill every silence.", None,
+                                      "visitor requested no questions", perf_counter())
+            trace.update(route="visitor_boundary", retrieved=["boundary:no_questions"], covered=[0], unhandled=[])
+            return reply, trace
+        if self.no_questions and re.fullmatch(r"(?:you can|you may|feel free to) ask (?:me )?questions again", body):
+            self.no_questions = False
+            reply, trace = self._emit(raw, "Very well.", None, "visitor lifted question boundary", perf_counter())
+            trace.update(route="visitor_boundary",retrieved=["boundary:questions_allowed"],covered=[0],unhandled=[])
+            return reply, trace
+        reply, trace = super().turn(text)
+        if self.no_questions and "?" in reply and self.history and self.history[-1] == (raw,reply):
+            reply = "I am afraid I have not quite understood you." if trace.get("route") == "repair" else "Very well. I shall not press you."
+            self.history[-1] = (raw, reply)
+            self.graphs.clear(True)
+            self.public_thread = self.grounding_focus = self.grounding_card = None
+            self.access_focus = self.quality_focus = self.private_focus = None
+            self.bank_topic = self._initiative_focus = self._social_focus = None
+            self.initiative.clear()
+            self.archive_recall.clear()
+            trace.update(question_suppressed=True,covered=[],unhandled=list(range(len(clauses(raw)))))
+        return reply, trace
 
     def _general_rejoinder_eligible(self, raw):
         return (self.public_thread_continuity and self.general_public_rejoinders
@@ -140,6 +181,7 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
         raw=text.strip()
         previous=self.history[-1][1] if self.history else ""
         old=self.public_thread
+        old_graph, old_spoken = self.graphs.active, self.graphs.last_spoken
         reply,trace=self._turn_native(text)
         self.public_thread=None
         if trace.get("calls")!=0 or not self.history or self.history[-1]!=(raw,reply):
@@ -153,11 +195,52 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
         if trace.get("route")!="repair":
             return reply,trace
         recent={s for _,s in self.history[-8:-1]}
+        # Resolve the explicitly invited referent, without inferring the
+        # answer to an independent second clause or inventing a premise.
+        if (self.verified_front_door and old_graph and old_graph[0] == "photo_frame"
+                and old_spoken and old_spoken[1] == len(self.history)-1
+                and old_spoken[2] == "rejoin_clarify"
+                and previous == old_spoken[4] == "Do you mean what the camera records, or what the frame leaves out?"
+                and GRAPHS["photo_frame"]["topic"] not in blocked and safe(raw)):
+            parts = clauses(raw)
+            if len(parts) > 1 and re.fullmatch(
+                    r"(?:i mean |i meant )?(?:the part |what is )?(?:outside the frame|left outside the frame|what the frame leaves out)",
+                    surface(parts[0])):
+                line = "What is absent may be important to the occasion."
+                self.history[-1] = (raw,line)
+                self.graphs.active = old_graph
+                self.graphs.suspended = [b for b in self.graphs.suspended if b.graph != old_graph[0]]
+                self.graphs.last_spoken = ("photo_frame",len(self.history),"photo_referent",old_graph[1],line)
+                self.access_repairs=0
+                trace.update(route="conversation_graph",superseded_route="repair",
+                             graph_act="photo_referent",graph_node=old_graph[1],
+                             retrieved=["graph:photo_frame:photo_referent"],
+                             covered=[0],unhandled=list(range(1,len(parts))),reaction_partial=True)
+                return line,trace
         move=propose_thread(raw,previous,old,recent,blocked)
         generalized=False
         if not move and self.general_public_rejoinders:
             move=propose_thread(raw,previous,old,recent,blocked,general_acts=True)
             generalized=bool(move)
+        front = None
+        if not move and self.verified_front_door and thread_eligible(raw):
+            front, shortlist = authorize_front(raw, blocked, self.graphs.withheld, recent)
+            trace["front_shortlist"] = list(shortlist)
+            if front:
+                move = front_proposal(front)
+                if front.kind in {"graph", "film"}:
+                    self.history[-1] = (raw, front.speech)
+                    self.access_repairs = 0
+                    self.access_focus = None
+                    if front.kind == "graph":
+                        self.graphs.active = (front.key, "root")
+                        self.graphs.suspended = [b for b in self.graphs.suspended if b.graph != front.key]
+                        self.graphs.ever = True
+                        self.graphs.last_spoken = (front.key, len(self.history), "verified_opening", "root", front.speech)
+                    trace.update(route="verified_front_door", superseded_route="repair",
+                                 retrieved=["front:" + front.key], front_family=front.family,
+                                 covered=[0], unhandled=[])
+                    return front.speech, trace
         if not move:
             return reply,trace
         self.history[-1]=(raw,move.speech)
@@ -190,6 +273,8 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
                      retrieved=["thread:"+move.key+":"+move.act],
                      thread_kind=move.thread.kind,thread_key=move.key,thread_act=move.act,
                      covered=[0],unhandled=[])
+        if front:
+            trace.update(route="verified_front_door", retrieved=["front:" + front.key], front_family=front.family)
         if generalized:
             trace.update(dialogue_act=move.act, dialogue_method="licensed authored card")
         return move.speech,trace
