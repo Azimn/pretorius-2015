@@ -201,6 +201,19 @@ class ConversationGraphs:
                 else:
                     self.active=(gid,e["to"])
                 return self.emit(v,raw,g,e["id"],e["reply"],start,e["to"])
+            last_turn = getattr(v, "_last_turn_scene", None)
+            move = last_turn(raw) if last_turn else None
+            if move is not None:
+                # A named correction/switch replaces the immediate thread;
+                # don't bookmark the one the visitor was trying to leave.
+                self.suspended = [b for b in self.suspended if b.graph != move.graph]
+                self.active = (move.graph, move.node)
+                g = GRAPHS[move.graph]
+                reply, trace = self.emit(v,raw,g,move.act,move.speech,start,move.node)
+                trace.update(thread_act=move.act, thread_key=move.graph)
+                if move.act == "thread_clarification":
+                    trace.update(thread_clarification=True, covered=[], unhandled=[0])
+                return reply, trace
         connected=self.bridge(v,raw,body,previous,depth,start)
         if connected is not None:
             return connected

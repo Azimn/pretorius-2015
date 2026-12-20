@@ -101,7 +101,8 @@ from pach_narration import interpret as interpret_narration
 from pach_donor_access import propose as donor_propose
 from pach_quality import propose as quality_propose, existing_key as quality_existing
 from pach_response_selection import choose_public
-from pach_public_thread import observe as observe_thread, propose as propose_thread
+from pach_public_thread import observe as observe_thread, propose as propose_thread, propose_scene
+from pach_conversation_graphs import GRAPHS
 from pach_sensory_inquiry import SensoryInquiryMixin
 from pach_private_life import STORIES
 
@@ -120,17 +121,29 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
         self.public_thread = None
         self.quality_focus = None
 
+    def _last_turn_scene(self, raw):
+        # The graph handles lifecycle and exact authored edges first.
+        if not self.public_thread_continuity or not self.history:
+            return None
+        return propose_scene(raw, self.history[-1][1], self.public_thread,
+                             self.graphs.active, self._blocked, self.graphs.closed)
+
     def _sensory_parent_turn(self, text):
         if not self.public_thread_continuity:
             return self._turn_native(text)
         raw=text.strip()
         previous=self.history[-1][1] if self.history else ""
-        old,self.public_thread=self.public_thread,None
+        old=self.public_thread
         reply,trace=self._turn_native(text)
+        self.public_thread=None
         if trace.get("calls")!=0 or not self.history or self.history[-1]!=(raw,reply):
             return reply,trace
         blocked=getattr(self,"_blocked",set())
         self.public_thread=observe_thread(raw,reply,trace,old,blocked)
+        focus = self.public_thread
+        if focus and focus.kind == "scene":
+            trace.update(thread_kind="scene", thread_key=focus.key, thread_subject=GRAPHS[focus.key]["label"],
+                         thread_referent=focus.referent, thread_invited=focus.invited)
         if trace.get("route")!="repair":
             return reply,trace
         recent={s for _,s in self.history[-8:-1]}

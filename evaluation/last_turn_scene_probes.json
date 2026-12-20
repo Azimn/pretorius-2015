@@ -1,0 +1,29 @@
+[
+  {"id": "garden_followthrough", "turns": [
+    "You should be an excellent gardener.",
+    "What changed your mind?",
+    "No, I meant Henry.",
+    "Yes, exactly.",
+    "Why did that bother you?"
+  ]},
+  {"id": "garden_clarification", "turns": [
+    "You should be an excellent gardener.",
+    "What happened to it?",
+    "The plant.",
+    "Do you have a favorite author?",
+    "What changed your mind?"
+  ]},
+  {"id": "henry_topic_switch", "turns": [
+    "You must have resented Henry's success.",
+    "Can we talk about Clara's garden instead?",
+    "What made you reconsider?",
+    "Never mind.",
+    "What changed your mind?"
+  ]},
+  {"id": "garden_second_ambiguity", "turns": [
+    "You should be an excellent gardener.",
+    "What happened to it?",
+    "What happened to it?",
+    "The plant."
+  ]}
+]

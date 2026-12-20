@@ -13,6 +13,7 @@ from pach_narration import normalize
 from pach_opinions500 import BANK, REJOINDERS, BRIDGES
 from pach_private_life import BANK as LIFE, match as life_match, RELEASE, PRESS
 from pach_film_opinions import normalize as life_normalize
+from pach_conversation_graphs import EDGES, GRAPHS
 
 PUBLIC={k:c for k,c in LIFE.items() if c.gate==0 and not c.private}
 WHY=re.compile(r"why|why is that|why do you say that|how so|what makes you say that|what is your reasoning|what leads you to that conclusion|go on|tell me more")
@@ -43,6 +44,9 @@ class Thread:
     used: frozenset
     spoken: str
     paused: bool=False
+    node: str | None = None
+    referent: str | None = None
+    invited: str | None = None
 
 @dataclass(frozen=True)
 class Proposal:
@@ -50,6 +54,143 @@ class Proposal:
     speech: str
     act: str
     key: str
+
+
+# Slots for two existing public scenes. Require the exact line the visitor
+# heard, so an unrelated route cannot leave a scene-specific invitation.
+GARDEN = "garden_correction"
+HENRY = "teacher_rival"
+SCENES = {GARDEN: ("plant", "plant_or_explanation"),
+          HENRY: ("henry", "why_it_bothered_him")}
+PEOPLE = r"(?P<subject>henry(?:'s success)?|clara(?:'s garden)?|(?:the )?garden)"
+CORRECTION = re.compile(r"(?:(?:no|actually|rather),? )?i meant " + PEOPLE)
+SWITCH = re.compile(r"(?:let(?:'s| us) (?:talk|speak) about|(?:can|could|may) we (?:talk|speak) about|what about) "
+                    + PEOPLE + r"(?: instead)?")
+CHANGE_OF_MIND = re.compile(r"what changed your mind|what made you (?:change your mind|reconsider|rethink it|rethink that)|why did you change your mind|"
+                            r"what was wrong with your (?:theory|explanation)")
+HENRY_REASON = re.compile(r"why did (?:that|it) (?:bother|trouble) you|why were you (?:bothered|inconvenienced)|"
+                          r"what bothered you about (?:that|it|his success)")
+AMBIGUOUS = re.compile(r"what (?:happened to|became of) (?:it|that)|which one do you mean|which one failed|what failed")
+PLANT = re.compile(r"(?:i meant )?(?:(?:the )?plant|the plant itself)")
+EXPLANATION = re.compile(r"(?:i meant )?(?:your|the) (?:explanation|theory)")
+GARDEN_CLARIFICATION = "Do you mean the plant, or my explanation?"
+NAMED_CLARIFICATIONS = {HENRY: "Do you mean Henry's success as my pupil?",
+                        GARDEN: "Do you mean Clara's garden?"}
+BARE_NAMES = {"henry": HENRY, "clara": GARDEN}
+CONFIRM = re.compile(r"yes(?:,? (?:i do|that is what i meant|exactly))?|that is what i meant|exactly")
+
+
+@dataclass(frozen=True)
+class SceneMove:
+    graph: str
+    node: str
+    act: str
+    speech: str
+
+
+def scene_edge(key, node, edge, act):
+    row = next(row for _, row in EDGES[key, node] if row["id"] == edge)
+    return SceneMove(key, row["to"], act, row["reply"])
+
+
+GARDEN_EXPLANATION = scene_edge(GARDEN, "repair", "further_clarification", "thread_explanation")
+GARDEN_PLANT = scene_edge(GARDEN, "root", "misunderstand", "thread_plant")
+# The authored answer begins with "No" when rebutting a misconception.
+GARDEN_LOSS = replace(GARDEN_PLANT, act="thread_loss")
+GARDEN_PLANT = replace(GARDEN_PLANT, speech=GARDEN_PLANT.speech.removeprefix("No. "))
+HENRY_EXPLANATION = scene_edge(HENRY, "repair", "further_clarification", "thread_reason")
+
+
+GARDEN_LESSON = scene_edge(GARDEN, "root", "revelation", "thread_lesson")
+HENRY_FAILURE = scene_edge(HENRY, "root", "misunderstand", "thread_failure")
+HENRY_ADMISSION = scene_edge(HENRY, "root", "revelation", "thread_admission")
+
+# Only the preceding delivered move can license these whole questions.
+CREDIT = re.compile(r"did you (?:want|expect) (?:(?:some|more|any) )?credit|"
+                    r"what did you want (?:instead|for yourself)")
+FOLLOWUPS = {
+    "plant_or_explanation": (
+        (CHANGE_OF_MIND, GARDEN_EXPLANATION),
+        (re.compile(r"did (?:it|the plant) (?:die|perish)|did you kill (?:it|the plant)"), GARDEN_LOSS),
+        (re.compile(r"what (?:happened to|became of) the plant"), GARDEN_PLANT),
+        (re.compile(r"what did you learn from (?:her|clara)|what lesson did you learn"), GARDEN_LESSON),
+    ),
+    "why_it_bothered_him": (
+        (HENRY_REASON, HENRY_EXPLANATION),
+        (CREDIT, HENRY_EXPLANATION),
+        (re.compile(r"did you (?:want|wish) (?:him|henry) to fail|"
+                    r"were you hoping (?:he|henry) would fail"), HENRY_FAILURE),
+        (re.compile(r"did you tell (?:him|henry)|did you admit (?:that|it) to henry"), HENRY_ADMISSION),
+    ),
+    "credit": ((CREDIT, HENRY_EXPLANATION),),
+    "cause": ((CHANGE_OF_MIND, GARDEN_EXPLANATION),),
+}
+
+
+def observe_scene(speech, trace, blocked):
+    if trace.get("route") != "conversation_graph":
+        return None
+    act, node = trace.get("graph_act"), trace.get("graph_node")
+    for key, (referent, invited) in SCENES.items():
+        g = GRAPHS[key]
+        if g["gate"] or g["topic"] in blocked or trace.get("retrieved") != [f"graph:{key}:{act}"]:
+            continue
+        if node == "root" and act in {"opening", "thread_correction", "thread_switch"} and speech == g["opening"]:
+            return Thread("scene", key, frozenset(), speech, node=node, referent=referent, invited=invited)
+        if act == "thread_clarification":
+            if key == GARDEN and speech == GARDEN_CLARIFICATION:
+                return Thread("scene", key, frozenset(), speech, node=node, referent="plant_or_explanation", invited="choose_referent")
+            for name, target in BARE_NAMES.items():
+                if target != key and speech == NAMED_CLARIFICATIONS[target]:
+                    return Thread("scene", key, frozenset(), speech, node=node, referent=name, invited="confirm_subject")
+        for move, referent in ((GARDEN_EXPLANATION, "explanation"), (GARDEN_PLANT, "plant"),
+                               (GARDEN_LOSS, "plant"), (GARDEN_LESSON, "lesson"),
+                               (HENRY_FAILURE, "henry"), (HENRY_ADMISSION, "henry"),
+                               (HENRY_EXPLANATION, "henry")):
+            if key == move.graph and (node, act, speech) == (move.node, move.act, move.speech):
+                invitation = {HENRY_FAILURE: "credit", GARDEN_LOSS: "cause", GARDEN_PLANT: "cause"}.get(move)
+                return Thread("scene", key, frozenset(), speech, node=node, referent=referent, invited=invitation)
+    return None
+
+
+def propose_scene(raw, previous, old, active, blocked, closed):
+    """Match whole-turn acts within an adjacent, still-active public scene."""
+    if (not old or old.kind != "scene" or old.spoken != previous
+            or active != (old.key, old.node) or GRAPHS[old.key]["topic"] in blocked
+            or not eligible(raw) or released(raw)):
+        return None
+    key, b = old.key, body(raw)
+    correction = CORRECTION.fullmatch(b)
+    named = correction or SWITCH.fullmatch(b)
+    confirmed = old.invited == "confirm_subject" and CONFIRM.fullmatch(b)
+    if named or confirmed:
+        subject = old.referent if confirmed else named["subject"]
+        target = HENRY if subject.startswith("henry") else GARDEN
+        graph = GRAPHS[target]
+        if target == key or target in closed or graph["gate"] or graph["topic"] in blocked:
+            return None
+        if correction and subject in BARE_NAMES and not confirmed:
+            if old.invited in {"choose_referent", "confirm_subject"}:
+                return None  # Never loop on an unresolved clarification.
+            return SceneMove(key, old.node, "thread_clarification", NAMED_CLARIFICATIONS[target])
+        return SceneMove(target, "root", "thread_correction" if correction or confirmed else "thread_switch", graph["opening"])
+    question = raw.rstrip().endswith("?")
+    if question:
+        for pattern, move in FOLLOWUPS.get(old.invited, ()):
+            if pattern.fullmatch(b) and move.graph == key:
+                return move
+    if key == GARDEN and old.invited != "confirm_subject":
+        selection = re.sub(r"^(?:no|actually|rather),? ", "", b)
+        resolving = old.invited == "choose_referent" or selection.startswith("i meant ")
+        if resolving and PLANT.fullmatch(selection) and previous != GARDEN_PLANT.speech:
+            return GARDEN_PLANT
+        if resolving and EXPLANATION.fullmatch(selection) and previous != GARDEN_EXPLANATION.speech:
+            return GARDEN_EXPLANATION
+        if old.invited == "plant_or_explanation" and question:
+            if AMBIGUOUS.fullmatch(b):
+                return SceneMove(key, old.node, "thread_clarification", GARDEN_CLARIFICATION)
+    return None
+
 
 def body(raw):
     return normalize(raw).rstrip("?").strip()
@@ -65,13 +206,19 @@ def released(raw):
 
 def observe(raw, speech, trace, old, blocked=frozenset()):
     """Observe the selected native output, never hypothetical shadow output."""
-    if not eligible(raw) or released(raw):
+    if released(raw):
         return None
     route=trace.get("route")
     retrieved=trace.get("retrieved",[])
+    if route == "conversation_graph" and safe(raw) and len(clauses(raw)) == 1:
+        # Authored graph entries have already passed the graph's guards.
+        # The Henry entry is a remark beginning "you must have", not pressure.
+        return observe_scene(speech, trace, blocked)
+    if not eligible(raw):
+        return None
     if trace.get("unhandled") or trace.get("reaction_partial"):
         return None
-    if route=="habit" and retrieved==["habit:visitor_request_drink"] and old:
+    if route=="habit" and retrieved==["habit:visitor_request_drink"] and old and old.kind != "scene":
         return replace(old,spoken=speech,paused=True)
     # Explicit public opinion content must be both licensed by route and exact.
     if route in {"opinion500","grounded_public","public_thread"}:
