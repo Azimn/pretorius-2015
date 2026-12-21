@@ -24,6 +24,9 @@ DETAIL=re.compile(r"go on|tell me more|what happened next|and then|can you give 
 RESUME=re.compile(r"(?:now,? )?where were we|what were you saying|shall we return to that|please continue")
 DROP=re.compile(r"never mind|let us (?:leave that|drop the subject)|enough about that|we need not talk about that")
 ENVELOPE=re.compile(r"(?:what is your position on|what is your opinion on|what do you think about|how do you regard) (?P<subject>[^?!;,:.]{1,120})")
+# Compositional direct preference question, limited to an existing public card.
+# ChatScript topic responder precedent (documentation, not imported code).
+PUBLIC_PREFERENCE = re.compile(r"(?:do you (?:enjoy|like)|are you fond of) (?P<subject>painting|letters)")
 OPEN_STORY={
     "have you ever tried painting":"painting",
     "have you tried painting yourself":"painting",
@@ -260,6 +263,10 @@ def propose(raw,previous,old,recent,blocked=frozenset(),general_acts=False):
             line=BANK[key].speech
             return Proposal(Thread("opinion",key,frozenset({"opening"}),line),line,"opening",key)
     key=OPEN_STORY.get(b)
+    if key is None and raw.rstrip().endswith("?"):
+        preference = PUBLIC_PREFERENCE.fullmatch(b)
+        if preference:
+            key = preference["subject"]
     if key in PUBLIC and key not in blocked:
         line=next((s for s in PUBLIC[key].opening if s not in recent),None)
         if line:
