@@ -23,7 +23,7 @@ _CUE = r"(?:that|it|your (?:point|argument|explanation|reasoning|view))"
 _FAMILIES = {
     "continue": (True, r"(?:could|would|can|will) you (?:please )?(?:continue|go on|carry on)(?: a (?:little|bit)(?: longer)?)?"
                  r"|(?:please )?(?:go on|carry on|continue)(?: a (?:little|bit)(?: longer)?)?"
-                 r"|(?:please )?(?:tell me|say) (?:a little |a bit |something )?more(?: about (?:it|that))?"),
+                 r"|(?:(?:could|would|can|will) you )?(?:please )?(?:tell me|say) (?:a little |a bit |something )?more(?: about (?:it|that))?"),
     "reason": (True, r"(?:why (?:do you (?:think|say) (?:that|so)|is that)|how (?:did|do) you (?:come to|arrive at|reach) (?:that|such a|your) (?:conclusion|view|position|opinion)"
                 r"|what (?:is your (?:reason|reasoning)|makes you (?:think|say) (?:that|so)|led you to (?:think that|that (?:view|conclusion))))"),
     "disagree": (False, r"(?:i (?:still )?(?:am not " + _MOD + r"(?:persuaded|convinced)|(?:am|remain) " + _MOD + r"unconvinced)"

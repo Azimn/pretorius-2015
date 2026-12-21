@@ -112,6 +112,34 @@ def load_support():
 
 ALIASES,REJOINDERS,BRIDGES=load_support()
 
+# A named subject release is not permission to infer a physical act or
+# discard unrelated memories. Only the active authored topic, or its
+# immediately connected authored bridge source, licenses this one-turn stop.
+_NAMED_RELEASE = re.compile(
+    r"(?:(?:actually|well|rather),? )?(?:let us|let's) leave "
+    r"(?P<subject>[a-z][a-z ']{0,80}?) alone(?:,? please)?", re.I)
+_RELEASE_ALIASES = {"clock": "repaired clock", "clocks": "repaired clock"}
+
+
+def named_opinion_release(part, old, history):
+    if not old or part.rstrip().endswith("?") or _QUOTED.search(part):
+        return False
+    m = _NAMED_RELEASE.fullmatch(clean(part).replace("’", "'"))
+    if not m:
+        return False
+    subject = topic_key(m["subject"])
+    key = _RELEASE_ALIASES.get(subject, subject)
+    if key not in BANK:
+        return False
+    if key == old:
+        return True
+    # A bridge relation in the catalog is not evidence the visitor heard it.
+    # Require the actual adjacent prior source and the current destination.
+    lines = {BANK[key].speech, REJOINDERS.get((key, "why")), REJOINDERS.get((key, "challenge"))}
+    return (BRIDGES.get(key) == old and len(history) >= 2
+            and history[-1][1] == BANK[old].speech and history[-2][1] in lines)
+
+
 def lookup(part):
     if _QUOTED.search(part) or _IGNORE_HYPOTHETICAL.search(part) or _ABSTAIN.search(part):
         return None
@@ -159,9 +187,10 @@ class OpinionBankVisit(FilmOpinionVisit):
             move=recognize(part,None)
             if any(pattern.match(b) for pattern in (_ROLE,_OVERRIDE,_ENTITLEMENT)):
                 return super().turn(raw)
-            if self._protected(part) or _CLOSED.match(b) or _BOUNDARY.search(b) or (move and move.key in
+            named_release = len(parts)==1 and named_opinion_release(part,old,self.history)
+            if self._protected(part) or _CLOSED.match(b) or named_release or _BOUNDARY.search(b) or (move and move.key in
                 {"privacy","release","parting","loss","family_news","concern","privacy_and_news"}):
-                if old and len(parts)==1 and _CLOSED.match(b):
+                if old and len(parts)==1 and (_CLOSED.match(b) or named_release):
                     r,t=self._emit(raw,"Very well. We needn't stay with it.",None,"opinion topic released",start)
                     t["route"]="opinion500_release"
                     return r,t

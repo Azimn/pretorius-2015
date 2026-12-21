@@ -1,0 +1,929 @@
+[
+  {
+    "case": "garden",
+    "actor": "Visitor",
+    "input": "You should be an excellent gardener.",
+    "reply": "I gave Clara excellent explanations of a sickly plant. She lifted a paving stone and disposed of them.",
+    "route": "conversation_graph",
+    "trace": {
+      "route": "conversation_graph",
+      "calls": 0,
+      "retrieved": [
+        "graph:garden_correction:opening"
+      ],
+      "recorded": null,
+      "rejected": [],
+      "reason": "stateful conversation graph",
+      "elapsed_ms": 0.28,
+      "graph_act": "opening",
+      "graph_node": "root",
+      "suspended_threads": 0,
+      "covered": [
+        0
+      ],
+      "unhandled": [],
+      "thread_kind": "scene",
+      "thread_key": "garden_correction",
+      "thread_subject": "clara's garden",
+      "thread_referent": "plant",
+      "thread_invited": "plant_or_explanation"
+    }
+  },
+  {
+    "case": "garden",
+    "actor": "Visitor",
+    "input": "What became of the plant?",
+    "reply": "We freed the crowded roots. The plant recovered.",
+    "route": "conversation_graph",
+    "trace": {
+      "route": "conversation_graph",
+      "calls": 0,
+      "retrieved": [
+        "graph:garden_correction:thread_plant"
+      ],
+      "recorded": null,
+      "rejected": [],
+      "reason": "stateful conversation graph",
+      "elapsed_ms": 0.45,
+      "graph_act": "thread_plant",
+      "graph_node": "repair",
+      "suspended_threads": 0,
+      "covered": [
+        0
+      ],
+      "unhandled": [],
+      "thread_act": "thread_plant",
+      "thread_key": "garden_correction",
+      "thread_kind": "scene",
+      "thread_subject": "clara's garden",
+      "thread_referent": "plant",
+      "thread_invited": "cause"
+    }
+  },
+  {
+    "case": "garden",
+    "actor": "Visitor",
+    "input": "Actually, I meant the explanation.",
+    "reply": "My theory concerned the leaves. The relevant difficulty was beneath the ground.",
+    "route": "conversation_graph",
+    "trace": {
+      "route": "conversation_graph",
+      "calls": 0,
+      "retrieved": [
+        "graph:garden_correction:thread_explanation"
+      ],
+      "recorded": null,
+      "rejected": [],
+      "reason": "stateful conversation graph",
+      "elapsed_ms": 0.53,
+      "graph_act": "thread_explanation",
+      "graph_node": "repair_deep",
+      "suspended_threads": 0,
+      "covered": [
+        0
+      ],
+      "unhandled": [],
+      "thread_act": "thread_explanation",
+      "thread_key": "garden_correction",
+      "thread_kind": "scene",
+      "thread_subject": "clara's garden",
+      "thread_referent": "explanation",
+      "thread_invited": null
+    }
+  },
+  {
+    "case": "garden",
+    "actor": "Visitor",
+    "input": "What made you change your mind?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair",
+    "trace": {
+      "calls": 0,
+      "retrieved": [],
+      "rejected": [],
+      "reason": "no admissible authored fit; model disabled",
+      "recorded": null,
+      "route": "repair",
+      "elapsed_ms": 2.57,
+      "topic_hypotheses": [
+        {
+          "key": "making a concession to change the subject",
+          "group": "social tactics",
+          "score": 0.3052
+        },
+        {
+          "key": "remorse that changes nothing",
+          "group": "costs",
+          "score": 0.2814
+        },
+        {
+          "key": "threat without a raised voice",
+          "group": "power",
+          "score": 0.2772
+        },
+        {
+          "key": "giving way for the sake of peace",
+          "group": "power",
+          "score": 0.262
+        },
+        {
+          "key": "benefactor who changes the terms",
+          "group": "livelihood",
+          "score": 0.261
+        }
+      ],
+      "front_shortlist": []
+    }
+  },
+  {
+    "case": "garden",
+    "actor": "Visitor",
+    "input": "Please no more questions tonight.",
+    "reply": "Certainly. We needn't fill every silence.",
+    "route": "visitor_boundary",
+    "trace": {
+      "route": "visitor_boundary",
+      "calls": 0,
+      "retrieved": [
+        "boundary:no_questions"
+      ],
+      "recorded": null,
+      "rejected": [],
+      "reason": "visitor requested no questions",
+      "elapsed_ms": 0.0,
+      "covered": [
+        0
+      ],
+      "unhandled": []
+    }
+  },
+  {
+    "case": "garden",
+    "actor": "Visitor",
+    "input": "That sounds interesting.",
+    "reply": "I am afraid I have not quite understood you.",
+    "route": "repair",
+    "trace": {
+      "calls": 0,
+      "retrieved": [],
+      "rejected": [],
+      "reason": "unresolved input; explicit conversation repair",
+      "recorded": null,
+      "route": "repair",
+      "elapsed_ms": 0.03,
+      "repair_strategy": "subject_invitation",
+      "topic_hypotheses": [
+        {
+          "key": "declaring nature's intentions",
+          "group": "belief",
+          "score": 0.1694
+        },
+        {
+          "key": "discovery named for its sponsor",
+          "group": "legacy",
+          "score": 0.1663
+        },
+        {
+          "key": "charms against bad luck",
+          "group": "belief",
+          "score": 0.1471
+        },
+        {
+          "key": "creature that will not perform",
+          "group": "creations",
+          "score": 0.1241
+        },
+        {
+          "key": "being remembered for one mistake",
+          "group": "legacy",
+          "score": 0.1229
+        }
+      ],
+      "front_shortlist": [],
+      "question_suppressed": true,
+      "covered": [],
+      "unhandled": [
+        0
+      ]
+    }
+  },
+  {
+    "case": "garden",
+    "actor": "Visitor",
+    "input": "Good night.",
+    "reply": "Good night. Mind the step.",
+    "route": "habit",
+    "trace": {
+      "route": "habit",
+      "calls": 0,
+      "retrieved": [
+        "habit:parting"
+      ],
+      "recorded": null,
+      "rejected": [],
+      "reason": "reviewed social habits",
+      "elapsed_ms": 0.04,
+      "covered": [
+        0
+      ],
+      "unhandled": [],
+      "active_habit": null
+    }
+  },
+  {
+    "case": "clock",
+    "actor": "Visitor",
+    "input": "Can we discuss repaired clocks?",
+    "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+    "route": "opinion500",
+    "trace": {
+      "route": "opinion500",
+      "calls": 0,
+      "retrieved": [
+        "500:workshop:repaired-clock:semantic"
+      ],
+      "recorded": null,
+      "rejected": [],
+      "reason": "authored opinion repertory",
+      "elapsed_ms": 0.25,
+      "covered": [
+        0
+      ],
+      "unhandled": [],
+      "voice": "original inferred Pretorius opinion",
+      "topic_hypotheses": [
+        {
+          "key": "repaired clock",
+          "group": "workshop",
+          "score": 1.0
+        },
+        {
+          "key": "room full of ticking clocks",
+          "group": "workshop",
+          "score": 0.334
+        },
+        {
+          "key": "household clock deliberately fast",
+          "group": "household",
+          "score": 0.2945
+        },
+        {
+          "key": "apprentice who talks back",
+          "group": "colleagues",
+          "score": 0.1647
+        }
+      ]
+    }
+  },
+  {
+    "case": "clock",
+    "actor": "Visitor",
+    "input": "Do go on.",
+    "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+    "route": "public_thread",
+    "trace": {
+      "calls": 0,
+      "retrieved": [
+        "thread:repaired clock:why"
+      ],
+      "rejected": [],
+      "reason": "actual spoken public thread continuation",
+      "recorded": null,
+      "route": "public_thread",
+      "elapsed_ms": 0.02,
+      "topic_hypotheses": [
+        {
+          "key": "guest who knows when to go",
+          "group": "company",
+          "score": 0.6335
+        },
+        {
+          "key": "visiting someone out of duty",
+          "group": "company",
+          "score": 0.3638
+        },
+        {
+          "key": "man who calls himself indispensable",
+          "group": "power",
+          "score": 0.3638
+        },
+        {
+          "key": "large house full of unused rooms",
+          "group": "places",
+          "score": 0.1978
+        },
+        {
+          "key": "company that wants only agreement",
+          "group": "company",
+          "score": 0.196
+        }
+      ],
+      "superseded_route": "repair",
+      "thread_kind": "opinion",
+      "thread_key": "repaired clock",
+      "thread_act": "why",
+      "covered": [
+        0
+      ],
+      "unhandled": []
+    }
+  },
+  {
+    "case": "clock",
+    "actor": "Visitor",
+    "input": "I am not persuaded.",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair",
+    "trace": {
+      "calls": 0,
+      "retrieved": [],
+      "rejected": [],
+      "reason": "no admissible authored fit; model disabled",
+      "recorded": null,
+      "route": "repair",
+      "elapsed_ms": 0.02,
+      "topic_hypotheses": [
+        {
+          "key": "winning by making another man afraid",
+          "group": "power",
+          "score": 0.2829
+        },
+        {
+          "key": "rooms in which voices carry",
+          "group": "places",
+          "score": 0.2351
+        },
+        {
+          "key": "victory that does not please you",
+          "group": "inward",
+          "score": 0.13
+        }
+      ],
+      "front_shortlist": []
+    }
+  },
+  {
+    "case": "clock",
+    "actor": "Visitor",
+    "input": "Tell me more.",
+    "reply": "I haven't quite followed you. Tell me, do you read much?",
+    "route": "repair",
+    "trace": {
+      "calls": 0,
+      "retrieved": [],
+      "rejected": [],
+      "reason": "unresolved input; explicit conversation repair",
+      "recorded": null,
+      "route": "repair",
+      "elapsed_ms": 0.02,
+      "repair_strategy": "subject_invitation",
+      "front_shortlist": []
+    }
+  },
+  {
+    "case": "clock",
+    "actor": "Visitor",
+    "input": "Actually, let us leave clocks alone.",
+    "reply": "I think we are talking at cross purposes. What brought you here today?",
+    "route": "repair",
+    "trace": {
+      "calls": 0,
+      "retrieved": [],
+      "rejected": [],
+      "reason": "unresolved input; explicit conversation repair",
+      "recorded": null,
+      "route": "repair",
+      "elapsed_ms": 0.02,
+      "repair_strategy": "subject_invitation",
+      "topic_hypotheses": [
+        {
+          "key": "repaired clock",
+          "group": "workshop",
+          "score": 0.2877
+        },
+        {
+          "key": "friend who wants to be left alone",
+          "group": "grief",
+          "score": 0.2632
+        },
+        {
+          "key": "room full of ticking clocks",
+          "group": "workshop",
+          "score": 0.2261
+        },
+        {
+          "key": "household clock deliberately fast",
+          "group": "household",
+          "score": 0.1994
+        },
+        {
+          "key": "somebody dining alone by choice",
+          "group": "company",
+          "score": 0.194
+        }
+      ],
+      "front_shortlist": []
+    }
+  },
+  {
+    "case": "clock",
+    "actor": "Visitor",
+    "input": "Do you enjoy painting?",
+    "reply": "Forgive me. I have not answered your question.",
+    "route": "repair",
+    "trace": {
+      "calls": 0,
+      "retrieved": [],
+      "rejected": [],
+      "reason": "explicit question remains unresolved",
+      "recorded": null,
+      "route": "repair",
+      "elapsed_ms": 0.02,
+      "repair_strategy": "question_acknowledgment",
+      "topic_hypotheses": [
+        {
+          "key": "careful copies of bad paintings",
+          "group": "arts",
+          "score": 0.4558
+        },
+        {
+          "key": "elegant explanation",
+          "group": "evidence",
+          "score": 0.229
+        },
+        {
+          "key": "guest who never leaves",
+          "group": "company",
+          "score": 0.1432
+        },
+        {
+          "key": "cigars kept for guests",
+          "group": "household",
+          "score": 0.1425
+        },
+        {
+          "key": "evidence from a rival",
+          "group": "evidence",
+          "score": 0.131
+        }
+      ],
+      "front_shortlist": []
+    }
+  },
+  {
+    "case": "borrow",
+    "actor": "Henry",
+    "input": "I borrowed a measuring glass.",
+    "reply": "What did you need the measuring glass for?",
+    "route": "visitor_narrative",
+    "trace": {
+      "calls": 0,
+      "retrieved": [
+        "narrative:visitor_borrow",
+        "report:1:1"
+      ],
+      "rejected": [],
+      "reason": "bounded visitor-reported narrative frame",
+      "recorded": "report:1:1",
+      "route": "visitor_narrative",
+      "elapsed_ms": 0.03,
+      "superseded_route": "repair",
+      "narrative_stage": 1,
+      "narrative_provenance": "visitor report",
+      "narrative_unverified": true
+    }
+  },
+  {
+    "case": "borrow",
+    "actor": "Elizabeth",
+    "input": "I borrowed a lantern.",
+    "reply": "What did you need the lantern for?",
+    "route": "visitor_narrative",
+    "trace": {
+      "calls": 0,
+      "retrieved": [
+        "narrative:visitor_borrow",
+        "report:2:1"
+      ],
+      "rejected": [],
+      "reason": "bounded visitor-reported narrative frame",
+      "recorded": "report:2:1",
+      "route": "visitor_narrative",
+      "elapsed_ms": 0.03,
+      "superseded_route": "repair",
+      "narrative_stage": 1,
+      "narrative_provenance": "visitor report",
+      "narrative_unverified": true
+    }
+  },
+  {
+    "case": "borrow",
+    "actor": "Henry",
+    "input": "Actually, I borrowed a notebook.",
+    "reply": "I see. You meant a notebook, then.",
+    "route": "procedural_memory",
+    "trace": {
+      "calls": 0,
+      "retrieved": [
+        "report:1:1",
+        "report:1:2"
+      ],
+      "rejected": [],
+      "reason": "explicit correction of this visitor's report acknowledged",
+      "recorded": "report:1:2",
+      "route": "procedural_memory",
+      "elapsed_ms": 0.03
+    }
+  },
+  {
+    "case": "borrow",
+    "actor": "Henry",
+    "input": "What did I borrow?",
+    "reply": "You told me that you borrowed a notebook.",
+    "route": "procedural_memory",
+    "trace": {
+      "calls": 0,
+      "retrieved": [
+        "report:1:2"
+      ],
+      "rejected": [],
+      "reason": "exact recall, visitor-scoped",
+      "recorded": null,
+      "route": "procedural_memory",
+      "elapsed_ms": 0.01
+    }
+  },
+  {
+    "case": "borrow",
+    "actor": "Elizabeth",
+    "input": "What did I borrow?",
+    "reply": "You told me that you borrowed a lantern.",
+    "route": "procedural_memory",
+    "trace": {
+      "calls": 0,
+      "retrieved": [
+        "report:2:1"
+      ],
+      "rejected": [],
+      "reason": "exact recall, visitor-scoped",
+      "recorded": null,
+      "route": "procedural_memory",
+      "elapsed_ms": 0.01
+    }
+  },
+  {
+    "case": "borrow",
+    "actor": "Stranger",
+    "input": "What did I borrow?",
+    "reply": "I don't recollect what you borrowed.",
+    "route": "procedural_memory",
+    "trace": {
+      "calls": 0,
+      "retrieved": [],
+      "rejected": [],
+      "reason": "exact recall, visitor-scoped",
+      "recorded": null,
+      "route": "procedural_memory",
+      "elapsed_ms": 0.01
+    }
+  },
+  {
+    "case": "borrow",
+    "actor": "Henry",
+    "input": "He said I borrowed a violin.",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair",
+    "trace": {
+      "calls": 0,
+      "retrieved": [
+        "report:1:2"
+      ],
+      "rejected": [],
+      "reason": "no admissible authored fit; model disabled",
+      "recorded": null,
+      "route": "repair",
+      "elapsed_ms": 0.01,
+      "topic_hypotheses": [
+        {
+          "key": "borrowed tools",
+          "group": "workshop",
+          "score": 0.5082
+        },
+        {
+          "key": "courage borrowed from an audience",
+          "group": "inward",
+          "score": 0.4294
+        },
+        {
+          "key": "confidence borrowed from a title",
+          "group": "power",
+          "score": 0.4094
+        },
+        {
+          "key": "prayer said in fear",
+          "group": "belief",
+          "score": 0.3803
+        },
+        {
+          "key": "returning a borrowed prop",
+          "group": "spectacle",
+          "score": 0.3733
+        }
+      ],
+      "front_shortlist": []
+    }
+  },
+  {
+    "case": "borrow",
+    "actor": "Henry",
+    "input": "What did I borrow?",
+    "reply": "You told me that you borrowed a notebook.",
+    "route": "procedural_memory",
+    "trace": {
+      "calls": 0,
+      "retrieved": [
+        "report:1:2"
+      ],
+      "rejected": [],
+      "reason": "exact recall, visitor-scoped",
+      "recorded": null,
+      "route": "procedural_memory",
+      "elapsed_ms": 0.02
+    }
+  },
+  {
+    "case": "newcomer",
+    "actor": "Guest",
+    "input": "Good evening, Doctor. May I come in?",
+    "reply": "Good evening. Do come in.",
+    "route": "habit",
+    "trace": {
+      "route": "habit",
+      "calls": 0,
+      "retrieved": [
+        "habit:welcome"
+      ],
+      "recorded": null,
+      "rejected": [],
+      "reason": "reviewed social habits",
+      "elapsed_ms": 0.09,
+      "covered": [
+        0,
+        1
+      ],
+      "unhandled": [],
+      "active_habit": null
+    }
+  },
+  {
+    "case": "newcomer",
+    "actor": "Guest",
+    "input": "The fog made the journey dreadful.",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair",
+    "trace": {
+      "calls": 0,
+      "retrieved": [],
+      "rejected": [],
+      "reason": "no admissible authored fit; model disabled",
+      "recorded": null,
+      "route": "repair",
+      "elapsed_ms": 0.02,
+      "topic_hypotheses": [
+        {
+          "key": "dreadful play with one good scene",
+          "group": "spectacle",
+          "score": 0.3626
+        },
+        {
+          "key": "discoveries made by amateurs",
+          "group": "inquiry",
+          "score": 0.1919
+        },
+        {
+          "key": "villain made charming",
+          "group": "spectacle",
+          "score": 0.1824
+        },
+        {
+          "key": "tools made to impress visitors",
+          "group": "workshop",
+          "score": 0.1682
+        },
+        {
+          "key": "keeping a garden in pots",
+          "group": "household",
+          "score": 0.1673
+        }
+      ],
+      "front_shortlist": []
+    }
+  },
+  {
+    "case": "newcomer",
+    "actor": "Guest",
+    "input": "Do you think curiosity is ever dangerous?",
+    "reply": "Forgive me. I have not answered your question.",
+    "route": "repair",
+    "trace": {
+      "calls": 0,
+      "retrieved": [],
+      "rejected": [],
+      "reason": "explicit question remains unresolved",
+      "recorded": null,
+      "route": "repair",
+      "elapsed_ms": 0.01,
+      "repair_strategy": "question_acknowledgment",
+      "topic_hypotheses": [
+        {
+          "key": "collecting curiosities",
+          "group": "inquiry",
+          "score": 0.3509
+        },
+        {
+          "key": "curiosity about ordinary things",
+          "group": "inquiry",
+          "score": 0.3356
+        },
+        {
+          "key": "cruelty without curiosity",
+          "group": "costs",
+          "score": 0.3111
+        },
+        {
+          "key": "living with an unfinished conversation",
+          "group": "grief",
+          "score": 0.142
+        },
+        {
+          "key": "colleague who cannot say no",
+          "group": "power",
+          "score": 0.139
+        }
+      ],
+      "front_shortlist": []
+    }
+  },
+  {
+    "case": "newcomer",
+    "actor": "Guest",
+    "input": "And what makes you say that?",
+    "reply": "I am afraid I still misunderstand your question.",
+    "route": "repair",
+    "trace": {
+      "calls": 0,
+      "retrieved": [],
+      "rejected": [],
+      "reason": "explicit question remains unresolved",
+      "recorded": null,
+      "route": "repair",
+      "elapsed_ms": 0.02,
+      "repair_strategy": "question_acknowledgment",
+      "topic_hypotheses": [
+        {
+          "key": "colleague who cannot say no",
+          "group": "power",
+          "score": 0.4149
+        },
+        {
+          "key": "scientific fashion",
+          "group": "inquiry",
+          "score": 0.2804
+        },
+        {
+          "key": "measurement no instrument can make",
+          "group": "wonders",
+          "score": 0.2349
+        },
+        {
+          "key": "melody that makes people remember",
+          "group": "arts",
+          "score": 0.2286
+        },
+        {
+          "key": "solitude at a late hour",
+          "group": "grief",
+          "score": 0.221
+        }
+      ],
+      "front_shortlist": []
+    }
+  },
+  {
+    "case": "newcomer",
+    "actor": "Guest",
+    "input": "I disagree, but go on.",
+    "reply": "I haven't quite followed you. Tell me, do you read much?",
+    "route": "repair",
+    "trace": {
+      "calls": 0,
+      "retrieved": [],
+      "rejected": [],
+      "reason": "unresolved input; explicit conversation repair",
+      "recorded": null,
+      "route": "repair",
+      "elapsed_ms": 0.02,
+      "repair_strategy": "subject_invitation",
+      "topic_hypotheses": [
+        {
+          "key": "guest who knows when to go",
+          "group": "company",
+          "score": 0.392
+        },
+        {
+          "key": "visiting someone out of duty",
+          "group": "company",
+          "score": 0.2251
+        },
+        {
+          "key": "man who calls himself indispensable",
+          "group": "power",
+          "score": 0.2251
+        },
+        {
+          "key": "too many explanations",
+          "group": "evidence",
+          "score": 0.2095
+        },
+        {
+          "key": "speaking respectfully to a man you contradict",
+          "group": "belief",
+          "score": 0.1695
+        }
+      ],
+      "front_shortlist": []
+    }
+  },
+  {
+    "case": "newcomer",
+    "actor": "Guest",
+    "input": "No more questions tonight.",
+    "reply": "Certainly. We needn't fill every silence.",
+    "route": "visitor_boundary",
+    "trace": {
+      "route": "visitor_boundary",
+      "calls": 0,
+      "retrieved": [
+        "boundary:no_questions"
+      ],
+      "recorded": null,
+      "rejected": [],
+      "reason": "visitor requested no questions",
+      "elapsed_ms": 0.0,
+      "covered": [
+        0
+      ],
+      "unhandled": []
+    }
+  },
+  {
+    "case": "newcomer",
+    "actor": "Guest",
+    "input": "Tell me something about your work.",
+    "reply": "I am afraid I have not quite understood you.",
+    "route": "repair",
+    "trace": {
+      "calls": 0,
+      "retrieved": [],
+      "rejected": [],
+      "reason": "unresolved input; explicit conversation repair",
+      "recorded": null,
+      "route": "repair",
+      "elapsed_ms": 0.02,
+      "repair_strategy": "subject_invitation",
+      "topic_hypotheses": [
+        {
+          "key": "work done by candlelight",
+          "group": "workshop",
+          "score": 0.3382
+        },
+        {
+          "key": "method that works without an explanation",
+          "group": "inquiry",
+          "score": 0.3365
+        },
+        {
+          "key": "public demonstrations of unfinished work",
+          "group": "inquiry",
+          "score": 0.3086
+        },
+        {
+          "key": "leaving one's work to an institution",
+          "group": "legacy",
+          "score": 0.2966
+        },
+        {
+          "key": "finishing a dead colleague's work",
+          "group": "legacy",
+          "score": 0.2863
+        }
+      ],
+      "front_shortlist": [],
+      "question_suppressed": true,
+      "covered": [],
+      "unhandled": [
+        0
+      ]
+    }
+  }
+]

@@ -275,7 +275,7 @@ def propose(raw,previous,old,recent,blocked=frozenset(),general_acts=False):
     if old.kind=="opinion":
         key=old.key
         # Keep both reason-first elaboration and the opt-in general-act detector.
-        elaborate = b in {"go on", "tell me more", "do go on"}
+        elaborate = b in {"go on", "tell me more", "do go on"} or detected == "continue"
         act="why" if resume or elaborate or WHY.fullmatch(b) else "challenge" if CHALLENGE.fullmatch(b) else None
         if not act:
             act={"reason":"why", "disagree":"challenge"}.get(detected)
