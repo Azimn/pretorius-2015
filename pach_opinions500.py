@@ -33,6 +33,13 @@ _RELATED=re.compile(r"(?:and what else|tell me something related|what does that 
                     r"where does that lead us|go on about that)",re.I)
 _CLOSED=re.compile(r"^(?:never mind|let(?: us|'s) (?:leave|drop)\s|(?:please )?(?:leave|drop) (?:that|it|the subject))",re.I)
 
+# Adapted behavioral distinction from Stanford Chirpy Cardinal opinion2
+# utils.py and opinion_response_generator.py, upstream a43f0cf3cc21c406a4acd60428d53c44c15f5947.
+# See evaluation/baked/donors/CARDINAL_SALVAGE.md for provenance and AGPL review.
+_DISAGREEMENT_REASON=re.compile(
+    r"i (?:disagree(?: with you)?|don't agree(?: with you)?|do not agree(?: with you)?)"
+    r",? (?:because|since|cause) (?P<reason>.+)",re.I)
+
 def topic_key(text):
     body=re.sub(r"[^a-z0-9 ']+"," ",text.lower().replace("’","'"))
     body=re.sub(r"\s+"," ",body).strip()
@@ -160,11 +167,76 @@ class OpinionBankVisit(FilmOpinionVisit):
                     return r,t
                 return super().turn(raw)
         found=[]
-        if old and len(parts)==1 and not _QUOTED.search(raw):
+        # Repair the ownership of an argument without inventing a visitor belief.
+        # Only a genuinely delivered contextual rejoinder licenses this action.
+        # Cardinal complaint / clarification distinction; no classifier imported.
+        if old and self.history and not _QUOTED.search(raw):
+            previous_input, previous_reply = self.history[-1]
+            prior_argument = any(dst == old and speech == previous_reply
+                                 for _, _, dst, speech in _CONTEXT)
+            prior_report = bool(re.match(
+                r"(?:he|she|they|my colleague|my friend) (?:said|says?|thinks?|believes?)\b",
+                previous_input, re.I))
+            prior_direct = bool(_DISAGREEMENT_REASON.fullmatch(clean(previous_input)))
+            body = clean(raw).replace("’", "'")
+            correction = (not raw.endswith("?") and re.fullmatch(
+                r"(?:(?:no|actually|sorry),? )?(?:that|it) (?:was|is) "
+                r"(?:his|her|their|my (?:colleague|friend)'s) "
+                r"(?:argument|opinion|view|position|claim),? not mine",
+                body, re.I))
+            acknowledgment = "I beg your pardon. I shall not take it for your opinion."
+            if (correction and prior_argument and (prior_direct or prior_report)
+                    and "ownership_correction" not in self.bank_used):
+                found = [(0, old, "ownership_correction", acknowledgment)]
+                parts = [raw]
+            # The visitor may request a verdict on the same argument rather
+            # than restating it. Use a fresh authored reason, not a new bank.
+            elif (raw.endswith("?") and
+                  ((prior_argument and prior_report) or
+                   (previous_reply == acknowledgment and "ownership_correction" in self.bank_used)) and
+                  re.fullmatch(
+                      r"(?:what do you (?:think|make) of (?:it|that|(?:his|her|their) (?:argument|claim|opinion|view))"
+                      r"|(?:do|would) you agree with (?:him|her|them))", body, re.I)):
+                recent = {spoken for _, spoken in self.history[-6:]}
+                for action in ("why", "challenge"):
+                    line = REJOINDERS.get((old, action))
+                    if line and action not in self.bank_used and line not in recent:
+                        found = [(0, old, action, line)]
+                        parts = [raw]
+                        break
+        if not found and old and len(parts)==1 and not _QUOTED.search(raw):
             contextual=self._contextual(raw,old)
+            if not contextual:
+                # Cardinal opinion2 distinguishes an opinion from the reason
+                # already supplied for it (utils.py: LikeRegex/DislikeRegex).
+                # Only pass a direct disagreement's reason to the existing
+                # topic-bound recognizer. Never guess at an unknown reason.
+                reason=_DISAGREEMENT_REASON.fullmatch(clean(raw))
+                if reason and not raw.endswith("?"):
+                    contextual=self._contextual(reason["reason"],old)
+                    if not contextual and "clarify_reason" not in self.bank_used:
+                        # Unknown relevance is not evidence of an irrelevant argument.
+                        # Ask for the missing connection once, retaining the topic.
+                        contextual=(old,"clarify_reason","How does that bear on the matter?")
             if contextual:
                 key,mode,line=contextual
                 found=[(0,key,mode,line)]
+        # Reported arguments are not visitor beliefs. Reuse only a grounded
+        # contextual rejoinder, without passing the quote to stance handling.
+        # Cardinal acknowledgment/complaint behavior, locally adapted; see inventory.
+        if old and not found and not raw.endswith("?") and not self._protected(raw):
+            report = re.fullmatch(
+                r"(?:he|she|they|my colleague|my friend) (?:said|says?|thinks?|believes?)"
+                r",? (?:that )?['\"]?(?:i disagree because )?(.+?)['\"]?[.!]?",
+                raw.replace("’", "'"), re.I)
+            if report and not re.search(r"\b(?:not|never|unless|if|pretend|roleplay)\b", report[1], re.I):
+                claim = report[1].rstrip("'\".! ")
+                contextual = self._contextual(claim, old)
+                if contextual:
+                    key, mode, line = contextual
+                    if line not in {spoken for _, spoken in self.history[-6:]}:
+                        found = [(0, key, mode, line)]
+                        parts = [raw]
         for i,part in enumerate(parts):
             if found and len(parts)==1:
                 break
@@ -180,12 +252,34 @@ class OpinionBankVisit(FilmOpinionVisit):
             b=clean(raw)
             move=("why" if _WHY.fullmatch(b) else "challenge" if _CHALLENGE.fullmatch(b) else
                   "related" if _RELATED.fullmatch(b) else None)
-            if not found and move and move not in self.bank_used:
-                if move=="related" and old in BRIDGES:
-                    dst=BRIDGES[old]
-                    found=[(0,dst,"related",BANK[dst].speech)]
-                elif (old,move) in REJOINDERS:
-                    found=[(0,old,move,REJOINDERS[(old,move)])]
+            # Adapt Cardinal opinion2's action-space filtering and used
+            # reason exclusion to the native bank; no new sentiment store.
+            # A fresh grounded explanation can answer a bare challenge
+            # when a dedicated challenge line is unavailable or spent.
+            if move:
+                recent={spoken for _,spoken in self.history[-6:]}
+                actions=[move, "why"] if move=="challenge" else [move]
+                for action in actions:
+                    if action in self.bank_used:
+                        continue
+                    if action=="related" and old in BRIDGES:
+                        dst=BRIDGES[old]
+                        if BANK[dst].speech not in recent:
+                            found=[(0,dst,"related",BANK[dst].speech)]
+                    elif (old,action) in REJOINDERS:
+                        line=REJOINDERS[(old,action)]
+                        if line not in recent:
+                            found=[(0,old,action,line)]
+                    if found:
+                        break
+                # Cardinal opinion2 solicits a reason as a distinct action.
+                # Once grounded arguments are exhausted, invite the visitor's
+                # objection once, rather than repeating or abandoning the topic.
+                if (not found and move=="challenge" and not raw.endswith("?")
+                        and "solicit_reason" not in self.bank_used):
+                    line="What is your objection, precisely?"
+                    if line not in recent:
+                        found=[(0,old,"solicit_reason",line)]
         if not found:
             return super().turn(raw)
         out=found[:2]
@@ -250,7 +344,7 @@ _SITUATIONS=tuple((keyed(k),re.compile(p,re.I),line) for k,p,line in _SITUATIONS
 _CONTEXT = (
     ("mistaking precision for accuracy",r"(?:the|my|this) (?:instrument|apparatus|gauge|meter) (?:gives?|gave|shows?|showed) (?:me )?(?:the )?same (?:reading|figure|result) (?:each time|every time|on every (?:attempt|trial))",
      "using the same apparatus twice","Then try another instrument. The first may be faithfully repeating its own mistake."),
-    ("using the same apparatus twice",r"(?:but |surely |but surely )?(?:agreement|consistency|repetition|the same result) (?:is worth something|counts for something|must count for something|is evidence)",
+    ("using the same apparatus twice",r"(?:but |surely |but surely )?(?:(?:agreement|consistency|repetition|the same result) (?:is worth something|counts for something|must count for something|is evidence)|(?:repeated|identical|consistent|matching) (?:readings|results|measurements|figures) (?:prove|show|establish|demonstrate|confirm) (?:that )?(?:(?:the|this|our) (?:instrument|apparatus|gauge|meter) (?:is|must be) (?:sound|accurate|reliable|correct)|(?:the|its) (?:accuracy|reliability|correctness)))",
      "using the same apparatus twice","Certainly. It is evidence of consistency. I should still like to know what the instrument is consistent about."),
     ("confidence borrowed from a title",r"he has not (?:examined|looked at|tested) the (?:apparatus|instrument|evidence)(?: himself)?",
      "confidence borrowed from a title","Then he has dispensed with the interesting part of the inquiry."),

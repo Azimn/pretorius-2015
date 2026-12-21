@@ -370,6 +370,21 @@ class ConversationAccessMixin:
                          retrieved=["access:" + key], superseded_route="repair")
             return line, trace
         self.access_repairs += 1
+        # An unresolved explicit question is not consent to change subjects.
+        # Keep the repair honest and avoid assuming who initiated the visit.
+        # This is a repair, not an answer or a successful conversational act.
+        if (self.access_repairs >= 2 and any(p.endswith("?") for p in clauses(raw))
+                and not inspect_identity(raw) and not _QUOTED.search(raw)):
+            line = next((s for s in (
+                "Forgive me. I have not answered your question.",
+                "I am afraid I still misunderstand your question.",
+            ) if s not in recent), None)
+            if line:
+                self.history[-1] = (raw, line)
+                trace.update(reason="explicit question remains unresolved",
+                             repair_strategy="question_acknowledgment")
+                return line, trace
+            return reply, trace
         # Break the interrogation loop without misclassifying a failed turn as
         # responsive. The new subject is explicit; the original input remains
         # unresolved and the trace still reports a repair.

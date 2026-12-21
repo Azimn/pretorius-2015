@@ -34,6 +34,12 @@ CASES = (
     ("visitor_hearsay", "My landlord told me that a house was haunted.", "He said he had seen it himself."),
     ("visitor_hearsay", "One of my colleagues said she had seen something strange.", "She claimed she saw the thing herself."),
 )
+# Add the opt-in report frame to exhaustive source coverage without changing
+# the historical replay's CASES or its comparison modes.
+LOAN_CASES = (
+    ("visitor_borrow", "I borrowed an atlas.", "To consult a map."),
+    ("visitor_borrow", "I have borrowed a magnifying glass.", "To inspect a stamp."),
+)
 NEGATIVE = (
     "I never had an argument with my neighbour.",
     "I have not lost my spectacles.",
@@ -50,15 +56,18 @@ NEGATIVE = (
 class VisitorNarrativeTests(unittest.TestCase):
     def test_slot_combinations_and_followups(self):
         covered = set()
-        for key, opening, following in CASES:
+        for key, opening, following in CASES + LOAN_CASES:
             if following is None:
                 continue
             with self.subTest(opening=opening):
-                hit = recognize_story(opening, None, set())
+                admitted = key == "visitor_borrow"
+                if admitted:
+                    self.assertIsNone(recognize_story(opening, None, set()))
+                hit = recognize_story(opening, None, set(), admitted_loan=admitted)
                 self.assertIsNotNone(hit)
                 self.assertEqual(key, hit[0].key)
                 covered.add(key)
-                alternate = recognize_story(opening, None, {hit[1]})
+                alternate = recognize_story(opening, None, {hit[1]}, admitted_loan=admitted)
                 self.assertIsNotNone(alternate)
                 self.assertNotEqual(hit[1], alternate[1])
                 result = recognize_story(following, hit[0], set())

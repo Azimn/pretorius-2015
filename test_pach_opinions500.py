@@ -61,7 +61,19 @@ class Repertoire(unittest.TestCase):
         r,t=self.turn("I disagree.")
         self.assertIn("says no",r)
         self.assertIn(":challenge",t["retrieved"][0])
-        self.assertNotEqual(self.turn("I disagree.")[1]["route"],"opinion500")
+        # An unused explanation or a single reason solicitation is now
+        # eligible, but the original challenge must never be repeated.
+        first=r
+        seen={first}
+        for _ in range(3):
+            reply,trace=self.turn("I disagree.")
+            if trace["route"]!="opinion500":
+                break
+            self.assertNotIn(reply,seen)
+            self.assertTrue(trace["retrieved"][0].endswith((":why",":solicit_reason")))
+            seen.add(reply)
+        else:
+            self.fail("exhausted opinion never released")
         self.turn("What do you think of a command phrased as a question?")
         r,t=self.turn("And what else?")
         self.assertIn("elegant-refusal:related",t["retrieved"][0])

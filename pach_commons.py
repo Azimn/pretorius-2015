@@ -38,6 +38,8 @@ _OPEN = (
      ("A fortunate coincidence. How are things in the village?", "Then I need not accuse you of making a special expedition.")),
     ("reading", "books", r"i (?:have|have been|'ve|'ve been) reading (?:rather a lot|a great deal|quite a lot|much more) lately",
      ("What sort of books have you been reading?", "Anything worth recommending?")),
+    ("book_preference", "books", r"i (?:rather |quite |particularly |really )?(?:like|enjoy|prefer|love) (?:reading )?(?:(?:historical |detective |gothic |old )?(?:novels|fiction|travel journals|travel books|biographies|mysteries|detective stories))(?: and (?:old |historical |detective )?(?:novels|fiction|travel journals|travel books|biographies|mysteries|detective stories))?",
+     ("A good book is better company than a great many people. What appeals to you about those?",)),
     ("biography", "books", r"(?:do you find|do you consider|are) biographies interesting(?: to you)?",
      ("Sometimes. The author who sets out to defend his subject is often the most revealing of all.",)),
     ("author", "books", r"(?:do you have|have you) a favou?rite author",
@@ -80,6 +82,35 @@ def recover(raw, previous_reply, old_focus, recent):
         hits = [(key, topic, lines) for key, topic, cue, pattern, lines in _FOLLOW
                 if old_focus == topic and re.search(cue, previous_reply, re.I)
                 and re.fullmatch(pattern, body)]
+    if not hits and old_focus == "books" and previous_reply in {line for key, _, _, lines in _OPEN if key == "book_preference" for line in lines}:
+        if not raw.rstrip().endswith("?") and re.fullmatch(
+            r"(?:i (?:like|enjoy) (?:seeing how )?the characters(?: change)?|(?:mostly |chiefly )?the (?:characters|people in them))", body
+        ):
+            hits = [("literary_character", "books", (
+                "A character is most interesting when his conduct surprises us without ceasing to be credible.",
+                "The author who sets out to defend his subject is often the most revealing of all.",
+            ))]
+    # A challenge to the delivered literary judgment, not a general
+    # keyword match on character or change. No private or reported speech.
+    if not hits and old_focus == "books" and previous_reply == (
+        "A character is most interesting when his conduct surprises us without ceasing to be credible."
+    ):
+        if raw.rstrip().endswith("?") and re.fullmatch(
+            r"(?:must|does|do) (?:a character|characters|the protagonist|the hero) (?:have to )?(?:change|develop|evolve) (?:to be|to remain) (?:interesting|compelling|worth reading about)", body
+        ):
+            hits = [("literary_change", "books", (
+                "Not necessarily. A man may remain quite himself while the circumstances in which we see him alter considerably.",
+            ))]
+    # Concede the possibility without abandoning the preceding claim.
+    if not hits and old_focus == "books" and previous_reply == (
+        "Not necessarily. A man may remain quite himself while the circumstances in which we see him alter considerably."
+    ):
+        if raw.rstrip().endswith("?") and re.fullmatch(
+            r"(?:but )?(?:surely )?(?:can |could )?(?:circumstances|events|experience) (?:can |could )?(?:change|alter) (?:a man's|a person's|his|one's) (?:convictions|beliefs|principles)", body
+        ):
+            hits = [("literary_concession", "books", (
+                "Certainly. I did not say that a man cannot change, only that a novelist need not insist upon it.",
+            ))]
     if len(hits) != 1:
         return None
     key, topic, lines = hits[0]

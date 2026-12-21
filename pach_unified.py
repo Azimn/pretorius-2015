@@ -99,12 +99,13 @@ from pach_recollection import RecollectionMixin
 from pach_grounding import resolve as ground_public, verified_card, safe, Hit, Focus
 from pach_narration import interpret as interpret_narration
 from pach_donor_access import propose as donor_propose
-from pach_quality import propose as quality_propose, existing_key as quality_existing
+from pach_quality import propose as quality_propose, existing_key as quality_existing, reciprocal as quality_reciprocal
 from pach_response_selection import choose_public
 from pach_public_thread import (observe as observe_thread, propose as propose_thread, propose_scene,
                                 eligible as thread_eligible, released as thread_released)
 from pach_conversation_graphs import GRAPHS
 from pach_sensory_inquiry import SensoryInquiryMixin
+from pach_semantic_topics import recognize as recognize_topic, discussion as semantic_discussion
 from pach_private_life import STORIES
 from pach_front_door import authorize as authorize_front, proposal as front_proposal
 from pach_commons import surface
@@ -116,6 +117,7 @@ RECOLLECTION = "hybrid-integrated-conversation-recollection-offline"
 class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
     """Existing public biography plus bounded public grounding after all established routes."""
 
+    acknowledge_report_corrections = True
     public_competition = False
     public_thread_continuity = True
     general_public_rejoinders = True
@@ -288,6 +290,16 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
         reply, trace = super(SensoryInquiryMixin, self).turn(text)
         self.grounding_card = verified_card(reply, trace)
         self.quality_focus = quality_existing(reply, trace)
+        # Topic hypotheses are independent of the selected conversational act.
+        # Do not annotate identity, privacy or other guarded interactions.
+        if trace.get("route") in {"repair","opinion500","habit","grounded_public","quality_public","ordinary_reaction","initiative"} and not any(
+                any(mark in key for mark in ("privacy","loss","parting","family_news","concern"))
+                for key in trace.get("retrieved", [])):
+            topics = recognize_topic(raw)
+            if topics:
+                trace["topic_hypotheses"] = [
+                    {"key": t.key, "group": t.group, "score": round(t.score, 4)}
+                    for t in topics]
         # A greeting or harmless practical exchange may leave an independent
         # question unresolved. Never override a successful private or guarded route.
         if trace.get("calls") == 0 and trace.get("route") == "habit" and trace.get("unhandled") and not trace.get("segment_basis") and safe(raw):
@@ -316,7 +328,10 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
             return reply, trace
         recent = {s for _, s in self.history[-7:-1]}
         move = None
-        if self.public_competition:
+        reciprocal = quality_reciprocal(raw, previous, recent)
+        if reciprocal:
+            hits = ()
+        elif self.public_competition:
             hits, move, audit = choose_public(raw, previous, focus, card, recent)
             trace['public_candidates'] = audit
         else:
@@ -331,9 +346,23 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
                 move = donor_propose(raw, recent)
         if not hits:
             if not move:
-                quality = quality_propose(raw, {s for _,s in self.history[-7:-1]}, previous, old_quality)
+                quality = reciprocal or quality_propose(raw, {s for _,s in self.history[-7:-1]}, previous, old_quality)
                 if not quality:
-                    return reply, trace
+                    hits = semantic_discussion(raw, recent)
+                    if not hits:
+                        return reply, trace
+                    hit = hits[0]
+                    self.history[-1] = (raw, hit.speech)
+                    self.grounding_card = self.bank_topic = hit.card
+                    self.bank_used.clear()
+                    self.access_repairs = 0
+                    self.access_focus = None
+                    trace.update(route="grounded_public", superseded_route="repair",
+                                 reason="public semantic topic discussion",
+                                 retrieved=["grounding:semantic_discussion:"+hit.card],
+                                 covered=[0], unhandled=[], grounding_acts=["question"],
+                                 grounding_provenance="authored public opinion")
+                    return hit.speech, trace
                 spoken = quality.speech
                 parts = clauses(raw)
                 if any(parts[i].endswith("?") for i in quality.unhandled):
@@ -343,7 +372,8 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
                 self.access_repairs = 0
                 self.access_focus = None
                 trace.update(route="quality_public", superseded_route="repair",
-                             reason="direct public judgment or licensed rejoinder", retrieved=["quality:"+k for k in quality.keys],
+                             reason="reciprocal question grounded in actual preceding speech" if reciprocal else "direct public judgment or licensed rejoinder", retrieved=["quality:"+k for k in quality.keys],
+                             reciprocal_question=bool(reciprocal),
                              covered=list(quality.covered), unhandled=list(quality.unhandled), reaction_partial=bool(quality.unhandled))
                 return spoken, trace
             self.history[-1] = (raw, move.speech)
