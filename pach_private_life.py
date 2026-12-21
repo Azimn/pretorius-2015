@@ -15,6 +15,8 @@ from pach_archive import ArchiveRecall
 from pach_social_repertoire import choose as social_choice
 from pach_initiative import Initiative, BY_TOPIC
 from pach_conversation_graphs import ConversationGraphs, GRAPHS
+from pach_topic_reachability import Context, select as select_contextual_move
+from dialogue_acts import detect
 
 PRIVATE_LIFE = "hybrid-integrated-private-life-offline"
 ROOT = Path(__file__).resolve().parent
@@ -264,14 +266,14 @@ STORY_REQUEST = re.compile(r"(?:tell me (?:a|an|one of your) (?:story|anecdote|s
 _MOVE_ROWS = json.loads((ROOT / "authored" / "contextual_moves.json").read_text(encoding="utf-8"))
 MOVES = tuple((r["id"], r["topic"], r["act"], re.compile(r["pattern"], re.I), r["reply"])
               for r in _MOVE_ROWS)
-MOVE_AFTER = {r["id"]: r["after"] for r in _MOVE_ROWS if "after" in r}
+MOVE_ROWS = {r["id"]: r for r in _MOVE_ROWS}
 for row in _MOVE_ROWS:
     source = BANK[row["topic"]]
     if "after" in row and row["after"] not in source.opening + source.detail:
         raise ValueError("Unknown preceding line for " + row["id"])
 
 ART_PREFERENCE = re.compile(
-    r"(?:do you (?:like|enjoy|take pleasure in)|are you fond of) (painting|drawing)"
+    r"(?:(?:do|would) you (?:like|enjoy|take pleasure in)|are you fond of) (painting|drawing)"
     r"|do you like to (paint|draw)", re.I)
 DIRECT = re.compile(r"^(?:what(?:'s| is) your |what is your |what's your )", re.I)
 
@@ -428,25 +430,20 @@ class PrivateLifeVisit(OpinionBankVisit):
         # precedence to explicit new subjects. They cannot bypass intimacy.
         if previous and not card and previous.id not in self._blocked and self.trust >= previous.gate:
             spoken = self.history[-1][1] if self.history else None
-            if (previous.id == "painting" and spoken == previous.detail[0]
-                    and raw.endswith("?") and re.fullmatch(
-                        r"what went wrong|what about the rest|how did the rest turn out", body, re.I)
-                    and previous.detail[1] not in {r for _, r in self.history[-8:]}):
-                return self._speak_private(raw, previous, "detail", previous.detail[1], start, 2)
-            for ident, topic, act, pattern, line in MOVES:
-                if ident in MOVE_AFTER and (spoken != MOVE_AFTER[ident] or not raw.endswith("?")):
-                    continue
-                if ident in {"art_shared", "art_medium"} and raw.endswith("?"):
-                    continue
-                if topic == previous.id and ident not in self._move_used and pattern.fullmatch(body):
-                    # Person-specific question requires a relevant elaboration.
-                    if act == "question" and depth == 0:
-                        continue
-                    self._move_used.add(ident)
-                    r,t=self._speak_private(raw, previous, "rejoinder", line, start, depth)
-                    t["move_id"]=ident
-                    t["move_act"]=act
-                    return r,t
+            context = Context(previous.id, spoken, depth, True, frozenset(self._move_used),
+                              frozenset(r for _, r in self.history[-8:]))
+            move = select_contextual_move(MOVE_ROWS, MOVES, context, raw, body)
+            if move:
+                ident, topic, act, pattern, line = move
+                row = MOVE_ROWS[ident]
+                layer = row.get("layer", "rejoinder")
+                self._move_used.add(ident)
+                r,t=self._speak_private(raw, previous, layer, line, start, row.get("depth", depth))
+                t["move_id"]=ident
+                t["move_act"]=act
+                t["reachable_entry"]=ident
+                t["conversation_key"]=topic
+                return r,t
         volunteered = False
         if not previous and not card and not raw.endswith("?"):
             for target, pattern in PUBLIC_ANECDOTE_CUES:
@@ -461,7 +458,17 @@ class PrivateLifeVisit(OpinionBankVisit):
         if volunteered:
             return self._speak_private(raw, card, "detail",
                                        self._line(card, "detail", card.detail), start, 1)
-        follow = previous and (FOLLOW.fullmatch(body) or DATE.fullmatch(body))
+        # A shared elaboration act can reach the existing public detail
+        # sequence after a delivered contextual reply, as well as an opening.
+        # A mere topic label (or an inactive/private card) cannot license it.
+        spoken = self.history[-1][1] if self.history else None
+        public_continuation = (previous and previous.gate == 0 and not previous.private
+                               and previous.id not in self._blocked
+                               and (spoken in previous.opening + previous.detail
+                                    or any(topic == previous.id and line == spoken
+                                           for _, topic, _, _, line in MOVES))
+                               and detect(raw) == "continue")
+        follow = previous and (FOLLOW.fullmatch(body) or DATE.fullmatch(body) or public_continuation)
         if not card and not follow:
             initiative = self.initiative.handle(self,raw,body,previous,depth,start,BANK)
             if initiative is not None:

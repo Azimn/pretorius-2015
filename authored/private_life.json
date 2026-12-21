@@ -620,6 +620,7 @@
     "patterns": [
       "do you (?:paint|draw|(?:like|enjoy) (?:painting|drawing)|like to (?:paint|draw)|take pleasure in (?:painting|drawing))",
       "are you fond of (?:painting|drawing)",
+      "would you (?:like|enjoy|take pleasure in) (?:painting|drawing)",
       "what do you think of (?:painting|watercolou?r)",
       "can you draw"
     ],

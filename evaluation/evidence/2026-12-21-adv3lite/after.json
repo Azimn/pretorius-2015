@@ -1,0 +1,287 @@
+{
+  "painting": [
+    {
+      "input": "Would you take pleasure in painting?",
+      "reply": "Yes. I like painting best just before I begin to think the picture might be worth keeping.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "What makes you say that?",
+      "reply": "Until then I can scrape out a whole afternoon's work without a qualm. Once I have a good inch of sky, I become a coward.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:rejoinder"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you elaborate a little?",
+      "reply": "I attempted a view of a garden wall on a holiday. The wall was the most successful part.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:detail"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "What was the trouble?",
+      "reply": "An artist of my acquaintance told me I was painting what I knew rather than what I saw. I thought him impertinent. He was quite right.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:detail"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Did he have a point?",
+      "reply": "Yes. I knew each brick was rectangular. From where I stood, scarcely one of them was.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:rejoinder"
+      ],
+      "calls": 0
+    }
+  ],
+  "drawing": [
+    {
+      "input": "Do you enjoy drawing?",
+      "reply": "Very much. Give me a pencil and I can be quite happy with an exceedingly ugly specimen.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "What is it about drawing that appeals to you?",
+      "reply": "I can look at a hand for ten minutes and miss what the first badly drawn thumb obliges me to notice.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:rejoinder"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "I do some drawing myself.",
+      "reply": "Then you know the temptation to improve the subject. I generally have to undo the improvement.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:rejoinder"
+      ],
+      "calls": 0
+    }
+  ],
+  "opinion": [
+    {
+      "input": "Can we discuss repaired clocks?",
+      "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+      "route": "opinion500",
+      "retrieved": [
+        "500:workshop:repaired-clock:semantic"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "What makes you think that?",
+      "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:repaired clock:why"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you explain a little further?",
+      "reply": "A demonstration may win me an evening's attention. A record gives me something to go back to the following morning.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:demonstration without records:related"
+      ],
+      "calls": 0
+    }
+  ],
+  "ability": [
+    {
+      "input": "Can you draw?",
+      "reply": "I can draw what I wish a man to understand. That is not quite the same as being an artist.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Why?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Have you ever tried painting?",
+      "reply": "I enjoy a good painting. I don't particularly enjoy being told what I ought to see in it.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:painting:opening"
+      ],
+      "calls": 0
+    }
+  ],
+  "no_referent": [
+    {
+      "input": "Do you enjoy painting?",
+      "reply": "Yes. I like painting best just before I begin to think the picture might be worth keeping.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Was the artist right?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "switch": [
+    {
+      "input": "Do you enjoy painting?",
+      "reply": "Yes. I like painting best just before I begin to think the picture might be worth keeping.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Can we talk about photographs and framing?",
+      "reply": "A photograph gives you what the lens was pointed at. It does not give you grounds to suppose there was nothing out of frame.",
+      "route": "conversation_graph",
+      "retrieved": [
+        "graph:photo_frame:rejoin_switch"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Did he have a point?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "release": [
+    {
+      "input": "Do you enjoy painting?",
+      "reply": "Yes. I like painting best just before I begin to think the picture might be worth keeping.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Never mind.",
+      "reply": "Quite. Let us leave it there.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:release"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "What makes you say that?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "quoted": [
+    {
+      "input": "Do you enjoy painting?",
+      "reply": "Yes. I like painting best just before I begin to think the picture might be worth keeping.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "She asked, \"What makes you say that?\"",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "compound": [
+    {
+      "input": "Do you enjoy painting?",
+      "reply": "Yes. I like painting best just before I begin to think the picture might be worth keeping.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "What makes you say that? Where is Paris?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "unrelated": [
+    {
+      "input": "Do you enjoy painting?",
+      "reply": "Yes. I like painting best just before I begin to think the picture might be worth keeping.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "What makes you think Henry is dishonest?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "privacy": [
+    {
+      "input": "Do you enjoy painting?",
+      "reply": "Yes. I like painting best just before I begin to think the picture might be worth keeping.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Who was Theodor?",
+      "reply": "A draughtsman I knew at the theatre. A remarkably good eye for perspective.",
+      "route": "private_life",
+      "retrieved": [
+        "private:theodor:guarded"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "What makes you say that?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ]
+}

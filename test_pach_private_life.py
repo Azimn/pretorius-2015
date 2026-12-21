@@ -169,7 +169,7 @@ class CoverageExpansionTests(unittest.TestCase):
             self.assertIn("private:"+key+":opening",t["retrieved"])
     def test_move_bank_integrity(self):
         from pach_private_life import MOVES
-        self.assertEqual(len(MOVES),92)
+        self.assertEqual(len(MOVES),93)
         self.assertEqual(len({m[0] for m in MOVES}),len(MOVES))
         self.assertTrue(all(m[1] in BANK for m in MOVES))
     def test_unrelated_quotes(self):
