@@ -22,6 +22,7 @@ _CUE = r"(?:that|it|your (?:point|argument|explanation|reasoning|view))"
 # open semantic slots in these patterns. A fresh proposition gets no act.
 _FAMILIES = {
     "continue": (True, r"(?:could|would|can|will) you (?:please )?(?:continue|go on|carry on|elaborate|explain)(?: a (?:little|bit)(?: longer| further)?)?"
+                 r"|(?:could|would|can|will) you (?:please )?(?:(?:expand|elaborate) on (?:that|it|your point)|go into (?:a little |a bit |more )?(?:more )?detail)"
                  r"|(?:please )?(?:go on|carry on|continue)(?: a (?:little|bit)(?: longer)?)?"
                  r"|(?:(?:could|would|can|will) you )?(?:please )?(?:tell me|say) (?:a little |a bit |something )?more(?: about (?:it|that))?"),
     "reason": (True, r"(?:why(?: exactly)?|why (?:do you (?:think|say) (?:that|so)|is that)|how (?:did|do) you (?:come to|arrive at|reach) (?:that|such a|your) (?:conclusion|view|position|opinion)"

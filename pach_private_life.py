@@ -15,6 +15,7 @@ from pach_archive import ArchiveRecall
 from pach_social_repertoire import choose as social_choice
 from pach_initiative import Initiative, BY_TOPIC
 from pach_conversation_graphs import ConversationGraphs, GRAPHS
+from topic_reachability import TopicState, TopicEntry, select as choose
 from pach_topic_reachability import Context, select as select_contextual_move
 from dialogue_acts import detect
 
@@ -321,7 +322,11 @@ class PrivateLifeVisit(OpinionBankVisit):
         self._rotations[key] = n + 1
         recent = {a for _, a in self.history[-4:]}
         ordered = pool[n % len(pool):] + pool[:n % len(pool)]
-        return next((s for s in ordered if s not in recent), ordered[0])
+        winner = choose((TopicEntry(i, card.id, line, priority=-i, response=line)
+                         for i, line in enumerate(ordered)),
+                        TopicState(card.id, recent=frozenset(recent)))
+        # The legacy rotation explicitly allows a repeat if the pool is exhausted.
+        return winner.value if winner else ordered[0]
 
     def _speak_private(self, raw, card, layer, line, start, depth=0):
         self.initiative.clear()
@@ -504,6 +509,13 @@ class PrivateLifeVisit(OpinionBankVisit):
             # Private detail needs a separate invitation after the public detail.
             layer = "private" if depth == 1 and card.private else "detail"
             pool = card.private if layer == "private" else card.detail
+            if public_continuation and layer == "detail":
+                # Explicit elaboration asks for more, not a verbatim replay.
+                # Keep the existing bounded depth and acknowledge exhaustion.
+                recent = frozenset(line for _, line in self.history[-7:])
+                if all(line in recent for line in pool):
+                    return self._speak_private(raw, card, "exhausted",
+                                               "I have nothing further to add on that subject.", start)
             return self._speak_private(raw, card, layer, self._line(card, layer, pool), start, depth + 1)
         if card.id in self._blocked:
             return self._speak_private(raw, card, "exhausted", "We have been over that. Find another subject.", start)

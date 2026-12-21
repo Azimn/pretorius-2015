@@ -234,7 +234,7 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
         move=propose_thread(raw,previous,old,recent,blocked)
         generalized=False
         if not move and self.general_public_rejoinders:
-            move=propose_thread(raw,previous,old,recent,blocked,general_acts=True)
+            move=propose_thread(raw,previous,old,recent,blocked,general_acts=True,withheld=self.graphs.withheld)
             generalized=bool(move)
         front = None
         if not move and self.verified_front_door and thread_eligible(raw):

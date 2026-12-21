@@ -3,7 +3,8 @@ from pathlib import Path
 from dataclasses import dataclass
 import json
 import re
-from dialogue_acts import detect, licensed_edges, named_move
+from dialogue_acts import detect, named_move
+from topic_reachability import TopicState, TopicEntry, select as choose
 from pach_commons import surface
 
 def rx(p):
@@ -81,6 +82,17 @@ def _edge_acts(pattern, edge):
     if any(pattern.fullmatch(cue) for cue in ("go on", "tell me more")):
         acts.add("continue")
     return acts
+
+
+def select_edge(graph, node, matches, allowed=True):
+    # All nodes exist in the repertoire, only the current node is reachable.
+    state = TopicState(graph, frozenset({node}), allowed=allowed)
+    entries = (TopicEntry(edge["id"], gid, edge, keys=frozenset({source}),
+                          matched=bool(matches(pattern, edge)))
+               for (gid, source), edges in EDGES.items() if gid == graph
+               for pattern, edge in edges)
+    winner = choose(entries, state)
+    return winner.value if winner else None
 
 
 def inventory():
@@ -250,7 +262,7 @@ class ConversationGraphs:
             return None  # Do not repeat a clarification or assume its answer.
         if not act:
             return None
-        edge=licensed_edges(EDGES[gid,node],act,_edge_acts)
+        edge=select_edge(gid,node,lambda p,e: act in _edge_acts(p,e))
         # The request to clarify does not answer which referent is intended.
         # A bare disagreement does not license the graph's authored rebuttal
         # to a specific objection; ask for the point rather than invent it.
@@ -318,9 +330,12 @@ class ConversationGraphs:
             if g["topic"] in v._blocked or v.trust<g["gate"]:
                 self.close(withheld=True)
                 return None
-            found=[e for p,e in EDGES[gid,node] if p.fullmatch(body)]
-            if len(found)==1:
-                e=found[0]
+            spoken = self.last_spoken
+            adjacent = bool(spoken and v.history and spoken[1] == now
+                            and spoken[0] == gid and spoken[3] == node
+                            and spoken[4] == v.history[-1][1])
+            e=select_edge(gid,node,lambda p,e: p.fullmatch(body),allowed=adjacent)
+            if e:
                 if e["to"]=="closed":
                     self.close()
                 else:

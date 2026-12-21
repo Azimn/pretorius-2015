@@ -6,7 +6,8 @@ No upstream dependency or private material is imported.
 """
 from dataclasses import dataclass, replace
 import re
-from dialogue_acts import detect
+from dialogue_acts import detect, named_move
+from topic_reachability import TopicEntry, TopicState, select as choose
 from pach_commons import turn_signal
 from pach_grounding import safe, INDEX, subject_key
 from pach_habits import clauses
@@ -14,7 +15,7 @@ from pach_narration import normalize
 from pach_opinions500 import BANK, REJOINDERS, BRIDGES
 from pach_private_life import BANK as LIFE, match as life_match, RELEASE, PRESS
 from pach_film_opinions import normalize as life_normalize
-from pach_conversation_graphs import EDGES, GRAPHS
+from pach_conversation_graphs import EDGES, GRAPHS, PUBLIC_LABELS, TOPIC_SOURCE
 
 PUBLIC={k:c for k,c in LIFE.items() if c.gate==0 and not c.private}
 WHY=re.compile(r"why|why is that|why do you say that|how so|what makes you say that|what is your reasoning|what leads you to that conclusion|go on|tell me more")
@@ -180,9 +181,13 @@ def propose_scene(raw, previous, old, active, blocked, closed):
         return SceneMove(target, "root", "thread_correction" if correction or confirmed else "thread_switch", graph["opening"])
     question = raw.rstrip().endswith("?")
     if question:
-        for pattern, move in FOLLOWUPS.get(old.invited, ()):
-            if pattern.fullmatch(b) and move.graph == key:
-                return move
+        options = (TopicEntry(i, move.graph, move, keys=frozenset({invited}),
+                              matched=bool(pattern.fullmatch(b)))
+                   for invited, moves in FOLLOWUPS.items()
+                   for i, (pattern, move) in enumerate(moves))
+        chosen = choose(options, TopicState(key, frozenset({old.invited})))
+        if chosen:
+            return chosen.value
     if key == GARDEN and old.invited != "confirm_subject":
         selection = re.sub(r"^(?:no|actually|rather),? ", "", b)
         resolving = old.invited == "choose_referent" or selection.startswith("i meant ")
@@ -250,7 +255,41 @@ def observe(raw, speech, trace, old, blocked=frozenset()):
                 return Thread("story",key,used|{speech},speech)
     return None
 
-def propose(raw,previous,old,recent,blocked=frozenset(),general_acts=False):
+def named_public_topic(raw, recent, blocked, withheld):
+    # Explicit switches only. A public card's ID supplies an exact label,
+    # not a fuzzy inference from arbitrary words in the question.
+    request = named_move(raw, lambda label: label)
+    if not request or request[0] != "switch":
+        return None
+    label = subject_key(request[1])
+    # Existing graph labels retain their own access and refusal policies.
+    if request[1] in PUBLIC_LABELS:
+        return None
+    keys = [key for key in PUBLIC if subject_key(key.replace("_", " ")) == label]
+    opinion = INDEX.get(label)
+    if len(keys) + bool(opinion) != 1:
+        return None
+    candidates = []
+    if opinion and opinion not in blocked:
+        line = BANK[opinion].speech
+        move = Proposal(Thread("opinion", opinion, frozenset({"opening"}), line),
+                        line, "named_opening", opinion)
+        candidates.append(TopicEntry(opinion, label, move, response=line))
+    for key in keys:
+        card = PUBLIC[key]
+        graph = TOPIC_SOURCE.get(key)
+        if key in blocked or (graph and (graph in withheld or GRAPHS[graph]["topic"] in blocked)):
+            continue
+        for index, line in enumerate(card.opening):
+            move = Proposal(Thread("story", key, frozenset({line}), line),
+                            line, "named_opening", key)
+            candidates.append(TopicEntry((key, index), label, move,
+                                         priority=-index, response=line))
+    chosen = choose(candidates, TopicState(label, recent=frozenset(recent)))
+    return chosen.value if chosen else None
+
+
+def propose(raw,previous,old,recent,blocked=frozenset(),general_acts=False,withheld=frozenset()):
     if not eligible(raw) or released(raw):
         return None
     b=body(raw)
@@ -271,6 +310,10 @@ def propose(raw,previous,old,recent,blocked=frozenset(),general_acts=False):
         line=next((s for s in PUBLIC[key].opening if s not in recent),None)
         if line:
             return Proposal(Thread("story",key,frozenset({line}),line),line,"opening",key)
+    if general_acts:
+        named = named_public_topic(raw, recent, blocked, withheld)
+        if named:
+            return named
     if not old or old.spoken!=previous or old.key in blocked:
         return None
     resume=bool(RESUME.fullmatch(b))
@@ -286,25 +329,34 @@ def propose(raw,previous,old,recent,blocked=frozenset(),general_acts=False):
         act="why" if resume or elaborate or WHY.fullmatch(b) else "challenge" if CHALLENGE.fullmatch(b) else None
         if not act:
             act={"reason":"why", "disagree":"challenge"}.get(detected)
-        if act and act not in old.used and (key,act) in REJOINDERS:
+        entries = []
+        if act and (key,act) in REJOINDERS:
             line=REJOINDERS[key,act]
-            if line not in recent:
-                return Proposal(Thread("opinion",key,old.used|{act},line),line,act,key)
+            move=Proposal(Thread("opinion",key,old.used|{act},line),line,act,key)
+            entries.append(TopicEntry(act,key,move,keys=frozenset({old.spoken}),
+                                      once=act,response=line))
         # Broad elaboration may use an authored topic bridge after a reason
         # is unavailable or spent. A specific causal question must not.
         if (RELATED.fullmatch(b) or elaborate) and key in BRIDGES:
             target=BRIDGES[key]
             line=BANK[target].speech
-            if line not in recent:
-                return Proposal(Thread("opinion",target,frozenset({"opening"}),line),line,"related",target)
+            move=Proposal(Thread("opinion",target,frozenset({"opening"}),line),line,"related",target)
+            entries.append(TopicEntry("related",key,move,enabled=target not in blocked,
+                                      response=line,priority=1))
         if resume:
             line="We were speaking of "+BANK[key].topic+"."
-            if line not in recent:
-                return Proposal(replace(old,spoken=line,paused=False),line,"resume",key)
+            move=Proposal(replace(old,spoken=line,paused=False),line,"resume",key)
+            entries.append(TopicEntry("resume",key,move,response=line))
+        winner=choose(entries,TopicState(key,frozenset({previous}),old.used,frozenset(recent)))
+        if winner:
+            return winner.value
     if old.kind=="story" and (resume or DETAIL.fullmatch(b) or detected=="continue"):
         key=old.key
         card=PUBLIC[key]
-        line=next((s for s in card.detail if s not in old.used and s not in recent),None)
-        if line:
+        entries=(TopicEntry(i,key,line,keys=frozenset({old.spoken}),once=line,
+                            response=line,priority=-i) for i,line in enumerate(card.detail))
+        winner=choose(entries,TopicState(key,frozenset({previous}),old.used,frozenset(recent)))
+        if winner:
+            line=winner.value
             return Proposal(Thread("story",key,old.used|{line},line),line,"detail",key)
     return None

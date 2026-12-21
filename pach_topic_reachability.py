@@ -7,6 +7,7 @@ same selection used to deliver the response.
 """
 from dataclasses import dataclass
 from dialogue_acts import detect
+from topic_reachability import TopicState, TopicEntry, select as choose
 
 
 @dataclass(frozen=True)
@@ -28,31 +29,26 @@ def select(rows, moves, context, raw, body):
     """
     if context is None or not context.allowed:
         return None
-    keyed, general = [], []
     question = raw.rstrip().endswith("?")
     act = detect(raw)
-    for move in moves:
+    state = TopicState(context.topic, frozenset({context.spoken}),
+                       context.used, context.recent, context.allowed)
+    entries = []
+    for index, move in enumerate(moves):
         ident, topic, kind, pattern, reply = move
-        if topic != context.topic or ident in context.used:
-            continue
         row = rows[ident]
-        if row.get("layer") == "detail" and reply in context.recent:
-            continue
         after = row.get("after")
-        if after and context.spoken != after:
-            continue
-        if row.get("question_only", bool(after)) and not question:
-            continue
-        if row.get("statement_only") and question:
-            continue
-        if kind == "question" and context.depth == 0:
-            continue
-        if not (pattern.fullmatch(body) or act in row.get("acts", ())):
-            continue
-        (keyed if after else general).append(move)
-    if keyed:
-        return keyed[0] if len(keyed) == 1 else None
-    return general[0] if general else None
+        enabled = not (row.get("question_only", bool(after)) and not question
+                       or row.get("statement_only") and question
+                       or kind == "question" and context.depth == 0)
+        entries.append(TopicEntry(ident, topic, move,
+                                  keys=frozenset({after}) if after else frozenset(),
+                                  enabled=enabled, once=ident,
+                                  matched=bool(pattern.fullmatch(body) or act in row.get("acts", ())),
+                                  priority=0 if after else -index,
+                                  response=reply if row.get("layer") == "detail" else None))
+    winner = choose(entries, state)
+    return winner.value if winner else None
 
 
 def is_reachable(ident, rows, moves, context, raw, body):
