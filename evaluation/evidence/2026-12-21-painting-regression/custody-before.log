@@ -1,0 +1,62 @@
+test_negative_scope_no_clock_restart (test_painting_topic_custody_20261221.TopicCustodyTests.test_negative_scope_no_clock_restart) ... ok
+test_positive_delivered_detail_and_exhaustion (test_painting_topic_custody_20261221.TopicCustodyTests.test_positive_delivered_detail_and_exhaustion) ...
+  test_positive_delivered_detail_and_exhaustion (test_painting_topic_custody_20261221.TopicCustodyTests.test_positive_delivered_detail_and_exhaustion) (name='positive2') ... FAIL
+  test_positive_delivered_detail_and_exhaustion (test_painting_topic_custody_20261221.TopicCustodyTests.test_positive_delivered_detail_and_exhaustion) (name='positive3') ... FAIL
+  test_positive_delivered_detail_and_exhaustion (test_painting_topic_custody_20261221.TopicCustodyTests.test_positive_delivered_detail_and_exhaustion) (name='positive4') ... FAIL
+  test_positive_delivered_detail_and_exhaustion (test_painting_topic_custody_20261221.TopicCustodyTests.test_positive_delivered_detail_and_exhaustion) (name='positive5') ... FAIL
+  test_positive_delivered_detail_and_exhaustion (test_painting_topic_custody_20261221.TopicCustodyTests.test_positive_delivered_detail_and_exhaustion) (name='positive6') ... FAIL
+test_release_switch_and_other_visitor (test_painting_topic_custody_20261221.TopicCustodyTests.test_release_switch_and_other_visitor) ...
+  test_release_switch_and_other_visitor (test_painting_topic_custody_20261221.TopicCustodyTests.test_release_switch_and_other_visitor) (name='switch') ... FAIL
+
+======================================================================
+FAIL: test_positive_delivered_detail_and_exhaustion (test_painting_topic_custody_20261221.TopicCustodyTests.test_positive_delivered_detail_and_exhaustion) (name='positive2')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/8bbdd2552a7d/pret-before/test_painting_topic_custody_20261221.py", line 47, in test_positive_delivered_detail_and_exhaustion
+    self.assertIn(a["reply"],CARD.opening)
+AssertionError: 'I have a considerable admiration for anyone who can make an intelligent observation with a brush. A portrait can be quite merciless. A portrait is an interesting exercise in selective observation.' not found in ('I can draw what I wish a man to understand. That is not quite the same as being an artist.', "I enjoy a good painting. I don't particularly enjoy being told what I ought to see in it.", 'Watercolour is an unforgiving business. One has rather less opportunity to conceal a mistake than in oils.')
+
+======================================================================
+FAIL: test_positive_delivered_detail_and_exhaustion (test_painting_topic_custody_20261221.TopicCustodyTests.test_positive_delivered_detail_and_exhaustion) (name='positive3')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/8bbdd2552a7d/pret-before/test_painting_topic_custody_20261221.py", line 47, in test_positive_delivered_detail_and_exhaustion
+    self.assertIn(a["reply"],CARD.opening)
+AssertionError: 'Which part do you want my opinion on?' not found in ('I can draw what I wish a man to understand. That is not quite the same as being an artist.', "I enjoy a good painting. I don't particularly enjoy being told what I ought to see in it.", 'Watercolour is an unforgiving business. One has rather less opportunity to conceal a mistake than in oils.')
+
+======================================================================
+FAIL: test_positive_delivered_detail_and_exhaustion (test_painting_topic_custody_20261221.TopicCustodyTests.test_positive_delivered_detail_and_exhaustion) (name='positive4')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/8bbdd2552a7d/pret-before/test_painting_topic_custody_20261221.py", line 47, in test_positive_delivered_detail_and_exhaustion
+    self.assertIn(a["reply"],CARD.opening)
+AssertionError: 'Which part do you want my opinion on?' not found in ('I can draw what I wish a man to understand. That is not quite the same as being an artist.', "I enjoy a good painting. I don't particularly enjoy being told what I ought to see in it.", 'Watercolour is an unforgiving business. One has rather less opportunity to conceal a mistake than in oils.')
+
+======================================================================
+FAIL: test_positive_delivered_detail_and_exhaustion (test_painting_topic_custody_20261221.TopicCustodyTests.test_positive_delivered_detail_and_exhaustion) (name='positive5')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/8bbdd2552a7d/pret-before/test_painting_topic_custody_20261221.py", line 47, in test_positive_delivered_detail_and_exhaustion
+    self.assertIn(a["reply"],CARD.opening)
+AssertionError: 'Which part do you want my opinion on?' not found in ('I can draw what I wish a man to understand. That is not quite the same as being an artist.', "I enjoy a good painting. I don't particularly enjoy being told what I ought to see in it.", 'Watercolour is an unforgiving business. One has rather less opportunity to conceal a mistake than in oils.')
+
+======================================================================
+FAIL: test_positive_delivered_detail_and_exhaustion (test_painting_topic_custody_20261221.TopicCustodyTests.test_positive_delivered_detail_and_exhaustion) (name='positive6')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/8bbdd2552a7d/pret-before/test_painting_topic_custody_20261221.py", line 47, in test_positive_delivered_detail_and_exhaustion
+    self.assertIn(a["reply"],CARD.opening)
+AssertionError: 'Which part do you want my opinion on?' not found in ('I can draw what I wish a man to understand. That is not quite the same as being an artist.', "I enjoy a good painting. I don't particularly enjoy being told what I ought to see in it.", 'Watercolour is an unforgiving business. One has rather less opportunity to conceal a mistake than in oils.')
+
+======================================================================
+FAIL: test_release_switch_and_other_visitor (test_painting_topic_custody_20261221.TopicCustodyTests.test_release_switch_and_other_visitor) (name='switch')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/8bbdd2552a7d/pret-before/test_painting_topic_custody_20261221.py", line 69, in test_release_switch_and_other_visitor
+    self.assertIn(rows[-3]["reply"],CARD.opening)
+AssertionError: 'Which part do you want my opinion on?' not found in ('I can draw what I wish a man to understand. That is not quite the same as being an artist.', "I enjoy a good painting. I don't particularly enjoy being told what I ought to see in it.", 'Watercolour is an unforgiving business. One has rather less opportunity to conceal a mistake than in oils.')
+
+----------------------------------------------------------------------
+Ran 3 tests in 1.060s
+
+FAILED (failures=6)

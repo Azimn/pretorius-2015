@@ -618,7 +618,8 @@
     "gate": 0,
     "events": [],
     "patterns": [
-      "do you (?:paint|draw|like painting)",
+      "do you (?:paint|draw|(?:like|enjoy) (?:painting|drawing)|like to (?:paint|draw)|take pleasure in (?:painting|drawing))",
+      "are you fond of (?:painting|drawing)",
       "what do you think of (?:painting|watercolou?r)",
       "can you draw"
     ],
