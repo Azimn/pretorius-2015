@@ -1,13 +1,171 @@
 [
-  {"kind":"story","key":"gardening","index":1,"family":"preference","slots":{"subject":["gardening","keeping a bit of garden","keeping a garden","tending a garden","working in the garden","a garden"]}},
-  {"kind":"story","key":"music","index":0,"family":"endurance","slots":{"subject":["mendelssohn"]}},
-  {"kind":"story","key":"flowers","index":0,"family":"choice","slots":{"subject":["violets"],"alternative":["roses","showy roses","the great showy roses","the showy roses"]}},
-  {"kind":"graph","key":"teacher_rival","intro":true,"family":"former_pupil","slots":{"subject":["henry","frankenstein","henry frankenstein"]}},
-  {"kind":"film","key":"henry_technical_equal","index":0,"family":"technical_comparison","slots":{"subject":["henry","frankenstein","henry frankenstein"]}},
-  {"kind":"opinion","key":"science in a novel","family":"fiction_standard","slots":{"subject":["novelist","writer","author"]}},
-  {"kind":"story","key":"dickens","index":1,"family":"literary_judgment","slots":{"subject":["dickens","charles dickens"]}},
-  {"kind":"story","key":"music_box","index":0,"last_sentence":true,"family":"repetition","slots":{"subject":["a dull tune","a music box","the tune","the melody"],"alternative":["the same good tune over and over","the same tune over and over","a repeated tune","a good tune played repeatedly"]}},
-  {"kind":"story","key":"pupils","index":0,"family":"teaching_interest","slots":{"subject":["students","pupils","apprentices"]}},
-  {"kind":"graph","key":"wrong_curve","family":"beautiful_result","slots":{"subject":["a result","a chart","a curve","a finding","an elegant result","a pretty chart"]}},
-  {"kind":"story","key":"weather","index":1,"family":"preference","slots":{"subject":["rain","rainy weather"]}}
+  {
+    "kind": "story",
+    "key": "gardening",
+    "index": 1,
+    "family": "preference",
+    "slots": {
+      "subject": [
+        "gardening",
+        "keeping a bit of garden",
+        "keeping a garden",
+        "tending a garden",
+        "working in the garden",
+        "a garden"
+      ]
+    }
+  },
+  {
+    "kind": "story",
+    "key": "music",
+    "index": 0,
+    "family": "endurance",
+    "slots": {
+      "subject": [
+        "mendelssohn"
+      ]
+    }
+  },
+  {
+    "kind": "story",
+    "key": "flowers",
+    "index": 0,
+    "family": "choice",
+    "slots": {
+      "subject": [
+        "violets"
+      ],
+      "alternative": [
+        "roses",
+        "showy roses",
+        "the great showy roses",
+        "the showy roses"
+      ]
+    }
+  },
+  {
+    "kind": "graph",
+    "key": "teacher_rival",
+    "intro": true,
+    "family": "former_pupil",
+    "slots": {
+      "subject": [
+        "henry",
+        "frankenstein",
+        "henry frankenstein"
+      ]
+    }
+  },
+  {
+    "kind": "film",
+    "key": "henry_technical_equal",
+    "index": 0,
+    "family": "technical_comparison",
+    "slots": {
+      "subject": [
+        "henry",
+        "frankenstein",
+        "henry frankenstein"
+      ]
+    }
+  },
+  {
+    "kind": "opinion",
+    "key": "science in a novel",
+    "family": "fiction_standard",
+    "slots": {
+      "subject": [
+        "novelist",
+        "writer",
+        "author"
+      ]
+    }
+  },
+  {
+    "kind": "story",
+    "key": "dickens",
+    "index": 1,
+    "family": "literary_judgment",
+    "slots": {
+      "subject": [
+        "dickens",
+        "charles dickens"
+      ]
+    }
+  },
+  {
+    "kind": "story",
+    "key": "music_box",
+    "index": 0,
+    "last_sentence": true,
+    "family": "repetition",
+    "slots": {
+      "subject": [
+        "a dull tune",
+        "a music box",
+        "the tune",
+        "the melody"
+      ],
+      "alternative": [
+        "the same good tune over and over",
+        "the same tune over and over",
+        "a repeated tune",
+        "a good tune played repeatedly"
+      ]
+    }
+  },
+  {
+    "kind": "story",
+    "key": "pupils",
+    "index": 0,
+    "family": "teaching_interest",
+    "slots": {
+      "subject": [
+        "students",
+        "pupils",
+        "apprentices"
+      ]
+    }
+  },
+  {
+    "kind": "graph",
+    "key": "wrong_curve",
+    "family": "beautiful_result",
+    "slots": {
+      "subject": [
+        "a result",
+        "a chart",
+        "a curve",
+        "a finding",
+        "an elegant result",
+        "a pretty chart"
+      ]
+    }
+  },
+  {
+    "kind": "story",
+    "key": "weather",
+    "index": 1,
+    "family": "preference",
+    "slots": {
+      "subject": [
+        "rain",
+        "rainy weather"
+      ]
+    }
+  },
+  {
+    "kind": "story",
+    "key": "painting",
+    "index": 1,
+    "family": "preference",
+    "slots": {
+      "subject": [
+        "painting",
+        "paintings",
+        "watercolour",
+        "watercolor"
+      ]
+    }
+  }
 ]
