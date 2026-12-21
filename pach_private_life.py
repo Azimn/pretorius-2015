@@ -261,8 +261,18 @@ STORIES = frozenset(["theodor","julian","love","orientation","needlework","glass
 HEARD = re.compile(r"(?:you(?:'ve| have) told me (?:that|this|that story|this story)(?: before| already)?|i(?:'ve| have) heard (?:that|this|that story|this story)(?: before)?|you already told me(?: that| this)?|not that story again)", re.I)
 AGAIN = re.compile(r"(?:tell (?:me )?(?:that|the|this) story again|tell me again|do tell it again|i(?:'d| would) like to hear it again)", re.I)
 STORY_REQUEST = re.compile(r"(?:tell me (?:a|an|one of your) (?:story|anecdote|stories)|tell me (?:something that happened to you|about your past)|do you have (?:a|any) (?:story|anecdote|stories))", re.I)
+_MOVE_ROWS = json.loads((ROOT / "authored" / "contextual_moves.json").read_text(encoding="utf-8"))
 MOVES = tuple((r["id"], r["topic"], r["act"], re.compile(r["pattern"], re.I), r["reply"])
-              for r in json.loads((ROOT / "authored" / "contextual_moves.json").read_text(encoding="utf-8")))
+              for r in _MOVE_ROWS)
+MOVE_AFTER = {r["id"]: r["after"] for r in _MOVE_ROWS if "after" in r}
+for row in _MOVE_ROWS:
+    source = BANK[row["topic"]]
+    if "after" in row and row["after"] not in source.opening + source.detail:
+        raise ValueError("Unknown preceding line for " + row["id"])
+
+ART_PREFERENCE = re.compile(
+    r"(?:do you (?:like|enjoy|take pleasure in)|are you fond of) (painting|drawing)"
+    r"|do you like to (paint|draw)", re.I)
 DIRECT = re.compile(r"^(?:what(?:'s| is) your |what is your |what's your )", re.I)
 
 def match(body):
@@ -417,7 +427,17 @@ class PrivateLifeVisit(OpinionBankVisit):
         # Local rejoinders are contingent on what he actually said, and lose
         # precedence to explicit new subjects. They cannot bypass intimacy.
         if previous and not card and previous.id not in self._blocked and self.trust >= previous.gate:
+            spoken = self.history[-1][1] if self.history else None
+            if (previous.id == "painting" and spoken == previous.detail[0]
+                    and raw.endswith("?") and re.fullmatch(
+                        r"what went wrong|what about the rest|how did the rest turn out", body, re.I)
+                    and previous.detail[1] not in {r for _, r in self.history[-8:]}):
+                return self._speak_private(raw, previous, "detail", previous.detail[1], start, 2)
             for ident, topic, act, pattern, line in MOVES:
+                if ident in MOVE_AFTER and (spoken != MOVE_AFTER[ident] or not raw.endswith("?")):
+                    continue
+                if ident in {"art_shared", "art_medium"} and raw.endswith("?"):
+                    continue
                 if topic == previous.id and ident not in self._move_used and pattern.fullmatch(body):
                     # Person-specific question requires a relevant elaboration.
                     if act == "question" and depth == 0:
@@ -499,6 +519,14 @@ class PrivateLifeVisit(OpinionBankVisit):
                 layer, pool = "guarded", card.opening
         else:
             layer, pool = "opening", card.opening
+            if card.id == "painting":
+                preference = ART_PREFERENCE.fullmatch(body) if raw.endswith("?") else None
+                if preference:
+                    subject = preference[1] or preference[2]
+                    chosen = 3 if subject.lower().startswith("paint") else 4
+                    pool = (card.opening[chosen],)
+                else:
+                    pool = card.opening[:3]
         # An association opens a conversational door; it never jumps straight
         # to a confession. Subsequent interest and trust determine depth.
         if associated and card.gate >= 3:

@@ -155,7 +155,17 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
             return reply, trace
         reply, trace = super().turn(text)
         if self.no_questions and "?" in reply and self.history and self.history[-1] == (raw,reply):
-            reply = "I am afraid I have not quite understood you." if trace.get("route") == "repair" else "Very well. I shall not press you."
+            # Keep a complete public answer when only the final invitation asks a question.
+            lead, separator, invitation = reply.rpartition(". ")
+            keep = (trace.get("route") == "conversation_access" and separator and lead
+                    and "?" not in lead and invitation.endswith("?")
+                    and invitation.count("?") == 1 and not trace.get("unhandled")
+                    and not trace.get("reaction_partial"))
+            if keep:
+                reply = lead + "."
+            else:
+                reply = ("I am afraid I have not quite understood you." if trace.get("route") == "repair"
+                         else "Very well. I shall not press you.")
             self.history[-1] = (raw, reply)
             self.graphs.clear(True)
             self.public_thread = self.grounding_focus = self.grounding_card = None
@@ -163,7 +173,9 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
             self.bank_topic = self._initiative_focus = self._social_focus = None
             self.initiative.clear()
             self.archive_recall.clear()
-            trace.update(question_suppressed=True,covered=[],unhandled=list(range(len(clauses(raw)))))
+            trace.update(question_suppressed=True)
+            if not keep:
+                trace.update(covered=[], unhandled=list(range(len(clauses(raw)))))
         return reply, trace
 
     def _general_rejoinder_eligible(self, raw):
