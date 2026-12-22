@@ -34,4 +34,7 @@ class Expression:
                     speech=speech, route=trace.get("route"),
                     edge=trace.get("reachability_edge"),
                     entry=trace.get("reachable_entry"),
-                    blocked=trace.get("blocked_contextual"))
+                    blocked=trace.get("blocked_contextual"),
+                    calls=trace.get("calls"),
+                    retrieved=trace.get("retrieved"),
+                    recorded=trace.get("recorded"))

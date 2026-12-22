@@ -41,3 +41,19 @@ Publication-gate validation, 2026-12-21: the previous verified remote commit
 exercised participant isolation, valid delivery, foreign/stale receipts,
 malformed request recovery and explicit close through the actual transport.
 Local unittest discovery: 690 passed in 8.990 seconds.
+
+## Runtime evidence exposed to the host
+
+Version 1 turn results include additive fields: calls (actual runtime
+model-call count), retrieved (actual selected retrieval identifiers), and
+recorded (the engine's recorded-memory identifier or null). These are
+forwarded from the selected runtime trace. They are not inferred from the
+speech. The host may use them for diagnostics, not as proof of conversational
+quality or authorization. The process regression checks separate play and
+novel references with zero calls and distinct retrieved IDs.
+
+Scripted interleaving replay in expression_transport_replay.jsonl records
+six actual generated replies with receipt tokens removed. The final unrelated
+theatre reference receives clarification instead of a named-work rejoinder.
+Both baseline and candidate full suites passed 690 tests locally. This is
+development evidence, not fresh human validation or native MINIMUS execution.
