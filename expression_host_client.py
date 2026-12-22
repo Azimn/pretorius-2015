@@ -11,15 +11,20 @@ class ExpressionClient:
         self.exchange = exchange
         self.deliver = deliver
         self.receipts = {}
+        self.uncertain = set()
 
     def close(self, participant):
         self.receipts.pop(participant, None)
+        self.uncertain.add(participant)
         result = self.exchange(dict(op="close", participant=participant))
         if not (result.get("ok") is True and result.get("closed") is True
                 and result.get("participant") == participant):
             raise RuntimeError("closure not confirmed")
+        self.uncertain.discard(participant)
 
     def turn(self, participant, text):
+        if participant in self.uncertain:
+            self.close(participant)
         request = dict(op="turn", participant=participant, text=text)
         if participant in self.receipts:
             request["previous"] = self.receipts[participant]
