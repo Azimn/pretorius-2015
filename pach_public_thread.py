@@ -99,6 +99,12 @@ def scene_edge(key, node, edge, act):
 
 
 GARDEN_EXPLANATION = scene_edge(GARDEN, "repair", "further_clarification", "thread_explanation")
+GARDEN_EVIDENCE = scene_edge(GARDEN, "repair_deep", "understood", "thread_observed_evidence")
+GARDEN_EVIDENCE_QUESTION = re.compile(
+    r"what changed your mind|what made you (?:change your mind|reconsider|rethink it|rethink that)|"
+    r"why did you (?:change your mind|reconsider)|what evidence changed your mind|"
+    r"what convinced you that your theory was wrong")
+GARDEN_RESTATEMENT = "The roots, not the leaves. Clara had the better observation."
 GARDEN_PLANT = scene_edge(GARDEN, "root", "misunderstand", "thread_plant")
 # The authored answer begins with "No" when rebutting a misconception.
 GARDEN_LOSS = replace(GARDEN_PLANT, act="thread_loss")
@@ -129,7 +135,27 @@ FOLLOWUPS = {
     ),
     "credit": ((CREDIT, HENRY_EXPLANATION),),
     "cause": ((CHANGE_OF_MIND, GARDEN_EXPLANATION),),
+    "observed_cause": ((GARDEN_EVIDENCE_QUESTION, GARDEN_EVIDENCE),),
 }
+
+
+def repeat_terminal_evidence(raw, prior, spoken, prior_turn, active, closed, withheld, blocked):
+    """Restate already-delivered evidence once without reopening the scene.
+
+    Only the same visit's immediately preceding terminal delivery qualifies.
+    This is an authored paraphrase of the two existing public garden edges,
+    not a new experience or a reason to leave a graph active.
+    """
+    if (not prior or active is not None or GARDEN not in closed or GARDEN in withheld
+            or GRAPHS[GARDEN]["topic"] in blocked
+            or spoken != (GARDEN, prior_turn, GARDEN_EVIDENCE.act, "closed", GARDEN_EVIDENCE.speech)
+            or prior[1] != GARDEN_EVIDENCE.speech):
+        return None
+    for question in (prior[0], raw):
+        if (not eligible(question) or released(question) or not question.rstrip().endswith("?")
+                or not GARDEN_EVIDENCE_QUESTION.fullmatch(body(question))):
+            return None
+    return GARDEN_RESTATEMENT
 
 
 def observe_scene(speech, trace, blocked):
@@ -148,12 +174,16 @@ def observe_scene(speech, trace, blocked):
             for name, target in BARE_NAMES.items():
                 if target != key and speech == NAMED_CLARIFICATIONS[target]:
                     return Thread("scene", key, frozenset(), speech, node=node, referent=name, invited="confirm_subject")
+        # Reuse the exact authored graph edge as well as the public-thread alias.
+        # Both require the actual source trace and delivered wording above.
+        if key == GARDEN and node == GARDEN_EXPLANATION.node and speech == GARDEN_EXPLANATION.speech and act == "further_clarification":
+            return Thread("scene", key, frozenset(), speech, node=node, referent="explanation", invited="observed_cause")
         for move, referent in ((GARDEN_EXPLANATION, "explanation"), (GARDEN_PLANT, "plant"),
                                (GARDEN_LOSS, "plant"), (GARDEN_LESSON, "lesson"),
                                (HENRY_FAILURE, "henry"), (HENRY_ADMISSION, "henry"),
                                (HENRY_EXPLANATION, "henry")):
             if key == move.graph and (node, act, speech) == (move.node, move.act, move.speech):
-                invitation = {HENRY_FAILURE: "credit", GARDEN_LOSS: "cause", GARDEN_PLANT: "cause"}.get(move)
+                invitation = {HENRY_FAILURE: "credit", GARDEN_LOSS: "cause", GARDEN_PLANT: "cause", GARDEN_EXPLANATION: "observed_cause"}.get(move)
                 return Thread("scene", key, frozenset(), speech, node=node, referent=referent, invited=invitation)
     return None
 

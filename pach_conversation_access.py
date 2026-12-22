@@ -96,11 +96,13 @@ from pach_everyday_packets import build, PREVIOUS
 from pach_social_continuations import continuation as social_continuation
 from pach_reviewed_packets import packet_reply
 from pach_turn_followthrough import reading_reply, taste_reply, independent_moves
+from delivered_edges import EDGES, capture, reachable
 
 EXTRA_OPEN, EXTRA_FOLLOW = build(rule)
 COMPANY_CLARIFY = FOLLOW[-1]
 OPEN += EXTRA_OPEN
 FOLLOW += EXTRA_FOLLOW
+_RULES_BY_KEY = {r[0]: r for r in OPEN + FOLLOW}
 
 # Explicit statements carry their own referent even when a previous
 # authored answer did not preserve the corresponding topic.
@@ -208,10 +210,16 @@ class ConversationAccessMixin:
         self.access_focus = None
         self.access_repairs = 0
         self.access_public_topics = []
+        self._access_edge_receipt = None
 
     def turn(self, text):
         raw = text.strip()
         old = self.access_focus
+        # Consume before entering a lower layer. Outer routes which emit a
+        # different final turn also invalidate the receipt by exact history.
+        delivered, self._access_edge_receipt = self._access_edge_receipt, None
+        edge_status = {key: reachable(key, delivered, self.visitor, self.history)
+                       for key in EDGES}
         previous_reply = self.history[-1][1] if self.history else ""
         previous_input = self.history[-1][0] if self.history else ""
         reply, trace = super().turn(text)
@@ -285,6 +293,9 @@ class ConversationAccessMixin:
             return reply, trace
         recent = {spoken for _, spoken in self.history[-7:-1]}
         hit = choose(raw, old, recent)
+        excluded = None
+        if hit and hit[0] in EDGES and not edge_status[hit[0]]:
+            excluded, hit = (hit[0] if answer_licensed(hit[0], raw, previous_reply) else None), None
         # A preference question can follow an explicit offer of tea even
         # if the response did not accept it or repeat the subject.
         if hit is None and re.fullmatch(r"do you take (?:milk|sugar)(?: in it)?", normal(raw)):
@@ -368,8 +379,23 @@ class ConversationAccessMixin:
             self.history[-1] = (raw, line)
             trace.update(route="conversation_access", reason="bounded ordinary-language access",
                          retrieved=["access:" + key], superseded_route="repair")
+            self._access_edge_receipt = capture(key, self.visitor, self.history, raw, line,
+                                                trace, _RULES_BY_KEY, normal)
+            if key in EDGES and edge_status[key]:
+                trace["reachability_edge"] = [delivered.key, key]
             return line, trace
         self.access_repairs += 1
+        # Specific honest repair, still not a successfully answered question.
+        # Only when an ordinary contextual hit was otherwise selected but
+        # its exact predecessor was unlicensed. Other legitimate routes win.
+        if excluded and not inspect_identity(raw) and not _QUOTED.search(raw):
+            line = EDGES[excluded].clarification
+            if line not in recent:
+                self.history[-1] = (raw, line)
+                trace.update(reason="contextual repertoire entry is not reachable",
+                             repair_strategy="unreachable_referent",
+                             blocked_contextual=excluded)
+                return line, trace
         # An unresolved explicit question is not consent to change subjects.
         # Keep the repair honest and avoid assuming who initiated the visit.
         # This is a repair, not an answer or a successful conversational act.

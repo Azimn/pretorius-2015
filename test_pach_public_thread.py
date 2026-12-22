@@ -317,3 +317,52 @@ class LastTurnSceneTests(unittest.TestCase):
         self.garden()
         self.turn("No, I meant Henry.", "thread_clarification")
         self.turn("Did it die?")
+
+class GardenEvidenceTerminalTests(unittest.TestCase):
+    OPEN = "You should be an excellent gardener."
+    EVIDENCE = "The stone and the roots were there to be examined. Clara did so."
+
+    def visit(self, pre):
+        v = RecollectionVisit(Individual(), "visitor")
+        for raw in pre:
+            v.turn(raw)
+        return v
+
+    def test_adjacent_exact_evidence_reuse_and_closure(self):
+        for prefix, q in (
+            ([self.OPEN, "What became of the plant?", "Actually, I meant the explanation."], "What made you change your mind?"),
+            ([self.OPEN, "What happened to it?", "Your theory."], "Why did you reconsider?"),
+            ([self.OPEN, "You killed her plant.", "I still don't understand."], "What evidence changed your mind?"),
+            ([self.OPEN, "What changed your mind?"], "What convinced you that your theory was wrong?"),
+        ):
+            with self.subTest(q=q):
+                v = self.visit(prefix)
+                reply, tr = v.turn(q)
+                self.assertEqual(self.EVIDENCE, reply)
+                self.assertEqual("thread_observed_evidence", tr["thread_act"])
+                self.assertEqual("closed", tr["graph_node"])
+                self.assertEqual((q, reply), v.history[-1])
+                self.assertEqual(0, tr["calls"])
+                self.assertIsNone(v.graphs.active)
+                self.assertIn(GARDEN, v.graphs.closed)
+                self.assertFalse(any(b.graph == GARDEN for b in v.graphs.suspended))
+                self.assertNotEqual(self.EVIDENCE, v.turn(q)[0])
+
+    def test_wrong_context_and_speaker_rejected(self):
+        for ending in ('"What made you change your mind?"', "What made you change your mind? Where is Paris?",
+                       "What made Henry change his mind?", "What evidence convinced Clara?"):
+            v = self.visit([self.OPEN, "Why did you change your mind?"])
+            self.assertNotEqual(self.EVIDENCE, v.turn(ending)[0])
+        v = self.visit([self.OPEN, "Why did you change your mind?"])
+        other = RecollectionVisit(v.individual if hasattr(v,"individual") else Individual(), "different visitor")
+        self.assertNotEqual(self.EVIDENCE, other.turn("What made you change your mind?")[0])
+        v.turn("Never mind.")
+        self.assertNotEqual(self.EVIDENCE, v.turn("What made you change your mind?")[0])
+
+    def test_mode_off_and_wrong_prior_delivery(self):
+        v = self.visit([self.OPEN, "Why did you change your mind?"])
+        old = v.public_thread
+        self.assertIsNone(propose_scene("What made you change your mind?", "Not the actual explanation.", old,
+                                       (GARDEN, "repair_deep"), set(), set()))
+        v.public_thread_continuity = False
+        self.assertNotEqual(self.EVIDENCE, v.turn("What made you change your mind?")[0])

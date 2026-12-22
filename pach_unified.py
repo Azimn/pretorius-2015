@@ -102,7 +102,8 @@ from pach_donor_access import propose as donor_propose
 from pach_quality import propose as quality_propose, existing_key as quality_existing, reciprocal as quality_reciprocal
 from pach_response_selection import choose_public
 from pach_public_thread import (observe as observe_thread, propose as propose_thread, propose_scene,
-                                eligible as thread_eligible, released as thread_released)
+                                eligible as thread_eligible, released as thread_released,
+                                repeat_terminal_evidence)
 from pach_conversation_graphs import GRAPHS
 from pach_sensory_inquiry import SensoryInquiryMixin
 from pach_semantic_topics import recognize as recognize_topic, discussion as semantic_discussion
@@ -193,7 +194,8 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
         if not self.public_thread_continuity:
             return self._turn_native(text)
         raw=text.strip()
-        previous=self.history[-1][1] if self.history else ""
+        prior=self.history[-1] if self.history else None
+        previous=prior[1] if prior else ""
         old=self.public_thread
         old_graph, old_spoken = self.graphs.active, self.graphs.last_spoken
         reply,trace=self._turn_native(text)
@@ -208,6 +210,25 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
                          thread_referent=focus.referent, thread_invited=focus.invited)
         if trace.get("route")!="repair":
             return reply,trace
+        # Completion is not an active thread. Only an immediately repeated
+        # question about the exact terminal public evidence can get a single
+        # restatement. Native routes and visitor boundaries retain precedence.
+        terminal = None
+        if not self.no_questions and self.graphs.active is None:
+            terminal = repeat_terminal_evidence(raw, prior, old_spoken, len(self.history)-1,
+                                                old_graph, self.graphs.closed,
+                                                self.graphs.withheld, blocked)
+        if terminal:
+            self.history[-1] = (raw, terminal)
+            self.graphs.last_spoken = None
+            self.access_repairs = 0
+            self.access_focus = self.grounding_focus = self.grounding_card = None
+            trace.update(route="public_thread", superseded_route="repair",
+                         thread_key="garden_correction", thread_act="terminal_restatement",
+                         retrieved=["graph:garden_correction:thread_observed_evidence"],
+                         reason="restated actual terminal evidence without reopening",
+                         covered=[0], unhandled=[])
+            return terminal,trace
         recent={s for _,s in self.history[-8:-1]}
         # Resolve the explicitly invited referent, without inferring the
         # answer to an independent second clause or inventing a premise.

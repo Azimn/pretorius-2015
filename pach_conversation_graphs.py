@@ -348,6 +348,8 @@ class ConversationGraphs:
                 # don't bookmark the one the visitor was trying to leave.
                 self.suspended = [b for b in self.suspended if b.graph != move.graph]
                 self.active = (move.graph, move.node)
+                if move.node == "closed":
+                    self.close()
                 g = GRAPHS[move.graph]
                 reply, trace = self.emit(v,raw,g,move.act,move.speech,start,move.node)
                 trace.update(thread_act=move.act, thread_key=move.graph)
