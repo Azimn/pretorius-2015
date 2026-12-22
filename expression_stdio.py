@@ -9,7 +9,8 @@ def dispatch(host, request):
     if not isinstance(request, dict):
         raise ValueError("request must be an object")
     participant = request.get("participant")
-    if not isinstance(participant, str) or not participant.strip():
+    if (not isinstance(participant, str) or not participant.strip()
+            or participant.strip() != participant or len(participant) > 128):
         raise ValueError("invalid participant")
     op = request.get("op")
     if op == "close":
