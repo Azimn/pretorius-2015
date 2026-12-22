@@ -23,3 +23,21 @@ OK
 expression_replay.jsonl records synthetic runtime turns with receipts omitted.
 Reviewed edges cover science failure, good news, theatre and books.
 Other entries retain the underlying topic policies.
+
+## Process transport
+
+Run `python expression_stdio.py` in the repository checkout. Send one
+JSON object per line and read one JSON result per line. For a new session,
+send {"op":"turn","participant":"example","text":"Hello"}.
+For another turn, include the exact preceding receipt as "previous".
+To end a session, send {"op":"close","participant":"example"}.
+Invalid input or a mismatched receipt yields {"ok":false,"error":"invalid_request"}.
+This is a trusted local transport; participant IDs are supplied by the host.
+There is no native C99 client, durable queue, authentication or rollback.
+An unexpected internal runtime failure terminates the process.
+
+Publication-gate validation, 2026-12-21: the previous verified remote commit
+9ca4bbad4d8d9e36e883790fdd2f4bd891429eb4 was fetched. A subprocess regression
+exercised participant isolation, valid delivery, foreign/stale receipts,
+malformed request recovery and explicit close through the actual transport.
+Local unittest discovery: 690 passed in 8.990 seconds.
