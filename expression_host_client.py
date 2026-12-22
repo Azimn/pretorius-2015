@@ -23,10 +23,10 @@ class ExpressionClient:
         request = dict(op="turn", participant=participant, text=text)
         if participant in self.receipts:
             request["previous"] = self.receipts[participant]
-        result = self.exchange(request)
-        if result.get("ok") is not True:
-            raise RuntimeError("turn rejected")
         try:
+            result = self.exchange(request)
+            if result.get("ok") is not True:
+                raise RuntimeError("turn rejected")
             if (result.get("participant") != participant
                     or result.get("version") != 1
                     or not isinstance(result.get("speech"), str)
@@ -35,7 +35,12 @@ class ExpressionClient:
                 raise RuntimeError("invalid turn response")
             self.deliver(participant, result["speech"])
         except Exception:
-            self.close(participant)
+            try:
+                self.close(participant)
+            except Exception:
+                # Preserve the original failure; remote closure is uncertain.
+                # The host must reconnect or explicitly close before retrying.
+                pass
             raise
         self.receipts[participant] = result["receipt"]
         return result
