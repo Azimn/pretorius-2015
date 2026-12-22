@@ -1,0 +1,41 @@
+"""Host-side receipt ownership for the existing JSON-lines Expression seam.
+
+The exchange callback sends one request and returns its decoded response.
+Delivery must succeed before the receipt becomes eligible for reuse.
+No authentication, persistence or rollback is implied.
+"""
+
+
+class ExpressionClient:
+    def __init__(self, exchange, deliver):
+        self.exchange = exchange
+        self.deliver = deliver
+        self.receipts = {}
+
+    def close(self, participant):
+        self.receipts.pop(participant, None)
+        result = self.exchange(dict(op="close", participant=participant))
+        if not (result.get("ok") is True and result.get("closed") is True
+                and result.get("participant") == participant):
+            raise RuntimeError("closure not confirmed")
+
+    def turn(self, participant, text):
+        request = dict(op="turn", participant=participant, text=text)
+        if participant in self.receipts:
+            request["previous"] = self.receipts[participant]
+        result = self.exchange(request)
+        if result.get("ok") is not True:
+            raise RuntimeError("turn rejected")
+        try:
+            if (result.get("participant") != participant
+                    or result.get("version") != 1
+                    or not isinstance(result.get("speech"), str)
+                    or not isinstance(result.get("receipt"), str)
+                    or not result["receipt"]):
+                raise RuntimeError("invalid turn response")
+            self.deliver(participant, result["speech"])
+        except Exception:
+            self.close(participant)
+            raise
+        self.receipts[participant] = result["receipt"]
+        return result
