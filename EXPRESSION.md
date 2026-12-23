@@ -67,3 +67,7 @@ and a boolean masquerading as version 1 now fail before delivery and
 leave the other participant's receipt intact. Run python -m unittest
 discover at repository root. All 698 tests passed locally after repair.
 This checks immediate replay only. It does not authenticate the transport.
+
+## Duplicate-field rejection
+
+JSON objects with repeated keys are rejected before dispatch, including ambiguous participant and previous receipt fields. The new subprocess regression exercises valid contextual follow-through for two participants and unrelated clarification after malformed requests. Direct clone failed with DNS resolution error in this run. Full runtime execution is pending; no new dialogue quality result is claimed.

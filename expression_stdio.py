@@ -23,11 +23,20 @@ def dispatch(host, request):
     return host.turn(participant, request.get("text"), request.get("previous"))
 
 
+def unique_object(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError("duplicate JSON field")
+        result[key] = value
+    return result
+
+
 def serve(source, sink):
     host = Expression()
     for line in source:
         try:
-            request = json.loads(line)
+            request = json.loads(line, object_pairs_hook=unique_object)
             reply = {"ok": True, **dispatch(host, request)}
         except (ValueError, TypeError):
             reply = {"ok": False, "error": "invalid_request"}
