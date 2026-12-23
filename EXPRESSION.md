@@ -57,3 +57,13 @@ six actual generated replies with receipt tokens removed. The final unrelated
 theatre reference receives clarification instead of a named-work rejoinder.
 Both baseline and candidate full suites passed 690 tests locally. This is
 development evidence, not fresh human validation or native MINIMUS execution.
+
+## Host delivery validation, December 23
+
+The cumulative host client through 3854878 passed all eight existing
+test_expression modules' test cases locally. The new regression reproduced
+three failures before repair. A repeated previous receipt, blank speech
+and a boolean masquerading as version 1 now fail before delivery and
+leave the other participant's receipt intact. Run python -m unittest
+discover at repository root. All 698 tests passed locally after repair.
+This checks immediate replay only. It does not authenticate the transport.

@@ -34,8 +34,11 @@ class ExpressionClient:
             if result.get("ok") is not True:
                 raise RuntimeError("turn rejected")
             if (result.get("participant") != participant
+                    or type(result.get("version")) is not int
                     or result.get("version") != 1
                     or not isinstance(result.get("speech"), str)
+                    or not result["speech"].strip()
+                    or result.get("receipt") == request.get("previous")
                     or not isinstance(result.get("receipt"), str)
                     or not result["receipt"]):
                 raise RuntimeError("invalid turn response")
