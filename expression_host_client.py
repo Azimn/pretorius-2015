@@ -2,6 +2,7 @@
 
 The exchange callback sends one request and returns its decoded response.
 Delivery must succeed before the receipt becomes eligible for reuse.
+An explicit False rejects delivery; None remains compatible with legacy sinks.
 No authentication, persistence or rollback is implied.
 """
 
@@ -38,7 +39,8 @@ class ExpressionClient:
                     or not isinstance(result.get("receipt"), str)
                     or not result["receipt"]):
                 raise RuntimeError("invalid turn response")
-            self.deliver(participant, result["speech"])
+            if self.deliver(participant, result["speech"]) is False:
+                raise RuntimeError("speech delivery rejected")
         except Exception:
             try:
                 self.close(participant)
