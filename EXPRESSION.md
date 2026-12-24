@@ -71,3 +71,7 @@ This checks immediate replay only. It does not authenticate the transport.
 ## Duplicate-field rejection
 
 JSON objects with repeated keys are rejected before dispatch, including ambiguous participant and previous receipt fields. The new subprocess regression exercises valid contextual follow-through for two participants and unrelated clarification after malformed requests. Direct clone failed with DNS resolution error in this run. Full runtime execution is pending; no new dialogue quality result is claimed.
+
+## Receipt ownership recovery reconciliation, December 24
+
+Base 6c89344837846dfe748e2523ad362c2f0d1ae55e; recovery 19b8cbd26b3d9941aa5760ce96239cd0186ea457. Direct clone failed (could not resolve github.com, exit 128). Materialized the two standard-library modules in scratch and verified Git blob hashes against connector results. With recovery tests against the base client, unittest discovery ran two tests with one failing subtest (foreign receipt accepted). With the recovered client, both tests passed. Candidate blobs: 1072f6e33edb4f76ae525dc8a39f39f7e9a8b956 and 1f458861188dca5906951f4dd46c4868f94e982d. This is a callback fixture, not a live dialogue or full suite. Active receipt ownership only; no authentication or historical replay guarantee.
