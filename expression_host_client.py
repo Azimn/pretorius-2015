@@ -38,7 +38,7 @@ class ExpressionClient:
                     or result.get("version") != 1
                     or not isinstance(result.get("speech"), str)
                     or not result["speech"].strip()
-                    or result.get("receipt") == request.get("previous")
+                    or result.get("receipt") in self.receipts.values()
                     or not isinstance(result.get("receipt"), str)
                     or not result["receipt"]):
                 raise RuntimeError("invalid turn response")
