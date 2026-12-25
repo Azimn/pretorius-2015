@@ -24,6 +24,10 @@ def rule(key, topic, pattern, *lines):
     return key, topic, re.compile(pattern), lines
 
 OPEN = (
+    # Name a preference without assuming what is in the pot.
+    rule("cup_offer", "tea", r"(?:(?:shall|may|can) i (?:pour|get|bring|make) you|would you (?:care for|like)) a cup",
+         "Tea, if you have it, thank you.",
+         "A cup of tea would be very welcome."),
     rule("company", "company", r"(?:(?:do|don't) you (?:get|have|receive|see) (?:much|many|any|a lot of) (?:company|visitors|callers|guests)(?: (?:up|round|around) here)?|(?:how often do )?people (?:come to )?visit you(?: (?:very often|often|here))?|how often do you (?:have|receive|see) (?:visitors|guests|callers)|do you (?:live|spend much time) alone)",
          "Not a great deal. Most people who come here want something of me. Are you in the habit of calling upon strangers?",
          "Rather less than one might suppose. I am not altogether sorry about it."),
