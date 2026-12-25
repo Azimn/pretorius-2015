@@ -1,0 +1,178 @@
+{
+  "wilfred": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "But my employer will not replace the worn sorts.",
+    "It is the worn sorts that trouble me.",
+    "I must leave."
+  ],
+  "paraphrase": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "My employer refuses to replace the worn type.",
+    "The worn type is the difficulty."
+  ],
+  "no-employer": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "The worn sorts cannot be replaced.",
+    "It is the worn sorts that trouble me."
+  ],
+  "repeat-report": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "But my employer will not replace the worn sorts.",
+    "But my employer will not replace the worn sorts.",
+    "It is the worn sorts that trouble me."
+  ],
+  "repeat-clar": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "But my employer will not replace the worn sorts.",
+    "It is the worn sorts that trouble me.",
+    "It is the worn sorts that trouble me."
+  ],
+  "clar-absent": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "It is the worn sorts that trouble me."
+  ],
+  "detour-before": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "Good evening.",
+    "But my employer will not replace the worn sorts.",
+    "It is the worn sorts that trouble me."
+  ],
+  "detour-after": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "But my employer will not replace the worn sorts.",
+    "Good evening.",
+    "It is the worn sorts that trouble me."
+  ],
+  "quote": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "\"My employer will not replace the worn sorts.\"",
+    "It is the worn sorts that trouble me."
+  ],
+  "negated": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "My employer does not refuse to replace the worn sorts.",
+    "It is the worn sorts that trouble me."
+  ],
+  "past": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "My employer would not replace the worn sorts last year.",
+    "It is the worn sorts that trouble me."
+  ],
+  "other": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "My brother's employer will not replace the worn sorts.",
+    "It is the worn sorts that trouble me."
+  ],
+  "conditional": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "If my employer will not replace the worn sorts.",
+    "It is the worn sorts that trouble me."
+  ],
+  "question": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "Will my employer replace the worn sorts?",
+    "It is the worn sorts that trouble me."
+  ],
+  "command": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "Tell my employer to replace the worn sorts.",
+    "It is the worn sorts that trouble me."
+  ],
+  "compound": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "But my employer will not replace the worn sorts. I intend to leave.",
+    "It is the worn sorts that trouble me."
+  ],
+  "unrelated": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "My employer will not replace the broken window.",
+    "It is the worn sorts that trouble me."
+  ],
+  "wrong-topic": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "How would you paint it?",
+    "But my employer will not replace the worn sorts.",
+    "It is the worn sorts that trouble me."
+  ],
+  "no-context": [
+    "But my employer will not replace the worn sorts.",
+    "It is the worn sorts that trouble me."
+  ],
+  "wrong-answer": [
+    "I am a printer.",
+    "Reading the proofs.",
+    "Do you read proofs yourself?",
+    "But my employer will not replace the worn sorts.",
+    "It is the worn sorts that trouble me."
+  ],
+  "quoted-clar": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "But my employer will not replace the worn sorts.",
+    "\"It is the worn sorts that trouble me.\""
+  ],
+  "clar-question": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "But my employer will not replace the worn sorts.",
+    "Is it the worn sorts that trouble me?"
+  ],
+  "clar-other": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "But my employer will not replace the worn sorts.",
+    "It is the worn sorts that trouble my brother."
+  ],
+  "clar-negation": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "But my employer will not replace the worn sorts.",
+    "It is not the worn sorts that trouble me."
+  ],
+  "clar-compound": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "But my employer will not replace the worn sorts.",
+    "It is the worn sorts that trouble me. I prefer ink."
+  ]
+}

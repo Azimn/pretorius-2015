@@ -1,0 +1,46 @@
+{
+  "ack": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "But my employer will not replace the worn sorts.",
+    "I see.",
+    "Good evening."
+  ],
+  "ack-repeat": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "But my employer will not replace the worn sorts.",
+    "I understand.",
+    "I understand."
+  ],
+  "ack-detour": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "But my employer will not replace the worn sorts.",
+    "Good evening.",
+    "I see."
+  ],
+  "ack-standalone": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "I see."
+  ],
+  "ack-question": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "But my employer will not replace the worn sorts.",
+    "I see?"
+  ],
+  "ack-quote": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "But my employer will not replace the worn sorts.",
+    "\"I see.\""
+  ]
+}

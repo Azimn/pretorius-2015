@@ -1,0 +1,22 @@
+{
+  "paired_cli_turns": 158,
+  "unchanged_reply_texts": 123,
+  "changes_by_candidate_route": {
+    "material_limitation": 16,
+    "material_clarification": 4,
+    "repair": 13,
+    "material_acknowledgment": 2
+  },
+  "baseline_repairs": 63,
+  "candidate_repairs": 41,
+  "historical_controls": {
+    "total": 1995,
+    "unchanged": 1995,
+    "skipped": [
+      "evaluation/evidence/2026-12-12-referent-probe/probes.json"
+    ],
+    "changes": []
+  },
+  "unit_tests": 313,
+  "custody_mutations_refused": 8
+}
