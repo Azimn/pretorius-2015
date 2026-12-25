@@ -1,0 +1,227 @@
+{
+  "same": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "I'll repeat the trial.",
+    "It moved with me again.",
+    "It stayed where it was when I stepped back."
+  ],
+  "different": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "What should I do differently?",
+    "It moved with me again.",
+    "It went back when I stepped back."
+  ],
+  "forward-variant": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "Shall I try it again?",
+    "It moved when I did again.",
+    "It stayed where it was when I stepped back."
+  ],
+  "forward-only": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "I'll repeat the trial.",
+    "It moved with me again."
+  ],
+  "decline": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "I don't want to repeat the trial.",
+    "It moved with me again.",
+    "It stayed where it was when I stepped back."
+  ],
+  "fresh": [
+    "It moved with me again.",
+    "It stayed where it was when I stepped back."
+  ],
+  "quote": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "I'll repeat the trial.",
+    "Edith said \"It moved with me again.\"",
+    "It stayed where it was when I stepped back."
+  ],
+  "future": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "I'll repeat the trial.",
+    "It will move with me again.",
+    "It stayed where it was when I stepped back."
+  ],
+  "question": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "I'll repeat the trial.",
+    "It moved with me again?",
+    "It stayed where it was when I stepped back."
+  ],
+  "negative": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "I'll repeat the trial.",
+    "It did not move with me again.",
+    "It stayed where it was when I stepped back."
+  ],
+  "wrong-object": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "I'll repeat the trial.",
+    "The chair moved with me again.",
+    "It stayed where it was when I stepped back."
+  ],
+  "compound": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "I'll repeat the trial.",
+    "It moved with me again., and I heard a knock.",
+    "It stayed where it was when I stepped back."
+  ],
+  "return-only": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "I'll repeat the trial.",
+    "It stayed where it was when I stepped back."
+  ],
+  "detour": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "I'll repeat the trial.",
+    "Do you like music?",
+    "It moved with me again.",
+    "It stayed where it was when I stepped back."
+  ],
+  "return-detour": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "I'll repeat the trial.",
+    "It moved with me again.",
+    "Do you like music?",
+    "It stayed where it was when I stepped back."
+  ],
+  "return-quote": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "I'll repeat the trial.",
+    "It moved with me again.",
+    "Edith said \"It stayed where it was when I stepped back.\""
+  ],
+  "return-future": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "I'll repeat the trial.",
+    "It moved with me again.",
+    "It will stay where it is when I step back."
+  ],
+  "return-question": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "I'll repeat the trial.",
+    "It moved with me again.",
+    "It stayed where it was when I stepped back?"
+  ],
+  "return-repeat": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "I'll repeat the trial.",
+    "It moved with me again.",
+    "It stayed where it was when I stepped back.",
+    "It stayed where it was when I stepped back."
+  ],
+  "return-other": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "I'll repeat the trial.",
+    "It moved with me again.",
+    "The chair went back when I stepped back."
+  ],
+  "return-compound": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "I'll repeat the trial.",
+    "It moved with me again.",
+    "It stayed where it was when I stepped back, and I heard a knock."
+  ]
+}
