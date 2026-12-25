@@ -34,6 +34,7 @@ from pach_reciprocal_closure import RECIPROCAL_CLOSURE, ReciprocalClosureVisit
 from pach_reciprocal_objection import RECIPROCAL_OBJECTION, ReciprocalObjectionVisit
 from pach_topic_reentry import TOPIC_REENTRY, TopicReentryVisit
 from pach_trade_motives import TRADE_MOTIVES, TradeMotiveVisit
+from pach_trade_inquiry import TRADE_INQUIRY, TradeInquiryVisit
 from pach_trade_followthrough import TRADE_FOLLOWTHROUGH, TradeFollowthroughVisit
 from pach_trade_reciprocal import TRADE_RECIPROCAL, TradeReciprocalVisit
 from pach_motive_reciprocal import MOTIVE_RECIPROCAL, MotiveReciprocalVisit
@@ -53,7 +54,7 @@ from pach_ordinary_proposal import ORDINARY_PROPOSAL, VOCATIVE, OrdinaryProposal
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE, OFFLINE, ORDINARY, HABITS, OBSERVATION, REFERENCE, INDIVIDUAL, FILM_OPINIONS, OPINIONS500, EVIDENCE_RETURN, ERRAND_RECONSIDER, SENSORY_INQUIRY, SENSORY_FOLLOWTHROUGH, ACOUSTIC_CORRECTION, ORDINARY_PROPOSAL, VOCATIVE, KNOCK_REPORT, KNOCK_NEGATIVE, MOVEMENT_ELLIPSIS, POSITION_LOSS, POSITION_RETURN, REFLECTION_OBJECTION, REFLECTION_RETRIAL, REFLECTION_RETRIAL_RESULT, LABEL_EVIDENCE, QUESTION_RETURN, MISSED_ANSWER, MOTIVATION, ANSWER_FOLLOWTHROUGH, RECIPROCAL_INTEREST, RECIPROCAL_CLOSURE, RECIPROCAL_OBJECTION, OBJECTION_ACKNOWLEDGMENT, TOPIC_REENTRY, MATERIAL_LIMITATION, MOTIVE_RECIPROCAL, TRADE_MOTIVES, TRADE_RECIPROCAL, TRADE_FOLLOWTHROUGH), required=True)
+    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE, OFFLINE, ORDINARY, HABITS, OBSERVATION, REFERENCE, INDIVIDUAL, FILM_OPINIONS, OPINIONS500, EVIDENCE_RETURN, ERRAND_RECONSIDER, SENSORY_INQUIRY, SENSORY_FOLLOWTHROUGH, ACOUSTIC_CORRECTION, ORDINARY_PROPOSAL, VOCATIVE, KNOCK_REPORT, KNOCK_NEGATIVE, MOVEMENT_ELLIPSIS, POSITION_LOSS, POSITION_RETURN, REFLECTION_OBJECTION, REFLECTION_RETRIAL, REFLECTION_RETRIAL_RESULT, LABEL_EVIDENCE, QUESTION_RETURN, MISSED_ANSWER, MOTIVATION, ANSWER_FOLLOWTHROUGH, RECIPROCAL_INTEREST, RECIPROCAL_CLOSURE, RECIPROCAL_OBJECTION, OBJECTION_ACKNOWLEDGMENT, TOPIC_REENTRY, MATERIAL_LIMITATION, MOTIVE_RECIPROCAL, TRADE_MOTIVES, TRADE_RECIPROCAL, TRADE_FOLLOWTHROUGH, TRADE_INQUIRY), required=True)
     parser.add_argument("--model", default="gemma2:2b")
     parser.add_argument("--model-port", type=int, default=11434)
     parser.add_argument("--native-port", type=int, default=1025)
@@ -78,7 +79,8 @@ def main():
                            CharacterVisit if args.mode == CHARACTER_MODE else
                            ContinuityVisit if args.mode == CONTINUITY_MODE else
                            ComposedVisit if args.mode in COMPOSED_MODES else Visit)
-            visit = (TradeFollowthroughVisit(Individual(), visitor) if args.mode == TRADE_FOLLOWTHROUGH else
+            visit = (TradeInquiryVisit(Individual(), visitor) if args.mode == TRADE_INQUIRY else
+                     TradeFollowthroughVisit(Individual(), visitor) if args.mode == TRADE_FOLLOWTHROUGH else
                      TradeReciprocalVisit(Individual(), visitor) if args.mode == TRADE_RECIPROCAL else
                      TradeMotiveVisit(Individual(), visitor) if args.mode == TRADE_MOTIVES else
                      MotiveReciprocalVisit(Individual(), visitor) if args.mode == MOTIVE_RECIPROCAL else
