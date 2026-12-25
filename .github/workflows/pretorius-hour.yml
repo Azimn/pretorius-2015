@@ -1,0 +1,44 @@
+name: Pretorius hourly evidence
+on:
+  schedule:
+    - cron: '14 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [research/hourly-evidence-20261224]
+permissions:
+  contents: read
+concurrency:
+  group: pretorius-hourly-evidence
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          path: control
+      - uses: actions/checkout@v4
+        with:
+          ref: research/topic-switch-regression-20261220-2229
+          fetch-depth: 0
+          persist-credentials: false
+          path: candidate
+      - name: Exercise rotating dialogue and check for recent changes
+        run: python3 control/check_hour.py candidate results
+      - name: Check regression suite even if activity is missing
+        if: always()
+        working-directory: candidate
+        run: |
+          mkdir -p ../results
+          python3 -m unittest discover >../results/tests.log 2>&1 || { tail -40 ../results/tests.log; exit 1; }
+          tail -6 ../results/tests.log
+          grep -Eq '^Ran [1-9][0-9]+ tests?' ../results/tests.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hourly-evidence-${{ github.run_id }}-${{ github.run_attempt }}
+          path: results/
+          retention-days: 14
+          if-no-files-found: error
