@@ -1,0 +1,25 @@
+evaluation/evidence/2026-12-06-film-opinions/probes.json 41 identical
+evaluation/evidence/2026-12-06-pach-observations/probes.json 32 identical
+evaluation/evidence/2026-12-07-evidence-return/probes.json 66 identical
+evaluation/evidence/2026-12-08-sensory-inquiry/probes.json 40 identical
+evaluation/evidence/2026-12-09-sensory-followthrough/probes.json 53 identical
+evaluation/evidence/2026-12-10-acoustic-correction/cases.json 63 identical
+evaluation/evidence/2026-12-11-donor-replay/cases.json 40 identical
+Non-CLI format, excluded: evaluation/evidence/2026-12-12-referent-probe/probes.json
+evaluation/evidence/2026-12-14-ordinary-proposal/probes.json 41 identical
+evaluation/evidence/2026-12-15-vocative-transfer/cases.json 27 identical
+evaluation/evidence/2026-12-16-knock-report/cases.json 24 identical
+evaluation/evidence/2026-12-16-movement-ellipsis/cases.json 55 identical
+evaluation/evidence/2026-12-24-position-loss/cases.json 74 identical
+evaluation/evidence/2026-12-24-position-return/cases.json 78 identical
+evaluation/evidence/2026-12-24-reflection-objection/cases.json 86 identical
+Historical CLI controls identical: 720
+New paired actual CLI: 100 identical: 92
+('accept-0', 7, 'Which part do you want my opinion on?', 'Excellent. The very same two places, if you please. There is no virtue in changing the experiment before we have repeated it.', 'reflection_retrial')
+('accept-1', 7, 'Which part do you want my opinion on?', 'Excellent. The very same two places, if you please. There is no virtue in changing the experiment before we have repeated it.', 'reflection_retrial')
+('accept-2', 7, 'Which part do you want my opinion on?', 'By all means. Go from the first position to the second and back again, without changing anything else.', 'reflection_retrial')
+('accept-3', 7, 'Which part do you want my opinion on?', 'Differently? Nothing at all. It is the first experiment I want repeated, not a fresh arrangement.', 'reflection_retrial')
+('decline', 7, 'Which part do you want my opinion on?', 'As you wish. But I shall reserve my opinion of the light until we have something better than a single trial.', 'reflection_retrial')
+('negation', 7, 'Which part do you want my opinion on?', 'As you wish. But I shall reserve my opinion of the light until we have something better than a single trial.', 'reflection_retrial')
+('repeat', 7, 'Which part do you want my opinion on?', 'Differently? Nothing at all. It is the first experiment I want repeated, not a fresh arrangement.', 'reflection_retrial')
+('repeat', 8, 'What is it you want to find out?', 'Which part do you want my opinion on?', 'repair')

@@ -1,0 +1,132 @@
+{
+  "accept-0": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "I'll repeat the trial."
+  ],
+  "accept-1": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "Very well, I'll try it again."
+  ],
+  "accept-2": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "Shall I try it again?"
+  ],
+  "accept-3": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "What should I do differently?"
+  ],
+  "decline": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "I don't want to repeat the trial."
+  ],
+  "quote": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "Edith said \"I will repeat the trial.\""
+  ],
+  "compound": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "I'll repeat the trial, and I heard a knock."
+  ],
+  "negation": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "I won't repeat the trial."
+  ],
+  "past-result": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "I repeated the trial."
+  ],
+  "wrong-task": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "I'll repeat the song."
+  ],
+  "returned": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It went back when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "Shall I try it again?"
+  ],
+  "no-objection": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Shall I try it again?"
+  ],
+  "fresh": [
+    "What should I do differently?"
+  ],
+  "detour": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "Do you like music?",
+    "Shall I try it again?"
+  ],
+  "repeat": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "What should I do differently?",
+    "What should I do differently?"
+  ]
+}
