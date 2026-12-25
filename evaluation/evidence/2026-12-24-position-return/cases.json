@@ -1,0 +1,112 @@
+{
+  "return": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It went back when I stepped back."
+  ],
+  "return2": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It returned to its original position when I moved back."
+  ],
+  "still": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back."
+  ],
+  "still2": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It did not move when I returned to my original position."
+  ],
+  "question": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It went back when I stepped back?"
+  ],
+  "wrong-person": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It went back when Edith stepped back."
+  ],
+  "wrong-object": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "The curtain went back when I stepped back."
+  ],
+  "uncertain": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "I think it went back when I stepped back."
+  ],
+  "compound": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It went back when I stepped back, and I heard a knock."
+  ],
+  "quote": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "Edith said \"It went back when I stepped back.\""
+  ],
+  "ambiguous": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It went back."
+  ],
+  "unlicensed": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It stayed in the same place.",
+    "It went back when I stepped back."
+  ],
+  "loss": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It vanished when I stepped sideways.",
+    "It went back when I stepped back."
+  ],
+  "detour": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "Do you like music?",
+    "It went back when I stepped back."
+  ],
+  "fresh": [
+    "It went back when I stepped back."
+  ],
+  "repeat": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It went back when I stepped back.",
+    "It went back when I stepped back."
+  ]
+}
