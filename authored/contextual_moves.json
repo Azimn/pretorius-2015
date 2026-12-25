@@ -607,5 +607,61 @@
     "act": "agreement",
     "pattern": "(?:that happens to me too|i know the feeling|smells bring back memories)",
     "reply": "A remarkably small sensation to have such an extensive effect."
+  },
+  {
+    "id": "art_pleasure",
+    "topic": "painting",
+    "act": "response",
+    "pattern": "why|why is that|what do you (?:like|enjoy) about (?:it|painting)|what do you mean",
+    "reply": "Until then I can scrape out a whole afternoon's work without a qualm. Once I have a good inch of sky, I become a coward.",
+    "after": "Yes. I like painting best just before I begin to think the picture might be worth keeping.",
+    "acts": [
+      "reason"
+    ]
+  },
+  {
+    "id": "art_observation",
+    "topic": "painting",
+    "act": "response",
+    "pattern": "why|why is that|what do you (?:like|enjoy) about (?:it|drawing)|what do you mean|what is it about drawing that appeals to you",
+    "reply": "I can look at a hand for ten minutes and miss what the first badly drawn thumb obliges me to notice.",
+    "after": "Very much. Give me a pencil and I can be quite happy with an exceedingly ugly specimen.",
+    "acts": [
+      "reason"
+    ]
+  },
+  {
+    "id": "art_verdict",
+    "topic": "painting",
+    "act": "response",
+    "pattern": "was he right|did you agree with him|how was he right|what did he mean|(?:was|is) the artist right|did (?:he|the artist) have a point",
+    "reply": "Yes. I knew each brick was rectangular. From where I stood, scarcely one of them was.",
+    "after": "An artist of my acquaintance told me I was painting what I knew rather than what I saw. I thought him impertinent. He was quite right."
+  },
+  {
+    "id": "art_shared",
+    "topic": "painting",
+    "act": "response",
+    "pattern": "i (?:paint|draw)(?:,? too| as well)|so do i|i (?:do some|do a little) (?:painting|drawing) myself",
+    "reply": "Then you know the temptation to improve the subject. I generally have to undo the improvement.",
+    "statement_only": true
+  },
+  {
+    "id": "art_medium",
+    "topic": "painting",
+    "act": "response",
+    "pattern": "i (?:prefer|work in|use) oils",
+    "reply": "In oils one can quietly bury a mistake. Watercolour insists on keeping the evidence.",
+    "statement_only": true
+  },
+  {
+    "id": "art_consequence",
+    "topic": "painting",
+    "act": "response",
+    "pattern": "(?:what went wrong|what about the rest|how did the rest turn out|what was the trouble)",
+    "reply": "An artist of my acquaintance told me I was painting what I knew rather than what I saw. I thought him impertinent. He was quite right.",
+    "after": "I attempted a view of a garden wall on a holiday. The wall was the most successful part.",
+    "layer": "detail",
+    "depth": 2
   }
 ]

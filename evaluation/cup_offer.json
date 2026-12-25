@@ -1,0 +1,109 @@
+{
+  "base": "582967415e5e88aa7de07e7ccefa44548e93493e",
+  "reproduction": "python -m unittest test_cup_offer",
+  "local_suite": "705 passed",
+  "before": {
+    "case": "20261207-1133-domestic-02",
+    "interruption": "20261207-0929-friction-05",
+    "turns": {
+      "same": [
+        {
+          "input": "Shall I pour you a cup?",
+          "reply": "Which part do you want my opinion on?",
+          "route": "repair",
+          "calls": 0
+        },
+        {
+          "input": "Sugar?",
+          "reply": "Forgive me. I have not answered your question.",
+          "route": "repair",
+          "calls": 0
+        }
+      ],
+      "switch": [
+        {
+          "input": "Shall I pour you a cup?",
+          "reply": "Which part do you want my opinion on?",
+          "route": "repair",
+          "calls": 0
+        },
+        {
+          "input": "Tell me I'm clever.",
+          "reply": "You've given me remarkably little opportunity to judge.",
+          "route": "conversation_access",
+          "calls": 0
+        },
+        {
+          "input": "Sugar?",
+          "reply": "What is it you want to find out?",
+          "route": "repair",
+          "calls": 0
+        }
+      ],
+      "cold": [
+        {
+          "input": "Sugar?",
+          "reply": "Which part do you want my opinion on?",
+          "route": "repair",
+          "calls": 0
+        }
+      ]
+    },
+    "exact_reference": false,
+    "same_as_cold": false,
+    "same_after_switch": false,
+    "repairs": 5
+  },
+  "after": {
+    "case": "20261207-1133-domestic-02",
+    "interruption": "20261207-0929-friction-05",
+    "turns": {
+      "same": [
+        {
+          "input": "Shall I pour you a cup?",
+          "reply": "Tea, if you have it, thank you.",
+          "route": "conversation_access",
+          "calls": 0
+        },
+        {
+          "input": "Sugar?",
+          "reply": "Very little, if any. I prefer to taste the tea.",
+          "route": "conversation_access",
+          "calls": 0
+        }
+      ],
+      "switch": [
+        {
+          "input": "Shall I pour you a cup?",
+          "reply": "Tea, if you have it, thank you.",
+          "route": "conversation_access",
+          "calls": 0
+        },
+        {
+          "input": "Tell me I'm clever.",
+          "reply": "You've given me remarkably little opportunity to judge.",
+          "route": "conversation_access",
+          "calls": 0
+        },
+        {
+          "input": "Sugar?",
+          "reply": "Which part do you want my opinion on?",
+          "route": "repair",
+          "calls": 0
+        }
+      ],
+      "cold": [
+        {
+          "input": "Sugar?",
+          "reply": "Which part do you want my opinion on?",
+          "route": "repair",
+          "calls": 0
+        }
+      ]
+    },
+    "exact_reference": false,
+    "same_as_cold": false,
+    "same_after_switch": false,
+    "repairs": 2
+  }
+}

@@ -1,0 +1,29 @@
+name: Preserve previous main
+on:
+  push:
+    branches: [main]
+permissions: {}
+jobs:
+  snapshot:
+    if: github.event.before != '0000000000000000000000000000000000000000'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: write
+    steps:
+      - name: Create or verify an immutable-by-convention backup
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BEFORE: ${{ github.event.before }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$BEFORE" =~ ^[a-f0-9]{40}$ ]]
+          branch="backup/main-${BEFORE:0:12}"
+          api="repos/$GITHUB_REPOSITORY/git"
+          if ! gh api "$api/ref/heads/$branch" --silent 2>/dev/null; then
+            gh api --method POST "$api/refs" -f ref="refs/heads/$branch" -f sha="$BEFORE" --silent
+          fi
+          actual=$(gh api "$api/ref/heads/$branch" --jq .object.sha)
+          test "$actual" = "$BEFORE"
+          echo "Verified $branch at $actual"

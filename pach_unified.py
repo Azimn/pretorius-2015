@@ -99,19 +99,30 @@ from pach_recollection import RecollectionMixin
 from pach_grounding import resolve as ground_public, verified_card, safe, Hit, Focus
 from pach_narration import interpret as interpret_narration
 from pach_donor_access import propose as donor_propose
-from pach_quality import propose as quality_propose, existing_key as quality_existing
+from pach_quality import propose as quality_propose, existing_key as quality_existing, reciprocal as quality_reciprocal
 from pach_response_selection import choose_public
-from pach_public_thread import observe as observe_thread, propose as propose_thread
+from pach_public_thread import (observe as observe_thread, propose as propose_thread, propose_scene,
+                                eligible as thread_eligible, released as thread_released,
+                                repeat_terminal_evidence)
+from pach_conversation_graphs import GRAPHS
 from pach_sensory_inquiry import SensoryInquiryMixin
+from pach_semantic_topics import recognize as recognize_topic, discussion as semantic_discussion
 from pach_private_life import STORIES
+from pach_front_door import authorize as authorize_front, proposal as front_proposal
+from pach_commons import surface
+from time import perf_counter
+import re
 
 RECOLLECTION = "hybrid-integrated-conversation-recollection-offline"
 
 class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
     """Existing public biography plus bounded public grounding after all established routes."""
 
+    acknowledge_report_corrections = True
     public_competition = False
     public_thread_continuity = True
+    general_public_rejoinders = True
+    verified_front_door = True
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
@@ -119,22 +130,152 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
         self.grounding_card = None
         self.public_thread = None
         self.quality_focus = None
+        self.no_questions = False
+
+    def turn(self, text):
+        raw = text.strip()
+        body = surface(raw)
+        if self.verified_front_door and re.fullmatch(
+                r"(?:please )?(?:no more questions|do not ask me any more questions|don't ask me any more questions|stop asking me questions)(?: (?:tonight|this evening|for now))?(?:,? please)?", body):
+            self.no_questions = True
+            self.graphs.clear(True)
+            self.public_thread = self.grounding_focus = self.grounding_card = None
+            self.access_focus = self.quality_focus = self.private_focus = None
+            self.bank_topic = self._initiative_focus = self._social_focus = None
+            self.initiative.clear()
+            self._quiet_available = False
+            self.archive_recall.clear()
+            reply, trace = self._emit(raw, "Certainly. We needn't fill every silence.", None,
+                                      "visitor requested no questions", perf_counter())
+            trace.update(route="visitor_boundary", retrieved=["boundary:no_questions"], covered=[0], unhandled=[])
+            return reply, trace
+        if self.no_questions and re.fullmatch(r"(?:you can|you may|feel free to) ask (?:me )?questions again", body):
+            self.no_questions = False
+            reply, trace = self._emit(raw, "Very well.", None, "visitor lifted question boundary", perf_counter())
+            trace.update(route="visitor_boundary",retrieved=["boundary:questions_allowed"],covered=[0],unhandled=[])
+            return reply, trace
+        reply, trace = super().turn(text)
+        if self.no_questions and "?" in reply and self.history and self.history[-1] == (raw,reply):
+            # Keep a complete public answer when only the final invitation asks a question.
+            lead, separator, invitation = reply.rpartition(". ")
+            keep = (trace.get("route") == "conversation_access" and separator and lead
+                    and "?" not in lead and invitation.endswith("?")
+                    and invitation.count("?") == 1 and not trace.get("unhandled")
+                    and not trace.get("reaction_partial"))
+            if keep:
+                reply = lead + "."
+            else:
+                reply = ("I am afraid I have not quite understood you." if trace.get("route") == "repair"
+                         else "Very well. I shall not press you.")
+            self.history[-1] = (raw, reply)
+            self.graphs.clear(True)
+            self.public_thread = self.grounding_focus = self.grounding_card = None
+            self.access_focus = self.quality_focus = self.private_focus = None
+            self.bank_topic = self._initiative_focus = self._social_focus = None
+            self.initiative.clear()
+            self.archive_recall.clear()
+            trace.update(question_suppressed=True)
+            if not keep:
+                trace.update(covered=[], unhandled=list(range(len(clauses(raw)))))
+        return reply, trace
+
+    def _general_rejoinder_eligible(self, raw):
+        return (self.public_thread_continuity and self.general_public_rejoinders
+                and thread_eligible(raw) and not thread_released(raw))
+
+    def _last_turn_scene(self, raw):
+        # The graph handles lifecycle and exact authored edges first.
+        if not self.public_thread_continuity or not self.history:
+            return None
+        return propose_scene(raw, self.history[-1][1], self.public_thread,
+                             self.graphs.active, self._blocked, self.graphs.closed)
 
     def _sensory_parent_turn(self, text):
         if not self.public_thread_continuity:
             return self._turn_native(text)
         raw=text.strip()
-        previous=self.history[-1][1] if self.history else ""
-        old,self.public_thread=self.public_thread,None
+        prior=self.history[-1] if self.history else None
+        previous=prior[1] if prior else ""
+        old=self.public_thread
+        old_graph, old_spoken = self.graphs.active, self.graphs.last_spoken
         reply,trace=self._turn_native(text)
+        self.public_thread=None
         if trace.get("calls")!=0 or not self.history or self.history[-1]!=(raw,reply):
             return reply,trace
         blocked=getattr(self,"_blocked",set())
         self.public_thread=observe_thread(raw,reply,trace,old,blocked)
+        focus = self.public_thread
+        if focus and focus.kind == "scene":
+            trace.update(thread_kind="scene", thread_key=focus.key, thread_subject=GRAPHS[focus.key]["label"],
+                         thread_referent=focus.referent, thread_invited=focus.invited)
         if trace.get("route")!="repair":
             return reply,trace
+        # Completion is not an active thread. Only an immediately repeated
+        # question about the exact terminal public evidence can get a single
+        # restatement. Native routes and visitor boundaries retain precedence.
+        terminal = None
+        if not self.no_questions and self.graphs.active is None:
+            terminal = repeat_terminal_evidence(raw, prior, old_spoken, len(self.history)-1,
+                                                old_graph, self.graphs.closed,
+                                                self.graphs.withheld, blocked)
+        if terminal:
+            self.history[-1] = (raw, terminal)
+            self.graphs.last_spoken = None
+            self.access_repairs = 0
+            self.access_focus = self.grounding_focus = self.grounding_card = None
+            trace.update(route="public_thread", superseded_route="repair",
+                         thread_key="garden_correction", thread_act="terminal_restatement",
+                         retrieved=["graph:garden_correction:thread_observed_evidence"],
+                         reason="restated actual terminal evidence without reopening",
+                         covered=[0], unhandled=[])
+            return terminal,trace
         recent={s for _,s in self.history[-8:-1]}
+        # Resolve the explicitly invited referent, without inferring the
+        # answer to an independent second clause or inventing a premise.
+        if (self.verified_front_door and old_graph and old_graph[0] == "photo_frame"
+                and old_spoken and old_spoken[1] == len(self.history)-1
+                and old_spoken[2] == "rejoin_clarify"
+                and previous == old_spoken[4] == "Do you mean what the camera records, or what the frame leaves out?"
+                and GRAPHS["photo_frame"]["topic"] not in blocked and safe(raw)):
+            parts = clauses(raw)
+            if len(parts) > 1 and re.fullmatch(
+                    r"(?:i mean |i meant )?(?:the part |what is )?(?:outside the frame|left outside the frame|what the frame leaves out)",
+                    surface(parts[0])):
+                line = "What is absent may be important to the occasion."
+                self.history[-1] = (raw,line)
+                self.graphs.active = old_graph
+                self.graphs.suspended = [b for b in self.graphs.suspended if b.graph != old_graph[0]]
+                self.graphs.last_spoken = ("photo_frame",len(self.history),"photo_referent",old_graph[1],line)
+                self.access_repairs=0
+                trace.update(route="conversation_graph",superseded_route="repair",
+                             graph_act="photo_referent",graph_node=old_graph[1],
+                             retrieved=["graph:photo_frame:photo_referent"],
+                             covered=[0],unhandled=list(range(1,len(parts))),reaction_partial=True)
+                return line,trace
         move=propose_thread(raw,previous,old,recent,blocked)
+        generalized=False
+        if not move and self.general_public_rejoinders:
+            move=propose_thread(raw,previous,old,recent,blocked,general_acts=True,withheld=self.graphs.withheld)
+            generalized=bool(move)
+        front = None
+        if not move and self.verified_front_door and thread_eligible(raw):
+            front, shortlist = authorize_front(raw, blocked, self.graphs.withheld, recent)
+            trace["front_shortlist"] = list(shortlist)
+            if front:
+                move = front_proposal(front)
+                if front.kind in {"graph", "film"}:
+                    self.history[-1] = (raw, front.speech)
+                    self.access_repairs = 0
+                    self.access_focus = None
+                    if front.kind == "graph":
+                        self.graphs.active = (front.key, "root")
+                        self.graphs.suspended = [b for b in self.graphs.suspended if b.graph != front.key]
+                        self.graphs.ever = True
+                        self.graphs.last_spoken = (front.key, len(self.history), "verified_opening", "root", front.speech)
+                    trace.update(route="verified_front_door", superseded_route="repair",
+                                 retrieved=["front:" + front.key], front_family=front.family,
+                                 covered=[0], unhandled=[])
+                    return front.speech, trace
         if not move:
             return reply,trace
         self.history[-1]=(raw,move.speech)
@@ -167,6 +308,10 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
                      retrieved=["thread:"+move.key+":"+move.act],
                      thread_kind=move.thread.kind,thread_key=move.key,thread_act=move.act,
                      covered=[0],unhandled=[])
+        if front:
+            trace.update(route="verified_front_door", retrieved=["front:" + front.key], front_family=front.family)
+        if generalized:
+            trace.update(dialogue_act=move.act, dialogue_method="licensed authored card")
         return move.speech,trace
 
     def _turn_native(self, text):
@@ -178,6 +323,16 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
         reply, trace = super(SensoryInquiryMixin, self).turn(text)
         self.grounding_card = verified_card(reply, trace)
         self.quality_focus = quality_existing(reply, trace)
+        # Topic hypotheses are independent of the selected conversational act.
+        # Do not annotate identity, privacy or other guarded interactions.
+        if trace.get("route") in {"repair","opinion500","habit","grounded_public","quality_public","ordinary_reaction","initiative"} and not any(
+                any(mark in key for mark in ("privacy","loss","parting","family_news","concern"))
+                for key in trace.get("retrieved", [])):
+            topics = recognize_topic(raw)
+            if topics:
+                trace["topic_hypotheses"] = [
+                    {"key": t.key, "group": t.group, "score": round(t.score, 4)}
+                    for t in topics]
         # A greeting or harmless practical exchange may leave an independent
         # question unresolved. Never override a successful private or guarded route.
         if trace.get("calls") == 0 and trace.get("route") == "habit" and trace.get("unhandled") and not trace.get("segment_basis") and safe(raw):
@@ -206,7 +361,10 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
             return reply, trace
         recent = {s for _, s in self.history[-7:-1]}
         move = None
-        if self.public_competition:
+        reciprocal = quality_reciprocal(raw, previous, recent)
+        if reciprocal:
+            hits = ()
+        elif self.public_competition:
             hits, move, audit = choose_public(raw, previous, focus, card, recent)
             trace['public_candidates'] = audit
         else:
@@ -221,9 +379,23 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
                 move = donor_propose(raw, recent)
         if not hits:
             if not move:
-                quality = quality_propose(raw, {s for _,s in self.history[-7:-1]}, previous, old_quality)
+                quality = reciprocal or quality_propose(raw, {s for _,s in self.history[-7:-1]}, previous, old_quality)
                 if not quality:
-                    return reply, trace
+                    hits = semantic_discussion(raw, recent)
+                    if not hits:
+                        return reply, trace
+                    hit = hits[0]
+                    self.history[-1] = (raw, hit.speech)
+                    self.grounding_card = self.bank_topic = hit.card
+                    self.bank_used.clear()
+                    self.access_repairs = 0
+                    self.access_focus = None
+                    trace.update(route="grounded_public", superseded_route="repair",
+                                 reason="public semantic topic discussion",
+                                 retrieved=["grounding:semantic_discussion:"+hit.card],
+                                 covered=[0], unhandled=[], grounding_acts=["question"],
+                                 grounding_provenance="authored public opinion")
+                    return hit.speech, trace
                 spoken = quality.speech
                 parts = clauses(raw)
                 if any(parts[i].endswith("?") for i in quality.unhandled):
@@ -233,7 +405,8 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
                 self.access_repairs = 0
                 self.access_focus = None
                 trace.update(route="quality_public", superseded_route="repair",
-                             reason="direct public judgment or licensed rejoinder", retrieved=["quality:"+k for k in quality.keys],
+                             reason="reciprocal question grounded in actual preceding speech" if reciprocal else "direct public judgment or licensed rejoinder", retrieved=["quality:"+k for k in quality.keys],
+                             reciprocal_question=bool(reciprocal),
                              covered=list(quality.covered), unhandled=list(quality.unhandled), reaction_partial=bool(quality.unhandled))
                 return spoken, trace
             self.history[-1] = (raw, move.speech)

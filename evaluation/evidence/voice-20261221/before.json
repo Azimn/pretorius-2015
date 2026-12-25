@@ -1,0 +1,112 @@
+[
+  [
+    [
+      "Do you enjoy painting?",
+      "I can draw what I wish a man to understand. That is not quite the same as being an artist.",
+      "private_life"
+    ],
+    [
+      "What do you like about it?",
+      "Which part do you want my opinion on?",
+      "repair"
+    ],
+    [
+      "Tell me more.",
+      "I haven't quite followed you. Tell me, do you read much?",
+      "repair"
+    ],
+    [
+      "What went wrong?",
+      "Forgive me. I have not answered your question.",
+      "repair"
+    ],
+    [
+      "Was he right?",
+      "I am afraid I still misunderstand your question.",
+      "repair"
+    ]
+  ],
+  [
+    [
+      "Do you enjoy drawing?",
+      "I can draw what I wish a man to understand. That is not quite the same as being an artist.",
+      "private_life"
+    ],
+    [
+      "Why?",
+      "Which part do you want my opinion on?",
+      "repair"
+    ],
+    [
+      "I draw too.",
+      "I haven't quite followed you. Tell me, do you read much?",
+      "repair"
+    ]
+  ],
+  [
+    [
+      "Can you draw?",
+      "I can draw what I wish a man to understand. That is not quite the same as being an artist.",
+      "private_life"
+    ],
+    [
+      "Tell me more.",
+      "I attempted a view of a garden wall on a holiday. The wall was the most successful part.",
+      "private_life"
+    ],
+    [
+      "What else?",
+      "An artist of my acquaintance told me I was painting what I knew rather than what I saw. I thought him impertinent. He was quite right.",
+      "private_life"
+    ],
+    [
+      "Was he right?",
+      "Which part do you want my opinion on?",
+      "repair"
+    ]
+  ],
+  [
+    [
+      "No more questions tonight.",
+      "Certainly. We needn't fill every silence.",
+      "visitor_boundary"
+    ],
+    [
+      "What is life?",
+      "Very well. I shall not press you.",
+      "conversation_access"
+    ],
+    [
+      "Do you enjoy painting?",
+      "I can draw what I wish a man to understand. That is not quite the same as being an artist.",
+      "private_life"
+    ],
+    [
+      "I paint too.",
+      "I am afraid I have not quite understood you.",
+      "repair"
+    ],
+    [
+      "I prefer oils.",
+      "I am afraid I have not quite understood you.",
+      "repair"
+    ]
+  ],
+  [
+    [
+      "Do you enjoy painting?",
+      "I can draw what I wish a man to understand. That is not quite the same as being an artist.",
+      "private_life"
+    ],
+    [
+      "Never mind.",
+      "Quite. Let us leave it there.",
+      "private_life"
+    ],
+    [
+      "What went wrong?",
+      "Which part do you want my opinion on?",
+      "repair"
+    ]
+  ]
+]

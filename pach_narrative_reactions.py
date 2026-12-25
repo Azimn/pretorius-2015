@@ -23,7 +23,25 @@ LETTER = r"(?:it was|the surprise was) "
 READ = r"(?:it was|i liked|i enjoyed|mostly) "
 DECISION = r"(?:mostly|it is|i think it is) "
 
+# Purpose of a reported loan, licensed only by the current narrative frame.
+# Reject compounds and modal/negative qualifiers rather than infer intention.
+LOAN_PURPOSE_PREFIX = r"(?:i (?:needed|wanted) it )?to "
+_LOAN_COMPLEMENT = r"(?: (?!and\b|or\b|but\b|not\b|never\b|perhaps\b|if\b|unless\b|might\b|could\b|would\b|should\b|instead\b)[a-z]+){0,8}"
+LOAN_READ = LOAN_PURPOSE_PREFIX + r"(?:read|study|consult)" + _LOAN_COMPLEMENT
+LOAN_EXAMINE = LOAN_PURPOSE_PREFIX + r"(?:examine|compare|inspect|measure|observe)" + _LOAN_COMPLEMENT
+LOAN_REPAIR = LOAN_PURPOSE_PREFIX + r"(?:repair|mend|fix)" + _LOAN_COMPLEMENT
+LOAN_PURPOSE = r"(?:" + "|".join((LOAN_READ, LOAN_EXAMINE, LOAN_REPAIR)) + r")"
+
 REACTIONS = (
+    R("loan_reading", "visitor_borrow", LOAN_READ,
+      "I hope you find something worth knowing in it. One cannot always tell beforehand.",
+      "An agreeable use of a loan, if it repays your attention."),
+    R("loan_examination", "visitor_borrow", LOAN_EXAMINE,
+      "Now that interests me. I should like to hear what you discover.",
+      "The result is the interesting part. Having the apparatus is only the beginning."),
+    R("loan_repair", "visitor_borrow", LOAN_REPAIR,
+      "I hope the instrument is less troublesome than the thing you mean to mend.",
+      "A practical undertaking. I hope it saves you more labour than it costs."),
     R("learning_interest", "visitor_attempt", ATTEMPT + r"interesting",
       "Good. An unfamiliar subject is particularly agreeable when it begins to disclose questions one hadn't thought to ask.",
       "That is a rather better inducement to continue than mere obligation."),

@@ -26,7 +26,7 @@ For explicit control selection, run `python chat.py --help`; the previously name
 
 ## Development workflow
 
-`main` is the sole authoritative active development baseline. Begin each pass from its current verified head, not an old research branch. Use a short-lived integration branch only when needed to prepare a tested change; merge it back promptly and avoid parallel long-lived main copies. Never rewrite history or replace the canonical runtime with an old launcher. Historical controls and conflicting branch snapshots are retained in the Git history and `research/branch_archive/`; they are not extra active runtime engines. See [the consolidation audit](evaluation/MAIN_RECONCILIATION_2026-12-07.md). The next conversational quality priority is unseen-phrase generalization, not inventory growth.
+Work directly on `main`. Before publishing, create or verify `backup/main-<first 12 hex digits of current SHA>` at the full starting commit. Publish only tested fast-forward changes. If main moves, fetch it, reapply, back up and retest. Other branches are read-only snapshots or historical references. Never force-push or move an existing backup.
 
 ## Run the original developmental learner (control)
 

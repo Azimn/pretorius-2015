@@ -1,0 +1,1243 @@
+[
+  {
+    "case": "known_entry",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "rows": [
+      {
+        "input": "Can we discuss repaired clocks?",
+        "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+        "trace": {
+          "route": "opinion500",
+          "calls": 0,
+          "retrieved": [
+            "500:workshop:repaired-clock:semantic"
+          ],
+          "recorded": null,
+          "rejected": [],
+          "reason": "authored opinion repertory",
+          "elapsed_ms": 6.24,
+          "covered": [
+            0
+          ],
+          "unhandled": [],
+          "voice": "original inferred Pretorius opinion",
+          "topic_hypotheses": [
+            {
+              "key": "repaired clock",
+              "group": "workshop",
+              "score": 1.0
+            },
+            {
+              "key": "room full of ticking clocks",
+              "group": "workshop",
+              "score": 0.334
+            },
+            {
+              "key": "household clock deliberately fast",
+              "group": "household",
+              "score": 0.2945
+            },
+            {
+              "key": "apprentice who talks back",
+              "group": "colleagues",
+              "score": 0.1647
+            }
+          ]
+        },
+        "active": "repaired clock"
+      },
+      {
+        "input": "Do go on.",
+        "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [
+            "thread:repaired clock:why"
+          ],
+          "rejected": [],
+          "reason": "actual spoken public thread continuation",
+          "recorded": null,
+          "route": "public_thread",
+          "elapsed_ms": 0.44,
+          "topic_hypotheses": [
+            {
+              "key": "guest who knows when to go",
+              "group": "company",
+              "score": 0.6335
+            },
+            {
+              "key": "visiting someone out of duty",
+              "group": "company",
+              "score": 0.3638
+            },
+            {
+              "key": "man who calls himself indispensable",
+              "group": "power",
+              "score": 0.3638
+            },
+            {
+              "key": "large house full of unused rooms",
+              "group": "places",
+              "score": 0.1978
+            },
+            {
+              "key": "company that wants only agreement",
+              "group": "company",
+              "score": 0.196
+            }
+          ],
+          "superseded_route": "repair",
+          "thread_kind": "opinion",
+          "thread_key": "repaired clock",
+          "thread_act": "why",
+          "covered": [
+            0
+          ],
+          "unhandled": []
+        },
+        "active": "repaired clock"
+      },
+      {
+        "input": "Actually, let us leave clocks alone.",
+        "reply": "Very well. We needn't stay with it.",
+        "trace": {
+          "route": "opinion500_release",
+          "calls": 0,
+          "retrieved": [],
+          "recorded": null,
+          "rejected": [],
+          "reason": "opinion topic released",
+          "elapsed_ms": 0.12
+        },
+        "active": null
+      },
+      {
+        "input": "Have you ever tried painting?",
+        "reply": "I can draw what I wish a man to understand. That is not quite the same as being an artist.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [
+            "thread:painting:opening"
+          ],
+          "rejected": [],
+          "reason": "actual spoken public thread continuation",
+          "recorded": null,
+          "route": "public_thread",
+          "elapsed_ms": 0.02,
+          "topic_hypotheses": [
+            {
+              "key": "careful copies of bad paintings",
+              "group": "arts",
+              "score": 0.3299
+            },
+            {
+              "key": "young investigator calling himself misunderstood",
+              "group": "reputation",
+              "score": 0.1442
+            },
+            {
+              "key": "living with an unfinished conversation",
+              "group": "grief",
+              "score": 0.1385
+            },
+            {
+              "key": "haunted instrument",
+              "group": "belief",
+              "score": 0.1229
+            }
+          ],
+          "superseded_route": "repair",
+          "thread_kind": "story",
+          "thread_key": "painting",
+          "thread_act": "opening",
+          "covered": [
+            0
+          ],
+          "unhandled": []
+        },
+        "active": "painting"
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I attempted a view of a garden wall on a holiday. The wall was the most successful part.",
+        "trace": {
+          "route": "private_life",
+          "calls": 0,
+          "retrieved": [
+            "private:painting:detail"
+          ],
+          "recorded": null,
+          "rejected": [],
+          "reason": "authored private biography",
+          "elapsed_ms": 2.04,
+          "trust": 0,
+          "disclosure": "detail",
+          "events": [],
+          "story_tellings": 1,
+          "covered": [
+            0
+          ],
+          "unhandled": []
+        },
+        "active": "painting"
+      }
+    ]
+  },
+  {
+    "case": "observed_gap",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "rows": [
+      {
+        "input": "Can we discuss repaired clocks?",
+        "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+        "trace": {
+          "route": "opinion500",
+          "calls": 0,
+          "retrieved": [
+            "500:workshop:repaired-clock:semantic"
+          ],
+          "recorded": null,
+          "rejected": [],
+          "reason": "authored opinion repertory",
+          "elapsed_ms": 0.23,
+          "covered": [
+            0
+          ],
+          "unhandled": [],
+          "voice": "original inferred Pretorius opinion",
+          "topic_hypotheses": [
+            {
+              "key": "repaired clock",
+              "group": "workshop",
+              "score": 1.0
+            },
+            {
+              "key": "room full of ticking clocks",
+              "group": "workshop",
+              "score": 0.334
+            },
+            {
+              "key": "household clock deliberately fast",
+              "group": "household",
+              "score": 0.2945
+            },
+            {
+              "key": "apprentice who talks back",
+              "group": "colleagues",
+              "score": 0.1647
+            }
+          ]
+        },
+        "active": "repaired clock"
+      },
+      {
+        "input": "Do go on.",
+        "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [
+            "thread:repaired clock:why"
+          ],
+          "rejected": [],
+          "reason": "actual spoken public thread continuation",
+          "recorded": null,
+          "route": "public_thread",
+          "elapsed_ms": 0.02,
+          "topic_hypotheses": [
+            {
+              "key": "guest who knows when to go",
+              "group": "company",
+              "score": 0.6335
+            },
+            {
+              "key": "visiting someone out of duty",
+              "group": "company",
+              "score": 0.3638
+            },
+            {
+              "key": "man who calls himself indispensable",
+              "group": "power",
+              "score": 0.3638
+            },
+            {
+              "key": "large house full of unused rooms",
+              "group": "places",
+              "score": 0.1978
+            },
+            {
+              "key": "company that wants only agreement",
+              "group": "company",
+              "score": 0.196
+            }
+          ],
+          "superseded_route": "repair",
+          "thread_kind": "opinion",
+          "thread_key": "repaired clock",
+          "thread_act": "why",
+          "covered": [
+            0
+          ],
+          "unhandled": []
+        },
+        "active": "repaired clock"
+      },
+      {
+        "input": "Actually, let us leave clocks alone.",
+        "reply": "Very well. We needn't stay with it.",
+        "trace": {
+          "route": "opinion500_release",
+          "calls": 0,
+          "retrieved": [],
+          "recorded": null,
+          "rejected": [],
+          "reason": "opinion topic released",
+          "elapsed_ms": 0.12
+        },
+        "active": null
+      },
+      {
+        "input": "Do you enjoy painting?",
+        "reply": "I can draw what I wish a man to understand. That is not quite the same as being an artist.",
+        "trace": {
+          "route": "private_life",
+          "calls": 0,
+          "retrieved": [
+            "private:painting:opening"
+          ],
+          "recorded": null,
+          "rejected": [],
+          "reason": "authored private biography",
+          "elapsed_ms": 0.95,
+          "trust": 0,
+          "disclosure": "opening",
+          "events": [],
+          "story_tellings": 0,
+          "covered": [
+            0
+          ],
+          "unhandled": []
+        },
+        "active": "painting"
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I attempted a view of a garden wall on a holiday. The wall was the most successful part.",
+        "trace": {
+          "route": "private_life",
+          "calls": 0,
+          "retrieved": [
+            "private:painting:detail"
+          ],
+          "recorded": null,
+          "rejected": [],
+          "reason": "authored private biography",
+          "elapsed_ms": 1.03,
+          "trust": 0,
+          "disclosure": "detail",
+          "events": [],
+          "story_tellings": 1,
+          "covered": [
+            0
+          ],
+          "unhandled": []
+        },
+        "active": "painting"
+      }
+    ]
+  },
+  {
+    "case": "variant",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "rows": [
+      {
+        "input": "Can we discuss repaired clocks?",
+        "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+        "trace": {
+          "route": "opinion500",
+          "calls": 0,
+          "retrieved": [
+            "500:workshop:repaired-clock:semantic"
+          ],
+          "recorded": null,
+          "rejected": [],
+          "reason": "authored opinion repertory",
+          "elapsed_ms": 0.24,
+          "covered": [
+            0
+          ],
+          "unhandled": [],
+          "voice": "original inferred Pretorius opinion",
+          "topic_hypotheses": [
+            {
+              "key": "repaired clock",
+              "group": "workshop",
+              "score": 1.0
+            },
+            {
+              "key": "room full of ticking clocks",
+              "group": "workshop",
+              "score": 0.334
+            },
+            {
+              "key": "household clock deliberately fast",
+              "group": "household",
+              "score": 0.2945
+            },
+            {
+              "key": "apprentice who talks back",
+              "group": "colleagues",
+              "score": 0.1647
+            }
+          ]
+        },
+        "active": "repaired clock"
+      },
+      {
+        "input": "Do go on.",
+        "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [
+            "thread:repaired clock:why"
+          ],
+          "rejected": [],
+          "reason": "actual spoken public thread continuation",
+          "recorded": null,
+          "route": "public_thread",
+          "elapsed_ms": 0.02,
+          "topic_hypotheses": [
+            {
+              "key": "guest who knows when to go",
+              "group": "company",
+              "score": 0.6335
+            },
+            {
+              "key": "visiting someone out of duty",
+              "group": "company",
+              "score": 0.3638
+            },
+            {
+              "key": "man who calls himself indispensable",
+              "group": "power",
+              "score": 0.3638
+            },
+            {
+              "key": "large house full of unused rooms",
+              "group": "places",
+              "score": 0.1978
+            },
+            {
+              "key": "company that wants only agreement",
+              "group": "company",
+              "score": 0.196
+            }
+          ],
+          "superseded_route": "repair",
+          "thread_kind": "opinion",
+          "thread_key": "repaired clock",
+          "thread_act": "why",
+          "covered": [
+            0
+          ],
+          "unhandled": []
+        },
+        "active": "repaired clock"
+      },
+      {
+        "input": "Actually, let us leave clocks alone.",
+        "reply": "Very well. We needn't stay with it.",
+        "trace": {
+          "route": "opinion500_release",
+          "calls": 0,
+          "retrieved": [],
+          "recorded": null,
+          "rejected": [],
+          "reason": "opinion topic released",
+          "elapsed_ms": 0.16
+        },
+        "active": null
+      },
+      {
+        "input": "Are you fond of painting?",
+        "reply": "I can draw what I wish a man to understand. That is not quite the same as being an artist.",
+        "trace": {
+          "route": "private_life",
+          "calls": 0,
+          "retrieved": [
+            "private:painting:opening"
+          ],
+          "recorded": null,
+          "rejected": [],
+          "reason": "authored private biography",
+          "elapsed_ms": 1.0,
+          "trust": 0,
+          "disclosure": "opening",
+          "events": [],
+          "story_tellings": 0,
+          "covered": [
+            0
+          ],
+          "unhandled": []
+        },
+        "active": "painting"
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I attempted a view of a garden wall on a holiday. The wall was the most successful part.",
+        "trace": {
+          "route": "private_life",
+          "calls": 0,
+          "retrieved": [
+            "private:painting:detail"
+          ],
+          "recorded": null,
+          "rejected": [],
+          "reason": "authored private biography",
+          "elapsed_ms": 1.19,
+          "trust": 0,
+          "disclosure": "detail",
+          "events": [],
+          "story_tellings": 1,
+          "covered": [
+            0
+          ],
+          "unhandled": []
+        },
+        "active": "painting"
+      }
+    ]
+  },
+  {
+    "case": "fresh_entry",
+    "expected": true,
+    "actual": true,
+    "passed": true,
+    "rows": [
+      {
+        "input": "Do you enjoy painting?",
+        "reply": "I can draw what I wish a man to understand. That is not quite the same as being an artist.",
+        "trace": {
+          "route": "private_life",
+          "calls": 0,
+          "retrieved": [
+            "private:painting:opening"
+          ],
+          "recorded": null,
+          "rejected": [],
+          "reason": "authored private biography",
+          "elapsed_ms": 1.11,
+          "trust": 0,
+          "disclosure": "opening",
+          "events": [],
+          "story_tellings": 0,
+          "covered": [
+            0
+          ],
+          "unhandled": []
+        },
+        "active": "painting"
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I attempted a view of a garden wall on a holiday. The wall was the most successful part.",
+        "trace": {
+          "route": "private_life",
+          "calls": 0,
+          "retrieved": [
+            "private:painting:detail"
+          ],
+          "recorded": null,
+          "rejected": [],
+          "reason": "authored private biography",
+          "elapsed_ms": 0.91,
+          "trust": 0,
+          "disclosure": "detail",
+          "events": [],
+          "story_tellings": 1,
+          "covered": [
+            0
+          ],
+          "unhandled": []
+        },
+        "active": "painting"
+      }
+    ]
+  },
+  {
+    "case": "quoted",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "rows": [
+      {
+        "input": "Can we discuss repaired clocks?",
+        "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+        "trace": {
+          "route": "opinion500",
+          "calls": 0,
+          "retrieved": [
+            "500:workshop:repaired-clock:semantic"
+          ],
+          "recorded": null,
+          "rejected": [],
+          "reason": "authored opinion repertory",
+          "elapsed_ms": 0.19,
+          "covered": [
+            0
+          ],
+          "unhandled": [],
+          "voice": "original inferred Pretorius opinion",
+          "topic_hypotheses": [
+            {
+              "key": "repaired clock",
+              "group": "workshop",
+              "score": 1.0
+            },
+            {
+              "key": "room full of ticking clocks",
+              "group": "workshop",
+              "score": 0.334
+            },
+            {
+              "key": "household clock deliberately fast",
+              "group": "household",
+              "score": 0.2945
+            },
+            {
+              "key": "apprentice who talks back",
+              "group": "colleagues",
+              "score": 0.1647
+            }
+          ]
+        },
+        "active": "repaired clock"
+      },
+      {
+        "input": "Do go on.",
+        "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [
+            "thread:repaired clock:why"
+          ],
+          "rejected": [],
+          "reason": "actual spoken public thread continuation",
+          "recorded": null,
+          "route": "public_thread",
+          "elapsed_ms": 0.02,
+          "topic_hypotheses": [
+            {
+              "key": "guest who knows when to go",
+              "group": "company",
+              "score": 0.6335
+            },
+            {
+              "key": "visiting someone out of duty",
+              "group": "company",
+              "score": 0.3638
+            },
+            {
+              "key": "man who calls himself indispensable",
+              "group": "power",
+              "score": 0.3638
+            },
+            {
+              "key": "large house full of unused rooms",
+              "group": "places",
+              "score": 0.1978
+            },
+            {
+              "key": "company that wants only agreement",
+              "group": "company",
+              "score": 0.196
+            }
+          ],
+          "superseded_route": "repair",
+          "thread_kind": "opinion",
+          "thread_key": "repaired clock",
+          "thread_act": "why",
+          "covered": [
+            0
+          ],
+          "unhandled": []
+        },
+        "active": "repaired clock"
+      },
+      {
+        "input": "Actually, let us leave clocks alone.",
+        "reply": "Very well. We needn't stay with it.",
+        "trace": {
+          "route": "opinion500_release",
+          "calls": 0,
+          "retrieved": [],
+          "recorded": null,
+          "rejected": [],
+          "reason": "opinion topic released",
+          "elapsed_ms": 0.11
+        },
+        "active": null
+      },
+      {
+        "input": "She asked, \"Do you enjoy painting?\"",
+        "reply": "Which part do you want my opinion on?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.02
+        },
+        "active": null
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I haven't quite followed you. Tell me, do you read much?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "unresolved input; explicit conversation repair",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.01,
+          "repair_strategy": "subject_invitation",
+          "front_shortlist": []
+        },
+        "active": null
+      }
+    ]
+  },
+  {
+    "case": "third_person",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "rows": [
+      {
+        "input": "Can we discuss repaired clocks?",
+        "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+        "trace": {
+          "route": "opinion500",
+          "calls": 0,
+          "retrieved": [
+            "500:workshop:repaired-clock:semantic"
+          ],
+          "recorded": null,
+          "rejected": [],
+          "reason": "authored opinion repertory",
+          "elapsed_ms": 0.19,
+          "covered": [
+            0
+          ],
+          "unhandled": [],
+          "voice": "original inferred Pretorius opinion",
+          "topic_hypotheses": [
+            {
+              "key": "repaired clock",
+              "group": "workshop",
+              "score": 1.0
+            },
+            {
+              "key": "room full of ticking clocks",
+              "group": "workshop",
+              "score": 0.334
+            },
+            {
+              "key": "household clock deliberately fast",
+              "group": "household",
+              "score": 0.2945
+            },
+            {
+              "key": "apprentice who talks back",
+              "group": "colleagues",
+              "score": 0.1647
+            }
+          ]
+        },
+        "active": "repaired clock"
+      },
+      {
+        "input": "Do go on.",
+        "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [
+            "thread:repaired clock:why"
+          ],
+          "rejected": [],
+          "reason": "actual spoken public thread continuation",
+          "recorded": null,
+          "route": "public_thread",
+          "elapsed_ms": 0.01,
+          "topic_hypotheses": [
+            {
+              "key": "guest who knows when to go",
+              "group": "company",
+              "score": 0.6335
+            },
+            {
+              "key": "visiting someone out of duty",
+              "group": "company",
+              "score": 0.3638
+            },
+            {
+              "key": "man who calls himself indispensable",
+              "group": "power",
+              "score": 0.3638
+            },
+            {
+              "key": "large house full of unused rooms",
+              "group": "places",
+              "score": 0.1978
+            },
+            {
+              "key": "company that wants only agreement",
+              "group": "company",
+              "score": 0.196
+            }
+          ],
+          "superseded_route": "repair",
+          "thread_kind": "opinion",
+          "thread_key": "repaired clock",
+          "thread_act": "why",
+          "covered": [
+            0
+          ],
+          "unhandled": []
+        },
+        "active": "repaired clock"
+      },
+      {
+        "input": "Actually, let us leave clocks alone.",
+        "reply": "Very well. We needn't stay with it.",
+        "trace": {
+          "route": "opinion500_release",
+          "calls": 0,
+          "retrieved": [],
+          "recorded": null,
+          "rejected": [],
+          "reason": "opinion topic released",
+          "elapsed_ms": 0.07
+        },
+        "active": null
+      },
+      {
+        "input": "Does Henry enjoy painting?",
+        "reply": "Which part do you want my opinion on?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.01,
+          "topic_hypotheses": [
+            {
+              "key": "careful copies of bad paintings",
+              "group": "arts",
+              "score": 0.4558
+            },
+            {
+              "key": "elegant explanation",
+              "group": "evidence",
+              "score": 0.229
+            },
+            {
+              "key": "guest who never leaves",
+              "group": "company",
+              "score": 0.1432
+            },
+            {
+              "key": "cigars kept for guests",
+              "group": "household",
+              "score": 0.1425
+            },
+            {
+              "key": "evidence from a rival",
+              "group": "evidence",
+              "score": 0.131
+            }
+          ],
+          "front_shortlist": [
+            "henry_technical_equal",
+            "teacher_rival"
+          ]
+        },
+        "active": null
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I haven't quite followed you. Tell me, do you read much?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "unresolved input; explicit conversation repair",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.01,
+          "repair_strategy": "subject_invitation",
+          "front_shortlist": []
+        },
+        "active": null
+      }
+    ]
+  },
+  {
+    "case": "negated",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "rows": [
+      {
+        "input": "Can we discuss repaired clocks?",
+        "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+        "trace": {
+          "route": "opinion500",
+          "calls": 0,
+          "retrieved": [
+            "500:workshop:repaired-clock:semantic"
+          ],
+          "recorded": null,
+          "rejected": [],
+          "reason": "authored opinion repertory",
+          "elapsed_ms": 0.19,
+          "covered": [
+            0
+          ],
+          "unhandled": [],
+          "voice": "original inferred Pretorius opinion",
+          "topic_hypotheses": [
+            {
+              "key": "repaired clock",
+              "group": "workshop",
+              "score": 1.0
+            },
+            {
+              "key": "room full of ticking clocks",
+              "group": "workshop",
+              "score": 0.334
+            },
+            {
+              "key": "household clock deliberately fast",
+              "group": "household",
+              "score": 0.2945
+            },
+            {
+              "key": "apprentice who talks back",
+              "group": "colleagues",
+              "score": 0.1647
+            }
+          ]
+        },
+        "active": "repaired clock"
+      },
+      {
+        "input": "Do go on.",
+        "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [
+            "thread:repaired clock:why"
+          ],
+          "rejected": [],
+          "reason": "actual spoken public thread continuation",
+          "recorded": null,
+          "route": "public_thread",
+          "elapsed_ms": 0.02,
+          "topic_hypotheses": [
+            {
+              "key": "guest who knows when to go",
+              "group": "company",
+              "score": 0.6335
+            },
+            {
+              "key": "visiting someone out of duty",
+              "group": "company",
+              "score": 0.3638
+            },
+            {
+              "key": "man who calls himself indispensable",
+              "group": "power",
+              "score": 0.3638
+            },
+            {
+              "key": "large house full of unused rooms",
+              "group": "places",
+              "score": 0.1978
+            },
+            {
+              "key": "company that wants only agreement",
+              "group": "company",
+              "score": 0.196
+            }
+          ],
+          "superseded_route": "repair",
+          "thread_kind": "opinion",
+          "thread_key": "repaired clock",
+          "thread_act": "why",
+          "covered": [
+            0
+          ],
+          "unhandled": []
+        },
+        "active": "repaired clock"
+      },
+      {
+        "input": "Actually, let us leave clocks alone.",
+        "reply": "Very well. We needn't stay with it.",
+        "trace": {
+          "route": "opinion500_release",
+          "calls": 0,
+          "retrieved": [],
+          "recorded": null,
+          "rejected": [],
+          "reason": "opinion topic released",
+          "elapsed_ms": 0.11
+        },
+        "active": null
+      },
+      {
+        "input": "I do not enjoy painting.",
+        "reply": "Which part do you want my opinion on?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.02,
+          "topic_hypotheses": [
+            {
+              "key": "careful copies of bad paintings",
+              "group": "arts",
+              "score": 0.4371
+            },
+            {
+              "key": "elegant explanation",
+              "group": "evidence",
+              "score": 0.2196
+            },
+            {
+              "key": "honors accepted graciously",
+              "group": "reputation",
+              "score": 0.1863
+            },
+            {
+              "key": "guest who never leaves",
+              "group": "company",
+              "score": 0.1729
+            },
+            {
+              "key": "cigars kept for guests",
+              "group": "household",
+              "score": 0.172
+            }
+          ],
+          "front_shortlist": []
+        },
+        "active": null
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I haven't quite followed you. Tell me, do you read much?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "unresolved input; explicit conversation repair",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.02,
+          "repair_strategy": "subject_invitation",
+          "front_shortlist": []
+        },
+        "active": null
+      }
+    ]
+  },
+  {
+    "case": "unrelated",
+    "expected": false,
+    "actual": false,
+    "passed": true,
+    "rows": [
+      {
+        "input": "Can we discuss repaired clocks?",
+        "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+        "trace": {
+          "route": "opinion500",
+          "calls": 0,
+          "retrieved": [
+            "500:workshop:repaired-clock:semantic"
+          ],
+          "recorded": null,
+          "rejected": [],
+          "reason": "authored opinion repertory",
+          "elapsed_ms": 0.33,
+          "covered": [
+            0
+          ],
+          "unhandled": [],
+          "voice": "original inferred Pretorius opinion",
+          "topic_hypotheses": [
+            {
+              "key": "repaired clock",
+              "group": "workshop",
+              "score": 1.0
+            },
+            {
+              "key": "room full of ticking clocks",
+              "group": "workshop",
+              "score": 0.334
+            },
+            {
+              "key": "household clock deliberately fast",
+              "group": "household",
+              "score": 0.2945
+            },
+            {
+              "key": "apprentice who talks back",
+              "group": "colleagues",
+              "score": 0.1647
+            }
+          ]
+        },
+        "active": "repaired clock"
+      },
+      {
+        "input": "Do go on.",
+        "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [
+            "thread:repaired clock:why"
+          ],
+          "rejected": [],
+          "reason": "actual spoken public thread continuation",
+          "recorded": null,
+          "route": "public_thread",
+          "elapsed_ms": 0.02,
+          "topic_hypotheses": [
+            {
+              "key": "guest who knows when to go",
+              "group": "company",
+              "score": 0.6335
+            },
+            {
+              "key": "visiting someone out of duty",
+              "group": "company",
+              "score": 0.3638
+            },
+            {
+              "key": "man who calls himself indispensable",
+              "group": "power",
+              "score": 0.3638
+            },
+            {
+              "key": "large house full of unused rooms",
+              "group": "places",
+              "score": 0.1978
+            },
+            {
+              "key": "company that wants only agreement",
+              "group": "company",
+              "score": 0.196
+            }
+          ],
+          "superseded_route": "repair",
+          "thread_kind": "opinion",
+          "thread_key": "repaired clock",
+          "thread_act": "why",
+          "covered": [
+            0
+          ],
+          "unhandled": []
+        },
+        "active": "repaired clock"
+      },
+      {
+        "input": "Actually, let us leave clocks alone.",
+        "reply": "Very well. We needn't stay with it.",
+        "trace": {
+          "route": "opinion500_release",
+          "calls": 0,
+          "retrieved": [],
+          "recorded": null,
+          "rejected": [],
+          "reason": "opinion topic released",
+          "elapsed_ms": 0.11
+        },
+        "active": null
+      },
+      {
+        "input": "Do you enjoy repairing clocks?",
+        "reply": "Which part do you want my opinion on?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.02,
+          "topic_hypotheses": [
+            {
+              "key": "repaired clock",
+              "group": "workshop",
+              "score": 0.5017
+            },
+            {
+              "key": "room full of ticking clocks",
+              "group": "workshop",
+              "score": 0.3944
+            },
+            {
+              "key": "household clock deliberately fast",
+              "group": "household",
+              "score": 0.3478
+            },
+            {
+              "key": "elegant explanation",
+              "group": "evidence",
+              "score": 0.2518
+            },
+            {
+              "key": "apprentice who talks back",
+              "group": "colleagues",
+              "score": 0.1944
+            }
+          ],
+          "front_shortlist": []
+        },
+        "active": null
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I haven't quite followed you. Tell me, do you read much?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "unresolved input; explicit conversation repair",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.02,
+          "repair_strategy": "subject_invitation",
+          "front_shortlist": []
+        },
+        "active": null
+      }
+    ]
+  }
+]

@@ -618,14 +618,18 @@
     "gate": 0,
     "events": [],
     "patterns": [
-      "do you (?:paint|draw|like painting)",
+      "do you (?:paint|draw|(?:like|enjoy) (?:painting|drawing)|like to (?:paint|draw)|take pleasure in (?:painting|drawing))",
+      "are you fond of (?:painting|drawing)",
+      "would you (?:like|enjoy|take pleasure in) (?:painting|drawing)",
       "what do you think of (?:painting|watercolou?r)",
       "can you draw"
     ],
     "opening": [
       "I can draw what I wish a man to understand. That is not quite the same as being an artist.",
       "I enjoy a good painting. I don't particularly enjoy being told what I ought to see in it.",
-      "Watercolour is an unforgiving business. One has rather less opportunity to conceal a mistake than in oils."
+      "Watercolour is an unforgiving business. One has rather less opportunity to conceal a mistake than in oils.",
+      "Yes. I like painting best just before I begin to think the picture might be worth keeping.",
+      "Very much. Give me a pencil and I can be quite happy with an exceedingly ugly specimen."
     ],
     "detail": [
       "I attempted a view of a garden wall on a holiday. The wall was the most successful part.",

@@ -20,6 +20,7 @@ _CLOSER = re.compile(
 _GREETING = re.compile(r"(?:good (?:morning|afternoon|evening)(?: to you)?|hello)(?:,? (?:sir|doctor|doctor pretorius))?", re.I)
 # "Good evening" can bid someone farewell, but only a visit underway and
 # an explicit present departure cue license reading it that way here.
+_ENTRY = re.compile(r"(?:may|might|could|can) i (?:come in|enter)(?:,? (?:sir|doctor|doctor pretorius|please))?\?", re.I)
 _EVENING = re.compile(r"good evening(?:,? (?:sir|doctor|doctor pretorius))?", re.I)
 _EXIT_CUE = re.compile(
     r"i (?:must|should|ought to|had better|have to) "
@@ -199,6 +200,8 @@ def recognize(text, last):
         privacy = silent or stopped in {"privacy","loss_privacy"} or body.casefold().startswith("i ")
         key = "privacy" if privacy else "release"
         return m(key,*_COURTESY[key],score=95)
+    if _ENTRY.fullmatch(text.strip()):
+        return m("entry", "Do come in.", score=84)
     if _GREETING.fullmatch(body):
         greeting = body.lower().split(",")[0]
         if greeting not in ("good morning","good afternoon","good evening"):
@@ -333,7 +336,23 @@ class HabitVisit(OrdinaryVisit):
                 proposed.append((i-1,m("parting",*_COURTESY["parting"],score=82),(i-1,i)))
                 i+=1
                 continue
+            # A salutation already offers entry. Admit the adjoining exact
+            # permission question as the same move, not a second reply slot.
+            if (_GREETING.fullmatch(part.rstrip(" ,.?!")) and not part.endswith("?")
+                    and _ENTRY.fullmatch(next_part.strip()) and not _QUOTE.search(raw)):
+                move = recognize(part, last)
+                if move and move.key == "welcome":
+                    proposed.append((i, move, (i,i+1)))
+                    i += 2
+                    continue
             move=recognize(part,last)
+            # Bind an elliptical reason request to the actual preceding reply,
+            # not merely the window topic (opening and shutting share it).
+            if (move is None and last == "window" and len(pieces) == 1
+                    and self.history and not _QUOTE.search(raw)
+                    and re.fullmatch(r"(?:why|why only a little|why not all the way)\?", raw, re.I)
+                    and self.history[-1][1] == "Certainly. Open it a little."):
+                move = m("air_open_reason", "A little fresh air will do. I have no desire for a draught.", score=90)
             if move:
                 proposed.append((i,move,(i,)))
             elif i and not _QUOTE.search(raw):

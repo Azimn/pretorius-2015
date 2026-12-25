@@ -1,0 +1,478 @@
+{
+  "glassware": [
+    {
+      "input": "Could we talk about glassware?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "Forgive me. I have not answered your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you go into a little more detail?",
+      "reply": "I am afraid I still misunderstand your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "letters": [
+    {
+      "input": "Could we talk about letters?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "Forgive me. I have not answered your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you go into a little more detail?",
+      "reply": "I am afraid I still misunderstand your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "architecture": [
+    {
+      "input": "Could we talk about architecture?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "Forgive me. I have not answered your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you go into a little more detail?",
+      "reply": "I am afraid I still misunderstand your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "railway stations": [
+    {
+      "input": "Could we talk about railway stations?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "Forgive me. I have not answered your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you go into a little more detail?",
+      "reply": "I am afraid I still misunderstand your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "pencils": [
+    {
+      "input": "Could we talk about pencils?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "Forgive me. I have not answered your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you go into a little more detail?",
+      "reply": "I am afraid I still misunderstand your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "insects": [
+    {
+      "input": "Could we talk about insects?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "Forgive me. I have not answered your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you go into a little more detail?",
+      "reply": "I am afraid I still misunderstand your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "collecting": [
+    {
+      "input": "Could we talk about collecting?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "Forgive me. I have not answered your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you go into a little more detail?",
+      "reply": "I am afraid I still misunderstand your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "religious art": [
+    {
+      "input": "Could we talk about religious art?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "Forgive me. I have not answered your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you go into a little more detail?",
+      "reply": "I am afraid I still misunderstand your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "handwriting": [
+    {
+      "input": "Could we talk about handwriting?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "Forgive me. I have not answered your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you go into a little more detail?",
+      "reply": "I am afraid I still misunderstand your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "gardening": [
+    {
+      "input": "Could we talk about gardening?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "Forgive me. I have not answered your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you go into a little more detail?",
+      "reply": "I am afraid I still misunderstand your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "named_opinion": [
+    {
+      "input": "Could we talk about negative results?",
+      "reply": "A result which disappoints me is not obliged to be useless.",
+      "route": "grounded_public",
+      "retrieved": [
+        "grounding:semantic_discussion:negative results"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "opinion": [
+    {
+      "input": "Can we discuss repaired clocks?",
+      "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+      "route": "opinion500",
+      "retrieved": [
+        "500:workshop:repaired-clock:semantic"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "What makes you think that?",
+      "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:repaired clock:why"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "switch": [
+    {
+      "input": "Do you enjoy painting?",
+      "reply": "Yes. I like painting best just before I begin to think the picture might be worth keeping.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could we talk about glassware?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "Forgive me. I have not answered your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "no_more_questions": [
+    {
+      "input": "Do you enjoy painting?",
+      "reply": "Yes. I like painting best just before I begin to think the picture might be worth keeping.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "No more questions tonight.",
+      "reply": "Certainly. We needn't fill every silence.",
+      "route": "visitor_boundary",
+      "retrieved": [
+        "boundary:no_questions"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "I am afraid I have not quite understood you.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "graph": [
+    {
+      "input": "Can we talk about photographs and framing?",
+      "reply": "A photograph gives you what the lens was pointed at. It does not give you grounds to suppose there was nothing out of frame.",
+      "route": "conversation_graph",
+      "retrieved": [
+        "graph:photo_frame:rejoin_switch"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Which part do you mean?",
+      "reply": "Do you mean what the camera records, or what the frame leaves out?",
+      "route": "conversation_graph",
+      "retrieved": [
+        "graph:photo_frame:rejoin_clarify"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "I mean what the frame leaves out.",
+      "reply": "What is absent may be important to the occasion.",
+      "route": "conversation_graph",
+      "retrieved": [
+        "graph:photo_frame:photo_referent"
+      ],
+      "calls": 0
+    }
+  ],
+  "release": [
+    {
+      "input": "Do you enjoy painting?",
+      "reply": "Yes. I like painting best just before I begin to think the picture might be worth keeping.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Never mind.",
+      "reply": "Quite. Let us leave it there.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:release"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "compound": [
+    {
+      "input": "Do you enjoy painting?",
+      "reply": "Yes. I like painting best just before I begin to think the picture might be worth keeping.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that? Where is Paris?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "quotation": [
+    {
+      "input": "Do you enjoy painting?",
+      "reply": "Yes. I like painting best just before I begin to think the picture might be worth keeping.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "She asked, \"Could you expand on that?\"",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "private": [
+    {
+      "input": "Could we talk about Theodor?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "Forgive me. I have not answered your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "unknown": [
+    {
+      "input": "Could we talk about interplanetary taxis?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "Forgive me. I have not answered your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "stale": [
+    {
+      "input": "Do you enjoy painting?",
+      "reply": "Yes. I like painting best just before I begin to think the picture might be worth keeping.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Where is Paris?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "Forgive me. I have not answered your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ]
+}

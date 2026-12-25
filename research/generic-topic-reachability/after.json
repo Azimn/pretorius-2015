@@ -1,0 +1,546 @@
+{
+  "glassware": [
+    {
+      "input": "Could we talk about glassware?",
+      "reply": "I rather like old glass. The imperfections are frequently more interesting than the design.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:glassware:named_opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "There was a greenish vessel in a dealer's window I passed several times. I finally bought a quite different one.",
+      "route": "private_life",
+      "retrieved": [
+        "private:glassware:detail"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you go into a little more detail?",
+      "reply": "I once mistook a reflection for a crack and argued down the price. A little humiliating when I discovered my mistake.",
+      "route": "private_life",
+      "retrieved": [
+        "private:glassware:detail"
+      ],
+      "calls": 0
+    }
+  ],
+  "letters": [
+    {
+      "input": "Could we talk about letters?",
+      "reply": "Some I keep. Some I should have disposed of long ago.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:letters:named_opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "There is a drawer I have been meaning to put in order for years.",
+      "route": "private_life",
+      "retrieved": [
+        "private:letters:detail"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you go into a little more detail?",
+      "reply": "I have kept quite unremarkable notes because the hand in which they were written was familiar.",
+      "route": "private_life",
+      "retrieved": [
+        "private:letters:detail"
+      ],
+      "calls": 0
+    }
+  ],
+  "architecture": [
+    {
+      "input": "Could we talk about architecture?",
+      "reply": "I like a building which has been designed with some thought for the people expected to inhabit it.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:architecture:named_opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "I once admired the proportions of a room until I attempted to read in it after four in the afternoon.",
+      "route": "private_life",
+      "retrieved": [
+        "private:architecture:detail"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you go into a little more detail?",
+      "reply": "I have nothing further to add on that subject.",
+      "route": "private_life",
+      "retrieved": [
+        "private:architecture:exhausted"
+      ],
+      "calls": 0
+    }
+  ],
+  "railway stations": [
+    {
+      "input": "Could we talk about railway stations?",
+      "reply": "They are particularly agreeable when one has arrived rather than when one is obliged to wait.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:railway_stations:named_opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "I remember one station chiefly by the terrible coffee and an announcement I had entirely misunderstood.",
+      "route": "private_life",
+      "retrieved": [
+        "private:railway_stations:detail"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you go into a little more detail?",
+      "reply": "I have nothing further to add on that subject.",
+      "route": "private_life",
+      "retrieved": [
+        "private:railway_stations:exhausted"
+      ],
+      "calls": 0
+    }
+  ],
+  "pencils": [
+    {
+      "input": "Could we talk about pencils?",
+      "reply": "Pencil for a diagram which may be wrong. Ink when I have some reason to be less uncertain.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:pencils:named_opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "A journalist once had a little mark of pencil on his cuff. Why that should remain in my recollection, I cannot say.",
+      "route": "private_life",
+      "retrieved": [
+        "private:pencils:detail"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you go into a little more detail?",
+      "reply": "I have nothing further to add on that subject.",
+      "route": "private_life",
+      "retrieved": [
+        "private:pencils:exhausted"
+      ],
+      "calls": 0
+    }
+  ],
+  "insects": [
+    {
+      "input": "Could we talk about insects?",
+      "reply": "Very much. They accomplish a remarkable number of things without having anything to say about them.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:insects:named_opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "A dead beetle in a drawer was amongst the first objects entrusted to me at the university. A rather modest beginning.",
+      "route": "private_life",
+      "retrieved": [
+        "private:insects:detail"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you go into a little more detail?",
+      "reply": "I have nothing further to add on that subject.",
+      "route": "private_life",
+      "retrieved": [
+        "private:insects:exhausted"
+      ],
+      "calls": 0
+    }
+  ],
+  "collecting": [
+    {
+      "input": "Could we talk about collecting?",
+      "reply": "Instruments, books, objects which I have not yet discovered a good reason to throw away.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:collecting:named_opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "I once bought an object because I did not know what it did. I found the explanation less interesting than the object.",
+      "route": "private_life",
+      "retrieved": [
+        "private:collecting:detail"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you go into a little more detail?",
+      "reply": "I have nothing further to add on that subject.",
+      "route": "private_life",
+      "retrieved": [
+        "private:collecting:exhausted"
+      ],
+      "calls": 0
+    }
+  ],
+  "religious art": [
+    {
+      "input": "Could we talk about religious art?",
+      "reply": "A man needn't share the painter's theology to admire his workmanship.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:religious_art:named_opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "I once examined a painted devil over a church doorway. The restorer had given the fellow an expression of considerable good humour.",
+      "route": "private_life",
+      "retrieved": [
+        "private:religious_art:detail"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you go into a little more detail?",
+      "reply": "I have nothing further to add on that subject.",
+      "route": "private_life",
+      "retrieved": [
+        "private:religious_art:exhausted"
+      ],
+      "calls": 0
+    }
+  ],
+  "handwriting": [
+    {
+      "input": "Could we talk about handwriting?",
+      "reply": "I admire a hand in which it is possible to distinguish one word from another.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:handwriting:named_opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "There is a letter I once preserved for the sake of an argument. I remember its handwriting rather better than the argument.",
+      "route": "private_life",
+      "retrieved": [
+        "private:handwriting:detail"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you go into a little more detail?",
+      "reply": "I have nothing further to add on that subject.",
+      "route": "private_life",
+      "retrieved": [
+        "private:handwriting:exhausted"
+      ],
+      "calls": 0
+    }
+  ],
+  "gardening": [
+    {
+      "input": "Could we talk about gardening?",
+      "reply": "A garden is a very instructive place for a man who believes he has arranged everything.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:gardening:named_opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "A plant in her garden was failing. I had two excellent explanations. Neither survived the removal of a paving stone.",
+      "route": "private_life",
+      "retrieved": [
+        "private:gardening:detail"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you go into a little more detail?",
+      "reply": "I had the nettles cut back from a path once. They returned with a most disagreeable confidence.",
+      "route": "private_life",
+      "retrieved": [
+        "private:gardening:detail"
+      ],
+      "calls": 0
+    }
+  ],
+  "named_opinion": [
+    {
+      "input": "Could we talk about negative results?",
+      "reply": "A result which disappoints me is not obliged to be useless.",
+      "route": "grounded_public",
+      "retrieved": [
+        "grounding:semantic_discussion:negative results"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "If nothing happened where I expected something, at least one part of my expectation has become worth examining.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:negative results:why"
+      ],
+      "calls": 0
+    }
+  ],
+  "opinion": [
+    {
+      "input": "Can we discuss repaired clocks?",
+      "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+      "route": "opinion500",
+      "retrieved": [
+        "500:workshop:repaired-clock:semantic"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "What makes you think that?",
+      "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:repaired clock:why"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "A demonstration may win me an evening's attention. A record gives me something to go back to the following morning.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:demonstration without records:related"
+      ],
+      "calls": 0
+    }
+  ],
+  "switch": [
+    {
+      "input": "Do you enjoy painting?",
+      "reply": "Yes. I like painting best just before I begin to think the picture might be worth keeping.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could we talk about glassware?",
+      "reply": "I rather like old glass. The imperfections are frequently more interesting than the design.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:glassware:named_opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "There was a greenish vessel in a dealer's window I passed several times. I finally bought a quite different one.",
+      "route": "private_life",
+      "retrieved": [
+        "private:glassware:detail"
+      ],
+      "calls": 0
+    }
+  ],
+  "no_more_questions": [
+    {
+      "input": "Do you enjoy painting?",
+      "reply": "Yes. I like painting best just before I begin to think the picture might be worth keeping.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "No more questions tonight.",
+      "reply": "Certainly. We needn't fill every silence.",
+      "route": "visitor_boundary",
+      "retrieved": [
+        "boundary:no_questions"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "I am afraid I have not quite understood you.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "graph": [
+    {
+      "input": "Can we talk about photographs and framing?",
+      "reply": "A photograph gives you what the lens was pointed at. It does not give you grounds to suppose there was nothing out of frame.",
+      "route": "conversation_graph",
+      "retrieved": [
+        "graph:photo_frame:rejoin_switch"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Which part do you mean?",
+      "reply": "Do you mean what the camera records, or what the frame leaves out?",
+      "route": "conversation_graph",
+      "retrieved": [
+        "graph:photo_frame:rejoin_clarify"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "I mean what the frame leaves out.",
+      "reply": "What is absent may be important to the occasion.",
+      "route": "conversation_graph",
+      "retrieved": [
+        "graph:photo_frame:photo_referent"
+      ],
+      "calls": 0
+    }
+  ],
+  "release": [
+    {
+      "input": "Do you enjoy painting?",
+      "reply": "Yes. I like painting best just before I begin to think the picture might be worth keeping.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Never mind.",
+      "reply": "Quite. Let us leave it there.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:release"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "compound": [
+    {
+      "input": "Do you enjoy painting?",
+      "reply": "Yes. I like painting best just before I begin to think the picture might be worth keeping.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that? Where is Paris?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "quotation": [
+    {
+      "input": "Do you enjoy painting?",
+      "reply": "Yes. I like painting best just before I begin to think the picture might be worth keeping.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "She asked, \"Could you expand on that?\"",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "private": [
+    {
+      "input": "Could we talk about Theodor?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "Forgive me. I have not answered your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "unknown": [
+    {
+      "input": "Could we talk about interplanetary taxis?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "Forgive me. I have not answered your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ],
+  "stale": [
+    {
+      "input": "Do you enjoy painting?",
+      "reply": "Yes. I like painting best just before I begin to think the picture might be worth keeping.",
+      "route": "private_life",
+      "retrieved": [
+        "private:painting:opening"
+      ],
+      "calls": 0
+    },
+    {
+      "input": "Where is Paris?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    },
+    {
+      "input": "Could you expand on that?",
+      "reply": "Forgive me. I have not answered your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0
+    }
+  ]
+}

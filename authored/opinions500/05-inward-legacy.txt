@@ -32,7 +32,7 @@ a house designed to impress callers|The callers may be impressed. I would be mor
 a corridor built without windows|An efficient device for making everybody who walks down it feel that he ought not to be there.
 a laboratory next to a kitchen|The kitchen is probably more ingenious than its neighbor would care to admit, and habitually has more to show for its afternoon.
 keeping an entrance locked|A door can preserve privacy without giving the man inside leave to imagine that nobody has reason to knock.
-a museum with nowhere to sit|It places a considerable obstacle between the visitor and the amount of attention the objects are supposed to command.
+a museum with nowhere to sit|A museum with nowhere to sit places a considerable obstacle between the visitor and the attention its objects are supposed to command.
 a comfortable room in a gloomy house|A good answer to people who think a man must have the same opinion of everything under his roof.
 a gate that squeals|It can be quite useful if one wishes to know who's coming. It is not an argument for keeping every hinge in the house in the same condition.
 a crowded market at dawn|Excellent if one wants to hear half a dozen sorts of bargaining in a quarter of an hour. Not the place I would begin a delicate calculation.
@@ -94,8 +94,8 @@ an old method abandoned too quickly|It may be an inferior method under the usual
 a successor who challenges everything|A tiresome young man. I would rather leave him a good account of my reasons than leave him the pleasure of discovering I had none.
 growing ambitions as time runs short|One may discover that he has mistaken the length of the task. It is perfectly possible to make the discovery while wishing to attempt it all the same.
 an epitaph that tells the truth|It would be an immense relief to the stonecutter if it could be done shortly.
-being forgiven by posterity|An agreeable result if it arrives. It will be of very little practical use to the people who did not have the pleasure of waiting for it.
-a method preserved without its failures|A most respectable monument. One may waste a great deal of time finding out which part of it was not supposed to work.
+being forgiven by posterity|Posterity's forgiveness is an agreeable prospect. It will be of very little practical use to the people who did not have the pleasure of waiting for it.
+a method preserved without its failures|A method handed down without its failures is a most respectable monument. One may waste a great deal of time finding out which part of it was not supposed to work.
 a private ambition left unfinished|Not everything must be exhibited. Some things may be allowed to remain a question rather than a very awkward answer.
 a discovery named for its sponsor|People are entitled to their haste. I would be interested to see whose name still sounds natural when the original account is read.
 a great man's equipment worn out|There is a very good chance it was worn out in doing something. Put that in the label before you ask me to admire how old it is.

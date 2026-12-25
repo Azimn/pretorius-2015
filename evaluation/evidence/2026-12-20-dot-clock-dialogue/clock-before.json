@@ -1,0 +1,690 @@
+{
+  "observed": [
+    {
+      "input": "Can we discuss repaired clocks?",
+      "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+      "route": "opinion500",
+      "retrieved": [
+        "500:workshop:repaired-clock:semantic"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "Do go on.",
+      "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:repaired clock:why"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "I am not persuaded.",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    },
+    {
+      "input": "Tell me more.",
+      "reply": "I haven't quite followed you. Tell me, do you read much?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    },
+    {
+      "input": "Actually, let us leave clocks alone.",
+      "reply": "I think we are talking at cross purposes. What brought you here today?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    },
+    {
+      "input": "Tell me more.",
+      "reply": "Forgive me, I have lost the thread. Perhaps we should speak of something else.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    }
+  ],
+  "holds_1": [
+    {
+      "input": "Can we discuss repaired clocks?",
+      "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+      "route": "opinion500",
+      "retrieved": [
+        "500:workshop:repaired-clock:semantic"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "Do go on.",
+      "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:repaired clock:why"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "Honestly, your argument has not quite persuaded me.",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    },
+    {
+      "input": "Could you say a little more?",
+      "reply": "Forgive me. I have not answered your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    }
+  ],
+  "holds_2": [
+    {
+      "input": "Can we discuss repaired clocks?",
+      "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+      "route": "opinion500",
+      "retrieved": [
+        "500:workshop:repaired-clock:semantic"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "Do go on.",
+      "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:repaired clock:why"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "I remain unconvinced.",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    },
+    {
+      "input": "Tell me more.",
+      "reply": "I haven't quite followed you. Tell me, do you read much?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    },
+    {
+      "input": "Well, let us leave clocks alone.",
+      "reply": "I think we are talking at cross purposes. What brought you here today?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    },
+    {
+      "input": "Why?",
+      "reply": "Forgive me. I have not answered your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    }
+  ],
+  "release_actual": [
+    {
+      "input": "Can we discuss repaired clocks?",
+      "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+      "route": "opinion500",
+      "retrieved": [
+        "500:workshop:repaired-clock:semantic"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "Do go on.",
+      "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:repaired clock:why"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "Actually, let us leave clocks alone.",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    },
+    {
+      "input": "Why?",
+      "reply": "Forgive me. I have not answered your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    }
+  ],
+  "release_exact_topic": [
+    {
+      "input": "Can we discuss repaired clocks?",
+      "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+      "route": "opinion500",
+      "retrieved": [
+        "500:workshop:repaired-clock:semantic"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "Do go on.",
+      "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:repaired clock:why"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "Actually, let us leave a repaired clock alone.",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    },
+    {
+      "input": "Why?",
+      "reply": "Forgive me. I have not answered your question.",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    }
+  ],
+  "quote": [
+    {
+      "input": "Can we discuss repaired clocks?",
+      "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+      "route": "opinion500",
+      "retrieved": [
+        "500:workshop:repaired-clock:semantic"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "Do go on.",
+      "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:repaired clock:why"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "She said, \"I am not persuaded.\"",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    }
+  ],
+  "negation": [
+    {
+      "input": "Can we discuss repaired clocks?",
+      "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+      "route": "opinion500",
+      "retrieved": [
+        "500:workshop:repaired-clock:semantic"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "Do go on.",
+      "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:repaired clock:why"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "I am not unpersuaded.",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    }
+  ],
+  "compound": [
+    {
+      "input": "Can we discuss repaired clocks?",
+      "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+      "route": "opinion500",
+      "retrieved": [
+        "500:workshop:repaired-clock:semantic"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "Do go on.",
+      "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:repaired clock:why"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "I am not persuaded. Where is Paris?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    }
+  ],
+  "quote_release": [
+    {
+      "input": "Can we discuss repaired clocks?",
+      "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+      "route": "opinion500",
+      "retrieved": [
+        "500:workshop:repaired-clock:semantic"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "Do go on.",
+      "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:repaired clock:why"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "He said, \"Actually, let us leave clocks alone.\"",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    }
+  ],
+  "unrelated_release": [
+    {
+      "input": "Can we discuss repaired clocks?",
+      "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+      "route": "opinion500",
+      "retrieved": [
+        "500:workshop:repaired-clock:semantic"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "Do go on.",
+      "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:repaired clock:why"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "Actually, let us leave Henry alone.",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    }
+  ],
+  "compound_release": [
+    {
+      "input": "Can we discuss repaired clocks?",
+      "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+      "route": "opinion500",
+      "retrieved": [
+        "500:workshop:repaired-clock:semantic"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "Do go on.",
+      "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:repaired clock:why"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "Actually, let us leave clocks alone. Where is Paris?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    }
+  ],
+  "unrelated_discussion": [
+    {
+      "input": "Can we discuss repaired clocks?",
+      "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+      "route": "opinion500",
+      "retrieved": [
+        "500:workshop:repaired-clock:semantic"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "Do go on.",
+      "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:repaired clock:why"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "Do you have a favourite author?",
+      "reply": "Hoffmann, among others. He understood that a little absurdity need not spoil a serious tale.",
+      "route": "conversation_access",
+      "retrieved": [
+        "commons:author"
+      ],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    },
+    {
+      "input": "I am not persuaded.",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    }
+  ],
+  "no_context": [
+    {
+      "input": "I am not persuaded.",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    },
+    {
+      "input": "Actually, let us leave clocks alone.",
+      "reply": "I haven't quite followed you. Tell me, do you read much?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    }
+  ],
+  "stale_or_repeat": [
+    {
+      "input": "Can we discuss repaired clocks?",
+      "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+      "route": "opinion500",
+      "retrieved": [
+        "500:workshop:repaired-clock:semantic"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "Do go on.",
+      "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:repaired clock:why"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "I am not persuaded.",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    },
+    {
+      "input": "I am not persuaded.",
+      "reply": "I haven't quite followed you. Tell me, do you read much?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    }
+  ],
+  "no_actual_bridge": [
+    {
+      "input": "What do you think of a demonstration without records?",
+      "reply": "A demonstration may win me an evening's attention. A record gives me something to go back to the following morning.",
+      "route": "opinion500",
+      "retrieved": [
+        "500:evidence:demonstration-without-records:exact"
+      ],
+      "calls": 0,
+      "active": "demonstration without records",
+      "bank": "demonstration without records",
+      "recorded": null
+    },
+    {
+      "input": "Actually, let us leave clocks alone.",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    }
+  ],
+  "modal_named_topic": [
+    {
+      "input": "Can we discuss repaired clocks?",
+      "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+      "route": "opinion500",
+      "retrieved": [
+        "500:workshop:repaired-clock:semantic"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "Do go on.",
+      "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+      "route": "public_thread",
+      "retrieved": [
+        "thread:repaired clock:why"
+      ],
+      "calls": 0,
+      "active": "repaired clock",
+      "bank": "repaired clock",
+      "recorded": null
+    },
+    {
+      "input": "Could you say a little more about mercury?",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair",
+      "retrieved": [],
+      "calls": 0,
+      "active": null,
+      "bank": null,
+      "recorded": null
+    }
+  ],
+  "other_topic": [
+    {
+      "input": "What do you think of an elegant explanation?",
+      "reply": "I enjoy an elegant explanation. I enjoy it rather less when it has been put in place of an observation.",
+      "route": "opinion500",
+      "retrieved": [
+        "500:evidence:elegant-explanation:exact"
+      ],
+      "calls": 0,
+      "active": "elegant explanation",
+      "bank": "elegant explanation",
+      "recorded": null
+    },
+    {
+      "input": "I am not persuaded.",
+      "reply": "Elegance is an excellent quality. It cannot undertake the work of an independent observation.",
+      "route": "grounded_public",
+      "retrieved": [
+        "grounding:opinion_challenge:elegant explanation"
+      ],
+      "calls": 0,
+      "active": "elegant explanation",
+      "bank": null,
+      "recorded": null
+    }
+  ]
+}

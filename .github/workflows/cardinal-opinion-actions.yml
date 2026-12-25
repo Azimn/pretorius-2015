@@ -1,0 +1,58 @@
+name: Cardinal opinion actions pilot
+on:
+  push:
+    branches: [research/cardinal-opinion-actions-20261213, research/cardinal-reported-speech-probes-20261214, research/cardinal-reported-grounded-20261214-1030]
+permissions:
+  contents: read
+jobs:
+  comparison:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          mkdir -p dialogue-results
+          git worktree add --detach /tmp/cardinal-opinion-control 03f407267353387ee3636cf4213028470f2f7fc3
+          (cd /tmp/cardinal-opinion-control && PYTHONPATH=. python "$GITHUB_WORKSPACE/evaluation/cardinal_opinion_transfer.py") > dialogue-results/cardinal-before.jsonl
+          PYTHONPATH=. python evaluation/cardinal_opinion_transfer.py > dialogue-results/cardinal-after.jsonl
+          cat dialogue-results/cardinal-before.jsonl dialogue-results/cardinal-after.jsonl
+      - name: Capture reported speech candidate and baseline
+        if: github.ref_name != 'research/cardinal-opinion-actions-20261213'
+        run: |
+          PYTHONPATH=. python -m evaluation.cardinal_reported_speech_probe > dialogue-results/reported-speech.jsonl
+          git worktree add --detach /tmp/cardinal-reported-control ae42bc55371c66fe4f7d754e50972863d660e0a2
+          (cd /tmp/cardinal-reported-control && PYTHONPATH=. python -m evaluation.cardinal_reported_speech_probe) > dialogue-results/reported-speech-before.jsonl
+          cat dialogue-results/reported-speech-before.jsonl dialogue-results/reported-speech.jsonl
+      - name: Capture actual reciprocal question probes
+        if: github.ref_name == 'research/cardinal-reported-grounded-20261214-1030'
+        run: |
+          git worktree add --detach /tmp/cardinal-reciprocal-control 10f7aa41e0e43e8dcf7b278db7c4777b9ff84899
+          (cd /tmp/cardinal-reciprocal-control && PYTHONPATH=. python "$GITHUB_WORKSPACE/evaluation/cardinal_reciprocal_probe.py") > dialogue-results/reciprocal-before.jsonl
+          PYTHONPATH=. python -m evaluation.cardinal_reciprocal_probe > dialogue-results/reciprocal-after.jsonl
+          cat dialogue-results/reciprocal-before.jsonl dialogue-results/reciprocal-after.jsonl
+      - name: Compound reciprocal comparison
+        if: github.ref_name == 'research/cardinal-reported-grounded-20261214-1030'
+        run: |
+          git worktree add --detach /tmp/cardinal-compound-control 01a4f48ca13b8cd3d4c8ae5b6c5571c38adbfdb4
+          (cd /tmp/cardinal-compound-control && PYTHONPATH=. python "$GITHUB_WORKSPACE/evaluation/cardinal_compound_reciprocal.py") > dialogue-results/compound-before.jsonl
+          PYTHONPATH=. python -m evaluation.cardinal_compound_reciprocal > dialogue-results/compound-after.jsonl
+          cat dialogue-results/compound-before.jsonl dialogue-results/compound-after.jsonl
+      - name: Cross-domain semantic topic comparison
+        if: github.ref_name == 'research/cardinal-reported-grounded-20261214-1030'
+        run: |
+          git worktree add --detach /tmp/cardinal-semantic-control 19b7ad812a4e3c90b657ae5bd306f5ec6290d9b4
+          (cd /tmp/cardinal-semantic-control && PYTHONPATH=. python "$GITHUB_WORKSPACE/evaluation/cardinal_semantic_topic_probe.py") > dialogue-results/semantic-before.jsonl
+          PYTHONPATH=. python -m evaluation.cardinal_semantic_topic_probe > dialogue-results/semantic-after.jsonl
+          cat dialogue-results/semantic-before.jsonl dialogue-results/semantic-after.jsonl
+          python -m unittest -v test_pach_semantic_topics test_recovered_reasons test_pach_public_thread
+      - run: python -m unittest -v test_cardinal_opinion_actions test_pach_opinions500 test_pach_unified
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cardinal-opinion-paired-probes
+          path: dialogue-results/

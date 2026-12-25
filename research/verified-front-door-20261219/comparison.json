@@ -1,0 +1,148 @@
+{
+  "adaptive-visit": {
+    "turns": 39,
+    "baseline": {
+      "repairs": 16,
+      "max_repair_streak": 4,
+      "model_calls": 0
+    },
+    "candidate": {
+      "repairs": 14,
+      "max_repair_streak": 4,
+      "model_calls": 0
+    },
+    "changed_replies": 3,
+    "changed_route_or_reply": 3,
+    "new_moves": 1,
+    "unanswered_clarifications": 1,
+    "new_methods": {
+      "whole clause": 1
+    }
+  },
+  "dec6-120": {
+    "turns": 120,
+    "baseline": {
+      "repairs": 55,
+      "max_repair_streak": 8,
+      "model_calls": 0
+    },
+    "candidate": {
+      "repairs": 55,
+      "max_repair_streak": 8,
+      "model_calls": 0
+    },
+    "changed_replies": 0,
+    "changed_route_or_reply": 0,
+    "new_moves": 0,
+    "unanswered_clarifications": 0,
+    "new_methods": {}
+  },
+  "dec7-60": {
+    "turns": 60,
+    "baseline": {
+      "repairs": 0,
+      "max_repair_streak": 0,
+      "model_calls": 0
+    },
+    "candidate": {
+      "repairs": 0,
+      "max_repair_streak": 0,
+      "model_calls": 0
+    },
+    "changed_replies": 0,
+    "changed_route_or_reply": 0,
+    "new_moves": 0,
+    "unanswered_clarifications": 0,
+    "new_methods": {}
+  },
+  "development-frozen": {
+    "turns": 103,
+    "baseline": {
+      "repairs": 59,
+      "max_repair_streak": 5,
+      "model_calls": 0
+    },
+    "candidate": {
+      "repairs": 59,
+      "max_repair_streak": 5,
+      "model_calls": 0
+    },
+    "changed_replies": 0,
+    "changed_route_or_reply": 0,
+    "new_moves": 0,
+    "unanswered_clarifications": 0,
+    "new_methods": {}
+  },
+  "independent": {
+    "turns": 52,
+    "baseline": {
+      "repairs": 52,
+      "max_repair_streak": 5,
+      "model_calls": 0
+    },
+    "candidate": {
+      "repairs": 42,
+      "max_repair_streak": 5,
+      "model_calls": 0
+    },
+    "changed_replies": 20,
+    "changed_route_or_reply": 20,
+    "new_moves": 0,
+    "unanswered_clarifications": 0,
+    "new_methods": {}
+  },
+  "last_turn_scene_probes": {
+    "turns": 19,
+    "baseline": {
+      "repairs": 4,
+      "max_repair_streak": 2,
+      "model_calls": 0
+    },
+    "candidate": {
+      "repairs": 4,
+      "max_repair_streak": 2,
+      "model_calls": 0
+    },
+    "changed_replies": 0,
+    "changed_route_or_reply": 0,
+    "new_moves": 0,
+    "unanswered_clarifications": 0,
+    "new_methods": {}
+  },
+  "quality_fresh_probes": {
+    "turns": 48,
+    "baseline": {
+      "repairs": 9,
+      "max_repair_streak": 1,
+      "model_calls": 0
+    },
+    "candidate": {
+      "repairs": 9,
+      "max_repair_streak": 1,
+      "model_calls": 0
+    },
+    "changed_replies": 0,
+    "changed_route_or_reply": 0,
+    "new_moves": 0,
+    "unanswered_clarifications": 0,
+    "new_methods": {}
+  },
+  "quality_transfer_probes": {
+    "turns": 24,
+    "baseline": {
+      "repairs": 16,
+      "max_repair_streak": 4,
+      "model_calls": 0
+    },
+    "candidate": {
+      "repairs": 16,
+      "max_repair_streak": 4,
+      "model_calls": 0
+    },
+    "changed_replies": 0,
+    "changed_route_or_reply": 0,
+    "new_moves": 0,
+    "unanswered_clarifications": 0,
+    "new_methods": {}
+  }
+}

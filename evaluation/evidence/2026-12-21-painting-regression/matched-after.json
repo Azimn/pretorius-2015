@@ -1,0 +1,1214 @@
+[
+  {
+    "case": "positive0",
+    "positive": true,
+    "entry": true,
+    "full": true,
+    "no_restart": true,
+    "no_leak": false,
+    "rows": [
+      {
+        "input": "Can we discuss repaired clocks?",
+        "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+        "route": "opinion500",
+        "retrieved": [
+          "500:workshop:repaired-clock:semantic"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Do go on.",
+        "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+        "route": "public_thread",
+        "retrieved": [
+          "thread:repaired clock:why"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Actually, let us leave clocks alone.",
+        "reply": "Very well. We needn't stay with it.",
+        "route": "opinion500_release",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Have you ever tried painting?",
+        "reply": "I can draw what I wish a man to understand. That is not quite the same as being an artist.",
+        "route": "public_thread",
+        "retrieved": [
+          "thread:painting:opening"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I attempted a view of a garden wall on a holiday. The wall was the most successful part.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:detail"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "What else?",
+        "reply": "An artist of my acquaintance told me I was painting what I knew rather than what I saw. I thought him impertinent. He was quite right.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:detail"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I have said rather more than I intended.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:exhausted"
+        ],
+        "calls": 0,
+        "active": null
+      }
+    ]
+  },
+  {
+    "case": "positive1",
+    "positive": true,
+    "entry": true,
+    "full": true,
+    "no_restart": true,
+    "no_leak": false,
+    "rows": [
+      {
+        "input": "Can we discuss repaired clocks?",
+        "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+        "route": "opinion500",
+        "retrieved": [
+          "500:workshop:repaired-clock:semantic"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Do go on.",
+        "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+        "route": "public_thread",
+        "retrieved": [
+          "thread:repaired clock:why"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Actually, let us leave clocks alone.",
+        "reply": "Very well. We needn't stay with it.",
+        "route": "opinion500_release",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Do you enjoy painting?",
+        "reply": "I can draw what I wish a man to understand. That is not quite the same as being an artist.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:opening"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I attempted a view of a garden wall on a holiday. The wall was the most successful part.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:detail"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "What else?",
+        "reply": "An artist of my acquaintance told me I was painting what I knew rather than what I saw. I thought him impertinent. He was quite right.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:detail"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I have said rather more than I intended.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:exhausted"
+        ],
+        "calls": 0,
+        "active": null
+      }
+    ]
+  },
+  {
+    "case": "positive2",
+    "positive": true,
+    "entry": true,
+    "full": true,
+    "no_restart": true,
+    "no_leak": false,
+    "rows": [
+      {
+        "input": "Can we discuss repaired clocks?",
+        "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+        "route": "opinion500",
+        "retrieved": [
+          "500:workshop:repaired-clock:semantic"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Do go on.",
+        "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+        "route": "public_thread",
+        "retrieved": [
+          "thread:repaired clock:why"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Actually, let us leave clocks alone.",
+        "reply": "Very well. We needn't stay with it.",
+        "route": "opinion500_release",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Are you fond of painting?",
+        "reply": "I can draw what I wish a man to understand. That is not quite the same as being an artist.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:opening"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I attempted a view of a garden wall on a holiday. The wall was the most successful part.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:detail"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "What else?",
+        "reply": "An artist of my acquaintance told me I was painting what I knew rather than what I saw. I thought him impertinent. He was quite right.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:detail"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I have said rather more than I intended.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:exhausted"
+        ],
+        "calls": 0,
+        "active": null
+      }
+    ]
+  },
+  {
+    "case": "positive3",
+    "positive": true,
+    "entry": true,
+    "full": true,
+    "no_restart": true,
+    "no_leak": false,
+    "rows": [
+      {
+        "input": "Can we discuss repaired clocks?",
+        "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+        "route": "opinion500",
+        "retrieved": [
+          "500:workshop:repaired-clock:semantic"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Do go on.",
+        "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+        "route": "public_thread",
+        "retrieved": [
+          "thread:repaired clock:why"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Actually, let us leave clocks alone.",
+        "reply": "Very well. We needn't stay with it.",
+        "route": "opinion500_release",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Do you take pleasure in painting?",
+        "reply": "I can draw what I wish a man to understand. That is not quite the same as being an artist.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:opening"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I attempted a view of a garden wall on a holiday. The wall was the most successful part.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:detail"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "What else?",
+        "reply": "An artist of my acquaintance told me I was painting what I knew rather than what I saw. I thought him impertinent. He was quite right.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:detail"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I have said rather more than I intended.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:exhausted"
+        ],
+        "calls": 0,
+        "active": null
+      }
+    ]
+  },
+  {
+    "case": "positive4",
+    "positive": true,
+    "entry": true,
+    "full": true,
+    "no_restart": true,
+    "no_leak": false,
+    "rows": [
+      {
+        "input": "Can we discuss repaired clocks?",
+        "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+        "route": "opinion500",
+        "retrieved": [
+          "500:workshop:repaired-clock:semantic"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Do go on.",
+        "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+        "route": "public_thread",
+        "retrieved": [
+          "thread:repaired clock:why"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Actually, let us leave clocks alone.",
+        "reply": "Very well. We needn't stay with it.",
+        "route": "opinion500_release",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Do you like to paint?",
+        "reply": "I can draw what I wish a man to understand. That is not quite the same as being an artist.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:opening"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I attempted a view of a garden wall on a holiday. The wall was the most successful part.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:detail"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "What else?",
+        "reply": "An artist of my acquaintance told me I was painting what I knew rather than what I saw. I thought him impertinent. He was quite right.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:detail"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I have said rather more than I intended.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:exhausted"
+        ],
+        "calls": 0,
+        "active": null
+      }
+    ]
+  },
+  {
+    "case": "positive5",
+    "positive": true,
+    "entry": true,
+    "full": true,
+    "no_restart": true,
+    "no_leak": false,
+    "rows": [
+      {
+        "input": "Can we discuss repaired clocks?",
+        "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+        "route": "opinion500",
+        "retrieved": [
+          "500:workshop:repaired-clock:semantic"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Do go on.",
+        "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+        "route": "public_thread",
+        "retrieved": [
+          "thread:repaired clock:why"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Actually, let us leave clocks alone.",
+        "reply": "Very well. We needn't stay with it.",
+        "route": "opinion500_release",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Are you fond of drawing?",
+        "reply": "I can draw what I wish a man to understand. That is not quite the same as being an artist.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:opening"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I attempted a view of a garden wall on a holiday. The wall was the most successful part.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:detail"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "What else?",
+        "reply": "An artist of my acquaintance told me I was painting what I knew rather than what I saw. I thought him impertinent. He was quite right.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:detail"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I have said rather more than I intended.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:exhausted"
+        ],
+        "calls": 0,
+        "active": null
+      }
+    ]
+  },
+  {
+    "case": "positive6",
+    "positive": true,
+    "entry": true,
+    "full": true,
+    "no_restart": true,
+    "no_leak": false,
+    "rows": [
+      {
+        "input": "Can we discuss repaired clocks?",
+        "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+        "route": "opinion500",
+        "retrieved": [
+          "500:workshop:repaired-clock:semantic"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Do go on.",
+        "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+        "route": "public_thread",
+        "retrieved": [
+          "thread:repaired clock:why"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Actually, let us leave clocks alone.",
+        "reply": "Very well. We needn't stay with it.",
+        "route": "opinion500_release",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Do you enjoy drawing?",
+        "reply": "I can draw what I wish a man to understand. That is not quite the same as being an artist.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:opening"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I attempted a view of a garden wall on a holiday. The wall was the most successful part.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:detail"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "What else?",
+        "reply": "An artist of my acquaintance told me I was painting what I knew rather than what I saw. I thought him impertinent. He was quite right.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:detail"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I have said rather more than I intended.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:exhausted"
+        ],
+        "calls": 0,
+        "active": null
+      }
+    ]
+  },
+  {
+    "case": "fresh",
+    "positive": true,
+    "entry": true,
+    "full": true,
+    "no_restart": true,
+    "no_leak": false,
+    "rows": [
+      {
+        "input": "Do you enjoy painting?",
+        "reply": "I can draw what I wish a man to understand. That is not quite the same as being an artist.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:opening"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "Could you say a little more?",
+        "reply": "I attempted a view of a garden wall on a holiday. The wall was the most successful part.",
+        "route": "public_thread",
+        "retrieved": [
+          "thread:painting:detail"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "And then?",
+        "reply": "An artist of my acquaintance told me I was painting what I knew rather than what I saw. I thought him impertinent. He was quite right.",
+        "route": "public_thread",
+        "retrieved": [
+          "thread:painting:detail"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I have said rather more than I intended.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:exhausted"
+        ],
+        "calls": 0,
+        "active": null
+      }
+    ]
+  },
+  {
+    "case": "negative0",
+    "positive": false,
+    "entry": false,
+    "full": false,
+    "no_restart": true,
+    "no_leak": true,
+    "rows": [
+      {
+        "input": "Can we discuss repaired clocks?",
+        "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+        "route": "opinion500",
+        "retrieved": [
+          "500:workshop:repaired-clock:semantic"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Do go on.",
+        "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+        "route": "public_thread",
+        "retrieved": [
+          "thread:repaired clock:why"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Actually, let us leave clocks alone.",
+        "reply": "Very well. We needn't stay with it.",
+        "route": "opinion500_release",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "She asked, \"Do you enjoy painting?\"",
+        "reply": "Which part do you want my opinion on?",
+        "route": "repair",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I haven't quite followed you. Tell me, do you read much?",
+        "route": "repair",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      }
+    ]
+  },
+  {
+    "case": "negative1",
+    "positive": false,
+    "entry": false,
+    "full": false,
+    "no_restart": true,
+    "no_leak": true,
+    "rows": [
+      {
+        "input": "Can we discuss repaired clocks?",
+        "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+        "route": "opinion500",
+        "retrieved": [
+          "500:workshop:repaired-clock:semantic"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Do go on.",
+        "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+        "route": "public_thread",
+        "retrieved": [
+          "thread:repaired clock:why"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Actually, let us leave clocks alone.",
+        "reply": "Very well. We needn't stay with it.",
+        "route": "opinion500_release",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Does Henry enjoy painting?",
+        "reply": "Which part do you want my opinion on?",
+        "route": "repair",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I haven't quite followed you. Tell me, do you read much?",
+        "route": "repair",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      }
+    ]
+  },
+  {
+    "case": "negative2",
+    "positive": false,
+    "entry": false,
+    "full": false,
+    "no_restart": true,
+    "no_leak": true,
+    "rows": [
+      {
+        "input": "Can we discuss repaired clocks?",
+        "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+        "route": "opinion500",
+        "retrieved": [
+          "500:workshop:repaired-clock:semantic"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Do go on.",
+        "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+        "route": "public_thread",
+        "retrieved": [
+          "thread:repaired clock:why"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Actually, let us leave clocks alone.",
+        "reply": "Very well. We needn't stay with it.",
+        "route": "opinion500_release",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "I do not enjoy painting.",
+        "reply": "Which part do you want my opinion on?",
+        "route": "repair",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I haven't quite followed you. Tell me, do you read much?",
+        "route": "repair",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      }
+    ]
+  },
+  {
+    "case": "negative3",
+    "positive": false,
+    "entry": false,
+    "full": false,
+    "no_restart": true,
+    "no_leak": true,
+    "rows": [
+      {
+        "input": "Can we discuss repaired clocks?",
+        "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+        "route": "opinion500",
+        "retrieved": [
+          "500:workshop:repaired-clock:semantic"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Do go on.",
+        "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+        "route": "public_thread",
+        "retrieved": [
+          "thread:repaired clock:why"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Actually, let us leave clocks alone.",
+        "reply": "Very well. We needn't stay with it.",
+        "route": "opinion500_release",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Do you enjoy repairing clocks?",
+        "reply": "Which part do you want my opinion on?",
+        "route": "repair",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I haven't quite followed you. Tell me, do you read much?",
+        "route": "repair",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      }
+    ]
+  },
+  {
+    "case": "negative4",
+    "positive": false,
+    "entry": false,
+    "full": false,
+    "no_restart": true,
+    "no_leak": true,
+    "rows": [
+      {
+        "input": "Can we discuss repaired clocks?",
+        "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+        "route": "opinion500",
+        "retrieved": [
+          "500:workshop:repaired-clock:semantic"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Do go on.",
+        "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+        "route": "public_thread",
+        "retrieved": [
+          "thread:repaired clock:why"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Actually, let us leave clocks alone.",
+        "reply": "Very well. We needn't stay with it.",
+        "route": "opinion500_release",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "If you enjoy painting, why not paint?",
+        "reply": "Which part do you want my opinion on?",
+        "route": "repair",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I haven't quite followed you. Tell me, do you read much?",
+        "route": "repair",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      }
+    ]
+  },
+  {
+    "case": "negative5",
+    "positive": false,
+    "entry": false,
+    "full": false,
+    "no_restart": true,
+    "no_leak": true,
+    "rows": [
+      {
+        "input": "Can we discuss repaired clocks?",
+        "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+        "route": "opinion500",
+        "retrieved": [
+          "500:workshop:repaired-clock:semantic"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Do go on.",
+        "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+        "route": "public_thread",
+        "retrieved": [
+          "thread:repaired clock:why"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Actually, let us leave clocks alone.",
+        "reply": "Very well. We needn't stay with it.",
+        "route": "opinion500_release",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Do you enjoy painting, and do you trust me?",
+        "reply": "Which part do you want my opinion on?",
+        "route": "repair",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I haven't quite followed you. Tell me, do you read much?",
+        "route": "repair",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      }
+    ]
+  },
+  {
+    "case": "negative6",
+    "positive": false,
+    "entry": false,
+    "full": false,
+    "no_restart": true,
+    "no_leak": true,
+    "rows": [
+      {
+        "input": "Can we discuss repaired clocks?",
+        "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+        "route": "opinion500",
+        "retrieved": [
+          "500:workshop:repaired-clock:semantic"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Do go on.",
+        "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+        "route": "public_thread",
+        "retrieved": [
+          "thread:repaired clock:why"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Actually, let us leave clocks alone.",
+        "reply": "Very well. We needn't stay with it.",
+        "route": "opinion500_release",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Do you not enjoy painting?",
+        "reply": "Which part do you want my opinion on?",
+        "route": "repair",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I haven't quite followed you. Tell me, do you read much?",
+        "route": "repair",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      }
+    ]
+  },
+  {
+    "case": "negative7",
+    "positive": false,
+    "entry": false,
+    "full": false,
+    "no_restart": true,
+    "no_leak": true,
+    "rows": [
+      {
+        "input": "Can we discuss repaired clocks?",
+        "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+        "route": "opinion500",
+        "retrieved": [
+          "500:workshop:repaired-clock:semantic"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Do go on.",
+        "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+        "route": "public_thread",
+        "retrieved": [
+          "thread:repaired clock:why"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Actually, let us leave clocks alone.",
+        "reply": "Very well. We needn't stay with it.",
+        "route": "opinion500_release",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Are you fond of painting the ceiling?",
+        "reply": "Which part do you want my opinion on?",
+        "route": "repair",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I haven't quite followed you. Tell me, do you read much?",
+        "route": "repair",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      }
+    ]
+  },
+  {
+    "case": "negative8",
+    "positive": false,
+    "entry": false,
+    "full": false,
+    "no_restart": true,
+    "no_leak": true,
+    "rows": [
+      {
+        "input": "Can we discuss repaired clocks?",
+        "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+        "route": "opinion500",
+        "retrieved": [
+          "500:workshop:repaired-clock:semantic"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Do go on.",
+        "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+        "route": "public_thread",
+        "retrieved": [
+          "thread:repaired clock:why"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Actually, let us leave clocks alone.",
+        "reply": "Very well. We needn't stay with it.",
+        "route": "opinion500_release",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Does the visitor like to paint?",
+        "reply": "Which part do you want my opinion on?",
+        "route": "repair",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I haven't quite followed you. Tell me, do you read much?",
+        "route": "repair",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      }
+    ]
+  },
+  {
+    "case": "release",
+    "positive": true,
+    "entry": true,
+    "full": false,
+    "no_restart": true,
+    "no_leak": true,
+    "rows": [
+      {
+        "input": "Can we discuss repaired clocks?",
+        "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+        "route": "opinion500",
+        "retrieved": [
+          "500:workshop:repaired-clock:semantic"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Do go on.",
+        "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+        "route": "public_thread",
+        "retrieved": [
+          "thread:repaired clock:why"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Actually, let us leave clocks alone.",
+        "reply": "Very well. We needn't stay with it.",
+        "route": "opinion500_release",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Do you enjoy painting?",
+        "reply": "I can draw what I wish a man to understand. That is not quite the same as being an artist.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:opening"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "Never mind.",
+        "reply": "Quite. Let us leave it there.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:release"
+        ],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "Which part do you want my opinion on?",
+        "route": "repair",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      }
+    ]
+  },
+  {
+    "case": "switch",
+    "positive": true,
+    "entry": true,
+    "full": false,
+    "no_restart": true,
+    "no_leak": true,
+    "rows": [
+      {
+        "input": "Can we discuss repaired clocks?",
+        "reply": "If you repair a clock I will ask what it does tomorrow, not just whether it ran while you were standing over it.",
+        "route": "opinion500",
+        "retrieved": [
+          "500:workshop:repaired-clock:semantic"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Do go on.",
+        "reply": "A clock may run through an examination and lose half an hour after everybody has gone home. It would not be the first witness to do better in the presence of a formidable man.",
+        "route": "public_thread",
+        "retrieved": [
+          "thread:repaired clock:why"
+        ],
+        "calls": 0,
+        "active": "repaired clock"
+      },
+      {
+        "input": "Actually, let us leave clocks alone.",
+        "reply": "Very well. We needn't stay with it.",
+        "route": "opinion500_release",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Are you fond of drawing?",
+        "reply": "I can draw what I wish a man to understand. That is not quite the same as being an artist.",
+        "route": "private_life",
+        "retrieved": [
+          "private:painting:opening"
+        ],
+        "calls": 0,
+        "active": "painting"
+      },
+      {
+        "input": "Do you enjoy repairing clocks?",
+        "reply": "Which part do you want my opinion on?",
+        "route": "repair",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      },
+      {
+        "input": "Tell me more.",
+        "reply": "I haven't quite followed you. Tell me, do you read much?",
+        "route": "repair",
+        "retrieved": [],
+        "calls": 0,
+        "active": null
+      }
+    ]
+  }
+]

@@ -1,0 +1,29 @@
+name: Baked context ablation execution
+on:
+  push:
+    branches: [research/baked-context-execution-20261212-18]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install scikit-learn==1.8.0
+      - name: Execute context ablation
+        run: |
+          python evaluation/baked/context_ablation_pilot17.py > context.jsonl 2> context.err || { cat context.err; exit 1; }
+          cat context.jsonl
+          python -c 'import json; rows=[json.loads(x) for x in open("context.jsonl")]; assert len(rows)==40; assert len({(r["family"],r["arm"],r["turn"]) for r in rows})==40'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: context-ablation-evidence
+          path: |
+            context.jsonl
+            context.err

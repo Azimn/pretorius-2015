@@ -15,6 +15,9 @@ from pach_archive import ArchiveRecall
 from pach_social_repertoire import choose as social_choice
 from pach_initiative import Initiative, BY_TOPIC
 from pach_conversation_graphs import ConversationGraphs, GRAPHS
+from topic_reachability import TopicState, TopicEntry, select as choose
+from pach_topic_reachability import Context, select as select_contextual_move
+from dialogue_acts import detect
 
 PRIVATE_LIFE = "hybrid-integrated-private-life-offline"
 ROOT = Path(__file__).resolve().parent
@@ -261,8 +264,18 @@ STORIES = frozenset(["theodor","julian","love","orientation","needlework","glass
 HEARD = re.compile(r"(?:you(?:'ve| have) told me (?:that|this|that story|this story)(?: before| already)?|i(?:'ve| have) heard (?:that|this|that story|this story)(?: before)?|you already told me(?: that| this)?|not that story again)", re.I)
 AGAIN = re.compile(r"(?:tell (?:me )?(?:that|the|this) story again|tell me again|do tell it again|i(?:'d| would) like to hear it again)", re.I)
 STORY_REQUEST = re.compile(r"(?:tell me (?:a|an|one of your) (?:story|anecdote|stories)|tell me (?:something that happened to you|about your past)|do you have (?:a|any) (?:story|anecdote|stories))", re.I)
+_MOVE_ROWS = json.loads((ROOT / "authored" / "contextual_moves.json").read_text(encoding="utf-8"))
 MOVES = tuple((r["id"], r["topic"], r["act"], re.compile(r["pattern"], re.I), r["reply"])
-              for r in json.loads((ROOT / "authored" / "contextual_moves.json").read_text(encoding="utf-8")))
+              for r in _MOVE_ROWS)
+MOVE_ROWS = {r["id"]: r for r in _MOVE_ROWS}
+for row in _MOVE_ROWS:
+    source = BANK[row["topic"]]
+    if "after" in row and row["after"] not in source.opening + source.detail:
+        raise ValueError("Unknown preceding line for " + row["id"])
+
+ART_PREFERENCE = re.compile(
+    r"(?:(?:do|would) you (?:like|enjoy|take pleasure in)|are you fond of) (painting|drawing)"
+    r"|do you like to (paint|draw)", re.I)
 DIRECT = re.compile(r"^(?:what(?:'s| is) your |what is your |what's your )", re.I)
 
 def match(body):
@@ -309,7 +322,11 @@ class PrivateLifeVisit(OpinionBankVisit):
         self._rotations[key] = n + 1
         recent = {a for _, a in self.history[-4:]}
         ordered = pool[n % len(pool):] + pool[:n % len(pool)]
-        return next((s for s in ordered if s not in recent), ordered[0])
+        winner = choose((TopicEntry(i, card.id, line, priority=-i, response=line)
+                         for i, line in enumerate(ordered)),
+                        TopicState(card.id, recent=frozenset(recent)))
+        # The legacy rotation explicitly allows a repeat if the pool is exhausted.
+        return winner.value if winner else ordered[0]
 
     def _speak_private(self, raw, card, layer, line, start, depth=0):
         self.initiative.clear()
@@ -417,16 +434,21 @@ class PrivateLifeVisit(OpinionBankVisit):
         # Local rejoinders are contingent on what he actually said, and lose
         # precedence to explicit new subjects. They cannot bypass intimacy.
         if previous and not card and previous.id not in self._blocked and self.trust >= previous.gate:
-            for ident, topic, act, pattern, line in MOVES:
-                if topic == previous.id and ident not in self._move_used and pattern.fullmatch(body):
-                    # Person-specific question requires a relevant elaboration.
-                    if act == "question" and depth == 0:
-                        continue
-                    self._move_used.add(ident)
-                    r,t=self._speak_private(raw, previous, "rejoinder", line, start, depth)
-                    t["move_id"]=ident
-                    t["move_act"]=act
-                    return r,t
+            spoken = self.history[-1][1] if self.history else None
+            context = Context(previous.id, spoken, depth, True, frozenset(self._move_used),
+                              frozenset(r for _, r in self.history[-8:]))
+            move = select_contextual_move(MOVE_ROWS, MOVES, context, raw, body)
+            if move:
+                ident, topic, act, pattern, line = move
+                row = MOVE_ROWS[ident]
+                layer = row.get("layer", "rejoinder")
+                self._move_used.add(ident)
+                r,t=self._speak_private(raw, previous, layer, line, start, row.get("depth", depth))
+                t["move_id"]=ident
+                t["move_act"]=act
+                t["reachable_entry"]=ident
+                t["conversation_key"]=topic
+                return r,t
         volunteered = False
         if not previous and not card and not raw.endswith("?"):
             for target, pattern in PUBLIC_ANECDOTE_CUES:
@@ -441,7 +463,17 @@ class PrivateLifeVisit(OpinionBankVisit):
         if volunteered:
             return self._speak_private(raw, card, "detail",
                                        self._line(card, "detail", card.detail), start, 1)
-        follow = previous and (FOLLOW.fullmatch(body) or DATE.fullmatch(body))
+        # A shared elaboration act can reach the existing public detail
+        # sequence after a delivered contextual reply, as well as an opening.
+        # A mere topic label (or an inactive/private card) cannot license it.
+        spoken = self.history[-1][1] if self.history else None
+        public_continuation = (previous and previous.gate == 0 and not previous.private
+                               and previous.id not in self._blocked
+                               and (spoken in previous.opening + previous.detail
+                                    or any(topic == previous.id and line == spoken
+                                           for _, topic, _, _, line in MOVES))
+                               and detect(raw) == "continue")
+        follow = previous and (FOLLOW.fullmatch(body) or DATE.fullmatch(body) or public_continuation)
         if not card and not follow:
             initiative = self.initiative.handle(self,raw,body,previous,depth,start,BANK)
             if initiative is not None:
@@ -477,6 +509,13 @@ class PrivateLifeVisit(OpinionBankVisit):
             # Private detail needs a separate invitation after the public detail.
             layer = "private" if depth == 1 and card.private else "detail"
             pool = card.private if layer == "private" else card.detail
+            if public_continuation and layer == "detail":
+                # Explicit elaboration asks for more, not a verbatim replay.
+                # Keep the existing bounded depth and acknowledge exhaustion.
+                recent = frozenset(line for _, line in self.history[-7:])
+                if all(line in recent for line in pool):
+                    return self._speak_private(raw, card, "exhausted",
+                                               "I have nothing further to add on that subject.", start)
             return self._speak_private(raw, card, layer, self._line(card, layer, pool), start, depth + 1)
         if card.id in self._blocked:
             return self._speak_private(raw, card, "exhausted", "We have been over that. Find another subject.", start)
@@ -499,6 +538,14 @@ class PrivateLifeVisit(OpinionBankVisit):
                 layer, pool = "guarded", card.opening
         else:
             layer, pool = "opening", card.opening
+            if card.id == "painting":
+                preference = ART_PREFERENCE.fullmatch(body) if raw.endswith("?") else None
+                if preference:
+                    subject = preference[1] or preference[2]
+                    chosen = 3 if subject.lower().startswith("paint") else 4
+                    pool = (card.opening[chosen],)
+                else:
+                    pool = card.opening[:3]
         # An association opens a conversational door; it never jumps straight
         # to a confession. Subsequent interest and trust determine depth.
         if associated and card.gate >= 3:
