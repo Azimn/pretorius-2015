@@ -1,0 +1,114 @@
+{
+  "vanished": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It vanished when I stepped sideways."
+  ],
+  "disappeared": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It disappeared as I moved sideways, Doctor."
+  ],
+  "gone": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It went out of sight when I moved sideways."
+  ],
+  "angle": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It disappeared when I changed my angle."
+  ],
+  "question": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It vanished when I stepped sideways?"
+  ],
+  "negation": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It did not vanish when I stepped sideways."
+  ],
+  "wrong-object": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "The curtain vanished when I stepped sideways."
+  ],
+  "wrong-observer": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It vanished when Edith stepped sideways."
+  ],
+  "quote": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "Edith said \"It vanished when I stepped sideways.\""
+  ],
+  "compound": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It vanished when I stepped sideways. May I take a chair?"
+  ],
+  "uncertain": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "I think it vanished when I stepped sideways."
+  ],
+  "original": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did."
+  ],
+  "still": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It stayed in the same place."
+  ],
+  "wrong-action": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It vanished when I shut the door."
+  ],
+  "bare": [
+    "It vanished when I stepped sideways."
+  ],
+  "no-proposal": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "It vanished when I stepped sideways."
+  ],
+  "detour": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "May I take a chair?",
+    "It vanished when I stepped sideways."
+  ],
+  "echo": [
+    "I heard a faint knock in the passage.",
+    "Perhaps it was an echo.",
+    "Would the curtains make a difference?",
+    "It vanished when I stepped sideways."
+  ],
+  "repeat": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It vanished when I stepped sideways.",
+    "It vanished when I stepped sideways."
+  ]
+}
