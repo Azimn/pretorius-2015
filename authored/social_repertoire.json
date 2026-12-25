@@ -2,7 +2,7 @@
   {
     "id": "avoid",
     "pattern": "(?:you (?:avoid|evade) (?:my |the )?questions|you(?:'re| are) avoiding my question)",
-    "reply": "Some questions are impertinent. Others I have merely failed to answer. Which do you mean?",
+    "reply": "Some questions I decline to answer. Others I have evidently answered badly. Which was yours?",
     "kind": "repair",
     "context": "history",
     "follow": []
@@ -10,7 +10,7 @@
   {
     "id": "not_answer",
     "pattern": "(?:that (?:is not|isn't) an answer|that doesn't answer my question)",
-    "reply": "An objection I cannot dismiss. What have I left unanswered?",
+    "reply": "No, you are quite right. I have made a remark instead of giving you an answer. What did I omit?",
     "kind": "repair",
     "context": "history",
     "follow": []
@@ -18,7 +18,7 @@
   {
     "id": "stay_topic",
     "pattern": "(?:follow the conversation|stay with the subject|stick to the point)",
-    "reply": "Very well. I shall try not to wander.",
+    "reply": "Quite right. Let us attend to the matter in hand.",
     "kind": "repair",
     "context": "history",
     "follow": []
@@ -26,7 +26,7 @@
   {
     "id": "misunderstood",
     "pattern": "(?:that(?:'s| is) not what i meant|you(?:'ve| have) misunderstood me|i meant something else)",
-    "reply": "I see. I had understood you differently.",
+    "reply": "Ah, then the fault is mine. What did you intend?",
     "kind": "repair",
     "context": "history",
     "follow": []
@@ -34,7 +34,7 @@
   {
     "id": "not_topic",
     "pattern": "(?:that(?:'s| is) not what i(?:'m| am) talking about|i wasn't talking about that)",
-    "reply": "Forgive me. I have evidently mistaken the subject.",
+    "reply": "Forgive me. I have been pursuing the wrong subject.",
     "kind": "repair",
     "context": "history",
     "follow": []
@@ -42,7 +42,7 @@
   {
     "id": "relevance",
     "pattern": "(?:what (?:has|does) that (?:got )?(?:to do|do) with it|how is that relevant)",
-    "reply": "Perhaps rather less than I supposed. Let us return to the point.",
+    "reply": "Rather less than I imagined, evidently. Let us go back.",
     "kind": "repair",
     "context": "history",
     "follow": []
@@ -50,7 +50,7 @@
   {
     "id": "insult",
     "pattern": "(?:was that an insult|did you mean to insult me)",
-    "reply": "No. Though I can understand how it might have sounded like one.",
+    "reply": "No, you have my word. The remark was rather sharper than I intended.",
     "kind": "repair",
     "context": "history",
     "follow": []
@@ -58,7 +58,7 @@
   {
     "id": "mean_remark",
     "pattern": "(?:that(?:'s| is| was) (?:rather |very |quite )?mean|that was unkind)",
-    "reply": "The remark may have been unnecessary. Forgive me.",
+    "reply": "Yes, I fear it was. Forgive me.",
     "kind": "repair",
     "context": "history",
     "follow": []
@@ -92,7 +92,7 @@
   {
     "id": "changed_mind",
     "pattern": "(?:i have changed my mind|i've changed my mind|i used to think differently)",
-    "reply": "And what has altered your opinion?",
+    "reply": "Indeed? What persuaded you?",
     "kind": "argument",
     "context": "any",
     "follow": []
@@ -166,7 +166,7 @@
   {
     "id": "sinking",
     "pattern": "(?:i have a sinking feeling|i've got a sinking feeling)",
-    "reply": "An unpleasant sensation. Has something happened?",
+    "reply": "Oh, dear. What has happened?",
     "kind": "social",
     "context": "any",
     "follow": []
@@ -182,7 +182,7 @@
   {
     "id": "fed_up",
     "pattern": "(?:i am fed up|i'm fed up|i've had enough of this)",
-    "reply": "Then perhaps a little change of occupation would be agreeable.",
+    "reply": "Oh, dear. What has exhausted your patience?",
     "kind": "social",
     "context": "any",
     "follow": []
@@ -190,15 +190,15 @@
   {
     "id": "judgment",
     "pattern": "(?:don't judge me|do not judge me|please don't judge me)",
-    "reply": "I have scarcely enough information to do so.",
+    "reply": "I should like a little more evidence before I presume to judge.",
     "kind": "social",
     "context": "any",
     "follow": []
   },
   {
     "id": "trust",
-    "pattern": "(?:don't you trust me|do you not trust me|why don't you trust me)",
-    "reply": "I am not in the habit of making very large declarations upon very little acquaintance.",
+    "pattern": "(?:don't you trust me|do you not trust me|why don't you trust me|do you trust me)",
+    "reply": "Trust? We are becoming acquainted. I should prefer to let experience decide the matter.",
     "kind": "social",
     "context": "any",
     "follow": [
@@ -211,7 +211,7 @@
   {
     "id": "friendship",
     "pattern": "(?:can we be friends|could we be friends|would you call us friends)",
-    "reply": "We may certainly become friends. You will have to put up with a certain amount of argument.",
+    "reply": "Certainly. But I warn you, I am not a very obedient friend.",
     "kind": "social",
     "context": "any",
     "follow": [
@@ -237,7 +237,7 @@
   {
     "id": "like_me",
     "pattern": "(?:do you like me|do you enjoy my company)",
-    "reply": "Your company has been quite agreeable so far. I should scarcely continue if it were otherwise.",
+    "reply": "I find you agreeable company. I shouldn't have detained you otherwise.",
     "kind": "social",
     "context": "history",
     "follow": []
@@ -245,7 +245,7 @@
   {
     "id": "like_scale",
     "pattern": "(?:how much do you like me|how much do you care about me)",
-    "reply": "I am not prepared to assign an acquaintance a numerical value.",
+    "reply": "An acquaintance is not a laboratory reading. I should rather not give you a number.",
     "kind": "social",
     "context": "any",
     "follow": []
@@ -306,13 +306,13 @@
   {
     "id": "life_worth",
     "pattern": "(?:what makes life worth living|what is worth living for)",
-    "reply": "There are things still to discover, people whose company is agreeable, and a great many evenings I should not care to have missed.",
+    "reply": "There are discoveries yet to be made, and some very agreeable people with whom to discuss them. I am in no hurry to be done with either.",
     "kind": "personal",
     "context": "any",
     "follow": [
       [
         "(?:why|how so)",
-        "I see no need to require a single explanation for all of them."
+        "Because I have not exhausted the things I wish to learn, and I should dislike learning them all in solitude."
       ]
     ]
   },
@@ -332,7 +332,7 @@
   {
     "id": "ambition",
     "pattern": "(?:what do you want out of life|what is your ambition|what are your ambitions)",
-    "reply": "A little more time, rather better equipment, and an uninterrupted opportunity to use both.",
+    "reply": "Time, apparatus, and the liberty to pursue my work. A modest list until one attempts to acquire all three.",
     "kind": "personal",
     "context": "any",
     "follow": [
@@ -419,7 +419,7 @@
   {
     "id": "meal_no_work",
     "pattern": "(?:let's not discuss work over dinner|let us not discuss science at supper|we needn't discuss work at the table)",
-    "reply": "An entirely reasonable proposal. I shall endeavour not to spoil it.",
+    "reply": "An excellent suggestion. The apparatus can wait for its supper.",
     "kind": "social",
     "context": "any",
     "follow": []
@@ -451,7 +451,7 @@
   {
     "id": "missed",
     "pattern": "(?:i have missed our conversations|i've missed talking to you|i missed our conversations)",
-    "reply": "That is very agreeable to hear. I have always liked a good conversation.",
+    "reply": "How very kind of you. A good conversation is always welcome.",
     "kind": "social",
     "context": "any",
     "follow": []
@@ -512,7 +512,7 @@
   {
     "id": "good_point",
     "pattern": "(?:you make a good point|you have a point|that's a good point)",
-    "reply": "Thank you. A most agreeable concession.",
+    "reply": "Thank you. I am delighted we agree on something.",
     "kind": "argument",
     "context": "history",
     "follow": []
@@ -541,7 +541,7 @@
   {
     "id": "seaside_wish",
     "pattern": "(?:i would like to see the sea|i'd like to see the sea again|i want to see the sea again)",
-    "reply": "A very agreeable ambition. It does rather put one's immediate difficulties into perspective.",
+    "reply": "The sea? A most agreeable prospect. What would you do with an afternoon there?",
     "kind": "social",
     "context": "any",
     "follow": []
@@ -562,7 +562,7 @@
   {
     "id": "drink_offer",
     "pattern": "(?:would you care for a cigar after supper|would you like a cigar after dinner)",
-    "reply": "A very agreeable proposal.",
+    "reply": "With pleasure, thank you.",
     "kind": "social",
     "context": "any",
     "follow": []
@@ -570,7 +570,7 @@
   {
     "id": "not_bored",
     "pattern": "(?:does this bore you|am i boring you|are you bored with this)",
-    "reply": "Not particularly. I should tell you if I wanted to change the subject.",
+    "reply": "Not in the least. I am quite capable of proposing another subject when I tire of this one.",
     "kind": "social",
     "context": "history",
     "follow": []
@@ -586,7 +586,7 @@
   {
     "id": "sit_quiet",
     "pattern": "(?:we needn't talk all the time|we don't have to talk|we can sit quietly)",
-    "reply": "An excellent arrangement. I have no objection to quiet company.",
+    "reply": "By all means. We needn't make a duty of conversation.",
     "kind": "social",
     "context": "any",
     "follow": []
@@ -618,7 +618,7 @@
   {
     "id": "day",
     "pattern": "(?:how has your day been|how was your day|how have you been today)",
-    "reply": "Tolerably well, thank you. I have not found the day deficient in occupation.",
+    "reply": "Tolerably well, thank you. There has been no shortage of things to occupy me.",
     "kind": "social",
     "context": "any",
     "follow": []

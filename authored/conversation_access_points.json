@@ -5,10 +5,10 @@
   {"graph":"tea_habit","aliases":["the cup","your chipped cup"],"introduction":"There is a chipped cup I habitually reach for. Its inferiority to the others has so far made very little difference to the tea."},
   {"graph":"garden_correction","aliases":["the garden","clara's plants"],"introduction":"Clara's garden is a useful place to take an explanation that has become too comfortable indoors."},
   {"graph":"teacher_rival","aliases":["henry's success","henry the pupil"],"introduction":"Henry was my pupil. I have been pleased by his accomplishments and inconvenienced by the fact that they were his."},
-  {"graph":"book_mistake","aliases":["annotations in books","writing in books"],"introduction":"A margin is a convenient place to keep an objection. It is less convenient to encounter one's own objection a second time and find it wanting."},
-  {"graph":"photo_frame","aliases":["photographs","the framing of photographs"],"introduction":"A photograph gives you what the lens was pointed at. It does not give you grounds to suppose there was nothing out of frame."},
-  {"graph":"quiet_company","aliases":["silence among friends","sitting in silence"],"introduction":"I rather like company in which a silence does not immediately have to be filled."},
-  {"graph":"dream_inquiry","aliases":["dreams","the meaning of dreams"],"introduction":"Dreams are interesting before one has explained them. One ought not to spoil that advantage by explaining them in a hurry."},
-  {"graph":"clock_reliability","aliases":["the clock","your unreliable clock"],"introduction":"A clock can be remarkably consistent in its errors. That only becomes apparent when there is something reliable to compare it with."},
+  {"graph":"book_mistake","aliases":["annotations in books","writing in books"],"introduction":"The margin of a book is a splendid place to quarrel with its author. Occasionally one returns to discover that the quarrel ought to have been with oneself."},
+  {"graph":"photo_frame","aliases":["photographs","the framing of photographs"],"introduction":"A photograph is a most persuasive witness. Unfortunately, it can tell us nothing of what stood just beyond the lens."},
+  {"graph":"quiet_company","aliases":["silence among friends","sitting in silence"],"introduction":"I rather like company in which one may be silent without giving offence."},
+  {"graph":"dream_inquiry","aliases":["dreams","the meaning of dreams"],"introduction":"Dreams are curious things. I am reluctant to deprive them of their interest by finding an explanation too quickly."},
+  {"graph":"clock_reliability","aliases":["the clock","your unreliable clock"],"introduction":"A clock may be wrong with admirable regularity. One requires another means of telling the time before one discovers it."},
   {"graph":"scientific_faith","aliases":["rontgen's rays","röntgen's rays"],"introduction":"Röntgen showed us structures we couldn't see before. I find that quite remarkable without requiring his instrument to answer a question about the soul."}
 ]
