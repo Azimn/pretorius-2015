@@ -9,6 +9,7 @@ from pach_grounding import safe
 from pach_habits import clauses
 from pach_narration import normalize
 from pach_donor_access import select as donor_select
+from pach_conversation_access import OPEN as ACCESS_OPEN, FOLLOW as ACCESS_FOLLOW
 from pach_everyday_packets import _ROWS as PACKETS
 
 # Each row: identity, full-clause grammar, original answer, reason/rejoinder.
@@ -110,6 +111,10 @@ BY_KEY = {c.key:c for c in CARDS}
 # from a refusal, a keyword in a visitor report, or private speech.
 _PACKET_KEYS = {"music":"music", "reading":"reading_now", "book_recommend":"reading_now"}
 EXISTING = {line:_PACKET_KEYS[row[0]] for row in PACKETS if row[0] in _PACKET_KEYS for line in row[6:8]}
+# Only the named Wilde recommendations license the playwright's reason.
+for key, _, _, lines in ACCESS_OPEN + ACCESS_FOLLOW:
+    if key in {"play", "theatre_recommend"}:
+        EXISTING.update({line: "playwright" for line in lines if "Wilde" in line})
 EXISTING.update({
     "I enjoy company when it is good. I am not obliged to accept the inferior variety.":"company",
     "I enjoy my own company. There are occasions on which I enjoy somebody else's.":"company",
@@ -143,6 +148,7 @@ _CHALLENGE=re.compile(r'(?:i (?:disagree|do not agree)(?: with you)?|i am not (?
 # keyword left behind by a different subject. These follow-ups are semantic
 # branches of the same position, not automatic agreement or sympathy.
 FOLLOW = (
+    ("playwright", r"(?:(?:could|can|would) you )?(?:tell me more|give me an example|elaborate)", "Take An Ideal Husband. A man spends years acquiring a reputation for honesty. What a splendid investment for anyone who wishes to blackmail him."),
     ('company', r'i (?:rather )?prefer (?:company|people) (?:which|who|that) (?:do not contradict me|agree(?:s)? with me)', 'Then you and I might be a rather unfortunate combination. I have no intention of agreeing merely to make myself agreeable.'),
     ('liberty', r'(?:but )?what if (?:refusing|saying no|disagreeing) (?:would )?(?:costs?|cost) (?:you|me) (?:a|the|my) friendship', 'Then the friendship has been offered on rather peculiar terms. I would regret losing a friend; I should regret losing my independence rather more.'),
     ('book_gift', r'what if (?:the giver|the person who gave it to me) (?:has died|is dead|has gone)', 'Then I should be particularly reluctant to alter the book merely for the sake of its appearance. You can always buy a handsomer copy without destroying the association.'),
