@@ -1,0 +1,166 @@
+{
+  "binder": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth?"
+  ],
+  "binder-variant": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you prefer leather or cloth?"
+  ],
+  "binder-repeat": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth?",
+    "Would you choose leather or cloth?"
+  ],
+  "binder-fresh": [
+    "Would you choose leather or cloth?"
+  ],
+  "binder-interruption": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Good evening.",
+    "Would you choose leather or cloth?"
+  ],
+  "binder-wrong": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "Would you choose leather or cloth?"
+  ],
+  "binder-compound": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth? And will you do it?"
+  ],
+  "optics": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "What makes a lens give a clear image?"
+  ],
+  "optics-variant": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "What makes a lens produce a clear image?"
+  ],
+  "optics-repeat": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "What makes a lens give a clear image?",
+    "What makes a lens give a clear image?"
+  ],
+  "optics-fresh": [
+    "What makes a lens give a clear image?"
+  ],
+  "optics-interruption": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "Good evening.",
+    "What makes a lens give a clear image?"
+  ],
+  "optics-wrong": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "What makes a lens give a clear image?"
+  ],
+  "optics-compound": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "What makes a lens give a clear image? And will you do it?"
+  ],
+  "garden": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?"
+  ],
+  "garden-variant": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try rose cuttings?"
+  ],
+  "garden-repeat": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "Would you try cuttings from a rose?"
+  ],
+  "garden-fresh": [
+    "Would you try cuttings from a rose?"
+  ],
+  "garden-interruption": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Good evening.",
+    "Would you try cuttings from a rose?"
+  ],
+  "garden-wrong": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you try cuttings from a rose?"
+  ],
+  "garden-compound": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose? And will you do it?"
+  ],
+  "spines": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?"
+  ],
+  "spines-variant": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the old leather has become brittle?"
+  ],
+  "spines-repeat": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "What if the leather is brittle?"
+  ],
+  "spines-fresh": [
+    "What if the leather is brittle?"
+  ],
+  "spines-interruption": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "Good evening.",
+    "What if the leather is brittle?"
+  ],
+  "spines-wrong": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "What if the leather is brittle?"
+  ],
+  "spines-compound": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle? And will you do it?"
+  ]
+}
