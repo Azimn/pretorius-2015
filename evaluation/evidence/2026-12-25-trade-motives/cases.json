@@ -1,0 +1,109 @@
+{
+  "binder": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections."
+  ],
+  "binder-short": [
+    "I am a bookbinder.",
+    "Sewing the sections."
+  ],
+  "binder-variant": [
+    "I work as a bookbinder.",
+    "I like sewing the sections."
+  ],
+  "optician": [
+    "I work as an optician.",
+    "I like grinding lenses."
+  ],
+  "optician-short": [
+    "I work as an optician.",
+    "Grinding lenses."
+  ],
+  "gardening": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings."
+  ],
+  "gardening-variant": [
+    "I took up gardening.",
+    "I wanted to grow plants from cuttings."
+  ],
+  "spines": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines."
+  ],
+  "spines-variant": [
+    "I took up bookbinding.",
+    "Repairing damaged spines."
+  ],
+  "spines-trade": [
+    "I am a bookbinder.",
+    "I like repairing damaged spines."
+  ],
+  "binder-missed": [
+    "I am a bookbinder.",
+    "I like the old books.",
+    "I was answering your question.",
+    "Sewing the sections."
+  ],
+  "garden-missed": [
+    "I have taken up gardening.",
+    "I like the soil.",
+    "I was answering your question.",
+    "I wanted to grow plants from cuttings."
+  ],
+  "fresh": [
+    "Grinding lenses."
+  ],
+  "wrong-trade": [
+    "I am a bookbinder.",
+    "Grinding lenses."
+  ],
+  "wrong-hobby": [
+    "I have taken up gardening.",
+    "Repairing damaged spines."
+  ],
+  "wrong-occupation": [
+    "I am a printer.",
+    "Sewing the sections."
+  ],
+  "quoted": [
+    "I am a bookbinder.",
+    "\"I enjoy sewing the sections.\""
+  ],
+  "negated": [
+    "I am a bookbinder.",
+    "I do not enjoy sewing the sections."
+  ],
+  "third-party": [
+    "I am a bookbinder.",
+    "My sister enjoys sewing the sections."
+  ],
+  "question": [
+    "I am a bookbinder.",
+    "Do you enjoy sewing the sections?"
+  ],
+  "compound": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections, but I dislike leather."
+  ],
+  "interrupted": [
+    "I am a bookbinder.",
+    "Good evening.",
+    "Sewing the sections."
+  ],
+  "repeat": [
+    "I am a bookbinder.",
+    "Sewing the sections.",
+    "Sewing the sections."
+  ],
+  "hypothesis": [
+    "I have taken up gardening.",
+    "If I had time, I would raise plants from cuttings."
+  ],
+  "missed-unrelated": [
+    "I am a bookbinder.",
+    "I like the old books.",
+    "Good evening.",
+    "I was answering your question."
+  ]
+}
