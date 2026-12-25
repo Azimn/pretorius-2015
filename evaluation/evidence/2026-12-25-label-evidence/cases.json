@@ -1,0 +1,131 @@
+{
+  "jar-match": [
+    "What do you think of an unlabelled jar?",
+    "I found a label fixed to the base of the jar.",
+    "The number on the label matches the number in the ledger."
+  ],
+  "parts-match": [
+    "What do you think of spare parts without labels?",
+    "I found labels attached to each of the parts.",
+    "The numbers on the labels match the numbers in the inventory."
+  ],
+  "jar-other-wording": [
+    "What do you think of an unlabelled jar?",
+    "There is a label attached to the bottom of the jar.",
+    "The label number agrees with the ledger entry."
+  ],
+  "parts-other-wording": [
+    "What do you think of spare parts without labels?",
+    "Each part has a label attached.",
+    "The label numbers agree with the inventory entries."
+  ],
+  "jar-mismatch": [
+    "What do you think of an unlabelled jar?",
+    "I found a label fixed to the base of the jar.",
+    "The number on the label does not match the number in the ledger."
+  ],
+  "parts-mismatch": [
+    "What do you think of spare parts without labels?",
+    "I found labels attached to each of the parts.",
+    "The numbers on the labels do not match the numbers in the inventory."
+  ],
+  "loose-jar": [
+    "What do you think of an unlabelled jar?",
+    "I found a loose label beside the jar.",
+    "The number on the label matches the number in the ledger."
+  ],
+  "loose-parts": [
+    "What do you think of spare parts without labels?",
+    "I found loose labels in the drawer.",
+    "The numbers on the labels match the numbers in the inventory."
+  ],
+  "fresh": [
+    "I found a label fixed to the base of the jar.",
+    "The number on the label matches the number in the ledger."
+  ],
+  "wrong-topic": [
+    "What do you think of spare parts without labels?",
+    "I found a label fixed to the base of the jar.",
+    "The number on the label matches the number in the ledger."
+  ],
+  "wrong-link": [
+    "What do you think of an unlabelled jar?",
+    "I found a label fixed to the base of the jar.",
+    "The numbers on the labels match the numbers in the inventory."
+  ],
+  "quote": [
+    "What do you think of an unlabelled jar?",
+    "\"I found a label fixed to the base of the jar.\"",
+    "The number on the label matches the number in the ledger."
+  ],
+  "hearsay": [
+    "What do you think of an unlabelled jar?",
+    "My brother says he found a label fixed to the base of the jar.",
+    "The number on the label matches the number in the ledger."
+  ],
+  "question": [
+    "What do you think of an unlabelled jar?",
+    "I found a label fixed to the base of the jar.?",
+    "The number on the label matches the number in the ledger."
+  ],
+  "future": [
+    "What do you think of an unlabelled jar?",
+    "I might find a label fixed to the base of the jar.",
+    "The number on the label matches the number in the ledger."
+  ],
+  "negation": [
+    "What do you think of an unlabelled jar?",
+    "I found no label fixed to the base of the jar.",
+    "The number on the label matches the number in the ledger."
+  ],
+  "compound": [
+    "What do you think of an unlabelled jar?",
+    "I found a label fixed to the base of the jar. Will you fetch my coat?",
+    "The number on the label matches the number in the ledger."
+  ],
+  "detour": [
+    "What do you think of an unlabelled jar?",
+    "May I sit down?",
+    "I found a label fixed to the base of the jar.",
+    "The number on the label matches the number in the ledger."
+  ],
+  "later-detour": [
+    "What do you think of an unlabelled jar?",
+    "I found a label fixed to the base of the jar.",
+    "May I sit down?",
+    "The number on the label matches the number in the ledger."
+  ],
+  "skip": [
+    "What do you think of an unlabelled jar?",
+    "The number on the label matches the number in the ledger."
+  ],
+  "repeat": [
+    "What do you think of an unlabelled jar?",
+    "I found a label fixed to the base of the jar.",
+    "The number on the label matches the number in the ledger.",
+    "The number on the label matches the number in the ledger."
+  ],
+  "hypothetical-link": [
+    "What do you think of spare parts without labels?",
+    "I found labels attached to each of the parts.",
+    "If the numbers on the labels match the numbers in the inventory.",
+    "The numbers on the labels match the numbers in the inventory."
+  ],
+  "quoted-link": [
+    "What do you think of spare parts without labels?",
+    "I found labels attached to each of the parts.",
+    "\"The numbers on the labels match the numbers in the inventory.\"",
+    "The numbers on the labels match the numbers in the inventory."
+  ],
+  "unrelated-opinion": [
+    "What do you think of paper patterns?",
+    "I found a label fixed to the base of the jar.",
+    "The number on the label matches the number in the ledger."
+  ],
+  "unrelated-visit": [
+    "What do you think of an unlabelled jar?",
+    "Why?",
+    "I don't agree with you.",
+    "What do you think of a garden too neatly arranged?"
+  ]
+}
