@@ -30,6 +30,7 @@ from pach_movement_ellipsis import MOVEMENT_ELLIPSIS, MovementEllipsisVisit
 from pach_motivation import MOTIVATION, MotivationVisit
 from pach_answer_followthrough import ANSWER_FOLLOWTHROUGH, AnswerFollowthroughVisit
 from pach_reciprocal_interest import RECIPROCAL_INTEREST, ReciprocalInterestVisit
+from pach_reciprocal_closure import RECIPROCAL_CLOSURE, ReciprocalClosureVisit
 from pach_missed_answer import MISSED_ANSWER, MissedAnswerVisit
 from pach_question_return import QUESTION_RETURN, QuestionReturnVisit
 from pach_label_evidence import LABEL_EVIDENCE, LabelEvidenceVisit
@@ -44,7 +45,7 @@ from pach_ordinary_proposal import ORDINARY_PROPOSAL, VOCATIVE, OrdinaryProposal
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE, OFFLINE, ORDINARY, HABITS, OBSERVATION, REFERENCE, INDIVIDUAL, FILM_OPINIONS, OPINIONS500, EVIDENCE_RETURN, ERRAND_RECONSIDER, SENSORY_INQUIRY, SENSORY_FOLLOWTHROUGH, ACOUSTIC_CORRECTION, ORDINARY_PROPOSAL, VOCATIVE, KNOCK_REPORT, KNOCK_NEGATIVE, MOVEMENT_ELLIPSIS, POSITION_LOSS, POSITION_RETURN, REFLECTION_OBJECTION, REFLECTION_RETRIAL, REFLECTION_RETRIAL_RESULT, LABEL_EVIDENCE, QUESTION_RETURN, MISSED_ANSWER, MOTIVATION, ANSWER_FOLLOWTHROUGH, RECIPROCAL_INTEREST), required=True)
+    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE, OFFLINE, ORDINARY, HABITS, OBSERVATION, REFERENCE, INDIVIDUAL, FILM_OPINIONS, OPINIONS500, EVIDENCE_RETURN, ERRAND_RECONSIDER, SENSORY_INQUIRY, SENSORY_FOLLOWTHROUGH, ACOUSTIC_CORRECTION, ORDINARY_PROPOSAL, VOCATIVE, KNOCK_REPORT, KNOCK_NEGATIVE, MOVEMENT_ELLIPSIS, POSITION_LOSS, POSITION_RETURN, REFLECTION_OBJECTION, REFLECTION_RETRIAL, REFLECTION_RETRIAL_RESULT, LABEL_EVIDENCE, QUESTION_RETURN, MISSED_ANSWER, MOTIVATION, ANSWER_FOLLOWTHROUGH, RECIPROCAL_INTEREST, RECIPROCAL_CLOSURE), required=True)
     parser.add_argument("--model", default="gemma2:2b")
     parser.add_argument("--model-port", type=int, default=11434)
     parser.add_argument("--native-port", type=int, default=1025)
@@ -69,7 +70,8 @@ def main():
                            CharacterVisit if args.mode == CHARACTER_MODE else
                            ContinuityVisit if args.mode == CONTINUITY_MODE else
                            ComposedVisit if args.mode in COMPOSED_MODES else Visit)
-            visit = (ReciprocalInterestVisit(Individual(), visitor) if args.mode == RECIPROCAL_INTEREST else
+            visit = (ReciprocalClosureVisit(Individual(), visitor) if args.mode == RECIPROCAL_CLOSURE else
+                     ReciprocalInterestVisit(Individual(), visitor) if args.mode == RECIPROCAL_INTEREST else
                      AnswerFollowthroughVisit(Individual(), visitor) if args.mode == ANSWER_FOLLOWTHROUGH else
                      MotivationVisit(Individual(), visitor) if args.mode == MOTIVATION else
                      MissedAnswerVisit(Individual(), visitor) if args.mode == MISSED_ANSWER else
