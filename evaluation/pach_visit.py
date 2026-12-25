@@ -27,6 +27,7 @@ from pach_sensory_inquiry import SENSORY_INQUIRY, SensoryInquiryVisit
 from pach_sensory_followthrough import SENSORY_FOLLOWTHROUGH, SensoryFollowthroughVisit
 from pach_acoustic_correction import ACOUSTIC_CORRECTION, AcousticCorrectionVisit
 from pach_movement_ellipsis import MOVEMENT_ELLIPSIS, MovementEllipsisVisit
+from pach_question_return import QUESTION_RETURN, QuestionReturnVisit
 from pach_label_evidence import LABEL_EVIDENCE, LabelEvidenceVisit
 from pach_reflection_retrial_result import REFLECTION_RETRIAL_RESULT, ReflectionRetrialResultVisit
 from pach_reflection_retrial import REFLECTION_RETRIAL, ReflectionRetrialVisit
@@ -39,7 +40,7 @@ from pach_ordinary_proposal import ORDINARY_PROPOSAL, VOCATIVE, OrdinaryProposal
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE, OFFLINE, ORDINARY, HABITS, OBSERVATION, REFERENCE, INDIVIDUAL, FILM_OPINIONS, OPINIONS500, EVIDENCE_RETURN, ERRAND_RECONSIDER, SENSORY_INQUIRY, SENSORY_FOLLOWTHROUGH, ACOUSTIC_CORRECTION, ORDINARY_PROPOSAL, VOCATIVE, KNOCK_REPORT, KNOCK_NEGATIVE, MOVEMENT_ELLIPSIS, POSITION_LOSS, POSITION_RETURN, REFLECTION_OBJECTION, REFLECTION_RETRIAL, REFLECTION_RETRIAL_RESULT, LABEL_EVIDENCE), required=True)
+    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE, OFFLINE, ORDINARY, HABITS, OBSERVATION, REFERENCE, INDIVIDUAL, FILM_OPINIONS, OPINIONS500, EVIDENCE_RETURN, ERRAND_RECONSIDER, SENSORY_INQUIRY, SENSORY_FOLLOWTHROUGH, ACOUSTIC_CORRECTION, ORDINARY_PROPOSAL, VOCATIVE, KNOCK_REPORT, KNOCK_NEGATIVE, MOVEMENT_ELLIPSIS, POSITION_LOSS, POSITION_RETURN, REFLECTION_OBJECTION, REFLECTION_RETRIAL, REFLECTION_RETRIAL_RESULT, LABEL_EVIDENCE, QUESTION_RETURN), required=True)
     parser.add_argument("--model", default="gemma2:2b")
     parser.add_argument("--model-port", type=int, default=11434)
     parser.add_argument("--native-port", type=int, default=1025)
@@ -64,7 +65,8 @@ def main():
                            CharacterVisit if args.mode == CHARACTER_MODE else
                            ContinuityVisit if args.mode == CONTINUITY_MODE else
                            ComposedVisit if args.mode in COMPOSED_MODES else Visit)
-            visit = (LabelEvidenceVisit(Individual(), visitor) if args.mode == LABEL_EVIDENCE else
+            visit = (QuestionReturnVisit(Individual(), visitor) if args.mode == QUESTION_RETURN else
+                     LabelEvidenceVisit(Individual(), visitor) if args.mode == LABEL_EVIDENCE else
                      ReflectionRetrialResultVisit(Individual(), visitor) if args.mode == REFLECTION_RETRIAL_RESULT else
                      ReflectionRetrialVisit(Individual(), visitor) if args.mode == REFLECTION_RETRIAL else
                      ReflectionObjectionVisit(Individual(), visitor) if args.mode == REFLECTION_OBJECTION else

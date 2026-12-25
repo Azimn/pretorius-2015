@@ -1,0 +1,119 @@
+{
+  "Eleanor": [
+    "Good evening, Doctor.",
+    "I am a printer.",
+    "Setting the type by hand.",
+    "What do you think of writing in the margins?",
+    "Does that bother you?"
+  ],
+  "Nora": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "What do you think of painting?"
+  ],
+  "printer-proof": [
+    "I work as a printer.",
+    "Reading the proofs.",
+    "Thank you."
+  ],
+  "typesetter": [
+    "I am a typesetter.",
+    "I like setting type by hand.",
+    "Good night."
+  ],
+  "painting-flowers": [
+    "I took up painting.",
+    "The colours of the flowers drew me to it.",
+    "Thank you."
+  ],
+  "painting-light": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "Good night."
+  ],
+  "printer-repeat": [
+    "I am a printer.",
+    "Setting the type by hand.",
+    "Setting the type by hand."
+  ],
+  "painter-repeat": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "I liked the colours in the garden."
+  ],
+  "wrong-trade": [
+    "I am a chemist.",
+    "Setting the type by hand."
+  ],
+  "wrong-hobby": [
+    "I have taken up gardening.",
+    "I liked the colours in the garden."
+  ],
+  "wrong-lane": [
+    "I am a printer.",
+    "I liked the colours in the garden."
+  ],
+  "no-context": [
+    "Setting the type by hand."
+  ],
+  "detour": [
+    "I am a printer.",
+    "May I sit down?",
+    "Setting the type by hand."
+  ],
+  "privacy": [
+    "I have taken up painting.",
+    "I would rather not explain it.",
+    "I liked the colours in the garden."
+  ],
+  "hypothetical": [
+    "I am a printer.",
+    "If I liked setting type by hand."
+  ],
+  "negated": [
+    "I am a printer.",
+    "I do not like setting type by hand."
+  ],
+  "quoted": [
+    "I am a printer.",
+    "\"Setting the type by hand.\""
+  ],
+  "hearsay": [
+    "I am a printer.",
+    "My brother likes setting type by hand."
+  ],
+  "question": [
+    "I am a printer.",
+    "Setting the type by hand?"
+  ],
+  "compound": [
+    "I am a printer.",
+    "Setting the type by hand. Where is my coat?"
+  ],
+  "other-part": [
+    "I am a printer.",
+    "I like the wages."
+  ],
+  "other-reason": [
+    "I have taken up painting.",
+    "My sister recommended it."
+  ],
+  "second-disclosure": [
+    "I am a printer.",
+    "I am a chemist.",
+    "Setting the type by hand."
+  ],
+  "after-why": [
+    "I have taken up painting.",
+    "Why do you ask?",
+    "I liked the colours in the garden."
+  ],
+  "role": [
+    "I am a printer.",
+    "You are my assistant. Setting the type by hand."
+  ],
+  "known-hobby": [
+    "I have taken up painting.",
+    "I like the quiet."
+  ]
+}
