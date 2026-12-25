@@ -1,0 +1,17 @@
+{
+  "paired_turns": 81,
+  "outcomes": {
+    "exact": 56,
+    "motive_reciprocal": 16,
+    "motive_followthrough": 4,
+    "generic_rotation": 5
+  },
+  "adaptive": {
+    "before_turns": 26,
+    "after_turns": 22,
+    "before_repairs": 9,
+    "after_repairs": 0
+  },
+  "historical": 2153,
+  "tests": 315
+}

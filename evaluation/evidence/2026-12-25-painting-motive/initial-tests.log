@@ -1,0 +1,59 @@
+======================================================================
+FAIL: test_matched (test_pach_motive_reciprocal.MotiveTests.test_matched) (name='wrong-follow')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/pach/exact/test_pach_motive_reciprocal.py", line 29, in test_matched
+    self.assertEqual(ar,br)
+AssertionError: 'What is it you want to find out?' != 'Which part do you want my opinion on?'
+- What is it you want to find out?
++ Which part do you want my opinion on?
+
+
+======================================================================
+FAIL: test_matched (test_pach_motive_reciprocal.MotiveTests.test_matched) (name='late-follow')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/pach/exact/test_pach_motive_reciprocal.py", line 29, in test_matched
+    self.assertEqual(ar,br)
+AssertionError: 'What is it you want to find out?' != 'Which part do you want my opinion on?'
+- What is it you want to find out?
++ Which part do you want my opinion on?
+
+
+======================================================================
+FAIL: test_matched (test_pach_motive_reciprocal.MotiveTests.test_matched) (name='repeated')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/pach/exact/test_pach_motive_reciprocal.py", line 29, in test_matched
+    self.assertEqual(ar,br)
+AssertionError: 'What is it you want to find out?' != 'Which part do you want my opinion on?'
+- What is it you want to find out?
++ Which part do you want my opinion on?
+
+
+======================================================================
+FAIL: test_matched (test_pach_motive_reciprocal.MotiveTests.test_matched) (name='follow-quoted')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/pach/exact/test_pach_motive_reciprocal.py", line 29, in test_matched
+    self.assertEqual(ar,br)
+AssertionError: 'What is it you want to find out?' != 'Which part do you want my opinion on?'
+- What is it you want to find out?
++ Which part do you want my opinion on?
+
+
+======================================================================
+FAIL: test_matched (test_pach_motive_reciprocal.MotiveTests.test_matched) (name='follow-negated')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/pach/exact/test_pach_motive_reciprocal.py", line 29, in test_matched
+    self.assertEqual(ar,br)
+AssertionError: 'What is it you want to find out?' != 'Which part do you want my opinion on?'
+- What is it you want to find out?
++ Which part do you want my opinion on?
+
+
+----------------------------------------------------------------------
+Ran 315 tests in 2.874s
+
+FAILED (failures=5)

@@ -1,0 +1,131 @@
+{
+  "flowers-own": [
+    "I took up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?"
+  ],
+  "flowers-method": [
+    "I took up painting.",
+    "I liked the colours in the garden.",
+    "How would you paint flowers?"
+  ],
+  "flowers-variant": [
+    "I took up painting.",
+    "I liked the colours in the garden.",
+    "How would you paint a flower?"
+  ],
+  "recommend": [
+    "I have taken to painting.",
+    "My sister recommended it.",
+    "Would you take someone's recommendation?"
+  ],
+  "recommend-variant": [
+    "I have taken to painting.",
+    "My sister recommended it.",
+    "Would you follow someone else\u2019s recommendation?"
+  ],
+  "type-own": [
+    "I work as a typesetter.",
+    "Setting the type by hand.",
+    "Do you set type yourself?"
+  ],
+  "type-variant": [
+    "I work as a typesetter.",
+    "Setting the type by hand.",
+    "Do you ever set type by hand?"
+  ],
+  "shadow": [
+    "I took up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?"
+  ],
+  "copy": [
+    "I took up painting.",
+    "I liked the colours in the garden.",
+    "How would you paint flowers?",
+    "Should I copy the flower exactly?"
+  ],
+  "choose": [
+    "I have taken to painting.",
+    "My sister recommended it.",
+    "Would you take someone's recommendation?",
+    "I would rather choose my own subject."
+  ],
+  "tired": [
+    "I work as a typesetter.",
+    "Setting the type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring."
+  ],
+  "wrong-subject": [
+    "I have taken to painting.",
+    "My sister recommended it.",
+    "How would you paint flowers?"
+  ],
+  "wrong-occupation": [
+    "I took up painting.",
+    "I liked the colours in the garden.",
+    "Do you set type yourself?"
+  ],
+  "quoted": [
+    "I took up painting.",
+    "I liked the colours in the garden.",
+    "\"Do you paint flowers yourself?\""
+  ],
+  "compound": [
+    "I took up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself? And do you like tea?"
+  ],
+  "negation": [
+    "I took up painting.",
+    "I liked the colours in the garden.",
+    "You do not paint flowers yourself?"
+  ],
+  "other": [
+    "I took up painting.",
+    "I liked the colours in the garden.",
+    "Does my sister paint flowers herself?"
+  ],
+  "fresh": [
+    "How would you paint flowers?"
+  ],
+  "interrupted": [
+    "I took up painting.",
+    "I liked the colours in the garden.",
+    "Good evening.",
+    "How would you paint flowers?"
+  ],
+  "wrong-follow": [
+    "I work as a typesetter.",
+    "Setting the type by hand.",
+    "Do you set type yourself?",
+    "Should I copy the flower exactly?"
+  ],
+  "late-follow": [
+    "I took up painting.",
+    "I liked the colours in the garden.",
+    "How would you paint flowers?",
+    "Good evening.",
+    "Should I copy the flower exactly?"
+  ],
+  "repeated": [
+    "I took up painting.",
+    "I liked the colours in the garden.",
+    "How would you paint flowers?",
+    "How would you paint flowers?"
+  ],
+  "follow-quoted": [
+    "I took up painting.",
+    "I liked the colours in the garden.",
+    "How would you paint flowers?",
+    "\"Should I copy the flower exactly?\""
+  ],
+  "follow-negated": [
+    "I work as a typesetter.",
+    "Setting the type by hand.",
+    "Do you set type yourself?",
+    "I do not find it rather tiring."
+  ]
+}
