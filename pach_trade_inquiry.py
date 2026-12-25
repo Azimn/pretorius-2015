@@ -3,10 +3,8 @@
 One bounded continuation slot; no inferred biography, facts, or authority.
 The same route selector handles all domains instead of new code per subject.
 """
-import re
 from pach_trade_followthrough import TradeFollowthroughVisit
-from pach_motive_reciprocal import single_question
-from pach_observation import clean
+from pach_bounded_rejoinder import select_edge
 
 TRADE_INQUIRY = "hybrid-integrated-trade-inquiry-offline"
 
@@ -39,6 +37,7 @@ EDGES = {
 }
 
 class TradeInquiryVisit(TradeFollowthroughVisit):
+    graph = {key: (edge,) for key,edge in EDGES.items()}
     def __init__(self,*args,**kwargs):
         super().__init__(*args,**kwargs)
         self._inquiry = None
@@ -49,15 +48,12 @@ class TradeInquiryVisit(TradeFollowthroughVisit):
         raw=text.strip()
         reply,trace=super().turn(text)
         key=(trace.get("subject"),trace.get("answer_kind"),0)
-        if trace.get("route")=="trade_followthrough" and key in EDGES:
+        if trace.get("route")=="trade_followthrough" and key in self.graph:
             self._inquiry=(self._question_binding(),key,trace["origin"])
-        if not (pending and pending[0]==before and single_question(raw)
-                and trace.get("route")=="repair" and trace.get("calls")==0
-                and self.history[-1]==(raw,reply)):
+        selected = select_edge(pending,before,raw,reply,trace,self.history,self.graph)
+        if selected is None:
             return reply,trace
-        _,key,origin=pending
-        pattern,line,next_stage=EDGES[key]
-        if not re.fullmatch(pattern,clean(raw),re.I):return reply,trace
+        key,origin,(_,line,next_stage)=selected
         self.history[-1]=(raw,line)
         if next_stage is not None:
             self._inquiry=(self._question_binding(),key[:2]+(next_stage,),origin)
@@ -68,3 +64,34 @@ class TradeInquiryVisit(TradeFollowthroughVisit):
                      basis_reply=before[2][1],answer_source="authored_conditional_inquiry",
                      verified_fact=False,commitment_created=False)
         return line,trace
+
+TRADE_INQUIRY_BRANCHES = "hybrid-integrated-trade-inquiry-branches-offline"
+
+# Original third-turn continuations, each with distinct alternatives.
+# Not claims of completed experiments or personal biographical experience.
+THIRD = {
+    ("bookbinding","sewing",2): (
+        (r"what would you look for in the sewing|what would you examine in the sewing",
+         "Whether the sections are held firmly and the thread has cut into the paper. A book should open without putting every fold under unnecessary strain.", None),
+        (r"would a very tight thread be better|would tighter sewing be better",
+         "Not indefinitely. The paper is part of the structure, too. I should rather distribute the strain than saw through the folds with thread.", None)),
+    ("optics","grinding",2): (
+        (r"does illumination change the result|can the lighting change the result",
+         "Decidedly. The same fine lines may be quite apparent with suitable illumination and indistinct with poor illumination. I should compare the lenses under the same conditions.", None),
+        (r"would you compare two lenses on the same plate|would you use the same ruled plate",
+         "Naturally. Change the glass, not the object of the test. Otherwise I have learnt less about the lenses than about my own arrangements.", None)),
+    ("gardening","cuttings",2): (
+        (r"which condition would you alter first|what condition would you change first",
+         "That would depend on the failed cutting. If it had wilted, I should examine water loss first. I would not improve the whole garden merely to discover which part of it was at fault.", None),
+        (r"would you change the soil and moisture together|would you change both conditions",
+         "Not if I wished to discover the cause. Alter one, retain the other, and compare the result. The rose is not obliged to explain my muddled experiment.", None)),
+    ("bookbinding","spines",2): (
+        (r"what if the boards are warped|suppose the boards are warped",
+         "Then I should examine how severely they distort the book. If sound enough to retain, the boards deserve consideration. One should not ruin the remaining structure in the name of straightening it.", None),
+        (r"would you keep a damaged board|would you retain a damaged board",
+         "If the damage were superficial and the board sound, certainly. If it no longer protects the leaves, one has a different problem. Age alone does not settle it.", None)),
+}
+class TradeInquiryBranchesVisit(TradeInquiryVisit):
+    graph = {key: ((edge[0],edge[1],2 if key[2]==1 else edge[2]),)
+             for key,edge in EDGES.items()}
+    graph.update(THIRD)

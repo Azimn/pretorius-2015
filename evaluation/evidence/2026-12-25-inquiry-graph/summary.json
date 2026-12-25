@@ -1,0 +1,22 @@
+{
+  "cases": 48,
+  "turns_per_arm": 316,
+  "unchanged": 293,
+  "new_stage2": 19,
+  "repair_rotations": 4,
+  "old_controls": {
+    "total": 2703,
+    "unchanged": 2703,
+    "skipped": [
+      "evaluation/evidence/2026-12-12-referent-probe/probes.json"
+    ],
+    "changes": []
+  },
+  "unit_tests": 326,
+  "sha256": {
+    "before.jsonl": "7d87f08aeeed8efcdda4e9f58e6ecb6d8991da4e3740d2c604d0de7c3fa1a779",
+    "after.jsonl": "35a3b62c0fe54523789a77ce2708213f13fd04b6205fc96c9f257361a759562d",
+    "adaptive-before.jsonl": "bd68f4a03aa9b745b501ff5e898c38f7b75fd33b0aa4b7445ab8e0c3a5969880",
+    "adaptive-after.jsonl": "b96ca4243f426b1e6e688dc79662054e48b3c76336925afed9654ef27d6012b4"
+  }
+}
