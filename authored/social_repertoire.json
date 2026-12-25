@@ -173,7 +173,7 @@
   },
   {
     "id": "long_story",
-    "pattern": "(?:it(?:'s| is) a long story|that(?:'s| is) a long story)",
+    "pattern": "(?:it(?:'s| is) a long story|i have a long story|that(?:'s| is) a long story)",
     "reply": "Then tell me at your leisure. We needn't begin with the conclusion.",
     "kind": "social",
     "context": "any",

@@ -64,7 +64,8 @@ def detect(text):
 
 _NAMED = re.compile(
     r"(?:(?P<correction>(?:no,? )?i (?:meant|was (?:talking about|referring to)|had in mind))|"
-    r"(?P<switch>(?:(?:could|can|may) we|let us|i would rather|i'd rather) (?:talk|speak) about)|"
+    r"(?P<switch>(?:(?:could|can|may) we|let us|i would rather|i'd rather) (?:(?:talk|speak) about|discuss)|"
+    r"what do you think (?:of|about)|what is your opinion (?:of|on))|"
     r"(?P<return>(?:(?:could|can|may) we |let us )?(?:return|go back) to|back to)) "
     r"(?P<target>[^?:.!;\",]{1,100}?)(?: instead)?")
 
