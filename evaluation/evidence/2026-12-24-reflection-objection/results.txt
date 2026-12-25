@@ -1,0 +1,3 @@
+New fixture: 86 actual turns/arm; 6 targeted repairs, 79 unchanged; one subsequent repair varied.
+Non-CLI case format skipped: /tmp/pach-next/exact/evaluation/evidence/2026-12-12-referent-probe/probes.json
+Older CLI controls unchanged: 634 turns/arm.
