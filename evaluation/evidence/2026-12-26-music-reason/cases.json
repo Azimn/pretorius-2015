@@ -1,0 +1,14 @@
+{
+ "orchestra":["Do you like chamber music?","I prefer a full orchestra.","Why do you prefer chamber music?","Good evening."],
+ "dull":["What sort of music do you like?","I find chamber music rather dull.","Why do you like chamber music?","Good evening."],
+ "loud":["How do you feel about chamber music?","I prefer loud music.","Why do you dislike loud music?","Good evening."],
+ "dislike":["What do you think of chamber music?","What kind of music do you dislike?","Why do you dislike loud music?","Good evening."],
+ "clarify-loud":["Do you like chamber music?","I prefer loud music.","Why do you avoid loud music?","Good evening."],
+ "negative-fresh":["Why do you prefer chamber music?"],
+ "negative-expired":["Do you like chamber music?","I prefer a full orchestra.","Good evening.","Why do you prefer chamber music?"],
+ "negative-mismatch":["Do you like chamber music?","I prefer a full orchestra.","Why do you dislike loud music?"],
+ "negative-quoted":["Do you like chamber music?","I prefer a full orchestra.","She asked, \"Why do you prefer chamber music?\"","Why do you prefer chamber music?"],
+ "negative-compound":["Do you like chamber music?","I prefer a full orchestra.","Why do you prefer chamber music? Why do you dislike it?","Why do you prefer chamber music?"],
+ "negative-false":["Do you like chamber music?","I prefer a full orchestra.","Why do you hate orchestras?"],
+ "once":["Do you like chamber music?","I prefer a full orchestra.","Why do you prefer chamber music?","Why do you prefer chamber music?"]
+}

@@ -41,6 +41,7 @@ from pach_conditional_inquiry import CONDITIONAL_INQUIRY, ConditionalInquiryVisi
 from pach_terminal_clarification import TERMINAL_CLARIFICATION, TerminalClarificationVisit
 from pach_preference_pivot import PREFERENCE_PIVOT, PreferencePivotVisit
 from pach_music_response import MUSIC_RESPONSE, MusicResponseVisit
+from pach_music_reason import MUSIC_REASON, MusicReasonVisit
 from pach_trade_followthrough import TRADE_FOLLOWTHROUGH, TradeFollowthroughVisit
 from pach_trade_reciprocal import TRADE_RECIPROCAL, TradeReciprocalVisit
 from pach_motive_reciprocal import MOTIVE_RECIPROCAL, MotiveReciprocalVisit
@@ -60,7 +61,7 @@ from pach_ordinary_proposal import ORDINARY_PROPOSAL, VOCATIVE, OrdinaryProposal
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE, OFFLINE, ORDINARY, HABITS, OBSERVATION, REFERENCE, INDIVIDUAL, FILM_OPINIONS, OPINIONS500, EVIDENCE_RETURN, ERRAND_RECONSIDER, SENSORY_INQUIRY, SENSORY_FOLLOWTHROUGH, ACOUSTIC_CORRECTION, ORDINARY_PROPOSAL, VOCATIVE, KNOCK_REPORT, KNOCK_NEGATIVE, MOVEMENT_ELLIPSIS, POSITION_LOSS, POSITION_RETURN, REFLECTION_OBJECTION, REFLECTION_RETRIAL, REFLECTION_RETRIAL_RESULT, LABEL_EVIDENCE, QUESTION_RETURN, MISSED_ANSWER, MOTIVATION, ANSWER_FOLLOWTHROUGH, RECIPROCAL_INTEREST, RECIPROCAL_CLOSURE, RECIPROCAL_OBJECTION, OBJECTION_ACKNOWLEDGMENT, TOPIC_REENTRY, MATERIAL_LIMITATION, MOTIVE_RECIPROCAL, TRADE_MOTIVES, TRADE_RECIPROCAL, TRADE_FOLLOWTHROUGH, TRADE_INQUIRY, TRADE_INQUIRY_BRANCHES, ART_PRINT_INQUIRY, INQUIRY_PARAPHRASE, CONDITIONAL_INQUIRY, TERMINAL_CLARIFICATION, PREFERENCE_PIVOT, MUSIC_RESPONSE), required=True)
+    parser.add_argument("--mode", choices=MODES + COMPOSED_MODES + (CONTINUITY_MODE, CHARACTER_MODE, GAMBIT_MODE, LEGACY_MODE, OFFLINE, ORDINARY, HABITS, OBSERVATION, REFERENCE, INDIVIDUAL, FILM_OPINIONS, OPINIONS500, EVIDENCE_RETURN, ERRAND_RECONSIDER, SENSORY_INQUIRY, SENSORY_FOLLOWTHROUGH, ACOUSTIC_CORRECTION, ORDINARY_PROPOSAL, VOCATIVE, KNOCK_REPORT, KNOCK_NEGATIVE, MOVEMENT_ELLIPSIS, POSITION_LOSS, POSITION_RETURN, REFLECTION_OBJECTION, REFLECTION_RETRIAL, REFLECTION_RETRIAL_RESULT, LABEL_EVIDENCE, QUESTION_RETURN, MISSED_ANSWER, MOTIVATION, ANSWER_FOLLOWTHROUGH, RECIPROCAL_INTEREST, RECIPROCAL_CLOSURE, RECIPROCAL_OBJECTION, OBJECTION_ACKNOWLEDGMENT, TOPIC_REENTRY, MATERIAL_LIMITATION, MOTIVE_RECIPROCAL, TRADE_MOTIVES, TRADE_RECIPROCAL, TRADE_FOLLOWTHROUGH, TRADE_INQUIRY, TRADE_INQUIRY_BRANCHES, ART_PRINT_INQUIRY, INQUIRY_PARAPHRASE, CONDITIONAL_INQUIRY, TERMINAL_CLARIFICATION, PREFERENCE_PIVOT, MUSIC_RESPONSE, MUSIC_REASON), required=True)
     parser.add_argument("--model", default="gemma2:2b")
     parser.add_argument("--model-port", type=int, default=11434)
     parser.add_argument("--native-port", type=int, default=1025)
@@ -85,7 +86,8 @@ def main():
                            CharacterVisit if args.mode == CHARACTER_MODE else
                            ContinuityVisit if args.mode == CONTINUITY_MODE else
                            ComposedVisit if args.mode in COMPOSED_MODES else Visit)
-            visit = (MusicResponseVisit(Individual(), visitor) if args.mode == MUSIC_RESPONSE else
+            visit = (MusicReasonVisit(Individual(), visitor) if args.mode == MUSIC_REASON else
+                     MusicResponseVisit(Individual(), visitor) if args.mode == MUSIC_RESPONSE else
                      PreferencePivotVisit(Individual(), visitor) if args.mode == PREFERENCE_PIVOT else
                      TerminalClarificationVisit(Individual(), visitor) if args.mode == TERMINAL_CLARIFICATION else
                      ConditionalInquiryVisit(Individual(), visitor) if args.mode == CONDITIONAL_INQUIRY else
