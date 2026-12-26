@@ -1,0 +1,97 @@
+{
+  "withdraw-unanswered": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I have withdrawn my acceptance.",
+    "Have I broken my promise?",
+    "My host has not answered yet.",
+    "Should I go after all?"
+  ],
+  "withdraw-ack": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I have told my host I cannot attend.",
+    "My host accepted my withdrawal.",
+    "Am I still expected to attend?"
+  ],
+  "withdraw-objection": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I have withdrawn my acceptance.",
+    "My host objects to my withdrawal.",
+    "Am I still expected to attend?"
+  ],
+  "withdraw-ack-distinct": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I withdrew my acceptance.",
+    "My host has acknowledged my message.",
+    "Am I still expected to attend?"
+  ],
+  "withdraw-scoped": [
+    "My cousin invited me to tea, but I feel obliged to go.",
+    "I promised to go.",
+    "I have withdrawn my acceptance of the invitation to tea.",
+    "My host has agreed to my withdrawal.",
+    "Have I broken my promise?"
+  ],
+  "intent": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I intend to withdraw my acceptance.",
+    "Would it be rude to refuse?"
+  ],
+  "unaccepted": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I haven't promised anything.",
+    "I have withdrawn my acceptance."
+  ],
+  "wrong-event": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I have withdrawn my acceptance of the invitation to tea."
+  ],
+  "quote": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "She said, \"I have withdrawn my acceptance.\""
+  ],
+  "compound": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I have withdrawn my acceptance. What is your favourite colour?"
+  ],
+  "hypothetical": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "If I have withdrawn my acceptance."
+  ],
+  "no-frame": [
+    "I have withdrawn my acceptance.",
+    "My host accepted my withdrawal."
+  ],
+  "closed": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I think I shall decline.",
+    "I have withdrawn my acceptance."
+  ],
+  "pivot": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I have withdrawn my acceptance.",
+    "What is your favourite colour?",
+    "My host accepted my withdrawal."
+  ],
+  "wrong-speaker": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I have withdrawn my acceptance.",
+    "My neighbour accepted her withdrawal."
+  ],
+  "host-before": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "My host accepted my withdrawal."
+  ]
+}

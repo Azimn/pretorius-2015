@@ -1,0 +1,2 @@
+prior {'social_obligation': 8, 'repair': 15, 'habit': 2}
+candidate {'social_obligation': 8, 'obligation_withdrawal': 12, 'habit': 2, 'repair': 3}
