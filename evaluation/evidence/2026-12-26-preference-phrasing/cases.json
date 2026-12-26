@@ -1,0 +1,162 @@
+{
+  "librarian": [
+    "Good evening.",
+    "What is your favourite book genre?",
+    "Why?",
+    "What kind of books do you dislike?",
+    "Have you read Stevenson?",
+    "Good night."
+  ],
+  "visitor": [
+    "Good evening.",
+    "Have you a favourite colour?",
+    "Why is that?",
+    "What colours do you dislike?",
+    "I prefer blue.",
+    "Good night."
+  ],
+  "gardener": [
+    "Good evening.",
+    "What is your favorite season?",
+    "Why do you say that?",
+    "What sort of weather do you avoid?",
+    "The rain has spoiled my roses.",
+    "Good night."
+  ],
+  "tailor": [
+    "Good evening.",
+    "What sort of clothing appeals to you?",
+    "Why?",
+    "What kind of clothes do you dislike?",
+    "I like a red coat.",
+    "Good night."
+  ],
+  "hostess": [
+    "Good evening.",
+    "What tea do you favour?",
+    "Why?",
+    "What tea do you dislike?",
+    "I take sugar.",
+    "Good night."
+  ],
+  "painter": [
+    "Good evening.",
+    "What sort of art appeals to you?",
+    "Why?",
+    "What kind of art do you avoid?",
+    "Do you paint flowers yourself?",
+    "Good night."
+  ],
+  "host": [
+    "Good evening.",
+    "What kind of company appeals to you?",
+    "Why?",
+    "What sort of company do you dislike?",
+    "I should rather be alone.",
+    "Good night."
+  ],
+  "companion": [
+    "Good evening.",
+    "What is your favourite kind of weather?",
+    "Why?",
+    "What kind of weather do you dislike?",
+    "What is the time?",
+    "Good night."
+  ],
+  "reader": [
+    "Good evening.",
+    "Which books appeal to you?",
+    "Why?",
+    "Which books do you dislike?",
+    "What do you think of the experiment?",
+    "Good night."
+  ],
+  "guest": [
+    "Good evening.",
+    "What kind of tea appeals to you?",
+    "Why?",
+    "Which teas do you dislike?",
+    "I have brought some today.",
+    "Good night."
+  ],
+  "collector": [
+    "Good evening.",
+    "Have you a favorite colour?",
+    "Why?",
+    "What sort of clothing do you dislike?",
+    "I like green.",
+    "Good night."
+  ],
+  "friend": [
+    "Good evening.",
+    "What is your favourite season of the year?",
+    "Why?",
+    "What season do you dislike?",
+    "Good night.",
+    "Good night."
+  ],
+  "negative_quote": [
+    "Good evening.",
+    "She asked \"Have you a favourite colour?\"",
+    "Why?",
+    "What do you dislike?",
+    "Good evening.",
+    "Good night."
+  ],
+  "negative_compound": [
+    "Good evening.",
+    "What is your favourite season? And what is your name?",
+    "Why?",
+    "What do you dislike?",
+    "Good evening.",
+    "Good night."
+  ],
+  "negative_unknown": [
+    "Good evening.",
+    "Have you a favourite spaceship?",
+    "Why?",
+    "What sort of motorcycles do you dislike?",
+    "Good evening.",
+    "Good night."
+  ],
+  "negative_negation": [
+    "Good evening.",
+    "What sort of art does not appeal to you?",
+    "Why?",
+    "What colours do you not dislike?",
+    "Good evening.",
+    "Good night."
+  ],
+  "negative_wrong_actor": [
+    "Good evening.",
+    "What is my favourite season?",
+    "Why?",
+    "What kind of tea does Clara dislike?",
+    "Good evening.",
+    "Good night."
+  ],
+  "negative_embedded": [
+    "Good evening.",
+    "Can you tell me what my favourite colour is?",
+    "Why?",
+    "I asked what sort of art appeals to you.",
+    "Good evening.",
+    "Good night."
+  ],
+  "negative_interruption": [
+    "Good evening.",
+    "Have you a favourite colour?",
+    "Good evening.",
+    "Why?",
+    "What sort do you dislike?",
+    "Good night."
+  ],
+  "negative_repeat": [
+    "Good evening.",
+    "What kind of tea appeals to you?",
+    "Why?",
+    "Why?",
+    "What sort do you dislike?",
+    "Good night."
+  ]
+}
