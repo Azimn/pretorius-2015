@@ -1,0 +1,70 @@
+{
+  "full": [
+    "A gentleman gave money to an old acquaintance and subsequently made certain that everybody heard about it.",
+    "It was a small sum, but it made a real difference to the recipient.",
+    "He wanted to be admired. The recipient knew perfectly well why he had done it.",
+    "The acquaintance was grateful, though rather embarrassed by the attention.",
+    "I don't think a selfish motive entirely spoils a useful act.",
+    "It is an awkward business, judging other people's motives."
+  ],
+  "short": [
+    "A gentleman gave money to an old acquaintance and subsequently made certain that everybody heard about it.",
+    "The acquaintance was grateful, though rather embarrassed by the attention.",
+    "I don't think a selfish motive entirely spoils a useful act.",
+    "It is an awkward business, judging other people's motives."
+  ],
+  "motive": [
+    "A gentleman gave money to an old acquaintance and subsequently made certain that everybody heard about it.",
+    "He wanted to be admired. The recipient knew perfectly well why he had done it.",
+    "I don't think a selfish motive entirely spoils a useful act.",
+    "It is an awkward business, judging other people's motives."
+  ],
+  "unbound": [
+    "It was a small sum, but it made a real difference to the recipient.",
+    "He wanted to be admired. The recipient knew perfectly well why he had done it.",
+    "The acquaintance was grateful, though rather embarrassed by the attention.",
+    "I don't think a selfish motive entirely spoils a useful act.",
+    "It is an awkward business, judging other people's motives."
+  ],
+  "pivot": [
+    "A gentleman gave money to an old acquaintance and subsequently made certain that everybody heard about it.",
+    "What is your favourite colour?",
+    "It was a small sum, but it made a real difference to the recipient.",
+    "I don't think a selfish motive entirely spoils a useful act.",
+    "It is an awkward business, judging other people's motives."
+  ],
+  "quote": [
+    "She said, \"A gentleman gave money to an old acquaintance and subsequently made certain that everybody heard about it.\"",
+    "It was a small sum, but it made a real difference to the recipient.",
+    "I don't think a selfish motive entirely spoils a useful act."
+  ],
+  "conditional": [
+    "If A gentleman gave money to an old acquaintance and subsequently made certain that everybody heard about it.",
+    "It was a small sum, but it made a real difference to the recipient.",
+    "I don't think a selfish motive entirely spoils a useful act."
+  ],
+  "compound": [
+    "A gentleman gave money to an old acquaintance and subsequently made certain that everybody heard about it. What is your favourite colour?",
+    "It was a small sum, but it made a real difference to the recipient."
+  ],
+  "reopen": [
+    "A gentleman gave money to an old acquaintance and subsequently made certain that everybody heard about it.",
+    "A gentleman gave money to an old acquaintance and subsequently made certain that everybody heard about it.",
+    "It was a small sum, but it made a real difference to the recipient.",
+    "He wanted to be admired. The recipient knew perfectly well why he had done it.",
+    "I don't think a selfish motive entirely spoils a useful act.",
+    "It is an awkward business, judging other people's motives."
+  ],
+  "close": [
+    "A gentleman gave money to an old acquaintance and subsequently made certain that everybody heard about it.",
+    "I don't think a selfish motive entirely spoils a useful act.",
+    "It is an awkward business, judging other people's motives.",
+    "He wanted to be admired. The recipient knew perfectly well why he had done it."
+  ],
+  "other_person": [
+    "A gentleman gave money to an old acquaintance and subsequently made certain that everybody heard about it.",
+    "My brother was unwell.",
+    "The acquaintance was grateful, though rather embarrassed by the attention.",
+    "I don't think a selfish motive entirely spoils a useful act."
+  ]
+}
