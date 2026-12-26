@@ -1,0 +1,12 @@
+# Music preference: reply to disagreement without capitulation
+2026-12-25, hourly donor qualification. Exact baseline 0961dc226c78028e70d42f2a38f8f8ea29ce126f; runtime and historical fixtures restored against Git tree hashes. Source: authored/dialogue/preference_bank.json (9fe30dee6e78877be8f6ae6d3b95bbc3b8ac3318), E16-003 adult interpretive preference. No new canon or film review claims.
+
+The previous preference-pivot route answered the initial question but generic repairs followed when a visitor expressed a differing taste or asked about dislike. New opt-in CLI mode hybrid-integrated-music-response-offline extends PreferencePivotVisit through MusicResponseVisit. Only an exact admitted adjacent preference binding (visitor, length, exact delivered pair), single unquoted statement/question, prior zero-call repair, and exact allowed linguistic family can activate. It consumes the binding, does not override an already responsive route, and does not create facts or commitments. Original dislike line is reused; three short new responses express distinct judgments from the existing preference and reason. Subjective opinions are not observations or verified facts.
+
+## Executed
+- 14 matched constructed visits / 43 turns per arm: repair 18 to 11, seven targeted repairs replaced, one later generic repair changes wording only after binding consumption. Negative controls unchanged.
+- Three author-aware transfer visits / 12 turns each: repair 6 to 2, four targeted repairs replaced.
+- 340 unit tests pass. 4,125/4,125 historical actual CLI interactions unchanged (one incompatible non-CLI fixture skipped).
+- Zero model calls in targeted routes. No independent blinded human rating, genuine native MINIMUS integration, or audiovisual review. No production promotion.
+- Raw paired JSONL files, inputs, test and replay output are adjacent. Run from repository root: python -m unittest discover; python evaluation/evidence/2026-12-25-music-response/replay_controls.py. The CLI accepts --mode and --cases and --output (new file).
+- MINIMUS donor interface: import MusicResponseVisit, construct using Individual() and visitor, call turn(text) returning (reply, trace); avoid treating authored taste as fact. Native C99 port must preserve the scoped exact delivered-pair binding and existing-route precedence. Next: independent visitor question back to the doctor or disagreement after a reason, with explicit tests for expiration and not confusing a personal preference with a factual correction.
