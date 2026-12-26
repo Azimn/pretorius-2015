@@ -1,0 +1,129 @@
+{
+  "matched_turns": 51,
+  "unchanged": 35,
+  "before": {
+    "habit": 5,
+    "social_obligation": 19,
+    "repair": 27
+  },
+  "after": {
+    "habit": 5,
+    "social_obligation": 28,
+    "obligation_revision": 7,
+    "repair": 11
+  },
+  "changes": [
+    {
+      "visitor": "tea-reversal",
+      "input": "Actually, I have not accepted yet.",
+      "before": "Which part do you want my opinion on?",
+      "after": "Ah. No promise, then. You are quite at liberty to refuse.",
+      "route": "obligation_revision"
+    },
+    {
+      "visitor": "tea-reversal",
+      "input": "Would it be rude to refuse?",
+      "before": "What is it you want to find out?",
+      "after": "Not in the least, provided you decline civilly.",
+      "route": "social_obligation"
+    },
+    {
+      "visitor": "tea-reversal",
+      "input": "I shall refuse the invitation.",
+      "before": "Put the difficulty to me plainly.",
+      "after": "Very well. There is no virtue in accepting an invitation merely to resent it.",
+      "route": "social_obligation"
+    },
+    {
+      "visitor": "lecture-reversal",
+      "input": "Correction: I had already accepted.",
+      "before": "Which part do you want my opinion on?",
+      "after": "Ah, you have given your word. That is quite a different matter.",
+      "route": "obligation_revision"
+    },
+    {
+      "visitor": "lecture-reversal",
+      "input": "Would it be impolite to decline?",
+      "before": "What is it you want to find out?",
+      "after": "After accepting, I should explain the change as early as possible. A promise deserves that much.",
+      "route": "social_obligation"
+    },
+    {
+      "visitor": "lecture-reversal",
+      "input": "I think I shall decline.",
+      "before": "Put the difficulty to me plainly.",
+      "after": "Then explain your withdrawal rather than pretending you never accepted.",
+      "route": "social_obligation"
+    },
+    {
+      "visitor": "concert-scoped",
+      "input": "I misspoke. I have not accepted the invitation to a concert.",
+      "before": "Which part do you want my opinion on?",
+      "after": "Ah. No promise, then. You are quite at liberty to refuse.",
+      "route": "obligation_revision"
+    },
+    {
+      "visitor": "concert-scoped",
+      "input": "Would it be rude to refuse?",
+      "before": "What is it you want to find out?",
+      "after": "Not in the least, provided you decline civilly.",
+      "route": "social_obligation"
+    },
+    {
+      "visitor": "supper-confirm",
+      "input": "Actually, I have already accepted.",
+      "before": "Which part do you want my opinion on?",
+      "after": "Precisely. Your preference does not annul your promise.",
+      "route": "obligation_revision"
+    },
+    {
+      "visitor": "supper-confirm",
+      "input": "Would it be rude to refuse?",
+      "before": "What is it you want to find out?",
+      "after": "After accepting, I should explain the change as early as possible. A promise deserves that much.",
+      "route": "social_obligation"
+    },
+    {
+      "visitor": "reception-intent",
+      "input": "I intend to withdraw my acceptance.",
+      "before": "Which part do you want my opinion on?",
+      "after": "Thinking of withdrawing is not withdrawing. Tell your host before making other arrangements.",
+      "route": "obligation_revision"
+    },
+    {
+      "visitor": "reception-intent",
+      "input": "Would it be rude to refuse?",
+      "before": "What is it you want to find out?",
+      "after": "After accepting, I should explain the change as early as possible. A promise deserves that much.",
+      "route": "social_obligation"
+    },
+    {
+      "visitor": "recital-intent",
+      "input": "I am thinking of accepting.",
+      "before": "Which part do you want my opinion on?",
+      "after": "Think it over by all means. Until you accept, there is no engagement.",
+      "route": "obligation_revision"
+    },
+    {
+      "visitor": "recital-intent",
+      "input": "Would it be rude to refuse?",
+      "before": "What is it you want to find out?",
+      "after": "Not in the least, provided you decline civilly.",
+      "route": "social_obligation"
+    },
+    {
+      "visitor": "dinner-unknown",
+      "input": "Actually, I haven't promised anything.",
+      "before": "Which part do you want my opinion on?",
+      "after": "Ah. No promise, then. You are quite at liberty to refuse.",
+      "route": "obligation_revision"
+    },
+    {
+      "visitor": "dinner-unknown",
+      "input": "Would it be rude to refuse?",
+      "before": "What is it you want to find out?",
+      "after": "Not in the least, provided you decline civilly.",
+      "route": "social_obligation"
+    }
+  ]
+}
