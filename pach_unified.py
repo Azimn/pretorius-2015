@@ -5,6 +5,7 @@ The separate original classes remain available as controls.
 """
 from pach_errand_reconsider import ErrandReconsiderMixin, _REQUEST
 from pach_habits import clauses
+import pach_scientific_attribution as testimony
 from pach_observation import clean, _QUOTED
 from pach_evidence_return import EvidenceReturnMixin
 from pach_private_life import PrivateLifeVisit
@@ -131,8 +132,42 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
         self.public_thread = None
         self.quality_focus = None
         self.no_questions = False
+        self._testimony = None
 
     def turn(self, text):
+        raw = text.strip()
+        previous = self.history[-1] if self.history else None
+        bound = self._testimony
+        reply, trace = self._ordinary_turn(text)
+        self._testimony = None
+        if (self.no_questions or trace.get("calls") != 0 or _QUOTED.search(raw)
+                or not self.history or self.history[-1] != (raw, reply)):
+            return reply, trace
+        if trace.get("route") == "observation":
+            thread = self.observations
+            if (thread and len(thread.reports) == 1 and thread.trials is None
+                    and testimony.direct_report(raw)):
+                self._testimony = (self.visitor, self.history[-1], thread.reports[0])
+            return reply, trace
+        if not bound or bound[:2] != (self.visitor, previous):
+            return reply, trace
+        if trace.get("route") not in ("repair", "grounded_public"):
+            return reply, trace
+        prior = bound[2]
+        result = (testimony.follow(prior, raw) if isinstance(prior, testimony.ScientificEvidence)
+                  else testimony.begin(prior, raw))
+        if not result:
+            return reply, trace
+        state, stage, line = result
+        self.history[-1] = (raw, line)
+        self._testimony = (self.visitor, self.history[-1], state)
+        trace.update(superseded_route=trace["route"], route="scientific_attribution",
+                     reason="attributed scientific report", retrieved=["scientific_attribution:" + stage],
+                     covered=[0], unhandled=[], reported_basis=state.basis,
+                     third_party_source=state.source, verified_fact=False)
+        return line, trace
+
+    def _ordinary_turn(self, text):
         raw = text.strip()
         body = surface(raw)
         if self.verified_front_door and re.fullmatch(
