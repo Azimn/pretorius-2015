@@ -1,0 +1,1 @@
+{"visitor": "no-history", "mode": "hybrid-integrated-notice-correction-offline", "turn": 2, "input": "Has my host received it?", "reply": "What is it you want to find out?", "trace": {"calls": 0, "retrieved": [], "rejected": [], "reason": "no admissible authored fit; model disabled", "recorded": null, "route": "repair", "elapsed_ms": 0.01}}
