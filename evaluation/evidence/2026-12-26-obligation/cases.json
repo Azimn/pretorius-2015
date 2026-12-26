@@ -1,0 +1,13 @@
+{
+ "dinner":["An old acquaintance has invited me to dinner. We have very little in common now, but I feel obliged to accept.","We knew one another through work years ago. We have not spoken for months.","I am not persuaded that courtesy requires an entire evening.","Perhaps I shall suggest a shorter visit."],
+ "tea":["My cousin invited me to tea, but I feel obliged to go.","I would rather stay at home.","Would a shorter visit be enough?","I think I shall decline."],
+ "lecture":["A colleague has invited me to a lecture, but I feel obliged to accept.","I have already promised to attend.","Would it be rude to refuse?","Perhaps I shall explain my difficulty."],
+ "concert":["My neighbor asked me to attend a concert, but I feel obliged to go.","I have not accepted yet.","Would it be rude to refuse?","Perhaps I shall suggest a shorter visit."],
+ "supper":["A friend invited me to supper, but I feel obliged to accept.","I would rather stay at home.","Would a shorter visit be enough?"],
+ "scope":["A friend invited me to tea, but I feel obliged to accept.","What is your favourite colour?","Would it be rude to refuse?"],
+ "quoted":["She said, \"My cousin invited me to tea, but I feel obliged to go.\"","Would it be rude to refuse?"],
+ "hypothetical":["If my cousin invited me to tea, but I feel obliged to go.","Would it be rude to refuse?"],
+ "negative":["My cousin invited me to tea, but I do not feel obliged to go.","Would it be rude to refuse?"],
+ "compound":["My cousin invited me to tea, but I feel obliged to go. What is your favourite colour?","Would it be rude to refuse?"],
+ "unbound":["I have already promised to attend.","Would a shorter visit be enough?","I think I shall decline."]
+}

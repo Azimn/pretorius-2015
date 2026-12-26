@@ -1,0 +1,18 @@
+# Social obligation: a reusable visitor-bound grammar
+
+2026-12-26, 08:10 CT scheduled donor cycle. Parent babae5bfa1aa0340d00c2cdbd01cccba742a7b59. Independent research branch only.
+
+## Mechanism and donor
+Existing invitation habits gave advice without retaining whether a visitor had actually accepted. On a frozen 33-turn matched CLI probe, 28 generic repairs occurred. The opt-in SocialObligationVisit extends KindnessVisit, including a typed event/promise frame and full-utterance grammar across seven event types and multiple relationships. It can seed state from the exact existing delivered invitation habit without replacing that reply. It distinguishes unknown, accepted and unaccepted, conditions advice accordingly, and clears on unrelated turn, closure, visitor change or mismatched delivered adjacency. It never writes to the world or creates a commitment. No model calls are introduced. The initial candidate replaced 12 repairs; retaining context from the existing habit increased this to 17 without overriding its output.
+
+Donor review this cycle: RFC 439 (https://www.rfc-editor.org/rfc/rfc439.txt), pages 1–4, actual PARRY/DOCTOR transcript shows failures when reflection ignores the prior exchange. ChatScript Advanced User Manual (https://github.com/bwilcox-1234/ChatScript/blob/master/WIKI/ChatScript-Advanced-User-Manual.md), Rejoinders; Bruce Wilcox, Writing a Chatbot (https://github.com/ChatScript/ChatScript/blob/master/WIKI/PAPERS/Writing-a-Chatbot.md), iterative authored responders; ChatScript MIT license blob ef89406431a38c5e75a972fa230d07ebefb020ea. ALICE actual that.aiml (https://github.com/drwallace/aiml-en-us-foundation-alice/blob/master/that.aiml) has GPL header and prior-output keyed categories. Mechanism only, no imported dialogue/code. Period source Emily Post, Etiquette (1922), invitations and replies, https://www.gutenberg.org/files/14314/14314-h/14314-h.htm, distinguishes acceptance from regret and breaking an engagement; used as context not canon. No film viewing claimed.
+
+## Executed evidence
+* 11 matched synthetic visits, 33 actual CLI turns: repairs 28 to 11, 17 new routes, 4 habits and one preference unchanged. Negative, quoted, hypothetical, compound and interrupted inputs present.
+* Six new author-aware response-conditioned profiles (24 turns per arm): baseline 22 repairs and 2 habits; candidate 22 social-obligation replies and 2 habits. These are deliberately narrow adaptive transfer probes, not blind human judgments or broad acceptance. Inspect adaptive_transfer.py and split raw JSONL. Candidate replies differentiate an explicit prior promise from mere pressure. Repeated wording across profiles remains a limitation.
+* 387 unit tests passed; all 4,581 historical CLI controls unchanged in matched replay (one non-CLI referent fixture excluded).
+* Run: python evaluation/pach_visit.py --mode hybrid-integrated-social-obligation-offline --cases evaluation/evidence/2026-12-26-obligation/cases.json --output new.jsonl
+* Run: python -m unittest discover; python evaluation/evidence/2026-12-26-obligation/replay_controls.py
+
+## MINIMUS donor interface
+pach_social_obligation.Frame(event,promise), respond(frame,raw), and SocialObligationVisit.turn(text) with delivered-pair binding, typed trace and explicit no-fact/no-commitment markers. A C99 renderer can implement the same small enum and matched-input transitions, but native integration, model quality, independent voice ratings, and the two fresh 120-turn adaptive 85% fully-responsive gate remain unqualified. No main or production changes. Next: expand general handling of an explicit revision of a social commitment, rather than another specific story; test independent visitor and conflicting claims.
