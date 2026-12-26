@@ -1,0 +1,14 @@
+{
+ "bookseller":["Good evening, Doctor.","The bookseller lent me a rather valuable parcel, and I have kept it longer than I intended.","I have the parcel at home, quite unharmed.","It seems to me an apology ought to be sufficient. Do you think otherwise?","I shall take it back tomorrow.","Good night."],
+ "neighbor":["Hello.","My neighbour lent me a book, and I have kept it longer than I intended.","I have the book at home, quite unharmed.","I can return it tomorrow.","Goodbye."],
+ "library":["Good evening.","The librarian lent me a volume, and I have kept it longer than I meant to.","I have the volume at home, quite unharmed.","An apology ought to be sufficient. Do you think otherwise?","I shall return it tomorrow.","Good night."],
+ "borrowed":["Good evening.","I borrowed a telescope from my brother and have kept it rather too long.","I have the telescope at home, quite unharmed.","I can return it tomorrow.","Goodbye."],
+ "different_object":["My neighbour lent me a book, and I have kept it longer than I intended.","I have the telescope at home, quite unharmed.","I can return it tomorrow."],
+ "boundary":["My neighbour lent me a book, and I have kept it longer than I intended.","Let's talk about something else.","I have the book at home, quite unharmed.","I can return it tomorrow."],
+ "repeat":["My neighbour lent me a book, and I have kept it longer than I intended.","I have the book at home, quite unharmed.","I have the book at home, quite unharmed.","I can return it tomorrow."],
+ "quote":["My sister said, \"My neighbour lent me a book, and I have kept it longer than I intended.\"","I have the book at home, quite unharmed."],
+ "negated":["My neighbour did not lend me a book, and I have kept it longer than I intended.","My neighbour lent me a book, and I have not kept it longer than I intended.","I can return it tomorrow."],
+ "conditional":["If my neighbour lent me a book, and I have kept it longer than I intended.","I can return it tomorrow."],
+ "unknown":["My neighbour lent me a book, and I have kept it longer than I intended.","I lost the book.","I can return it tomorrow."],
+ "compound":["My neighbour lent me a book, and I have kept it longer than I intended.","I have the book at home, quite unharmed. What is your favorite color?","I can return it tomorrow."]
+}

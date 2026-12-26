@@ -1,0 +1,18 @@
+{"visitor": "engraver", "turn": 1, "input": "Good evening.", "reply": "Good evening. Do come in.", "route": "habit", "calls": 0}
+{"visitor": "engraver", "turn": 2, "input": "My colleague lent me an atlas, and I have kept it longer than I meant to.", "reply": "Which part do you want my opinion on?", "route": "repair", "calls": 0}
+{"visitor": "engraver", "turn": 3, "input": "I have the atlas at home, quite unharmed.", "reply": "What is it you want to find out?", "route": "repair", "calls": 0}
+{"visitor": "engraver", "turn": 4, "input": "An apology ought to be sufficient. Do you think otherwise?", "reply": "Put the difficulty to me plainly.", "route": "repair", "calls": 0}
+{"visitor": "engraver", "turn": 5, "input": "I shall return it tomorrow.", "reply": "Which part do you want my opinion on?", "route": "repair", "calls": 0}
+{"visitor": "engraver", "turn": 6, "input": "Good night.", "reply": "Good night. Mind the step.", "route": "habit", "calls": 0}
+{"visitor": "retired_clerk", "turn": 1, "input": "Good evening.", "reply": "Good evening. Do come in.", "route": "habit", "calls": 0}
+{"visitor": "retired_clerk", "turn": 2, "input": "I borrowed an umbrella from my sister and have kept it rather too long.", "reply": "Which part do you want my opinion on?", "route": "repair", "calls": 0}
+{"visitor": "retired_clerk", "turn": 3, "input": "I have the umbrella at home, quite unharmed.", "reply": "What is it you want to find out?", "route": "repair", "calls": 0}
+{"visitor": "retired_clerk", "turn": 4, "input": "An apology ought to be sufficient. Do you think otherwise?", "reply": "Put the difficulty to me plainly.", "route": "repair", "calls": 0}
+{"visitor": "retired_clerk", "turn": 5, "input": "I shall return it tomorrow.", "reply": "Which part do you want my opinion on?", "route": "repair", "calls": 0}
+{"visitor": "retired_clerk", "turn": 6, "input": "Good night.", "reply": "Good night. Mind the step.", "route": "habit", "calls": 0}
+{"visitor": "quiet_visitor", "turn": 1, "input": "Good evening.", "reply": "Good evening. Do come in.", "route": "habit", "calls": 0}
+{"visitor": "quiet_visitor", "turn": 2, "input": "My friend lent me a dictionary and I have kept it longer than I intended.", "reply": "Which part do you want my opinion on?", "route": "repair", "calls": 0}
+{"visitor": "quiet_visitor", "turn": 3, "input": "I have the dictionary at home, quite unharmed.", "reply": "What is it you want to find out?", "route": "repair", "calls": 0}
+{"visitor": "quiet_visitor", "turn": 4, "input": "An apology ought to be sufficient. Do you think otherwise?", "reply": "Put the difficulty to me plainly.", "route": "repair", "calls": 0}
+{"visitor": "quiet_visitor", "turn": 5, "input": "I shall return it tomorrow.", "reply": "Which part do you want my opinion on?", "route": "repair", "calls": 0}
+{"visitor": "quiet_visitor", "turn": 6, "input": "Good night.", "reply": "Good night. Mind the step.", "route": "habit", "calls": 0}
