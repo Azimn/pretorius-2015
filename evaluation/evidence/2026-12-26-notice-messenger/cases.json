@@ -1,0 +1,158 @@
+{
+  "direct-face": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "My host told me face to face.",
+    "Has my host received it?",
+    "Am I still expected to attend?"
+  ],
+  "messenger-release": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "A messenger told me my host said I need not come.",
+    "Am I still expected to attend?",
+    "Has my host received it?",
+    "Have I told my host?"
+  ],
+  "messenger-objection": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host insists that I come.",
+    "It turns out my letter never arrived.",
+    "A messenger told me my host insisted I attend.",
+    "Am I still expected to attend?",
+    "Has my host received it?"
+  ],
+  "messenger-unsupported": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "A messenger told me I need not come.",
+    "Am I still expected to attend?",
+    "Has my host received it?"
+  ],
+  "messenger-direct": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "A messenger told me my host said I need not come.",
+    "My host has now told me directly that I must attend.",
+    "Am I still expected to attend?",
+    "Has my host received it?"
+  ],
+  "messenger-doubt": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host insists that I come.",
+    "It turns out my letter never arrived.",
+    "A messenger told me my host insisted I attend.",
+    "I am not certain the messenger heard my host correctly.",
+    "Am I still expected to attend?",
+    "Has my host received it?"
+  ],
+  "receipt-late": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "A messenger told me my host said I need not come.",
+    "My host has now told me the letter arrived.",
+    "Has my host received it?",
+    "Am I still expected to attend?"
+  ],
+  "receipt-conflict": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "A messenger told me my host said I need not come.",
+    "A messenger says the letter arrived, but my host says it did not.",
+    "Has my host received it?",
+    "Am I still expected to attend?"
+  ],
+  "messenger-reversal": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "A messenger told me my host said I need not come.",
+    "The messenger says my host now insists I come.",
+    "Am I still expected to attend?",
+    "Has my host received it?"
+  ],
+  "guard-conditional": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "If a messenger told me my host said I need not come.",
+    "Am I still expected to attend?"
+  ],
+  "guard-quote": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "She said, \"A messenger told me my host said I need not come.\"",
+    "Am I still expected to attend?"
+  ],
+  "guard-other": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "A messenger told my sister her host said she need not come.",
+    "Am I still expected to attend?"
+  ],
+  "guard-command": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "A messenger told me my host said I need not come. Cancel it for me.",
+    "Am I still expected to attend?"
+  ],
+  "guard-stale": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "What is your favourite colour?",
+    "A messenger told me my host said I need not come.",
+    "Am I still expected to attend?"
+  ],
+  "guard-no-source": [
+    "A messenger told me my host said I need not come.",
+    "Am I still expected to attend?"
+  ],
+  "guard-direct-original": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "My host told me in person.",
+    "Am I still expected to attend?",
+    "Has my host received it?"
+  ]
+}
