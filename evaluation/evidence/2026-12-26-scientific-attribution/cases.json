@@ -1,0 +1,18 @@
+{
+ "same-copy":["The needle moved.","My assistant says the needle moved.","He was repeating my account.","Does that prove it?","What would you try next?"],
+ "same-independent":["The bell rang.","My assistant says the bell rang.","He made a separate observation.","Does that prove it?","What would you try next?"],
+ "conflict":["The glass darkened.","My assistant says the glass did not darken.","He made a separate observation.","Does that prove it?","What would you try next?"],
+ "conflict-copy":["The float rose.","My assistant says the float did not rise.","He was repeating my account.","Does that prove it?"],
+ "unknown":["The wheel turned.","My assistant says the wheel turned.","I do not know whether he saw it.","Does that prove it?"],
+ "correction":["The spring slipped.","My assistant says the spring slipped.","He made a separate observation.","Actually, he was repeating my account.","Does that prove it?"],
+ "own-correction":["The lens moved.","My assistant says the lens moved.","He made a separate observation.","No, the lens did not move.","Does that prove it?"],
+ "quoted":["The needle moved.","\"My assistant says the needle moved.\"","He made a separate observation."],
+ "conditional":["The bell rang.","If my assistant says the bell rang.","He made a separate observation."],
+ "other-subject":["The glass darkened.","My assistant says the needle moved.","He made a separate observation."],
+ "different-event":["The wheel turned.","My assistant says the wheel stopped.","He made a separate observation."],
+ "two-reports":["The needle moved. The bell rang.","My assistant says the needle moved.","He made a separate observation."],
+ "different-condition":["The needle moved under a load.","My assistant says the needle moved.","He made a separate observation."],
+ "expiry":["The needle moved.","My assistant says the needle moved.","Good evening.","He made a separate observation."],
+ "negated-author":["The bell rang.","My assistant does not say the bell rang.","He made a separate observation."],
+ "compound":["The bell rang.","My assistant says the bell rang. Fetch my coat.","He made a separate observation."]
+}
