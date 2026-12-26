@@ -37,7 +37,7 @@ class ArtPrintInquiryVisit(TradeInquiryBranchesVisit):
         key = (trace.get("subject"), trace.get("answer_kind"), trace.get("question_kind"))
         if trace.get("route") == "motive_followthrough" and key in GRAPH:
             self._art_print_node = (self._question_binding(), key, trace["origin"])
-        selected = select_edge(pending, before, raw, reply, trace, self.history, GRAPH)
+        selected = self.select_inquiry_edge(pending, before, raw, reply, trace, self.history, GRAPH)
         if selected is None:
             return reply, trace
         key, origin, (_, line, _) = selected

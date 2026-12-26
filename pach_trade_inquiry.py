@@ -37,6 +37,7 @@ EDGES = {
 }
 
 class TradeInquiryVisit(TradeFollowthroughVisit):
+    select_inquiry_edge = staticmethod(select_edge)
     graph = {key: (edge,) for key,edge in EDGES.items()}
     def __init__(self,*args,**kwargs):
         super().__init__(*args,**kwargs)
@@ -50,7 +51,7 @@ class TradeInquiryVisit(TradeFollowthroughVisit):
         key=(trace.get("subject"),trace.get("answer_kind"),0)
         if trace.get("route")=="trade_followthrough" and key in self.graph:
             self._inquiry=(self._question_binding(),key,trace["origin"])
-        selected = select_edge(pending,before,raw,reply,trace,self.history,self.graph)
+        selected = self.select_inquiry_edge(pending,before,raw,reply,trace,self.history,self.graph)
         if selected is None:
             return reply,trace
         key,origin,(_,line,next_stage)=selected

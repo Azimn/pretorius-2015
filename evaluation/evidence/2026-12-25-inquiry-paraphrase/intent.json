@@ -1,0 +1,266 @@
+{
+  "petal-novel-0": {
+    "kind": "novel",
+    "test": "Then would you paint it in daylight?",
+    "intended": "existing bound inquiry reply or preserve stronger route"
+  },
+  "petal-novel-1": {
+    "kind": "novel",
+    "test": "Would you personally paint it in daylight?",
+    "intended": "existing bound inquiry reply or preserve stronger route"
+  },
+  "petal-novel-2": {
+    "kind": "novel",
+    "test": "Would you paint it in daylight then?",
+    "intended": "existing bound inquiry reply or preserve stronger route"
+  },
+  "petal-novel-3": {
+    "kind": "novel",
+    "test": "Would you paint the flower in natural light?",
+    "intended": "open-world paraphrase, report actual"
+  },
+  "petal-negative": {
+    "kind": "negative",
+    "test": "Would you not paint it in daylight?"
+  },
+  "petal-fresh": {
+    "kind": "fresh",
+    "test": "Then would you paint it in daylight?"
+  },
+  "petal-stale": {
+    "kind": "stale",
+    "test": "Then would you paint it in daylight?"
+  },
+  "petal-quoted": {
+    "kind": "quoted",
+    "test": "He asked, \"Then would you paint it in daylight?\""
+  },
+  "petal-compound": {
+    "kind": "compound",
+    "test": "Then would you paint it in daylight? And do it now?"
+  },
+  "petal-exact": {
+    "kind": "exact",
+    "test": "Would you paint it in daylight?"
+  },
+  "shadow-novel-0": {
+    "kind": "novel",
+    "test": "Would you personally use black for every shadow?",
+    "intended": "existing bound inquiry reply or preserve stronger route"
+  },
+  "shadow-novel-1": {
+    "kind": "novel",
+    "test": "Then would you put black in every shadow?",
+    "intended": "existing bound inquiry reply or preserve stronger route"
+  },
+  "shadow-novel-2": {
+    "kind": "novel",
+    "test": "Would you use black for every shadow then?",
+    "intended": "existing bound inquiry reply or preserve stronger route"
+  },
+  "shadow-novel-3": {
+    "kind": "novel",
+    "test": "Are all shadows black in your opinion?",
+    "intended": "open-world paraphrase, report actual"
+  },
+  "shadow-negative": {
+    "kind": "negative",
+    "test": "Would you use black for every shadow except the violet one?"
+  },
+  "shadow-fresh": {
+    "kind": "fresh",
+    "test": "Would you personally use black for every shadow?"
+  },
+  "shadow-stale": {
+    "kind": "stale",
+    "test": "Would you personally use black for every shadow?"
+  },
+  "shadow-quoted": {
+    "kind": "quoted",
+    "test": "He asked, \"Would you personally use black for every shadow?\""
+  },
+  "shadow-compound": {
+    "kind": "compound",
+    "test": "Would you personally use black for every shadow? And do it now?"
+  },
+  "shadow-exact": {
+    "kind": "exact",
+    "test": "Would you use black for every shadow?"
+  },
+  "type-novel-0": {
+    "kind": "novel",
+    "test": "Would you personally work more slowly?",
+    "intended": "existing bound inquiry reply or preserve stronger route"
+  },
+  "type-novel-1": {
+    "kind": "novel",
+    "test": "Then would you deliberately slow down?",
+    "intended": "existing bound inquiry reply or preserve stronger route"
+  },
+  "type-novel-2": {
+    "kind": "novel",
+    "test": "Would you work more slowly then?",
+    "intended": "existing bound inquiry reply or preserve stronger route"
+  },
+  "type-novel-3": {
+    "kind": "novel",
+    "test": "Would you set the type at a slower pace?",
+    "intended": "open-world paraphrase, report actual"
+  },
+  "type-negative": {
+    "kind": "negative",
+    "test": "Would you never work more slowly?"
+  },
+  "type-fresh": {
+    "kind": "fresh",
+    "test": "Would you personally work more slowly?"
+  },
+  "type-stale": {
+    "kind": "stale",
+    "test": "Would you personally work more slowly?"
+  },
+  "type-quoted": {
+    "kind": "quoted",
+    "test": "He asked, \"Would you personally work more slowly?\""
+  },
+  "type-compound": {
+    "kind": "compound",
+    "test": "Would you personally work more slowly? And do it now?"
+  },
+  "type-exact": {
+    "kind": "exact",
+    "test": "Would you work more slowly?"
+  },
+  "binder-novel-0": {
+    "kind": "novel",
+    "test": "Then what would you look for in the sewing?",
+    "intended": "existing bound inquiry reply or preserve stronger route"
+  },
+  "binder-novel-1": {
+    "kind": "novel",
+    "test": "What would you personally examine in the sewing?",
+    "intended": "existing bound inquiry reply or preserve stronger route"
+  },
+  "binder-novel-2": {
+    "kind": "novel",
+    "test": "What would you look for in the sewing then?",
+    "intended": "existing bound inquiry reply or preserve stronger route"
+  },
+  "binder-novel-3": {
+    "kind": "novel",
+    "test": "How would you know whether my sewing is sound?",
+    "intended": "open-world paraphrase, report actual"
+  },
+  "binder-negative": {
+    "kind": "negative",
+    "test": "What would you not look for in the sewing?"
+  },
+  "binder-fresh": {
+    "kind": "fresh",
+    "test": "Then what would you look for in the sewing?"
+  },
+  "binder-stale": {
+    "kind": "stale",
+    "test": "Then what would you look for in the sewing?"
+  },
+  "binder-quoted": {
+    "kind": "quoted",
+    "test": "He asked, \"Then what would you look for in the sewing?\""
+  },
+  "binder-compound": {
+    "kind": "compound",
+    "test": "Then what would you look for in the sewing? And do it now?"
+  },
+  "binder-exact": {
+    "kind": "exact",
+    "test": "What would you look for in the sewing?"
+  },
+  "lens-novel-0": {
+    "kind": "novel",
+    "test": "Then does illumination change the result?",
+    "intended": "existing bound inquiry reply or preserve stronger route"
+  },
+  "lens-novel-1": {
+    "kind": "novel",
+    "test": "Can the lighting change the result then?",
+    "intended": "existing bound inquiry reply or preserve stronger route"
+  },
+  "lens-novel-2": {
+    "kind": "novel",
+    "test": "Would you compare two lenses on the same plate then?",
+    "intended": "existing bound inquiry reply or preserve stronger route"
+  },
+  "lens-novel-3": {
+    "kind": "novel",
+    "test": "Might the lamps have affected your judgment?",
+    "intended": "open-world paraphrase, report actual"
+  },
+  "lens-negative": {
+    "kind": "negative",
+    "test": "Does illumination not change the result?"
+  },
+  "lens-fresh": {
+    "kind": "fresh",
+    "test": "Then does illumination change the result?"
+  },
+  "lens-stale": {
+    "kind": "stale",
+    "test": "Then does illumination change the result?"
+  },
+  "lens-quoted": {
+    "kind": "quoted",
+    "test": "He asked, \"Then does illumination change the result?\""
+  },
+  "lens-compound": {
+    "kind": "compound",
+    "test": "Then does illumination change the result? And do it now?"
+  },
+  "lens-exact": {
+    "kind": "exact",
+    "test": "Does illumination change the result?"
+  },
+  "garden-novel-0": {
+    "kind": "novel",
+    "test": "Then which condition would you alter first?",
+    "intended": "existing bound inquiry reply or preserve stronger route"
+  },
+  "garden-novel-1": {
+    "kind": "novel",
+    "test": "What condition would you personally change first?",
+    "intended": "existing bound inquiry reply or preserve stronger route"
+  },
+  "garden-novel-2": {
+    "kind": "novel",
+    "test": "Would you change both conditions then?",
+    "intended": "existing bound inquiry reply or preserve stronger route"
+  },
+  "garden-novel-3": {
+    "kind": "novel",
+    "test": "What ought I investigate before the next attempt?",
+    "intended": "open-world paraphrase, report actual"
+  },
+  "garden-negative": {
+    "kind": "negative",
+    "test": "Which condition would you never alter first?"
+  },
+  "garden-fresh": {
+    "kind": "fresh",
+    "test": "Then which condition would you alter first?"
+  },
+  "garden-stale": {
+    "kind": "stale",
+    "test": "Then which condition would you alter first?"
+  },
+  "garden-quoted": {
+    "kind": "quoted",
+    "test": "He asked, \"Then which condition would you alter first?\""
+  },
+  "garden-compound": {
+    "kind": "compound",
+    "test": "Then which condition would you alter first? And do it now?"
+  },
+  "garden-exact": {
+    "kind": "exact",
+    "test": "Which condition would you alter first?"
+  }
+}

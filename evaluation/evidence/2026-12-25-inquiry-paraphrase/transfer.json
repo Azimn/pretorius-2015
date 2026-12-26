@@ -1,0 +1,38 @@
+{
+  "spines-chain": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "Then what part would you preserve?",
+    "Would you personally renew the damaged joint?",
+    "What if the boards are warped then?"
+  ],
+  "binder-chain": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth?",
+    "Does gilding matter to you then?",
+    "Would you personally give up sound sewing for gilding?",
+    "Then what would you examine in the sewing?"
+  ],
+  "optics-chain": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "What makes a lens give a clear image?",
+    "Then how could you test the definition?",
+    "Would greater magnification prove it then?",
+    "Would you personally use the same ruled plate?"
+  ],
+  "garden-chain": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "Then suppose the cutting dies?",
+    "Would you personally make another trial?",
+    "Would you change the soil and moisture together then?"
+  ]
+}

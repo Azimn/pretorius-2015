@@ -1,0 +1,12 @@
+======================================================================
+FAIL: test_custody_and_no_semantic_deletion (test_pach_inquiry_paraphrase.TestInquiryParaphrase.test_custody_and_no_semantic_deletion)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/pach/exact/test_pach_inquiry_paraphrase.py", line 56, in test_custody_and_no_semantic_deletion
+    self.assertIsNone(normalize_surface('Then would you use black then'))
+AssertionError: 'would you use black then' is not None
+
+----------------------------------------------------------------------
+Ran 331 tests in 3.237s
+
+FAILED (failures=1)
