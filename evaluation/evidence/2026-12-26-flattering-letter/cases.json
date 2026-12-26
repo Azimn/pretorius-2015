@@ -1,0 +1,13 @@
+{
+ "letter":["Good evening.","I received a rather flattering letter this morning. Unfortunately the writer wants something from me.","He wants a recommendation. He has praised work of mine that I suspect he has never read.","I know his work only slightly. He is certainly an agreeable correspondent.","Would you take the compliment seriously in my circumstances?","I may write a very short reply.","Good night."],
+ "letter_short":["I received a flattering letter today. The writer wants a favour.","He wants a testimonial. He has praised work of mine that I suspect he has never read.","I know his work only slightly.","Would you take the compliment seriously?","I may write a short reply."],
+ "note":["I received a flattering note this morning. The writer wants a favor.","He wants a recommendation.","I know his work only slightly.","The compliment was pleasant, but I do not quite trust it.","I may write a very short reply."],
+ "pivot":["I received a rather flattering letter this morning. Unfortunately the writer wants something from me.","What is your favourite colour?","He wants a recommendation.","Would you take the compliment seriously?"],
+ "quote":["She said, \"I received a flattering letter today. The writer wants a favour.\"","He wants a recommendation."],
+ "negated":["I did not receive a flattering letter today. The writer wants a favour.","He wants a recommendation."],
+ "unrelated":["I received a flattering letter today. The writer wants a favour.","He wants a telescope.","I know his work only slightly.","Would you take the compliment seriously?"],
+ "repeat":["I received a flattering letter today. The writer wants a favour.","He wants a recommendation.","I know his work only slightly.","I know his work only slightly.","Would you take the compliment seriously?"],
+ "compound":["I received a flattering letter today. The writer wants a favour.","He wants a recommendation. What is your favorite color?","I know his work only slightly."],
+ "unsupported":["Would you take the compliment seriously?","He wants a recommendation.","I may write a short reply."],
+ "ordinary":["Good evening.","What is your favourite season?","Why?","Good night."]
+}
