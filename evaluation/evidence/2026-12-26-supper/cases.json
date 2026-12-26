@@ -1,0 +1,64 @@
+{
+  "full": [
+    "Our hostess at supper last night forbade any discussion of politics. Naturally it was the only thing anyone wanted to discuss.",
+    "She was quite serious. We had been arguing over the soup.",
+    "The argument was about a local election, not about anything that could be settled at dinner.",
+    "Nobody wanted to quarrel with her, so we spent the next half hour discussing the weather.",
+    "I rather think she was entitled to a peaceful evening.",
+    "At any rate the pudding was excellent."
+  ],
+  "short": [
+    "Our hostess at supper last night forbade any discussion of politics. Naturally it was the only thing anyone wanted to discuss.",
+    "Nobody wanted to quarrel with her, so we spent the next half hour discussing the weather.",
+    "I rather think she was entitled to a peaceful evening.",
+    "At any rate the pudding was excellent."
+  ],
+  "detail": [
+    "Our hostess at supper last night forbade any discussion of politics. Naturally it was the only thing anyone wanted to discuss.",
+    "The argument was about a local election, not about anything that could be settled at dinner.",
+    "I rather think she was entitled to a peaceful evening.",
+    "At any rate the pudding was excellent."
+  ],
+  "no-context": [
+    "She was quite serious. We had been arguing over the soup.",
+    "The argument was about a local election, not about anything that could be settled at dinner.",
+    "Nobody wanted to quarrel with her, so we spent the next half hour discussing the weather.",
+    "I rather think she was entitled to a peaceful evening.",
+    "At any rate the pudding was excellent."
+  ],
+  "pivot": [
+    "Our hostess at supper last night forbade any discussion of politics. Naturally it was the only thing anyone wanted to discuss.",
+    "What is your favourite colour?",
+    "She was quite serious. We had been arguing over the soup.",
+    "I rather think she was entitled to a peaceful evening.",
+    "At any rate the pudding was excellent."
+  ],
+  "quote": [
+    "She said, \"Our hostess at supper last night forbade any discussion of politics. Naturally it was the only thing anyone wanted to discuss.\"",
+    "She was quite serious. We had been arguing over the soup."
+  ],
+  "compound": [
+    "Our hostess at supper last night forbade any discussion of politics. Naturally it was the only thing anyone wanted to discuss. What is your favourite colour?",
+    "She was quite serious. We had been arguing over the soup."
+  ],
+  "negate": [
+    "Our hostess did not forbid politics.",
+    "She was quite serious. We had been arguing over the soup."
+  ],
+  "repeat": [
+    "Our hostess at supper last night forbade any discussion of politics. Naturally it was the only thing anyone wanted to discuss.",
+    "She was quite serious. We had been arguing over the soup.",
+    "She was quite serious. We had been arguing over the soup.",
+    "I rather think she was entitled to a peaceful evening.",
+    "At any rate the pudding was excellent."
+  ],
+  "direct-challenge": [
+    "Our hostess at supper last night forbade any discussion of politics. Naturally it was the only thing anyone wanted to discuss.",
+    "I rather think she was entitled to a peaceful evening.",
+    "At any rate the pudding was excellent."
+  ],
+  "new-visitor": [
+    "I rather think she was entitled to a peaceful evening.",
+    "At any rate the pudding was excellent."
+  ]
+}
