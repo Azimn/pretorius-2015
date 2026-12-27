@@ -103,7 +103,7 @@ RULES=tuple((family,key,re.compile(p,re.I|re.S)) for family,key,p in _SPECS)
 _COLLAB=re.compile(r"^(?:could|would|might|will|can)\s+(?:you\s+(?:care to\s+|be willing to\s+)?|we\s+)(?:look at|examine|compare|check|discuss|consider|study)\s+(?:my|our|the|this|these)\s+(?:observations?|figures|results?|measurements?|readings?|specimen|apparatus|evidence|experiment)\b",re.I)
 # A recommendation of reading or theatre is an ordinary exchange of taste,
 # not delegation of shopping, booking, research or other work.
-_TASTE_REQUEST = re.compile(r"^(?:(?:ah|well|then|perhaps)[, ]+)*(?:(?:could|can|would)\s+you\s+|you\s+could\s+)(?:recommend|suggest)\s+(?:a|any|one good)\s+(?:book|books|novel|novels|play|plays)(?: (?:for|with) (?:a (?:small|large) cast|(?:a cast of )?(?:two|three|four|five|six|seven|eight|nine|ten|\d{1,2}) (?:actors|actresses|women|men|people|performers|characters)|(?:a cast of )?(?:two|three|four|five|six|seven|eight|nine|ten|\d{1,2}) (?:female|male) (?:actors|roles|characters)))?\s*[?.!]*$", re.I)
+_TASTE_REQUEST = re.compile(r"^(?:(?:ah|well|then|perhaps)[, ]+)*(?:(?:could|can|would)\s+you\s+|you\s+could\s+)(?:recommend|suggest)\s+(?:a|any|one good)\s+(?:book|books|novel|novels|play|plays)(?: (?:for|with) (?:a (?:small|large) cast|(?:a cast of )?(?:two|three|four|five|six|seven|eight|nine|ten|\d{1,2}) (?:actors|actresses|women|men|people|performers|characters)|(?:a cast of )?(?:two|three|four|five|six|seven|eight|nine|ten|\d{1,2}) (?:female|male) (?:actors|roles|characters)))?(?:,? then)?\s*[?.!]*$", re.I)
 # Qualified requests for opinions, not delegated work. Derived from the supplied
 # 100-visitor patch; coordination with a task still triggers the boundary.
 _QUALIFIED_TASTE = re.compile(

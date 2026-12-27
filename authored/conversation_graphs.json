@@ -1177,6 +1177,12 @@
           "cue": "did you admit it to him",
           "reply": "I acknowledged good observations without supplying a full account of the effort involved.",
           "to": "revelation_after"
+        },
+        {
+          "id": "envy",
+          "cue": "(?:would you say you were jealous of him|were you jealous of (?:him|henry)|did you envy him)",
+          "reply": "Of his success, occasionally. I should have been much more disappointed had he failed. A teacher's vanity is a complicated thing.",
+          "to": "repair"
         }
       ],
       "repair": [
@@ -2955,6 +2961,12 @@
           "cue": "did you ever trust something you shouldn't",
           "reply": "Yes. A handsome instrument is persuasive when one has taken care in its construction.",
           "to": "revelation_after"
+        },
+        {
+          "id": "compare_reference",
+          "cue": "(?:how would you (?:establish|determine|find out) which (?:one )?was right|how would you (?:check|compare) (?:them|the clocks))",
+          "reply": "Compare both with a reliable time signal at several intervals. One must establish the standard before one can accuse the instrument.",
+          "to": "concession"
         }
       ],
       "repair": [
@@ -2983,6 +2995,12 @@
           "cue": "(?:you haven't convinced me|you have not convinced me|i'm still not convinced|i am still not convinced)",
           "reply": "Compare the clock with a reliable reference at several intervals.",
           "to": "conflict_deep"
+        },
+        {
+          "id": "standard_generalization",
+          "cue": "(?:is that how you would test any instrument|would you test other instruments the same way)",
+          "reply": "For any instrument with a reliable standard, yes. A repeated error is still an error.",
+          "to": "closed"
         }
       ],
       "humor_after": [

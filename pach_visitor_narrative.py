@@ -91,7 +91,7 @@ FRAMES = (
           r"(?:i am|i feel) (?:rather |quite |very )?(?:pleased|relieved|satisfied|proud|disappointed)",
           ("Then the result is worth considering separately from the labour of producing it.",
            "The end of an undertaking can be a rather revealing moment.")),
-    frame("visitor_repair", r"i (?:have been|was|am) trying to (?:repair|mend|fix) (?:a|my|the) (?:clock|watch|chair|door|window|lamp|instrument|camera|bicycle|sewing machine)",
+    frame("visitor_repair", r"i (?:have been|was|am) trying to (?:repair|mend|fix) (?:a|an|my|the) (?:old |new )?(?:clock|watch|chair|door|window|lamp|instrument|camera|bicycle|sewing machine)",
           ("An interesting occupation, if the fault can be discovered. Have you found what is wrong with it?",
            "The temptation is to alter several things at once. That is a most effective way of losing track of the original difficulty."),
           r"(?:no,? )?i (?:do not|don't|cannot|can't) (?:know|find|see) (?:what is wrong|the fault|the problem|what the trouble is)",
@@ -177,6 +177,12 @@ class NarrativeMixin:
                              and report is not None and trace.get("recorded") == report.id
                              and _REPORT.fullmatch(raw))
         hit = recognize_story(raw, pending, recent, admitted_loan=admitted_loan)
+        if (hit is None and pending and pending.key == "visitor_repair"
+                and len(self.history) >= 2 and self.history[-2][1] in pending.replies
+                and re.search(r"\b(?:clock|watch)$", normal(self.history[-2][0]))
+                and not inspect_identity(raw) and not _QUOTED.search(raw)
+                and re.fullmatch(r"it (?:loses|gains) (?:\d{1,2}|one|two|three|four|five|six|seven|eight|nine|ten|fifteen|twenty) minutes? (?:every|a|each) day(?:\. (?:what would you do|what do you suggest)\?)?\.?", raw, re.I)):
+            hit = (pending, "A regular error is at least something to work with. Compare it with a reliable time signal for several days before adjusting the mechanism.", 2)
         if hit is None:
             return reply, trace
         selected, spoken, stage = hit

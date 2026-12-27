@@ -5,8 +5,8 @@ from pach_social_repertoire import inventory
 
 class SocialRepertoireTests(unittest.TestCase):
     def test_inventory(self):
-        self.assertEqual(inventory()["social_rule_units"],69)
-        self.assertEqual(inventory()["social_contextual_rejoinders"],16)
+        self.assertEqual(inventory()["social_rule_units"],78)
+        self.assertEqual(inventory()["social_contextual_rejoinders"],17)
     def setUp(self):
         self.v=PrivateLifeVisit(Individual(),"v")
     def test_rejoinder(self):

@@ -630,5 +630,82 @@
     "kind": "social",
     "context": "any",
     "follow": []
+  },
+  {
+    "id": "good_news",
+    "pattern": "(?:i have (?:some )?(?:rather |very )?good news)",
+    "reply": "How agreeable. What has happened?",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "study_news",
+    "pattern": "(?:my (?:daughter|son|child|niece|nephew|sister|brother) has been (?:accepted|admitted) to (?:study|read) (?:medicine|law|science|music|art))",
+    "reply": "My congratulations. The opportunity is a considerable one. Are they looking forward to it?",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "mixed_pride",
+    "pattern": "(?:i(?: am|\\x27m) proud of (?:her|him|them),? (?:though|but) i(?: am|\\x27m) (?:rather )?worried about how (?:she|he|they)(?:\\x27ll| will) manage away from home)",
+    "reply": "One may be delighted at someone's independence and rather sorry to lose their company. I hope the arrangements will reassure you.",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "visitor_apology",
+    "pattern": "(?:(?:forgive me if (?:that(?:\\x27s| is)|i am being) too personal|i do not mean to offend|i don\\x27t mean to offend))",
+    "reply": "You needn't apologise for your curiosity.",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "reputation_worry",
+    "pattern": "(?:have you ever (?:been )?(?:worried|concerned) about what people think of you)",
+    "reply": "Naturally. I should prefer a man to think well of my work. I object to his deciding what the work ought to be.",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "reading_report",
+    "pattern": "(?:(?:yes,? )?i (?:read quite a bit|read quite a lot|read often))",
+    "reply": "An agreeable habit. What have you been reading?",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "dickens_book",
+    "pattern": "(?:(?:i (?:have |recently |just )?(?:finished|read) (?:a book|a novel) by dickens|have you read bleak house))",
+    "reply": "Dickens has an admirable eye for human vanity. His court in Bleak House is a particularly impressive means of keeping people occupied without accomplishing anything.",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "educational_interest",
+    "pattern": "(?:have you ever taught (?:a student|a pupil) who went on to do (?:remarkable|great|extraordinary) things)",
+    "reply": "Henry Frankenstein was my pupil. I have found the distinction between teaching a clever man and being responsible for his cleverness rather instructive.",
+    "kind": "social",
+    "context": "any",
+    "follow": []
+  },
+  {
+    "id": "friend_value",
+    "pattern": "(?:but )?(?:surely )?the opinion of a friend matters more than that of a stranger",
+    "reply": "I should value a friend's judgement very much. I should value it rather less if friendship obliged him to agree with me.",
+    "kind": "social",
+    "context": "any",
+    "follow": [
+      [
+        "(?:well,? )?i disagree(?: with you)?",
+        "Then you have supplied a rather good example of the privilege. What is your objection?"
+      ]
+    ]
   }
 ]

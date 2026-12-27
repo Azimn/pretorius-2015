@@ -14,7 +14,7 @@ _REPORTS = (
     ("sound", re.compile(
         r"(?:i heard (?P<detail>(?:(?:two|three|four|five) knocks|a (?:low |dull )?hum|"
         r"a (?:sharp |faint )?tap|a (?:strange |faint )?noise))|there was (?P<noise>a strange noise))"
-        r"(?: (?:in the (?:passage|vestry|stairwell|workroom|hall)|outside|from the (?:wall|cellar)))?", re.I)),
+        r"(?: (?:in the (?:passage|vestry|stairwell|workroom|hall)|outside|from the (?:wall|cellar)))?(?: last night| yesterday| this morning)?", re.I)),
     ("light", re.compile(
         r"i saw (?P<detail>a (?:(?:pale|blue|white|faint|red) (?:light|flash)|flash of light))"
         r"(?: (?:in the (?:window|doorway|passage)|on the (?:wall|ceiling|glass)|under the door))?", re.I)),
@@ -98,6 +98,11 @@ class SensoryInquiryMixin:
                 self._sensory = found
             return reply, trace
         if previous and found is None:
+            if previous.kind == "sound" and not previous.cause and re.fullmatch(
+                    r"(?:they|the knocks|the sounds) came (?:one after another|at regular intervals)(?:,? with (?:about )?(?:a second|two seconds|three seconds|a moment) between each)?",
+                    body, re.I):
+                found = previous
+                line, stage = ("Regular intervals, then. I should be interested to know whether the sound can be reproduced. Where did it seem to come from?", "timing")
             guess = _CAUSE.fullmatch(body)
             if guess and not previous.cause:
                 cause = guess["cause"].lower()

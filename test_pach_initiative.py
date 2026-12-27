@@ -56,6 +56,6 @@ class InitiativeTests(unittest.TestCase):
     def test_inventory(self):
         self.assertEqual(inventory()["initiative_openings"],41)
         self.assertEqual(inventory()["initiative_local_branches"],164)
-        self.assertEqual(inventory()["initiative_specific_rejoinders"],56)
+        self.assertEqual(inventory()["initiative_specific_rejoinders"],57)
 if __name__=="__main__":
     unittest.main()

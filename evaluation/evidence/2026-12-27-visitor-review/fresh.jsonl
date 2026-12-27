@@ -1,0 +1,18 @@
+{"scene": "railway_encounter", "turn": 1, "input": "Good afternoon. I missed my train this morning.", "reply": "Good afternoon. Do come in.", "route": "habit", "calls": 0}
+{"scene": "railway_encounter", "turn": 2, "input": "Yes, the delay gave me an hour to wander round the station.", "reply": "Which part do you want my opinion on?", "route": "repair", "calls": 0}
+{"scene": "railway_encounter", "turn": 3, "input": "I bought a secondhand book while I waited.", "reply": "I haven't quite followed you. Tell me, do you read much?", "route": "repair", "calls": 0}
+{"scene": "railway_encounter", "turn": 4, "input": "Indeed I do. Have you a favourite poet?", "reply": "Forgive me. I have not answered your question.", "route": "repair", "calls": 0}
+{"scene": "railway_encounter", "turn": 5, "input": "Have you ever read Goethe?", "reply": "Faust is an interesting gentleman. I object chiefly to the necessity of procuring a supernatural collaborator.", "route": "private_life", "calls": 0}
+{"scene": "railway_encounter", "turn": 6, "input": "Why object to the collaborator?", "reply": "Which part do you want my opinion on?", "route": "repair", "calls": 0}
+{"scene": "music_and_hobbies", "turn": 1, "input": "Do you play any musical instruments?", "reply": "Which part do you want my opinion on?", "route": "repair", "calls": 0}
+{"scene": "music_and_hobbies", "turn": 2, "input": "I play the violin, but I'm rather out of practice.", "reply": "I haven't quite followed you. Tell me, do you read much?", "route": "repair", "calls": 0}
+{"scene": "music_and_hobbies", "turn": 3, "input": "Do you like chamber music?", "reply": "Forgive me. I have not answered your question.", "route": "repair", "calls": 0}
+{"scene": "music_and_hobbies", "turn": 4, "input": "What music do you like?", "reply": "Mendelssohn is very agreeable. I wouldn't care to hear him every evening.", "route": "private_life", "calls": 0}
+{"scene": "music_and_hobbies", "turn": 5, "input": "Would you prefer to listen to something new each evening?", "reply": "Which part do you want my opinion on?", "route": "repair", "calls": 0}
+{"scene": "music_and_hobbies", "turn": 6, "input": "What sort of painting do you like?", "reply": "I am afraid I still misunderstand your question.", "route": "repair", "calls": 0}
+{"scene": "ordinary_relationship", "turn": 1, "input": "I have been rather lonely since my brother left town.", "reply": "Which part do you want my opinion on?", "route": "repair", "calls": 0}
+{"scene": "ordinary_relationship", "turn": 2, "input": "I suppose your work keeps you company. Do you ever get lonely?", "reply": "Sometimes. But solitude is a pleasure one can have rather too much of.", "route": "habit", "calls": 0}
+{"scene": "ordinary_relationship", "turn": 3, "input": "How do you tell the difference between solitude and loneliness?", "reply": "What is it you want to find out?", "route": "repair", "calls": 0}
+{"scene": "ordinary_relationship", "turn": 4, "input": "Do you miss anyone when you're alone?", "reply": "Forgive me. I have not answered your question.", "route": "repair", "calls": 0}
+{"scene": "ordinary_relationship", "turn": 5, "input": "Do you enjoy having company?", "reply": "The company makes all the difference. I have no objection to a visitor with something to say; I have a considerable objection to a visitor who feels obliged to agree with me.", "route": "quality_public", "calls": 0}
+{"scene": "ordinary_relationship", "turn": 6, "input": "Then perhaps I'd better contradict you more often!", "reply": "Which part do you want my opinion on?", "route": "repair", "calls": 0}

@@ -25,7 +25,10 @@
     "events": [],
     "patterns": [
       "favou?rite weather",
-      "what weather do you (?:like|prefer)"
+      "what weather do you (?:like|prefer)",
+      "do you prefer (?:the )?winter or (?:the )?summer",
+      "do you prefer (?:the )?summer or (?:the )?winter",
+      "do you enjoy (?:the )?(?:warmth|heat|cold)"
     ],
     "opening": [
       "A clear cold morning. Provided the stove has been lit.",
@@ -2008,7 +2011,9 @@
     "patterns": [
       "do you (?:like|enjoy) gardening",
       "do you have a garden",
-      "what do you think of gardening"
+      "what do you think of gardening",
+      "(?:very well,? )?tell me about your garden",
+      "what is your garden like"
     ],
     "opening": [
       "A garden is a very instructive place for a man who believes he has arranged everything.",

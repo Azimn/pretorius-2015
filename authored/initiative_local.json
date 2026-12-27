@@ -334,5 +334,11 @@
     "topic": "silence",
     "pattern": "(?:shall we sit quietly|can we sit quietly|let's sit in silence)",
     "reply": "Certainly. There is no necessity to give the remainder of the evening an occupation."
+  },
+  {
+    "id": "initiative.local.057",
+    "topic": "queen_shelter",
+    "pattern": "(?:(?:the queen[?., ]+)?(?:are you speaking of|do you mean) (?:a person or a creature|one of your little creatures|a creature|one of the creatures))",
+    "reply": "One of my little creatures. She has the distinction of ruling over rather less territory than most queens."
   }
 ]
