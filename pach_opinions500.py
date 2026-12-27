@@ -128,6 +128,9 @@ class OpinionBankVisit(FilmOpinionVisit):
         self.bank_topic=None
         self.bank_used=set()
 
+    def _lookup_part(self, part, parts):
+        return lookup(part)
+
     def turn(self,text):
         raw=text.strip()
         if not raw or len(raw)>1200:
@@ -151,7 +154,7 @@ class OpinionBankVisit(FilmOpinionVisit):
                 return super().turn(raw)
         found=[]
         for i,part in enumerate(parts):
-            h=lookup(part)
+            h=self._lookup_part(part, parts)
             if h:
                 key,mode=h
                 card=BANK[key]

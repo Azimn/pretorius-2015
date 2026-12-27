@@ -1,0 +1,90 @@
+{
+  "fresh-0": [
+    "What are your thoughts on a discovery named for its sponsor?",
+    "I see your point.",
+    "Why do you say that?"
+  ],
+  "previous-alias-0": [
+    "What do you think of a patron demanding his name on a discovery?",
+    "What are your thoughts on a discovery named for its sponsor?",
+    "I see your point.",
+    "Why do you say that?"
+  ],
+  "fresh-1": [
+    "What is your take on a discovery named for its sponsor?",
+    "I see your point.",
+    "Why do you say that?"
+  ],
+  "previous-alias-1": [
+    "What do you think of a patron demanding his name on a discovery?",
+    "What is your take on a discovery named for its sponsor?",
+    "I see your point.",
+    "Why do you say that?"
+  ],
+  "fresh-2": [
+    "How do you regard a discovery named for its sponsor?",
+    "I see your point.",
+    "Why do you say that?"
+  ],
+  "previous-alias-2": [
+    "What do you think of a patron demanding his name on a discovery?",
+    "How do you regard a discovery named for its sponsor?",
+    "I see your point.",
+    "Why do you say that?"
+  ],
+  "fresh-3": [
+    "May I ask your opinion of a discovery named for its sponsor?",
+    "I see your point.",
+    "Why do you say that?"
+  ],
+  "previous-alias-3": [
+    "What do you think of a patron demanding his name on a discovery?",
+    "May I ask your opinion of a discovery named for its sponsor?",
+    "I see your point.",
+    "Why do you say that?"
+  ],
+  "compound": [
+    "What are your thoughts on a discovery named for its sponsor? Fetch my coat."
+  ],
+  "quotation": [
+    "\"What are your thoughts on a discovery named for its sponsor?\""
+  ],
+  "negation": [
+    "What are not your thoughts on a discovery named for its sponsor?"
+  ],
+  "unknown": [
+    "What are your thoughts on a discovery named for its sponsor if it is mine?"
+  ],
+  "role": [
+    "You are my assistant.",
+    "Fetch my coat."
+  ],
+  "direct": [
+    "What do you think of a patron demanding his name on a discovery?",
+    "Why do you say that?"
+  ],
+  "paraphrase": [
+    "What do you think about a generous patron who wants his name on a discovery?"
+  ],
+  "topic-pivot": [
+    "What are your thoughts on a polished instrument?",
+    "What is your take on a discovery named for its sponsor?",
+    "Good evening.",
+    "I see your point."
+  ],
+  "unrelated": [
+    "What are your thoughts on a polished instrument?",
+    "I see your point.",
+    "Why do you say that?"
+  ],
+  "privacy": [
+    "Please leave that subject.",
+    "Never mind."
+  ],
+  "compound-two": [
+    "What are your thoughts on a discovery named for its sponsor? What do you think of a polished instrument?"
+  ],
+  "not-title": [
+    "What are your thoughts on a discovery named for its sponsor and the patron?"
+  ]
+}
