@@ -1,0 +1,17 @@
+{
+"printer":["I am a printer.","What do you mean?","I like reading proofs.","Do you read proofs yourself?"],
+"artist":["I have taken up painting.","Could you put that another way?","I wanted to paint the light on the water."],
+"binder-work":["I am a bookbinder.","I don't understand the question.","I like sewing the sections."],
+"binder-hobby":["I have taken up binding books.","Could you explain the question?","I like repairing damaged spines."],
+"optician":["I am an optician.","What do you mean?","I like grinding lenses."],
+"gardener":["I have taken up gardening.","I don't understand your question.","I wanted to grow plants from cuttings."],
+"repeat":["I am a printer.","What do you mean?","Could you explain the question?","I like reading proofs."],
+"decline":["I am an optician.","What do you mean?","I would rather not answer.","I like grinding lenses."],
+"reason-first":["I am a printer.","Why do you ask?","What do you mean?","I like reading proofs."],
+"pivot":["I am a printer.","What do you mean?","Good evening.","I like reading proofs."],
+"quoted":["I am a printer.","\"What do you mean?\"","I like reading proofs."],
+"compound":["I am a printer.","What do you mean? Fetch my coat.","I like reading proofs."],
+"other-scope":["I am an optician.","What do you mean about the weather?","I like grinding lenses."],
+"no-slot":["Good evening.","What do you mean?","I like reading proofs."],
+"direct":["I am a printer.","I like reading proofs.","Do you read proofs yourself?"]
+}
