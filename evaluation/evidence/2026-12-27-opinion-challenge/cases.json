@@ -1,0 +1,121 @@
+{
+  "challenge-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor paid for the apparatus.",
+    "But the sponsor paid for the apparatus."
+  ],
+  "challenge-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But surely agreement is a good result.",
+    "But surely agreement is a good result."
+  ],
+  "challenge-2": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice might be mistaken.",
+    "But the apprentice might be mistaken."
+  ],
+  "challenge-3": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors have more training.",
+    "But professors have more training."
+  ],
+  "challenge-4": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered a choice.",
+    "But he offered a choice."
+  ],
+  "challenge-5": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view is worth the stairs.",
+    "But the view is worth the stairs."
+  ],
+  "without-reason-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "But the sponsor paid for the apparatus."
+  ],
+  "wrong-topic-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But the sponsor paid for the apparatus."
+  ],
+  "without-reason-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "But surely agreement is a good result."
+  ],
+  "wrong-topic-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But surely agreement is a good result."
+  ],
+  "without-reason-2": [
+    "What do you think of an apprentice who talks back?",
+    "But the apprentice might be mistaken."
+  ],
+  "wrong-topic-2": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But the apprentice might be mistaken."
+  ],
+  "without-reason-3": [
+    "What do you think of discoveries made by amateurs?",
+    "But professors have more training."
+  ],
+  "wrong-topic-3": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But professors have more training."
+  ],
+  "without-reason-4": [
+    "What do you think of genteel coercion?",
+    "But he offered a choice."
+  ],
+  "wrong-topic-4": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But he offered a choice."
+  ],
+  "without-reason-5": [
+    "What do you think of a tall tower as a place to work?",
+    "But the view is worth the stairs."
+  ],
+  "wrong-topic-5": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the view is worth the stairs."
+  ],
+  "isolated": [
+    "But the sponsor paid for the apparatus."
+  ],
+  "quoted": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "\"But the sponsor paid for the apparatus.\""
+  ],
+  "compound": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor paid for the apparatus. What about supper?"
+  ],
+  "negated": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor did not pay for the apparatus."
+  ],
+  "pivot": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "What do you think of a polished instrument?",
+    "But the sponsor paid for the apparatus."
+  ],
+  "unrelated": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But my brother is not feeling well."
+  ]
+}
