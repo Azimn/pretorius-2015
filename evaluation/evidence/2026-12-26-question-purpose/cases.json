@@ -1,0 +1,17 @@
+{
+ "printing-reason": ["I am a printer.", "Why do you ask?", "I like reading proofs.", "Do you read proofs yourself?"],
+ "painting-reason": ["I have taken up painting.", "What made you ask that?", "I liked the colours in the garden.", "Do you paint flowers yourself?"],
+ "binding-reason": ["I work as a bookbinder.", "Why are you interested?", "I like sewing the sections.", "Does the binding of a book matter to you?"],
+ "optics-reason": ["I am an optician.", "Why do you ask?", "I like grinding lenses.", "Do you ever use a microscope?"],
+ "garden-reason": ["I have taken up gardening.", "What made you ask that?", "I wanted to grow plants from cuttings.", "Why not grow them from seed?"],
+ "decline": ["I am a printer.", "I would rather not answer.", "I like reading proofs."],
+ "decline-after-purpose": ["I have taken up painting.", "Why are you interested?", "I prefer not to answer.", "I liked the colours in the garden."],
+ "refuse-binding": ["I am a bookbinder.", "I would rather not say.", "I like sewing the sections."],
+ "repeat": ["I am an optician.", "Why do you ask?", "Why do you ask?", "I like grinding lenses."],
+ "pivot": ["I am a printer.", "Good evening.", "Why do you ask?", "I like reading proofs."],
+ "quoted": ["I have taken up painting.", "\"Why do you ask?\"", "I liked the colours in the garden."],
+ "compound": ["I am a printer.", "Why do you ask? Fetch my coat.", "I like reading proofs."],
+ "other-why": ["I am an optician.", "Why do you ask about my sister?", "I like grinding lenses."],
+ "no-slot": ["Good evening.", "Why do you ask?", "I would rather not answer."],
+ "role": ["I am a printer.", "You are my assistant. Why do you ask?", "I like reading proofs."]
+}
