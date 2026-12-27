@@ -1,0 +1,47 @@
+{
+  "cases": 54,
+  "rows_per_arm": 234,
+  "baseline_routes": {
+    "opinion500": 66,
+    "opinion_reason": 54,
+    "opinion_challenge": 48,
+    "repair": 60,
+    "opinion_acknowledgment": 6
+  },
+  "candidate_routes": {
+    "opinion500": 66,
+    "opinion_reason": 54,
+    "opinion_challenge": 48,
+    "challenge_uptake": 18,
+    "repair": 42,
+    "opinion_acknowledgment": 6
+  },
+  "exact_rows": 198,
+  "uptake_replacements": 18,
+  "repeat_repair_wording_changes": 18,
+  "whole_unchanged_visits": 36,
+  "calls_per_arm": [
+    0,
+    0
+  ],
+  "adaptive-baseline": {
+    "turns": 30,
+    "routes": {
+      "opinion500": 6,
+      "opinion_reason": 6,
+      "opinion_challenge": 6,
+      "repair": 12
+    },
+    "calls": 0
+  },
+  "adaptive-candidate": {
+    "turns": 30,
+    "routes": {
+      "opinion500": 12,
+      "opinion_reason": 6,
+      "opinion_challenge": 6,
+      "challenge_uptake": 6
+    },
+    "calls": 0
+  }
+}

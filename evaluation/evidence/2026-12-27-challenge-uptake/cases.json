@@ -1,0 +1,344 @@
+{
+  "0-understanding": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor paid for the apparatus.",
+    "I see your point.",
+    "I see your point."
+  ],
+  "0-dissent": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor paid for the apparatus.",
+    "I am still not convinced.",
+    "I am still not convinced."
+  ],
+  "0-novelty": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor paid for the apparatus.",
+    "I hadn't thought of it that way.",
+    "I hadn't thought of it that way."
+  ],
+  "0-without-objection": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "I see your point."
+  ],
+  "0-quoted": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor paid for the apparatus.",
+    "\"I see your point.\""
+  ],
+  "0-compound": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor paid for the apparatus.",
+    "I see your point. What do you think of gin before breakfast?"
+  ],
+  "0-intervened": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor paid for the apparatus.",
+    "What do you think of gin before breakfast?",
+    "I am still not convinced."
+  ],
+  "0-negated": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor paid for the apparatus.",
+    "I don't see your point."
+  ],
+  "0-question": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor paid for the apparatus.",
+    "Do you see my point?"
+  ],
+  "1-understanding": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But surely agreement is a good result.",
+    "I see your point.",
+    "I see your point."
+  ],
+  "1-dissent": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But surely agreement is a good result.",
+    "I am still not convinced.",
+    "I am still not convinced."
+  ],
+  "1-novelty": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But surely agreement is a good result.",
+    "I hadn't thought of it that way.",
+    "I hadn't thought of it that way."
+  ],
+  "1-without-objection": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "I see your point."
+  ],
+  "1-quoted": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But surely agreement is a good result.",
+    "\"I see your point.\""
+  ],
+  "1-compound": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But surely agreement is a good result.",
+    "I see your point. What do you think of gin before breakfast?"
+  ],
+  "1-intervened": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But surely agreement is a good result.",
+    "What do you think of gin before breakfast?",
+    "I am still not convinced."
+  ],
+  "1-negated": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But surely agreement is a good result.",
+    "I don't see your point."
+  ],
+  "1-question": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But surely agreement is a good result.",
+    "Do you see my point?"
+  ],
+  "2-understanding": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice might be mistaken.",
+    "I see your point.",
+    "I see your point."
+  ],
+  "2-dissent": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice might be mistaken.",
+    "I am still not convinced.",
+    "I am still not convinced."
+  ],
+  "2-novelty": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice might be mistaken.",
+    "I hadn't thought of it that way.",
+    "I hadn't thought of it that way."
+  ],
+  "2-without-objection": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "I see your point."
+  ],
+  "2-quoted": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice might be mistaken.",
+    "\"I see your point.\""
+  ],
+  "2-compound": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice might be mistaken.",
+    "I see your point. What do you think of gin before breakfast?"
+  ],
+  "2-intervened": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice might be mistaken.",
+    "What do you think of gin before breakfast?",
+    "I am still not convinced."
+  ],
+  "2-negated": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice might be mistaken.",
+    "I don't see your point."
+  ],
+  "2-question": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice might be mistaken.",
+    "Do you see my point?"
+  ],
+  "3-understanding": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors have more training.",
+    "I see your point.",
+    "I see your point."
+  ],
+  "3-dissent": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors have more training.",
+    "I am still not convinced.",
+    "I am still not convinced."
+  ],
+  "3-novelty": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors have more training.",
+    "I hadn't thought of it that way.",
+    "I hadn't thought of it that way."
+  ],
+  "3-without-objection": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "I see your point."
+  ],
+  "3-quoted": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors have more training.",
+    "\"I see your point.\""
+  ],
+  "3-compound": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors have more training.",
+    "I see your point. What do you think of gin before breakfast?"
+  ],
+  "3-intervened": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors have more training.",
+    "What do you think of gin before breakfast?",
+    "I am still not convinced."
+  ],
+  "3-negated": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors have more training.",
+    "I don't see your point."
+  ],
+  "3-question": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors have more training.",
+    "Do you see my point?"
+  ],
+  "4-understanding": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered a choice.",
+    "I see your point.",
+    "I see your point."
+  ],
+  "4-dissent": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered a choice.",
+    "I am still not convinced.",
+    "I am still not convinced."
+  ],
+  "4-novelty": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered a choice.",
+    "I hadn't thought of it that way.",
+    "I hadn't thought of it that way."
+  ],
+  "4-without-objection": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "I see your point."
+  ],
+  "4-quoted": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered a choice.",
+    "\"I see your point.\""
+  ],
+  "4-compound": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered a choice.",
+    "I see your point. What do you think of gin before breakfast?"
+  ],
+  "4-intervened": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered a choice.",
+    "What do you think of gin before breakfast?",
+    "I am still not convinced."
+  ],
+  "4-negated": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered a choice.",
+    "I don't see your point."
+  ],
+  "4-question": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered a choice.",
+    "Do you see my point?"
+  ],
+  "5-understanding": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view is worth the stairs.",
+    "I see your point.",
+    "I see your point."
+  ],
+  "5-dissent": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view is worth the stairs.",
+    "I am still not convinced.",
+    "I am still not convinced."
+  ],
+  "5-novelty": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view is worth the stairs.",
+    "I hadn't thought of it that way.",
+    "I hadn't thought of it that way."
+  ],
+  "5-without-objection": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "I see your point."
+  ],
+  "5-quoted": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view is worth the stairs.",
+    "\"I see your point.\""
+  ],
+  "5-compound": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view is worth the stairs.",
+    "I see your point. What do you think of gin before breakfast?"
+  ],
+  "5-intervened": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view is worth the stairs.",
+    "What do you think of gin before breakfast?",
+    "I am still not convinced."
+  ],
+  "5-negated": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view is worth the stairs.",
+    "I don't see your point."
+  ],
+  "5-question": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view is worth the stairs.",
+    "Do you see my point?"
+  ]
+}
