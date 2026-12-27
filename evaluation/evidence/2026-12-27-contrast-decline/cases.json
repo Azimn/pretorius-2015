@@ -1,0 +1,108 @@
+{
+  "answer": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "I would rather not answer.",
+    "Good evening."
+  ],
+  "say": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "I prefer not to say.",
+    "Good evening."
+  ],
+  "leave": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections on busy days but I enjoy repairing damaged spines.",
+    "I would rather leave that undecided.",
+    "Good evening."
+  ],
+  "distinguish": [
+    "I have taken up binding books.",
+    "I enjoy sewing the sections on busy days but I enjoy repairing damaged spines.",
+    "I'd rather not distinguish between them.",
+    "Good evening."
+  ],
+  "separate": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "I don't wish to make that distinction.",
+    "Good evening."
+  ],
+  "decline-repeat": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "I'd rather not say.",
+    "I'd rather not say."
+  ],
+  "decline-late-answer": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "I would rather leave that undecided.",
+    "On busy days."
+  ],
+  "no-binding": [
+    "Good evening.",
+    "I would rather leave that undecided.",
+    "Good evening."
+  ],
+  "question-only": [
+    "I am a printer.",
+    "I would rather not answer.",
+    "Good evening."
+  ],
+  "pivot-expire": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "Good evening.",
+    "I would rather leave that undecided."
+  ],
+  "answered": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "On busy days.",
+    "I would rather leave that undecided."
+  ],
+  "uncertainty": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "I'm not sure.",
+    "On busy days."
+  ],
+  "quote": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "\"I would rather leave that undecided.\"",
+    "Good evening."
+  ],
+  "compound": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "I would rather leave that undecided. Fetch my coat.",
+    "Good evening."
+  ],
+  "conditional": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "I would rather leave that undecided if I'm paid.",
+    "Good evening."
+  ],
+  "negated": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "I would not rather leave that undecided.",
+    "Good evening."
+  ],
+  "question": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "I would rather leave that undecided?",
+    "Good evening."
+  ],
+  "fully-specified": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand on busy days.",
+    "I would rather leave that undecided.",
+    "Good evening."
+  ]
+}
