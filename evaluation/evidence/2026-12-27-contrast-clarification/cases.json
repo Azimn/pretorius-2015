@@ -1,0 +1,20 @@
+{
+ "printer-busy":["I am a printer.","I like reading proofs on quiet days but I like setting type by hand.","On busy days.","Good evening."],
+ "printer-general":["I work as a typesetter.","I enjoy setting the type by hand on busy days but I enjoy correcting the proofs.","Generally.","Good evening."],
+ "printer-wages":["I am a printer.","I like the wages on busy days but I like reading proofs.","On quiet days.","Good evening."],
+ "binder":["I am a bookbinder.","I like sewing the sections on quiet days but I like repairing damaged spines.","On busy days.","Good evening."],
+ "hobby":["I have taken up binding books.","I enjoy repairing damaged spines on busy days but I enjoy sewing the sections.","Generally.","Good evening."],
+ "again":["I am a printer.","I like reading proofs on quiet days but I like setting type by hand.","On busy days.","On busy days."],
+ "pivot":["I am a printer.","I like reading proofs on quiet days but I like setting type by hand.","Good evening.","On busy days."],
+ "unclear":["I am a printer.","I like reading proofs on quiet days but I like setting type by hand.","I'm not sure.","On busy days."],
+ "wrong-qualifier":["I am a printer.","I like reading proofs on quiet days but I like setting type by hand.","On Sundays.","On busy days."],
+ "fully-qualified":["I am a printer.","I like reading proofs on quiet days but I like setting type by hand on busy days.","Good evening."],
+ "mixed":["I am a printer.","I like reading proofs and setting type by hand.","Good evening."],
+ "unanchored":["Good evening.","I like reading proofs on quiet days but I like setting type by hand.","On busy days."],
+ "same":["I am a printer.","I like reading proofs on quiet days but I like correcting proofs.","Good evening."],
+ "negated":["I am a printer.","I like reading proofs on quiet days but I do not like setting type by hand.","Good evening."],
+ "quoted":["I am a printer.","\"I like reading proofs on quiet days but I like setting type by hand.\"","Good evening."],
+ "compound":["I am a printer.","I like reading proofs on quiet days but I like setting type by hand. Fetch my coat.","Good evening."],
+ "cross-subject":["I am a printer.","I like reading proofs on quiet days but I like sewing the sections.","Good evening."],
+ "conditional":["I am a printer.","I like reading proofs on quiet days but I like setting type by hand if paid.","Good evening."]
+}
