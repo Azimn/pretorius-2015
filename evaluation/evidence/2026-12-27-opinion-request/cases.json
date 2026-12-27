@@ -1,0 +1,448 @@
+{
+  "arts-0": [
+    "What are your thoughts on the science in a novel?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "arts-1": [
+    "What is your take on a song played too often?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "arts-2": [
+    "May I ask your opinion of an unfinished piece of music?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "arts-3": [
+    "How do you regard a drawing showing its corrections?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "belief-0": [
+    "What is your take on a preacher at a demonstration?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "belief-1": [
+    "May I ask your opinion of declaring nature's intentions?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "belief-2": [
+    "How do you regard a prayer said in fear?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "belief-3": [
+    "What are your thoughts on a miracle announced before dinner?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "colleagues-0": [
+    "May I ask your opinion of a colleague who will not yield?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "colleagues-1": [
+    "How do you regard choosing an assistant?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "colleagues-2": [
+    "What are your thoughts on paying a collaborator a compliment?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "colleagues-3": [
+    "What is your take on trust between investigators?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "company-0": [
+    "How do you regard a visitor who does not drink?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "company-1": [
+    "What are your thoughts on a guest who never leaves?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "company-2": [
+    "What is your take on the pleasure of bad company?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "company-3": [
+    "May I ask your opinion of a guest who tells a good story badly?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "costs-0": [
+    "What are your thoughts on saving face after a failure?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "costs-1": [
+    "What is your take on a solemn public apology?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "costs-2": [
+    "May I ask your opinion of calling a person a necessary cost?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "costs-3": [
+    "How do you regard inconvenient mercy?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "creations-0": [
+    "What is your take on designing somebody else's happiness?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "creations-1": [
+    "May I ask your opinion of a creation that surprises its maker?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "creations-2": [
+    "How do you regard giving an exhibit a title?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "creations-3": [
+    "What are your thoughts on a king behind glass?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "evidence-0": [
+    "May I ask your opinion of mistaking precision for accuracy?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "evidence-1": [
+    "How do you regard witnesses who agree at once?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "evidence-2": [
+    "What are your thoughts on an unlabelled jar?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "evidence-3": [
+    "What is your take on a result that happens only at night?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "grief-0": [
+    "How do you regard speaking ill of the dead?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "grief-1": [
+    "What are your thoughts on mourning on display?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "grief-2": [
+    "What is your take on the manners of a man in grief?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "grief-3": [
+    "May I ask your opinion of a friend who wants to be left alone?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "household-0": [
+    "What are your thoughts on soup served cold by accident?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "household-1": [
+    "What is your take on reading at breakfast?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "household-2": [
+    "May I ask your opinion of a walk taken to avoid thinking?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "household-3": [
+    "How do you regard walking without an appointment?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "inquiry-0": [
+    "What is your take on an invention with no use yet?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "inquiry-1": [
+    "May I ask your opinion of discoveries born of irritation?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "inquiry-2": [
+    "How do you regard the joy of finding out?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "inquiry-3": [
+    "What are your thoughts on a laboratory secret?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "inward-0": [
+    "May I ask your opinion of a victory that does not please you?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "inward-1": [
+    "How do you regard a flattering mistake about oneself?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "inward-2": [
+    "What are your thoughts on envy of a former pupil?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "inward-3": [
+    "What is your take on being praised for acting against conscience?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "legacy-0": [
+    "How do you regard being remembered for one mistake?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "legacy-1": [
+    "What are your thoughts on an apprentice inheriting a laboratory?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "legacy-2": [
+    "What is your take on finishing a dead colleague's work?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "legacy-3": [
+    "May I ask your opinion of a discovery credited to posterity?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "livelihood-0": [
+    "What are your thoughts on keeping two sets of accounts?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "livelihood-1": [
+    "What is your take on a tradesman proud of plain work?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "livelihood-2": [
+    "May I ask your opinion of a payment offered as a favor?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "livelihood-3": [
+    "How do you regard poverty mistaken for lack of ambition?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "places-0": [
+    "What is your take on a laboratory next to a kitchen?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "places-1": [
+    "May I ask your opinion of keeping an entrance locked?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "places-2": [
+    "How do you regard a museum with nowhere to sit?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "places-3": [
+    "What are your thoughts on a comfortable room in a gloomy house?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "power-0": [
+    "May I ask your opinion of an apology demanded in public?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "power-1": [
+    "How do you regard power exercised quietly?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "power-2": [
+    "What are your thoughts on a favor that becomes a debt?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "power-3": [
+    "What is your take on blackmail dressed as kindness?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "reputation-0": [
+    "How do you regard modesty required by an audience?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "reputation-1": [
+    "What are your thoughts on a professor who fears an empty room?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "reputation-2": [
+    "What is your take on knowing more than the examiner?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "reputation-3": [
+    "May I ask your opinion of a title kept after dismissal?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "social tactics-0": [
+    "What are your thoughts on introducing a difficult subject?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "social tactics-1": [
+    "What is your take on a man who confesses to being vain?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "social tactics-2": [
+    "May I ask your opinion of arguing after the other man has agreed?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "social tactics-3": [
+    "How do you regard giving advice nobody asked for?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "spectacle-0": [
+    "What is your take on explaining a trick before showing it?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "spectacle-1": [
+    "May I ask your opinion of showmanship among scientists?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "spectacle-2": [
+    "How do you regard a conjuror who believes his trick?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "spectacle-3": [
+    "What are your thoughts on a curtain left half open?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "wonders-0": [
+    "May I ask your opinion of an echo mistaken for agreement?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "wonders-1": [
+    "How do you regard a likeness produced by a mirror?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "wonders-2": [
+    "What are your thoughts on a mechanical bird that sings?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "wonders-3": [
+    "What is your take on a silhouette without a face?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "workshop-0": [
+    "How do you regard making an instrument yourself?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "workshop-1": [
+    "What are your thoughts on borrowed tools?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "workshop-2": [
+    "What is your take on a clever mechanism nobody can repair?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "workshop-3": [
+    "May I ask your opinion of labeling drawers?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "canonical": [
+    "What do you think of a polished instrument?",
+    "Why do you say that?"
+  ],
+  "unknown": [
+    "What are your thoughts on the invisible purple clock?"
+  ],
+  "quotation": [
+    "\"What are your thoughts on a polished instrument?\""
+  ],
+  "negated": [
+    "What are not your thoughts on a polished instrument?"
+  ],
+  "hypothetical": [
+    "If you were my assistant, what are your thoughts on a polished instrument?"
+  ],
+  "multiple": [
+    "What are your thoughts on a polished instrument? Fetch my coat."
+  ],
+  "question-about-self": [
+    "May I ask your opinion of my polished instrument?"
+  ],
+  "compound-topic": [
+    "What are your thoughts on a polished instrument and a repaired clock?"
+  ],
+  "unrelated": [
+    "What is your take on my missing letter?"
+  ],
+  "partial": [
+    "How do you regard a polished instrument with a missing dial?"
+  ],
+  "punctuation": [
+    "What are your thoughts on a polished / instrument?"
+  ],
+  "trailing": [
+    "May I ask your opinion of a polished instrument if it is mine?"
+  ],
+  "second-question": [
+    "What are your thoughts on a polished instrument? What time is it?"
+  ],
+  "imperative": [
+    "May I ask your opinion of a polished instrument and then command you to fetch it?"
+  ],
+  "non-question": [
+    "What are your thoughts on a polished instrument."
+  ]
+}

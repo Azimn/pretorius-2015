@@ -1,0 +1,213 @@
+{
+  "baseline": {
+    "counts": {
+      "attempt": 2000,
+      "exact": 108,
+      "calls": 0,
+      "repair": 1889,
+      "opinion500": 111
+    },
+    "groups": {
+      "arts": {
+        "attempt": 100,
+        "exact": 12
+      },
+      "belief": {
+        "attempt": 100,
+        "exact": 6
+      },
+      "colleagues": {
+        "attempt": 100,
+        "exact": 6
+      },
+      "company": {
+        "attempt": 100,
+        "exact": 9
+      },
+      "costs": {
+        "attempt": 100,
+        "exact": 0
+      },
+      "creations": {
+        "attempt": 100,
+        "exact": 3
+      },
+      "evidence": {
+        "attempt": 100,
+        "exact": 9
+      },
+      "grief": {
+        "attempt": 100,
+        "exact": 9
+      },
+      "household": {
+        "attempt": 100,
+        "exact": 3
+      },
+      "inquiry": {
+        "attempt": 100,
+        "exact": 6
+      },
+      "inward": {
+        "attempt": 100,
+        "exact": 6
+      },
+      "legacy": {
+        "attempt": 100,
+        "exact": 3
+      },
+      "livelihood": {
+        "attempt": 100,
+        "exact": 6
+      },
+      "places": {
+        "attempt": 100,
+        "exact": 6
+      },
+      "power": {
+        "attempt": 100,
+        "exact": 3
+      },
+      "reputation": {
+        "attempt": 100,
+        "exact": 0
+      },
+      "social tactics": {
+        "attempt": 100,
+        "exact": 6
+      },
+      "spectacle": {
+        "attempt": 100,
+        "exact": 6
+      },
+      "wonders": {
+        "attempt": 100,
+        "exact": 6
+      },
+      "workshop": {
+        "attempt": 100,
+        "exact": 3
+      }
+    },
+    "candidate_misses": []
+  },
+  "candidate": {
+    "counts": {
+      "attempt": 2000,
+      "exact": 1997,
+      "calls": 0,
+      "opinion500": 2000
+    },
+    "groups": {
+      "arts": {
+        "attempt": 100,
+        "exact": 100
+      },
+      "belief": {
+        "attempt": 100,
+        "exact": 100
+      },
+      "colleagues": {
+        "attempt": 100,
+        "exact": 100
+      },
+      "company": {
+        "attempt": 100,
+        "exact": 100
+      },
+      "costs": {
+        "attempt": 100,
+        "exact": 100
+      },
+      "creations": {
+        "attempt": 100,
+        "exact": 100
+      },
+      "evidence": {
+        "attempt": 100,
+        "exact": 100
+      },
+      "grief": {
+        "attempt": 100,
+        "exact": 100
+      },
+      "household": {
+        "attempt": 100,
+        "exact": 100
+      },
+      "inquiry": {
+        "attempt": 100,
+        "exact": 100
+      },
+      "inward": {
+        "attempt": 100,
+        "exact": 100
+      },
+      "legacy": {
+        "attempt": 100,
+        "exact": 97
+      },
+      "livelihood": {
+        "attempt": 100,
+        "exact": 100
+      },
+      "places": {
+        "attempt": 100,
+        "exact": 100
+      },
+      "power": {
+        "attempt": 100,
+        "exact": 100
+      },
+      "reputation": {
+        "attempt": 100,
+        "exact": 100
+      },
+      "social tactics": {
+        "attempt": 100,
+        "exact": 100
+      },
+      "spectacle": {
+        "attempt": 100,
+        "exact": 100
+      },
+      "wonders": {
+        "attempt": 100,
+        "exact": 100
+      },
+      "workshop": {
+        "attempt": 100,
+        "exact": 100
+      }
+    },
+    "candidate_misses": [
+      {
+        "card": "500:legacy:discovery-named-for-its-sponsor",
+        "input": "What are your thoughts on a discovery named for its sponsor?",
+        "reply": "I will put it on the receipt. I should like some evidence before putting it on the conclusion.",
+        "route": "opinion500",
+        "retrieved": [
+          "500:livelihood:patron-demanding-his-name-on-a-discovery:semantic"
+        ]
+      },
+      {
+        "card": "500:legacy:discovery-named-for-its-sponsor",
+        "input": "What is your take on a discovery named for its sponsor?",
+        "reply": "I will put it on the receipt. I should like some evidence before putting it on the conclusion.",
+        "route": "opinion500",
+        "retrieved": [
+          "500:livelihood:patron-demanding-his-name-on-a-discovery:semantic"
+        ]
+      },
+      {
+        "card": "500:legacy:discovery-named-for-its-sponsor",
+        "input": "How do you regard a discovery named for its sponsor?",
+        "reply": "I will put it on the receipt. I should like some evidence before putting it on the conclusion.",
+        "route": "opinion500",
+        "retrieved": [
+          "500:livelihood:patron-demanding-his-name-on-a-discovery:semantic"
+        ]
+      }
+    ]
+  }
+}
