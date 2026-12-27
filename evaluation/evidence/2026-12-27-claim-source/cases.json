@@ -1,0 +1,866 @@
+{
+  "source-0-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself."
+  ],
+  "expired-0-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "Never mind.",
+    "I saw it myself."
+  ],
+  "no-claim-0-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "I saw it myself."
+  ],
+  "source-0-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register."
+  ],
+  "expired-0-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "Never mind.",
+    "I read it in the laboratory register."
+  ],
+  "no-claim-0-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "I read it in the laboratory register."
+  ],
+  "source-0-2": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I was told by a witness."
+  ],
+  "expired-0-2": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "Never mind.",
+    "I was told by a witness."
+  ],
+  "no-claim-0-2": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "I was told by a witness."
+  ],
+  "source-0-3": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I do not know where the account came from."
+  ],
+  "expired-0-3": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "Never mind.",
+    "I do not know where the account came from."
+  ],
+  "no-claim-0-3": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "I do not know where the account came from."
+  ],
+  "negative-0-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I did not see it myself."
+  ],
+  "negative-0-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I might have read it in the register."
+  ],
+  "negative-0-2": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "Did you see it yourself?"
+  ],
+  "negative-0-3": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw the garden myself."
+  ],
+  "negative-0-4": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself; what about supper?"
+  ],
+  "negative-0-5": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "\"I saw it myself.\""
+  ],
+  "source-1-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself."
+  ],
+  "expired-1-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "Never mind.",
+    "I saw it myself."
+  ],
+  "no-claim-1-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "I saw it myself."
+  ],
+  "source-1-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register."
+  ],
+  "expired-1-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "Never mind.",
+    "I read it in the laboratory register."
+  ],
+  "no-claim-1-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "I read it in the laboratory register."
+  ],
+  "source-1-2": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I was told by a witness."
+  ],
+  "expired-1-2": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "Never mind.",
+    "I was told by a witness."
+  ],
+  "no-claim-1-2": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "I was told by a witness."
+  ],
+  "source-1-3": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I do not know where the account came from."
+  ],
+  "expired-1-3": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "Never mind.",
+    "I do not know where the account came from."
+  ],
+  "no-claim-1-3": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "I do not know where the account came from."
+  ],
+  "negative-1-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I did not see it myself."
+  ],
+  "negative-1-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I might have read it in the register."
+  ],
+  "negative-1-2": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "Did you see it yourself?"
+  ],
+  "negative-1-3": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw the garden myself."
+  ],
+  "negative-1-4": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself; what about supper?"
+  ],
+  "negative-1-5": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "\"I saw it myself.\""
+  ],
+  "source-2-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself."
+  ],
+  "expired-2-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "Never mind.",
+    "I saw it myself."
+  ],
+  "no-claim-2-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "I saw it myself."
+  ],
+  "source-2-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register."
+  ],
+  "expired-2-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "Never mind.",
+    "I read it in the laboratory register."
+  ],
+  "no-claim-2-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "I read it in the laboratory register."
+  ],
+  "source-2-2": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I was told by a witness."
+  ],
+  "expired-2-2": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "Never mind.",
+    "I was told by a witness."
+  ],
+  "no-claim-2-2": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "I was told by a witness."
+  ],
+  "source-2-3": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I do not know where the account came from."
+  ],
+  "expired-2-3": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "Never mind.",
+    "I do not know where the account came from."
+  ],
+  "no-claim-2-3": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "I do not know where the account came from."
+  ],
+  "negative-2-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I did not see it myself."
+  ],
+  "negative-2-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I might have read it in the register."
+  ],
+  "negative-2-2": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "Did you see it yourself?"
+  ],
+  "negative-2-3": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw the garden myself."
+  ],
+  "negative-2-4": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself; what about supper?"
+  ],
+  "negative-2-5": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "\"I saw it myself.\""
+  ],
+  "source-3-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself."
+  ],
+  "expired-3-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "Never mind.",
+    "I saw it myself."
+  ],
+  "no-claim-3-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "I saw it myself."
+  ],
+  "source-3-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register."
+  ],
+  "expired-3-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "Never mind.",
+    "I read it in the laboratory register."
+  ],
+  "no-claim-3-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "I read it in the laboratory register."
+  ],
+  "source-3-2": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I was told by a witness."
+  ],
+  "expired-3-2": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "Never mind.",
+    "I was told by a witness."
+  ],
+  "no-claim-3-2": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "I was told by a witness."
+  ],
+  "source-3-3": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I do not know where the account came from."
+  ],
+  "expired-3-3": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "Never mind.",
+    "I do not know where the account came from."
+  ],
+  "no-claim-3-3": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "I do not know where the account came from."
+  ],
+  "negative-3-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I did not see it myself."
+  ],
+  "negative-3-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I might have read it in the register."
+  ],
+  "negative-3-2": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "Did you see it yourself?"
+  ],
+  "negative-3-3": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw the garden myself."
+  ],
+  "negative-3-4": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself; what about supper?"
+  ],
+  "negative-3-5": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "\"I saw it myself.\""
+  ],
+  "source-4-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself."
+  ],
+  "expired-4-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "Never mind.",
+    "I saw it myself."
+  ],
+  "no-claim-4-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "I saw it myself."
+  ],
+  "source-4-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register."
+  ],
+  "expired-4-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "Never mind.",
+    "I read it in the laboratory register."
+  ],
+  "no-claim-4-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "I read it in the laboratory register."
+  ],
+  "source-4-2": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I was told by a witness."
+  ],
+  "expired-4-2": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "Never mind.",
+    "I was told by a witness."
+  ],
+  "no-claim-4-2": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "I was told by a witness."
+  ],
+  "source-4-3": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I do not know where the account came from."
+  ],
+  "expired-4-3": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "Never mind.",
+    "I do not know where the account came from."
+  ],
+  "no-claim-4-3": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "I do not know where the account came from."
+  ],
+  "negative-4-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I did not see it myself."
+  ],
+  "negative-4-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I might have read it in the register."
+  ],
+  "negative-4-2": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "Did you see it yourself?"
+  ],
+  "negative-4-3": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw the garden myself."
+  ],
+  "negative-4-4": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself; what about supper?"
+  ],
+  "negative-4-5": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "\"I saw it myself.\""
+  ],
+  "source-5-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself."
+  ],
+  "expired-5-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "Never mind.",
+    "I saw it myself."
+  ],
+  "no-claim-5-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "I saw it myself."
+  ],
+  "source-5-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register."
+  ],
+  "expired-5-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "Never mind.",
+    "I read it in the laboratory register."
+  ],
+  "no-claim-5-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "I read it in the laboratory register."
+  ],
+  "source-5-2": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I was told by a witness."
+  ],
+  "expired-5-2": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "Never mind.",
+    "I was told by a witness."
+  ],
+  "no-claim-5-2": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "I was told by a witness."
+  ],
+  "source-5-3": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I do not know where the account came from."
+  ],
+  "expired-5-3": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "Never mind.",
+    "I do not know where the account came from."
+  ],
+  "no-claim-5-3": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "I do not know where the account came from."
+  ],
+  "negative-5-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I did not see it myself."
+  ],
+  "negative-5-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I might have read it in the register."
+  ],
+  "negative-5-2": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "Did you see it yourself?"
+  ],
+  "negative-5-3": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw the garden myself."
+  ],
+  "negative-5-4": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself; what about supper?"
+  ],
+  "negative-5-5": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "\"I saw it myself.\""
+  ]
+}

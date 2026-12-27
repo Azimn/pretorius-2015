@@ -1,0 +1,220 @@
+{
+  "baseline": {
+    "opinion500": 108,
+    "opinion_reason": 108,
+    "opinion_challenge": 108,
+    "challenge_evidence": 108,
+    "counterexample": 84,
+    "repair": 108,
+    "habit": 24
+  },
+  "candidate": {
+    "opinion500": 108,
+    "opinion_reason": 108,
+    "opinion_challenge": 108,
+    "challenge_evidence": 108,
+    "counterexample": 84,
+    "claim_source": 24,
+    "habit": 24,
+    "repair": 84
+  },
+  "matched_turns": 648,
+  "changed": 24,
+  "unchanged": 624,
+  "adaptive_baseline": {
+    "opinion500": 6,
+    "opinion_reason": 6,
+    "opinion_challenge": 6,
+    "challenge_evidence": 6,
+    "counterexample": 6,
+    "repair": 12
+  },
+  "adaptive_candidate": {
+    "opinion500": 6,
+    "opinion_reason": 6,
+    "opinion_challenge": 6,
+    "challenge_evidence": 6,
+    "counterexample": 6,
+    "claim_source": 4,
+    "repair": 8
+  },
+  "adaptive_turns_each": 42,
+  "adaptive_sources": [
+    {
+      "input": "I observed it with my own eyes.",
+      "reply": "Ah, your own account, then. What did the sponsor actually observe?",
+      "route": "claim_source"
+    },
+    {
+      "input": "I found it in the notebook.",
+      "reply": "A written account is a useful beginning, but I have not examined it. Were the conditions of the two trials recorded?",
+      "route": "claim_source"
+    },
+    {
+      "input": "A witness told me.",
+      "reply": "Then let us hear from the witness; I would rather not conduct an inquiry by relay.",
+      "route": "claim_source"
+    },
+    {
+      "input": "I don't know who first reported it.",
+      "reply": "Then I should reserve judgment. An account without an origin is a rather frail foundation.",
+      "route": "claim_source"
+    },
+    {
+      "input": "I heard it from the housekeeper.",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair"
+    },
+    {
+      "input": "I was there when they brought it in.",
+      "reply": "Which part do you want my opinion on?",
+      "route": "repair"
+    }
+  ],
+  "replacements": [
+    [
+      "source-0-0",
+      6,
+      "Which part do you want my opinion on?",
+      "Ah, your own account, then. What did the sponsor actually observe?"
+    ],
+    [
+      "source-0-1",
+      6,
+      "Which part do you want my opinion on?",
+      "A written account is a useful beginning, but I have not examined it. What did the sponsor actually observe?"
+    ],
+    [
+      "source-0-2",
+      6,
+      "Which part do you want my opinion on?",
+      "Then let us hear from the witness; I would rather not conduct an inquiry by relay."
+    ],
+    [
+      "source-0-3",
+      6,
+      "Which part do you want my opinion on?",
+      "Then I should reserve judgment. An account without an origin is a rather frail foundation."
+    ],
+    [
+      "source-1-0",
+      6,
+      "Which part do you want my opinion on?",
+      "Ah, your own account, then. Were the conditions of the two trials recorded?"
+    ],
+    [
+      "source-1-1",
+      6,
+      "Which part do you want my opinion on?",
+      "A written account is a useful beginning, but I have not examined it. Were the conditions of the two trials recorded?"
+    ],
+    [
+      "source-1-2",
+      6,
+      "Which part do you want my opinion on?",
+      "Then let us hear from the witness; I would rather not conduct an inquiry by relay."
+    ],
+    [
+      "source-1-3",
+      6,
+      "Which part do you want my opinion on?",
+      "Then I should reserve judgment. An account without an origin is a rather frail foundation."
+    ],
+    [
+      "source-2-0",
+      6,
+      "Which part do you want my opinion on?",
+      "Ah, your own account, then. What was the nature of the fault?"
+    ],
+    [
+      "source-2-1",
+      6,
+      "Which part do you want my opinion on?",
+      "A written account is a useful beginning, but I have not examined it. What was the nature of the fault?"
+    ],
+    [
+      "source-2-2",
+      6,
+      "Which part do you want my opinion on?",
+      "Then let us hear from the witness; I would rather not conduct an inquiry by relay."
+    ],
+    [
+      "source-2-3",
+      6,
+      "Which part do you want my opinion on?",
+      "Then I should reserve judgment. An account without an origin is a rather frail foundation."
+    ],
+    [
+      "source-3-0",
+      6,
+      "Which part do you want my opinion on?",
+      "Ah, your own account, then. How was the second observation made?"
+    ],
+    [
+      "source-3-1",
+      6,
+      "Which part do you want my opinion on?",
+      "A written account is a useful beginning, but I have not examined it. How was the second observation made?"
+    ],
+    [
+      "source-3-2",
+      6,
+      "Which part do you want my opinion on?",
+      "Then let us hear from the witness; I would rather not conduct an inquiry by relay."
+    ],
+    [
+      "source-3-3",
+      6,
+      "Which part do you want my opinion on?",
+      "Then I should reserve judgment. An account without an origin is a rather frail foundation."
+    ],
+    [
+      "source-4-0",
+      6,
+      "Which part do you want my opinion on?",
+      "Ah, your own account, then. How long did he retain the rooms after refusing?"
+    ],
+    [
+      "source-4-1",
+      6,
+      "Which part do you want my opinion on?",
+      "A written account is a useful beginning, but I have not examined it. How long did he retain the rooms after refusing?"
+    ],
+    [
+      "source-4-2",
+      6,
+      "Which part do you want my opinion on?",
+      "Then let us hear from the witness; I would rather not conduct an inquiry by relay."
+    ],
+    [
+      "source-4-3",
+      6,
+      "Which part do you want my opinion on?",
+      "Then I should reserve judgment. An account without an origin is a rather frail foundation."
+    ],
+    [
+      "source-5-0",
+      6,
+      "Which part do you want my opinion on?",
+      "Ah, your own account, then. How did they manage the ascent?"
+    ],
+    [
+      "source-5-1",
+      6,
+      "Which part do you want my opinion on?",
+      "A written account is a useful beginning, but I have not examined it. How did they manage the ascent?"
+    ],
+    [
+      "source-5-2",
+      6,
+      "Which part do you want my opinion on?",
+      "Then let us hear from the witness; I would rather not conduct an inquiry by relay."
+    ],
+    [
+      "source-5-3",
+      6,
+      "Which part do you want my opinion on?",
+      "Then I should reserve judgment. An account without an origin is a rather frail foundation."
+    ]
+  ]
+}
