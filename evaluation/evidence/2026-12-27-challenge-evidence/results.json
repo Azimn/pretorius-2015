@@ -1,0 +1,30 @@
+{
+  "matched": {
+    "visits": 78,
+    "turns": 342,
+    "baseline_repairs": 84,
+    "candidate_repairs": 42,
+    "exact": 294,
+    "substantive": 42,
+    "repeat_repair_wording_changes": 6,
+    "unchanged_visits": 36,
+    "baseline_calls": 0,
+    "candidate_calls": 0
+  },
+  "adaptive": {
+    "baseline": {
+      "visits": 6,
+      "turns": 36,
+      "repairs": 12,
+      "evidence": 0,
+      "calls": 0
+    },
+    "candidate": {
+      "visits": 6,
+      "turns": 36,
+      "repairs": 0,
+      "evidence": 6,
+      "calls": 0
+    }
+  }
+}

@@ -1,0 +1,500 @@
+{
+  "direct-0-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor paid for the apparatus.",
+    "What would convince you?"
+  ],
+  "dissent-0-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor paid for the apparatus.",
+    "I still disagree.",
+    "What would convince you?"
+  ],
+  "direct-0-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor paid for the apparatus.",
+    "Can you give me a concrete example?"
+  ],
+  "dissent-0-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor paid for the apparatus.",
+    "I still disagree.",
+    "Can you give me a concrete example?"
+  ],
+  "direct-0-2": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor paid for the apparatus.",
+    "What would count as evidence?"
+  ],
+  "dissent-0-2": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor paid for the apparatus.",
+    "I still disagree.",
+    "What would count as evidence?"
+  ],
+  "repeat-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor paid for the apparatus.",
+    "What would convince you?",
+    "What would convince you?"
+  ],
+  "quote-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor paid for the apparatus.",
+    "\"What would convince you?\""
+  ],
+  "compound-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor paid for the apparatus.",
+    "What would convince you? What about supper?"
+  ],
+  "negative-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor paid for the apparatus.",
+    "I don't want an example."
+  ],
+  "pivot-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor paid for the apparatus.",
+    "What do you think of gin before breakfast?",
+    "What would convince you?"
+  ],
+  "no-challenge-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "What would convince you?"
+  ],
+  "understanding-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor paid for the apparatus.",
+    "I see your point.",
+    "What would convince you?"
+  ],
+  "direct-1-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But surely agreement is a good result.",
+    "What would convince you?"
+  ],
+  "dissent-1-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But surely agreement is a good result.",
+    "I still disagree.",
+    "What would convince you?"
+  ],
+  "direct-1-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But surely agreement is a good result.",
+    "Can you give me a concrete example?"
+  ],
+  "dissent-1-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But surely agreement is a good result.",
+    "I still disagree.",
+    "Can you give me a concrete example?"
+  ],
+  "direct-1-2": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But surely agreement is a good result.",
+    "What would count as evidence?"
+  ],
+  "dissent-1-2": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But surely agreement is a good result.",
+    "I still disagree.",
+    "What would count as evidence?"
+  ],
+  "repeat-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But surely agreement is a good result.",
+    "What would convince you?",
+    "What would convince you?"
+  ],
+  "quote-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But surely agreement is a good result.",
+    "\"What would convince you?\""
+  ],
+  "compound-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But surely agreement is a good result.",
+    "What would convince you? What about supper?"
+  ],
+  "negative-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But surely agreement is a good result.",
+    "I don't want an example."
+  ],
+  "pivot-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But surely agreement is a good result.",
+    "What do you think of gin before breakfast?",
+    "What would convince you?"
+  ],
+  "no-challenge-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "What would convince you?"
+  ],
+  "understanding-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But surely agreement is a good result.",
+    "I see your point.",
+    "What would convince you?"
+  ],
+  "direct-2-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice might be mistaken.",
+    "What would convince you?"
+  ],
+  "dissent-2-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice might be mistaken.",
+    "I still disagree.",
+    "What would convince you?"
+  ],
+  "direct-2-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice might be mistaken.",
+    "Can you give me a concrete example?"
+  ],
+  "dissent-2-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice might be mistaken.",
+    "I still disagree.",
+    "Can you give me a concrete example?"
+  ],
+  "direct-2-2": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice might be mistaken.",
+    "What would count as evidence?"
+  ],
+  "dissent-2-2": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice might be mistaken.",
+    "I still disagree.",
+    "What would count as evidence?"
+  ],
+  "repeat-2": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice might be mistaken.",
+    "What would convince you?",
+    "What would convince you?"
+  ],
+  "quote-2": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice might be mistaken.",
+    "\"What would convince you?\""
+  ],
+  "compound-2": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice might be mistaken.",
+    "What would convince you? What about supper?"
+  ],
+  "negative-2": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice might be mistaken.",
+    "I don't want an example."
+  ],
+  "pivot-2": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice might be mistaken.",
+    "What do you think of gin before breakfast?",
+    "What would convince you?"
+  ],
+  "no-challenge-2": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "What would convince you?"
+  ],
+  "understanding-2": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice might be mistaken.",
+    "I see your point.",
+    "What would convince you?"
+  ],
+  "direct-3-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors have more training.",
+    "What would convince you?"
+  ],
+  "dissent-3-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors have more training.",
+    "I still disagree.",
+    "What would convince you?"
+  ],
+  "direct-3-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors have more training.",
+    "Can you give me a concrete example?"
+  ],
+  "dissent-3-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors have more training.",
+    "I still disagree.",
+    "Can you give me a concrete example?"
+  ],
+  "direct-3-2": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors have more training.",
+    "What would count as evidence?"
+  ],
+  "dissent-3-2": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors have more training.",
+    "I still disagree.",
+    "What would count as evidence?"
+  ],
+  "repeat-3": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors have more training.",
+    "What would convince you?",
+    "What would convince you?"
+  ],
+  "quote-3": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors have more training.",
+    "\"What would convince you?\""
+  ],
+  "compound-3": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors have more training.",
+    "What would convince you? What about supper?"
+  ],
+  "negative-3": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors have more training.",
+    "I don't want an example."
+  ],
+  "pivot-3": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors have more training.",
+    "What do you think of gin before breakfast?",
+    "What would convince you?"
+  ],
+  "no-challenge-3": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "What would convince you?"
+  ],
+  "understanding-3": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors have more training.",
+    "I see your point.",
+    "What would convince you?"
+  ],
+  "direct-4-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered a choice.",
+    "What would convince you?"
+  ],
+  "dissent-4-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered a choice.",
+    "I still disagree.",
+    "What would convince you?"
+  ],
+  "direct-4-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered a choice.",
+    "Can you give me a concrete example?"
+  ],
+  "dissent-4-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered a choice.",
+    "I still disagree.",
+    "Can you give me a concrete example?"
+  ],
+  "direct-4-2": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered a choice.",
+    "What would count as evidence?"
+  ],
+  "dissent-4-2": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered a choice.",
+    "I still disagree.",
+    "What would count as evidence?"
+  ],
+  "repeat-4": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered a choice.",
+    "What would convince you?",
+    "What would convince you?"
+  ],
+  "quote-4": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered a choice.",
+    "\"What would convince you?\""
+  ],
+  "compound-4": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered a choice.",
+    "What would convince you? What about supper?"
+  ],
+  "negative-4": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered a choice.",
+    "I don't want an example."
+  ],
+  "pivot-4": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered a choice.",
+    "What do you think of gin before breakfast?",
+    "What would convince you?"
+  ],
+  "no-challenge-4": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "What would convince you?"
+  ],
+  "understanding-4": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered a choice.",
+    "I see your point.",
+    "What would convince you?"
+  ],
+  "direct-5-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view is worth the stairs.",
+    "What would convince you?"
+  ],
+  "dissent-5-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view is worth the stairs.",
+    "I still disagree.",
+    "What would convince you?"
+  ],
+  "direct-5-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view is worth the stairs.",
+    "Can you give me a concrete example?"
+  ],
+  "dissent-5-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view is worth the stairs.",
+    "I still disagree.",
+    "Can you give me a concrete example?"
+  ],
+  "direct-5-2": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view is worth the stairs.",
+    "What would count as evidence?"
+  ],
+  "dissent-5-2": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view is worth the stairs.",
+    "I still disagree.",
+    "What would count as evidence?"
+  ],
+  "repeat-5": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view is worth the stairs.",
+    "What would convince you?",
+    "What would convince you?"
+  ],
+  "quote-5": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view is worth the stairs.",
+    "\"What would convince you?\""
+  ],
+  "compound-5": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view is worth the stairs.",
+    "What would convince you? What about supper?"
+  ],
+  "negative-5": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view is worth the stairs.",
+    "I don't want an example."
+  ],
+  "pivot-5": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view is worth the stairs.",
+    "What do you think of gin before breakfast?",
+    "What would convince you?"
+  ],
+  "no-challenge-5": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "What would convince you?"
+  ],
+  "understanding-5": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view is worth the stairs.",
+    "I see your point.",
+    "What would convince you?"
+  ]
+}
