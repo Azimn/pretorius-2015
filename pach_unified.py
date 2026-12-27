@@ -132,17 +132,51 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
         self.public_thread = None
         self.quality_focus = None
         self.no_questions = False
-        self._testimony = None
+        self._testimony = self._motive = self._qualified = None
 
     def turn(self, text):
         raw = text.strip()
         previous = self.history[-1] if self.history else None
         bound = self._testimony
         reply, trace = self._ordinary_turn(text)
+        qualified, self._qualified = self._qualified, None
+        pending, self._motive = self._motive, None
         self._testimony = None
         if (self.no_questions or trace.get("calls") != 0 or _QUOTED.search(raw)
                 or not self.history or self.history[-1] != (raw, reply)):
             return reply, trace
+        if (qualified and qualified[:2] == (self.visitor, previous)
+                and trace.get("route") == "repair"):
+            from pach_delivered_motives import recall
+            line = recall(qualified[2], raw)
+            if line:
+                self.history[-1] = (raw, line)
+                trace.update(route="qualified_recall", superseded_route="repair",
+                             reason="adjacent visitor statement", covered=[0], unhandled=[],
+                             retrieved=["contextual_motives"], durable_preference=False,
+                             verified_fact=False)
+                return line, trace
+        if trace.get("route") == "habit":
+            from pach_delivered_motives import bind
+            slot = bind(raw, reply, trace)
+            if slot:
+                self._motive = (self.visitor, self.history[-1], slot)
+        elif (pending and pending[:2] == (self.visitor, previous)
+              and trace.get("route") == "repair"):
+            from pach_delivered_motives import answer
+            outcome = answer(pending[2], raw)
+            if outcome:
+                route, line, answers = outcome
+                self.history[-1] = (raw, line)
+                if route == "contextual_motives":
+                    pairs = tuple((a["context"], a["answer_kind"]) for a in answers)
+                    self._qualified = (self.visitor, self.history[-1], pairs)
+                trace.update(route=route, superseded_route="repair", covered=[0], unhandled=[],
+                             reason="answer to delivered question", subject=pending[2].kind,
+                             retrieved=[route + ":" + a["answer_kind"] for a in answers],
+                             qualified_answers=answers, durable_preference=False,
+                             verified_fact=False, commitment_created=False)
+                return line, trace
         if trace.get("route") == "observation":
             thread = self.observations
             if (thread and len(thread.reports) == 1 and thread.trials is None
