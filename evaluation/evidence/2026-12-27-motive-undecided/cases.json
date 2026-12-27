@@ -1,0 +1,136 @@
+{
+  "busy": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "I meant that I like reading proofs on busy days but I'm not sure when I enjoy setting type by hand.",
+    "Good evening."
+  ],
+  "quiet": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "I meant that I like correcting proofs on quiet days but I am not sure when I like setting the type by hand.",
+    "Good evening."
+  ],
+  "general": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "I meant that I enjoy reading proofs generally but I haven't decided when I like setting type by hand.",
+    "Good evening."
+  ],
+  "same_motive": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "I meant that I like reading proofs on busy days but I'm not sure when I like reading proofs.",
+    "Good evening."
+  ],
+  "wrong_second": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "I meant that I like reading proofs generally but I'm not sure when I like the wages.",
+    "Good evening."
+  ],
+  "reverse": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "I meant that I like setting type by hand generally but I'm not sure when I like reading proofs.",
+    "Good evening."
+  ],
+  "quoted": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "\"I meant that I like reading proofs on busy days but I'm not sure when I enjoy setting type by hand.\"",
+    "Good evening."
+  ],
+  "negated": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "I didn't mean that I like reading proofs on busy days but I'm not sure when I enjoy setting type by hand.",
+    "Good evening."
+  ],
+  "conditional": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "I meant that I like reading proofs on busy days but I'm not sure when I enjoy setting type by hand if I'm paid.",
+    "Good evening."
+  ],
+  "compound": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "I meant that I like reading proofs on busy days but I'm not sure when I enjoy setting type by hand. Fetch my coat.",
+    "Good evening."
+  ],
+  "question": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "I meant that I like reading proofs on busy days but I'm not sure when I enjoy setting type by hand?",
+    "Good evening."
+  ],
+  "vague": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "I meant that I like reading proofs generally but I'm not sure.",
+    "Good evening."
+  ],
+  "closure": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "I prefer not to say.",
+    "Good evening."
+  ],
+  "answer": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "On busy days.",
+    "Good evening."
+  ],
+  "both": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "I meant both generally.",
+    "Good evening."
+  ],
+  "first_correction": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "I meant that I like reading proofs generally.",
+    "Good evening."
+  ],
+  "named_second": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "As for setting type by hand, I meant generally.",
+    "Good evening."
+  ],
+  "expired": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "Good evening.",
+    "I meant that I like reading proofs on busy days but I'm not sure when I enjoy setting type by hand.",
+    "Good evening."
+  ],
+  "repeat": [
+    "I am a printer.",
+    "I like reading proofs on quiet days but I like setting type by hand.",
+    "I meant that I like reading proofs on busy days but I'm not sure when I enjoy setting type by hand.",
+    "I meant that I like reading proofs on busy days but I'm not sure when I enjoy setting type by hand.",
+    "Good evening."
+  ],
+  "binder": [
+    "I work as a bookbinder.",
+    "I enjoy repairing damaged spines on busy days but I enjoy sewing the sections.",
+    "I meant that I enjoy repairing damaged spines on quiet days but I haven't decided when I like sewing the sections.",
+    "Good evening."
+  ],
+  "hobby": [
+    "I spend my evenings bookbinding.",
+    "I like sewing the sections on busy days but I like repairing damaged spines.",
+    "I meant that I enjoy sewing the sections generally but I'm not sure when I like repairing damaged spines.",
+    "Good evening."
+  ],
+  "wages": [
+    "I am a printer.",
+    "I like setting type by hand on quiet days but I like the wages.",
+    "I meant that I like setting type by hand generally but I'm not sure when I like the wages.",
+    "Good evening."
+  ]
+}
