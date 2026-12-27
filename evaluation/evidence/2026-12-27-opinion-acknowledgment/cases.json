@@ -1,0 +1,114 @@
+{
+  "new-0": [
+    "What do you think of a polished instrument?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "new-1": [
+    "What do you think of negative results?",
+    "That is a fair distinction.",
+    "Good evening."
+  ],
+  "new-2": [
+    "What do you think of a villain made charming?",
+    "I hadn't thought of it that way.",
+    "Good evening."
+  ],
+  "new-3": [
+    "What do you think of a single good lamp in a large room?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "new-4": [
+    "What do you think of a patron demanding his name on a discovery?",
+    "That is a fair distinction.",
+    "Good evening."
+  ],
+  "new-5": [
+    "What do you think of keeping a dead friend's letters?",
+    "I hadn't thought of it that way.",
+    "Good evening."
+  ],
+  "new-6": [
+    "What do you think of working through supper?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "new-7": [
+    "What do you think of a repaired clock?",
+    "That is a fair distinction.",
+    "Good evening."
+  ],
+  "new-8": [
+    "What do you think of a pupil overtaking his teacher?",
+    "I hadn't thought of it that way.",
+    "Good evening."
+  ],
+  "new-9": [
+    "What do you think of a haunted instrument?",
+    "I see your point.",
+    "Good evening."
+  ],
+  "new-10": [
+    "What do you think of writing in the margins?",
+    "That is a fair distinction.",
+    "Good evening."
+  ],
+  "new-11": [
+    "What do you think of a sample chosen afterward?",
+    "I hadn't thought of it that way.",
+    "Good evening."
+  ],
+  "reason-after-ack": [
+    "What do you think of a polished instrument?",
+    "I see your point.",
+    "Why do you say that?",
+    "Why do you say that?"
+  ],
+  "repeated-ack": [
+    "What do you think of a polished instrument?",
+    "I see your point.",
+    "I see your point."
+  ],
+  "no-custody": [
+    "Good evening.",
+    "I see your point."
+  ],
+  "interrupted": [
+    "What do you think of a polished instrument?",
+    "Good evening.",
+    "I see your point."
+  ],
+  "compound": [
+    "What do you think of a polished instrument?",
+    "I see your point. Fetch my coat."
+  ],
+  "negated": [
+    "What do you think of a polished instrument?",
+    "I don't see your point."
+  ],
+  "quote": [
+    "What do you think of a polished instrument?",
+    "\"I see your point.\""
+  ],
+  "question": [
+    "What do you think of a polished instrument?",
+    "I see your point?"
+  ],
+  "two-opinions": [
+    "What do you think of a polished instrument? What do you think of negative results?",
+    "I see your point."
+  ],
+  "direct-question": [
+    "What do you think of a polished instrument?",
+    "What do you think of negative results?"
+  ],
+  "new-visitor": [
+    "I see your point."
+  ],
+  "unknown": [
+    "What do you think of a polished instrument?",
+    "What is the time?",
+    "That is a fair distinction."
+  ]
+}
