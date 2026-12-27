@@ -1,0 +1,866 @@
+{
+  "positive-0-0-eye": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move."
+  ],
+  "positive-0-0-document": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He saw the needle move."
+  ],
+  "expired-0-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "Never mind.",
+    "He saw the needle move."
+  ],
+  "hearsay-0-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I was told by a witness.",
+    "He saw the needle move."
+  ],
+  "no-source-0-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "He saw the needle move."
+  ],
+  "quoted-0-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "\"He saw the needle move.\""
+  ],
+  "compound-0-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move. And I want you to fetch my coat."
+  ],
+  "foreign-0-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature."
+  ],
+  "positive-0-1-eye": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He observed the needle deflect."
+  ],
+  "positive-0-1-document": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He observed the needle deflect."
+  ],
+  "expired-0-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "Never mind.",
+    "He observed the needle deflect."
+  ],
+  "hearsay-0-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I was told by a witness.",
+    "He observed the needle deflect."
+  ],
+  "no-source-0-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "He observed the needle deflect."
+  ],
+  "quoted-0-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "\"He observed the needle deflect.\""
+  ],
+  "compound-0-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He observed the needle deflect. And I want you to fetch my coat."
+  ],
+  "foreign-0-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "The register records the same temperature for both trials."
+  ],
+  "positive-1-0-eye": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature."
+  ],
+  "positive-1-0-document": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Both trials were recorded at the same temperature."
+  ],
+  "expired-1-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Never mind.",
+    "Both trials were recorded at the same temperature."
+  ],
+  "hearsay-1-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I was told by a witness.",
+    "Both trials were recorded at the same temperature."
+  ],
+  "no-source-1-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "Both trials were recorded at the same temperature."
+  ],
+  "quoted-1-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "\"Both trials were recorded at the same temperature.\""
+  ],
+  "compound-1-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature. And I want you to fetch my coat."
+  ],
+  "foreign-1-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "There was a crack at the rim."
+  ],
+  "positive-1-1-eye": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "The register records the same temperature for both trials."
+  ],
+  "positive-1-1-document": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "The register records the same temperature for both trials."
+  ],
+  "expired-1-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Never mind.",
+    "The register records the same temperature for both trials."
+  ],
+  "hearsay-1-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I was told by a witness.",
+    "The register records the same temperature for both trials."
+  ],
+  "no-source-1-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "The register records the same temperature for both trials."
+  ],
+  "quoted-1-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "\"The register records the same temperature for both trials.\""
+  ],
+  "compound-1-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "The register records the same temperature for both trials. And I want you to fetch my coat."
+  ],
+  "foreign-1-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "The fault was a crack along the rim."
+  ],
+  "positive-2-0-eye": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim."
+  ],
+  "positive-2-0-document": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim."
+  ],
+  "expired-2-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "Never mind.",
+    "There was a crack at the rim."
+  ],
+  "hearsay-2-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I was told by a witness.",
+    "There was a crack at the rim."
+  ],
+  "no-source-2-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "There was a crack at the rim."
+  ],
+  "quoted-2-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "\"There was a crack at the rim.\""
+  ],
+  "compound-2-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim. And I want you to fetch my coat."
+  ],
+  "foreign-2-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "The second observer used another instrument."
+  ],
+  "positive-2-1-eye": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "The fault was a crack along the rim."
+  ],
+  "positive-2-1-document": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "The fault was a crack along the rim."
+  ],
+  "expired-2-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "Never mind.",
+    "The fault was a crack along the rim."
+  ],
+  "hearsay-2-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I was told by a witness.",
+    "The fault was a crack along the rim."
+  ],
+  "no-source-2-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "The fault was a crack along the rim."
+  ],
+  "quoted-2-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "\"The fault was a crack along the rim.\""
+  ],
+  "compound-2-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "The fault was a crack along the rim. And I want you to fetch my coat."
+  ],
+  "foreign-2-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "The other observer used a separate instrument."
+  ],
+  "positive-3-0-eye": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument."
+  ],
+  "positive-3-0-document": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument."
+  ],
+  "expired-3-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "Never mind.",
+    "The second observer used another instrument."
+  ],
+  "hearsay-3-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I was told by a witness.",
+    "The second observer used another instrument."
+  ],
+  "no-source-3-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "The second observer used another instrument."
+  ],
+  "quoted-3-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "\"The second observer used another instrument.\""
+  ],
+  "compound-3-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument. And I want you to fetch my coat."
+  ],
+  "foreign-3-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "He kept his rooms for three months."
+  ],
+  "positive-3-1-eye": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The other observer used a separate instrument."
+  ],
+  "positive-3-1-document": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The other observer used a separate instrument."
+  ],
+  "expired-3-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "Never mind.",
+    "The other observer used a separate instrument."
+  ],
+  "hearsay-3-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I was told by a witness.",
+    "The other observer used a separate instrument."
+  ],
+  "no-source-3-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "The other observer used a separate instrument."
+  ],
+  "quoted-3-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "\"The other observer used a separate instrument.\""
+  ],
+  "compound-3-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The other observer used a separate instrument. And I want you to fetch my coat."
+  ],
+  "foreign-3-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "He retained his lodging for six weeks."
+  ],
+  "positive-4-0-eye": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months."
+  ],
+  "positive-4-0-document": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months."
+  ],
+  "expired-4-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "Never mind.",
+    "He kept his rooms for three months."
+  ],
+  "hearsay-4-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I was told by a witness.",
+    "He kept his rooms for three months."
+  ],
+  "no-source-4-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "He kept his rooms for three months."
+  ],
+  "quoted-4-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "\"He kept his rooms for three months.\""
+  ],
+  "compound-4-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months. And I want you to fetch my coat."
+  ],
+  "foreign-4-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "They used a pulley."
+  ],
+  "positive-4-1-eye": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He retained his lodging for six weeks."
+  ],
+  "positive-4-1-document": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He retained his lodging for six weeks."
+  ],
+  "expired-4-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "Never mind.",
+    "He retained his lodging for six weeks."
+  ],
+  "hearsay-4-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I was told by a witness.",
+    "He retained his lodging for six weeks."
+  ],
+  "no-source-4-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "He retained his lodging for six weeks."
+  ],
+  "quoted-4-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "\"He retained his lodging for six weeks.\""
+  ],
+  "compound-4-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He retained his lodging for six weeks. And I want you to fetch my coat."
+  ],
+  "foreign-4-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "They raised it with a winch."
+  ],
+  "positive-5-0-eye": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley."
+  ],
+  "positive-5-0-document": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley."
+  ],
+  "expired-5-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "Never mind.",
+    "They used a pulley."
+  ],
+  "hearsay-5-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I was told by a witness.",
+    "They used a pulley."
+  ],
+  "no-source-5-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "They used a pulley."
+  ],
+  "quoted-5-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "\"They used a pulley.\""
+  ],
+  "compound-5-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley. And I want you to fetch my coat."
+  ],
+  "foreign-5-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "He saw the needle move."
+  ],
+  "positive-5-1-eye": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They raised it with a winch."
+  ],
+  "positive-5-1-document": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They raised it with a winch."
+  ],
+  "expired-5-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "Never mind.",
+    "They raised it with a winch."
+  ],
+  "hearsay-5-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I was told by a witness.",
+    "They raised it with a winch."
+  ],
+  "no-source-5-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "They raised it with a winch."
+  ],
+  "quoted-5-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "\"They raised it with a winch.\""
+  ],
+  "compound-5-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They raised it with a winch. And I want you to fetch my coat."
+  ],
+  "foreign-5-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "He observed the needle deflect."
+  ]
+}
