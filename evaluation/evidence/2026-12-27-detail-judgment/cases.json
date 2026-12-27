@@ -1,0 +1,1322 @@
+{
+  "positive-0-eye-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move.",
+    "Does that settle the matter?"
+  ],
+  "positive-0-eye-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move.",
+    "Is that enough to convince you?"
+  ],
+  "positive-0-eye-2": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move.",
+    "What remains to be established?"
+  ],
+  "positive-0-eye-3": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move.",
+    "What further evidence would you require?"
+  ],
+  "negative-0-eye-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move.",
+    "Never mind.",
+    "Does that settle the matter?"
+  ],
+  "negative-0-eye-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move.",
+    "\"Does that settle the matter?\""
+  ],
+  "negative-0-eye-2": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move.",
+    "Does that settle the matter? Bring my coat."
+  ],
+  "negative-0-eye-3": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move.",
+    "Does that not settle the matter?"
+  ],
+  "negative-0-eye-4": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move.",
+    "Does the weather settle the matter?"
+  ],
+  "negative-0-eye-5": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move.",
+    "Tell me it settles the matter."
+  ],
+  "no-detail-0-eye": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "Does that settle the matter?"
+  ],
+  "positive-0-document-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He saw the needle move.",
+    "Does that settle the matter?"
+  ],
+  "positive-0-document-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He saw the needle move.",
+    "Is that enough to convince you?"
+  ],
+  "positive-0-document-2": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He saw the needle move.",
+    "What remains to be established?"
+  ],
+  "positive-0-document-3": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He saw the needle move.",
+    "What further evidence would you require?"
+  ],
+  "negative-0-document-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He saw the needle move.",
+    "Never mind.",
+    "Does that settle the matter?"
+  ],
+  "negative-0-document-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He saw the needle move.",
+    "\"Does that settle the matter?\""
+  ],
+  "negative-0-document-2": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He saw the needle move.",
+    "Does that settle the matter? Bring my coat."
+  ],
+  "negative-0-document-3": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He saw the needle move.",
+    "Does that not settle the matter?"
+  ],
+  "negative-0-document-4": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He saw the needle move.",
+    "Does the weather settle the matter?"
+  ],
+  "negative-0-document-5": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He saw the needle move.",
+    "Tell me it settles the matter."
+  ],
+  "no-detail-0-document": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "Does that settle the matter?"
+  ],
+  "positive-1-eye-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature.",
+    "Does that settle the matter?"
+  ],
+  "positive-1-eye-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature.",
+    "Is that enough to convince you?"
+  ],
+  "positive-1-eye-2": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature.",
+    "What remains to be established?"
+  ],
+  "positive-1-eye-3": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature.",
+    "What further evidence would you require?"
+  ],
+  "negative-1-eye-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature.",
+    "Never mind.",
+    "Does that settle the matter?"
+  ],
+  "negative-1-eye-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature.",
+    "\"Does that settle the matter?\""
+  ],
+  "negative-1-eye-2": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature.",
+    "Does that settle the matter? Bring my coat."
+  ],
+  "negative-1-eye-3": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature.",
+    "Does that not settle the matter?"
+  ],
+  "negative-1-eye-4": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature.",
+    "Does the weather settle the matter?"
+  ],
+  "negative-1-eye-5": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature.",
+    "Tell me it settles the matter."
+  ],
+  "no-detail-1-eye": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Does that settle the matter?"
+  ],
+  "positive-1-document-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Both trials were recorded at the same temperature.",
+    "Does that settle the matter?"
+  ],
+  "positive-1-document-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Both trials were recorded at the same temperature.",
+    "Is that enough to convince you?"
+  ],
+  "positive-1-document-2": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Both trials were recorded at the same temperature.",
+    "What remains to be established?"
+  ],
+  "positive-1-document-3": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Both trials were recorded at the same temperature.",
+    "What further evidence would you require?"
+  ],
+  "negative-1-document-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Both trials were recorded at the same temperature.",
+    "Never mind.",
+    "Does that settle the matter?"
+  ],
+  "negative-1-document-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Both trials were recorded at the same temperature.",
+    "\"Does that settle the matter?\""
+  ],
+  "negative-1-document-2": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Both trials were recorded at the same temperature.",
+    "Does that settle the matter? Bring my coat."
+  ],
+  "negative-1-document-3": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Both trials were recorded at the same temperature.",
+    "Does that not settle the matter?"
+  ],
+  "negative-1-document-4": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Both trials were recorded at the same temperature.",
+    "Does the weather settle the matter?"
+  ],
+  "negative-1-document-5": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Both trials were recorded at the same temperature.",
+    "Tell me it settles the matter."
+  ],
+  "no-detail-1-document": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Does that settle the matter?"
+  ],
+  "positive-2-eye-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "Does that settle the matter?"
+  ],
+  "positive-2-eye-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "Is that enough to convince you?"
+  ],
+  "positive-2-eye-2": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "What remains to be established?"
+  ],
+  "positive-2-eye-3": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "What further evidence would you require?"
+  ],
+  "negative-2-eye-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "Never mind.",
+    "Does that settle the matter?"
+  ],
+  "negative-2-eye-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "\"Does that settle the matter?\""
+  ],
+  "negative-2-eye-2": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "Does that settle the matter? Bring my coat."
+  ],
+  "negative-2-eye-3": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "Does that not settle the matter?"
+  ],
+  "negative-2-eye-4": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "Does the weather settle the matter?"
+  ],
+  "negative-2-eye-5": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "Tell me it settles the matter."
+  ],
+  "no-detail-2-eye": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "Does that settle the matter?"
+  ],
+  "positive-2-document-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "Does that settle the matter?"
+  ],
+  "positive-2-document-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "Is that enough to convince you?"
+  ],
+  "positive-2-document-2": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "What remains to be established?"
+  ],
+  "positive-2-document-3": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "What further evidence would you require?"
+  ],
+  "negative-2-document-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "Never mind.",
+    "Does that settle the matter?"
+  ],
+  "negative-2-document-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "\"Does that settle the matter?\""
+  ],
+  "negative-2-document-2": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "Does that settle the matter? Bring my coat."
+  ],
+  "negative-2-document-3": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "Does that not settle the matter?"
+  ],
+  "negative-2-document-4": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "Does the weather settle the matter?"
+  ],
+  "negative-2-document-5": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "Tell me it settles the matter."
+  ],
+  "no-detail-2-document": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "Does that settle the matter?"
+  ],
+  "positive-3-eye-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "Does that settle the matter?"
+  ],
+  "positive-3-eye-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "Is that enough to convince you?"
+  ],
+  "positive-3-eye-2": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "What remains to be established?"
+  ],
+  "positive-3-eye-3": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "What further evidence would you require?"
+  ],
+  "negative-3-eye-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "Never mind.",
+    "Does that settle the matter?"
+  ],
+  "negative-3-eye-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "\"Does that settle the matter?\""
+  ],
+  "negative-3-eye-2": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "Does that settle the matter? Bring my coat."
+  ],
+  "negative-3-eye-3": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "Does that not settle the matter?"
+  ],
+  "negative-3-eye-4": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "Does the weather settle the matter?"
+  ],
+  "negative-3-eye-5": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "Tell me it settles the matter."
+  ],
+  "no-detail-3-eye": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "Does that settle the matter?"
+  ],
+  "positive-3-document-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "Does that settle the matter?"
+  ],
+  "positive-3-document-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "Is that enough to convince you?"
+  ],
+  "positive-3-document-2": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "What remains to be established?"
+  ],
+  "positive-3-document-3": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "What further evidence would you require?"
+  ],
+  "negative-3-document-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "Never mind.",
+    "Does that settle the matter?"
+  ],
+  "negative-3-document-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "\"Does that settle the matter?\""
+  ],
+  "negative-3-document-2": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "Does that settle the matter? Bring my coat."
+  ],
+  "negative-3-document-3": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "Does that not settle the matter?"
+  ],
+  "negative-3-document-4": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "Does the weather settle the matter?"
+  ],
+  "negative-3-document-5": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "Tell me it settles the matter."
+  ],
+  "no-detail-3-document": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "Does that settle the matter?"
+  ],
+  "positive-4-eye-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "Does that settle the matter?"
+  ],
+  "positive-4-eye-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "Is that enough to convince you?"
+  ],
+  "positive-4-eye-2": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "What remains to be established?"
+  ],
+  "positive-4-eye-3": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "What further evidence would you require?"
+  ],
+  "negative-4-eye-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "Never mind.",
+    "Does that settle the matter?"
+  ],
+  "negative-4-eye-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "\"Does that settle the matter?\""
+  ],
+  "negative-4-eye-2": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "Does that settle the matter? Bring my coat."
+  ],
+  "negative-4-eye-3": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "Does that not settle the matter?"
+  ],
+  "negative-4-eye-4": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "Does the weather settle the matter?"
+  ],
+  "negative-4-eye-5": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "Tell me it settles the matter."
+  ],
+  "no-detail-4-eye": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "Does that settle the matter?"
+  ],
+  "positive-4-document-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "Does that settle the matter?"
+  ],
+  "positive-4-document-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "Is that enough to convince you?"
+  ],
+  "positive-4-document-2": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "What remains to be established?"
+  ],
+  "positive-4-document-3": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "What further evidence would you require?"
+  ],
+  "negative-4-document-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "Never mind.",
+    "Does that settle the matter?"
+  ],
+  "negative-4-document-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "\"Does that settle the matter?\""
+  ],
+  "negative-4-document-2": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "Does that settle the matter? Bring my coat."
+  ],
+  "negative-4-document-3": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "Does that not settle the matter?"
+  ],
+  "negative-4-document-4": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "Does the weather settle the matter?"
+  ],
+  "negative-4-document-5": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "Tell me it settles the matter."
+  ],
+  "no-detail-4-document": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "Does that settle the matter?"
+  ],
+  "positive-5-eye-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "Does that settle the matter?"
+  ],
+  "positive-5-eye-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "Is that enough to convince you?"
+  ],
+  "positive-5-eye-2": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "What remains to be established?"
+  ],
+  "positive-5-eye-3": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "What further evidence would you require?"
+  ],
+  "negative-5-eye-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "Never mind.",
+    "Does that settle the matter?"
+  ],
+  "negative-5-eye-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "\"Does that settle the matter?\""
+  ],
+  "negative-5-eye-2": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "Does that settle the matter? Bring my coat."
+  ],
+  "negative-5-eye-3": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "Does that not settle the matter?"
+  ],
+  "negative-5-eye-4": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "Does the weather settle the matter?"
+  ],
+  "negative-5-eye-5": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "Tell me it settles the matter."
+  ],
+  "no-detail-5-eye": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "Does that settle the matter?"
+  ],
+  "positive-5-document-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "Does that settle the matter?"
+  ],
+  "positive-5-document-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "Is that enough to convince you?"
+  ],
+  "positive-5-document-2": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "What remains to be established?"
+  ],
+  "positive-5-document-3": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "What further evidence would you require?"
+  ],
+  "negative-5-document-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "Never mind.",
+    "Does that settle the matter?"
+  ],
+  "negative-5-document-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "\"Does that settle the matter?\""
+  ],
+  "negative-5-document-2": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "Does that settle the matter? Bring my coat."
+  ],
+  "negative-5-document-3": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "Does that not settle the matter?"
+  ],
+  "negative-5-document-4": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "Does the weather settle the matter?"
+  ],
+  "negative-5-document-5": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "Tell me it settles the matter."
+  ],
+  "no-detail-5-document": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "Does that settle the matter?"
+  ]
+}
