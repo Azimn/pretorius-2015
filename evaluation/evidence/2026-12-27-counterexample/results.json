@@ -1,0 +1,31 @@
+{
+  "baseline": "2653acec7f28cbf447b79f238bf2334edc39a318",
+  "matched": {
+    "visits": 66,
+    "turns_each": 342,
+    "repair_baseline": 78,
+    "repair_candidate": 54,
+    "new_relevant": 24,
+    "repeat_repair_different_wording": 12,
+    "unchanged": 306,
+    "whole_control_visits": 42,
+    "model_calls": 0
+  },
+  "adaptive": {
+    "visits": 6,
+    "turns_each": 36,
+    "repair_baseline": 12,
+    "repair_candidate": 0,
+    "counterexamples": 6,
+    "last_turn_diverges": true,
+    "model_calls": 0
+  },
+  "post_implementation_unseen_paraphrases": {
+    "visits": 6,
+    "turns_each": 30,
+    "matched_exact": 30,
+    "final_claim_repairs_each": 6,
+    "new_counterexample_routes": 0,
+    "author_aware": true
+  }
+}

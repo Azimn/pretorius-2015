@@ -1,0 +1,476 @@
+{
+  "0-criterion-claim": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself."
+  ],
+  "0-criterion-variant": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor himself made the decisive observation.",
+    "The sponsor made the decisive observation himself."
+  ],
+  "0-example-claim": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "Can you give me a concrete example?",
+    "The sponsor made the decisive observation himself."
+  ],
+  "0-example-variant": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "Can you give me a concrete example?",
+    "The sponsor himself made the decisive observation.",
+    "The sponsor made the decisive observation himself."
+  ],
+  "0-control-quoted": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would count as evidence?",
+    "\"The sponsor made the decisive observation himself.\""
+  ],
+  "0-control-question": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would count as evidence?",
+    "The sponsor made the decisive observation himself?"
+  ],
+  "0-control-negated": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would count as evidence?",
+    "I doubt that the sponsor made the decisive observation himself."
+  ],
+  "0-control-compound": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would count as evidence?",
+    "The sponsor made the decisive observation himself. What about supper?"
+  ],
+  "0-control-pivot": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would count as evidence?",
+    "What do you think of gin before breakfast?",
+    "The sponsor made the decisive observation himself."
+  ],
+  "0-control-wrongtopic": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would count as evidence?",
+    "The second trial gave the opposite result."
+  ],
+  "0-control-no-proof": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "The sponsor made the decisive observation himself."
+  ],
+  "1-criterion-claim": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result."
+  ],
+  "1-criterion-variant": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial produced the opposite result.",
+    "The second trial gave the opposite result."
+  ],
+  "1-example-claim": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "Can you give me a concrete example?",
+    "The second trial gave the opposite result."
+  ],
+  "1-example-variant": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "Can you give me a concrete example?",
+    "The second trial produced the opposite result.",
+    "The second trial gave the opposite result."
+  ],
+  "1-control-quoted": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would count as evidence?",
+    "\"The second trial gave the opposite result.\""
+  ],
+  "1-control-question": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would count as evidence?",
+    "The second trial gave the opposite result?"
+  ],
+  "1-control-negated": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would count as evidence?",
+    "I doubt that the second trial gave the opposite result."
+  ],
+  "1-control-compound": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would count as evidence?",
+    "The second trial gave the opposite result. What about supper?"
+  ],
+  "1-control-pivot": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would count as evidence?",
+    "What do you think of gin before breakfast?",
+    "The second trial gave the opposite result."
+  ],
+  "1-control-wrongtopic": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would count as evidence?",
+    "The apprentice found a crack in the vessel."
+  ],
+  "1-control-no-proof": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "The second trial gave the opposite result."
+  ],
+  "2-criterion-claim": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel."
+  ],
+  "2-criterion-variant": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice noticed a crack in the vessel.",
+    "The apprentice found a crack in the vessel."
+  ],
+  "2-example-claim": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "Can you give me a concrete example?",
+    "The apprentice found a crack in the vessel."
+  ],
+  "2-example-variant": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "Can you give me a concrete example?",
+    "The apprentice noticed a crack in the vessel.",
+    "The apprentice found a crack in the vessel."
+  ],
+  "2-control-quoted": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would count as evidence?",
+    "\"The apprentice found a crack in the vessel.\""
+  ],
+  "2-control-question": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would count as evidence?",
+    "The apprentice found a crack in the vessel?"
+  ],
+  "2-control-negated": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would count as evidence?",
+    "I doubt that the apprentice found a crack in the vessel."
+  ],
+  "2-control-compound": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would count as evidence?",
+    "The apprentice found a crack in the vessel. What about supper?"
+  ],
+  "2-control-pivot": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would count as evidence?",
+    "What do you think of gin before breakfast?",
+    "The apprentice found a crack in the vessel."
+  ],
+  "2-control-wrongtopic": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would count as evidence?",
+    "A second observer obtained the same result."
+  ],
+  "2-control-no-proof": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "The apprentice found a crack in the vessel."
+  ],
+  "3-criterion-claim": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result."
+  ],
+  "3-criterion-variant": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer reproduced the result.",
+    "A second observer obtained the same result."
+  ],
+  "3-example-claim": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "Can you give me a concrete example?",
+    "A second observer obtained the same result."
+  ],
+  "3-example-variant": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "Can you give me a concrete example?",
+    "A second observer reproduced the result.",
+    "A second observer obtained the same result."
+  ],
+  "3-control-quoted": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would count as evidence?",
+    "\"A second observer obtained the same result.\""
+  ],
+  "3-control-question": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would count as evidence?",
+    "A second observer obtained the same result?"
+  ],
+  "3-control-negated": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would count as evidence?",
+    "I doubt that a second observer obtained the same result."
+  ],
+  "3-control-compound": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would count as evidence?",
+    "A second observer obtained the same result. What about supper?"
+  ],
+  "3-control-pivot": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would count as evidence?",
+    "What do you think of gin before breakfast?",
+    "A second observer obtained the same result."
+  ],
+  "3-control-wrongtopic": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would count as evidence?",
+    "He refused and kept his lodging."
+  ],
+  "3-control-no-proof": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "A second observer obtained the same result."
+  ],
+  "4-criterion-claim": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging."
+  ],
+  "4-criterion-variant": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He declined and kept his lodging.",
+    "He refused and kept his lodging."
+  ],
+  "4-example-claim": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "Can you give me a concrete example?",
+    "He refused and kept his lodging."
+  ],
+  "4-example-variant": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "Can you give me a concrete example?",
+    "He declined and kept his lodging.",
+    "He refused and kept his lodging."
+  ],
+  "4-control-quoted": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would count as evidence?",
+    "\"He refused and kept his lodging.\""
+  ],
+  "4-control-question": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would count as evidence?",
+    "He refused and kept his lodging?"
+  ],
+  "4-control-negated": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would count as evidence?",
+    "I doubt that he refused and kept his lodging."
+  ],
+  "4-control-compound": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would count as evidence?",
+    "He refused and kept his lodging. What about supper?"
+  ],
+  "4-control-pivot": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would count as evidence?",
+    "What do you think of gin before breakfast?",
+    "He refused and kept his lodging."
+  ],
+  "4-control-wrongtopic": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would count as evidence?",
+    "The instrument reached the top undamaged."
+  ],
+  "4-control-no-proof": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "He refused and kept his lodging."
+  ],
+  "5-criterion-claim": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged."
+  ],
+  "5-criterion-variant": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument arrived at the top undamaged.",
+    "The instrument reached the top undamaged."
+  ],
+  "5-example-claim": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "Can you give me a concrete example?",
+    "The instrument reached the top undamaged."
+  ],
+  "5-example-variant": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "Can you give me a concrete example?",
+    "The instrument arrived at the top undamaged.",
+    "The instrument reached the top undamaged."
+  ],
+  "5-control-quoted": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would count as evidence?",
+    "\"The instrument reached the top undamaged.\""
+  ],
+  "5-control-question": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would count as evidence?",
+    "The instrument reached the top undamaged?"
+  ],
+  "5-control-negated": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would count as evidence?",
+    "I doubt that the instrument reached the top undamaged."
+  ],
+  "5-control-compound": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would count as evidence?",
+    "The instrument reached the top undamaged. What about supper?"
+  ],
+  "5-control-pivot": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would count as evidence?",
+    "What do you think of gin before breakfast?",
+    "The instrument reached the top undamaged."
+  ],
+  "5-control-wrongtopic": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would count as evidence?",
+    "The sponsor made the decisive observation himself."
+  ],
+  "5-control-no-proof": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "The instrument reached the top undamaged."
+  ]
+}
