@@ -1,0 +1,361 @@
+{
+  "total": 6561,
+  "unchanged": 6553,
+  "skipped": [
+    "evaluation/evidence/2026-12-12-referent-probe/probes.json"
+  ],
+  "changes": [
+    {
+      "fixture": "evaluation/evidence/2026-12-27-opinion-precedence/cases.json",
+      "before": {
+        "visitor": "fresh-0",
+        "turn": 3,
+        "input": "Why do you say that?",
+        "reply": "Which part do you want my opinion on?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair"
+        }
+      },
+      "after": {
+        "visitor": "fresh-0",
+        "turn": 3,
+        "input": "Why do you say that?",
+        "reply": "The man who paid for the apparatus and the man who found the thing may be two quite different gentlemen. A name ought not to confuse their offices.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [
+            "500:legacy:discovery-named-for-its-sponsor:authored_reason"
+          ],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "opinion_reason",
+          "superseded_route": "repair",
+          "covered": [
+            0
+          ],
+          "unhandled": [],
+          "basis_reply": "Good. We needn't go over the argument again.",
+          "topic_retained": true,
+          "verified_fact": false,
+          "durable_preference": false,
+          "commitment_created": false,
+          "assent_inferred": false
+        }
+      }
+    },
+    {
+      "fixture": "evaluation/evidence/2026-12-27-opinion-precedence/cases.json",
+      "before": {
+        "visitor": "previous-alias-0",
+        "turn": 4,
+        "input": "Why do you say that?",
+        "reply": "Which part do you want my opinion on?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair"
+        }
+      },
+      "after": {
+        "visitor": "previous-alias-0",
+        "turn": 4,
+        "input": "Why do you say that?",
+        "reply": "The man who paid for the apparatus and the man who found the thing may be two quite different gentlemen. A name ought not to confuse their offices.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [
+            "500:legacy:discovery-named-for-its-sponsor:authored_reason"
+          ],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "opinion_reason",
+          "superseded_route": "repair",
+          "covered": [
+            0
+          ],
+          "unhandled": [],
+          "basis_reply": "Good. We needn't go over the argument again.",
+          "topic_retained": true,
+          "verified_fact": false,
+          "durable_preference": false,
+          "commitment_created": false,
+          "assent_inferred": false
+        }
+      }
+    },
+    {
+      "fixture": "evaluation/evidence/2026-12-27-opinion-precedence/cases.json",
+      "before": {
+        "visitor": "fresh-1",
+        "turn": 3,
+        "input": "Why do you say that?",
+        "reply": "Which part do you want my opinion on?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair"
+        }
+      },
+      "after": {
+        "visitor": "fresh-1",
+        "turn": 3,
+        "input": "Why do you say that?",
+        "reply": "The man who paid for the apparatus and the man who found the thing may be two quite different gentlemen. A name ought not to confuse their offices.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [
+            "500:legacy:discovery-named-for-its-sponsor:authored_reason"
+          ],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "opinion_reason",
+          "superseded_route": "repair",
+          "covered": [
+            0
+          ],
+          "unhandled": [],
+          "basis_reply": "Good. We needn't go over the argument again.",
+          "topic_retained": true,
+          "verified_fact": false,
+          "durable_preference": false,
+          "commitment_created": false,
+          "assent_inferred": false
+        }
+      }
+    },
+    {
+      "fixture": "evaluation/evidence/2026-12-27-opinion-precedence/cases.json",
+      "before": {
+        "visitor": "previous-alias-1",
+        "turn": 4,
+        "input": "Why do you say that?",
+        "reply": "Which part do you want my opinion on?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair"
+        }
+      },
+      "after": {
+        "visitor": "previous-alias-1",
+        "turn": 4,
+        "input": "Why do you say that?",
+        "reply": "The man who paid for the apparatus and the man who found the thing may be two quite different gentlemen. A name ought not to confuse their offices.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [
+            "500:legacy:discovery-named-for-its-sponsor:authored_reason"
+          ],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "opinion_reason",
+          "superseded_route": "repair",
+          "covered": [
+            0
+          ],
+          "unhandled": [],
+          "basis_reply": "Good. We needn't go over the argument again.",
+          "topic_retained": true,
+          "verified_fact": false,
+          "durable_preference": false,
+          "commitment_created": false,
+          "assent_inferred": false
+        }
+      }
+    },
+    {
+      "fixture": "evaluation/evidence/2026-12-27-opinion-precedence/cases.json",
+      "before": {
+        "visitor": "fresh-2",
+        "turn": 3,
+        "input": "Why do you say that?",
+        "reply": "Which part do you want my opinion on?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair"
+        }
+      },
+      "after": {
+        "visitor": "fresh-2",
+        "turn": 3,
+        "input": "Why do you say that?",
+        "reply": "The man who paid for the apparatus and the man who found the thing may be two quite different gentlemen. A name ought not to confuse their offices.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [
+            "500:legacy:discovery-named-for-its-sponsor:authored_reason"
+          ],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "opinion_reason",
+          "superseded_route": "repair",
+          "covered": [
+            0
+          ],
+          "unhandled": [],
+          "basis_reply": "Good. We needn't go over the argument again.",
+          "topic_retained": true,
+          "verified_fact": false,
+          "durable_preference": false,
+          "commitment_created": false,
+          "assent_inferred": false
+        }
+      }
+    },
+    {
+      "fixture": "evaluation/evidence/2026-12-27-opinion-precedence/cases.json",
+      "before": {
+        "visitor": "previous-alias-2",
+        "turn": 4,
+        "input": "Why do you say that?",
+        "reply": "Which part do you want my opinion on?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair"
+        }
+      },
+      "after": {
+        "visitor": "previous-alias-2",
+        "turn": 4,
+        "input": "Why do you say that?",
+        "reply": "The man who paid for the apparatus and the man who found the thing may be two quite different gentlemen. A name ought not to confuse their offices.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [
+            "500:legacy:discovery-named-for-its-sponsor:authored_reason"
+          ],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "opinion_reason",
+          "superseded_route": "repair",
+          "covered": [
+            0
+          ],
+          "unhandled": [],
+          "basis_reply": "Good. We needn't go over the argument again.",
+          "topic_retained": true,
+          "verified_fact": false,
+          "durable_preference": false,
+          "commitment_created": false,
+          "assent_inferred": false
+        }
+      }
+    },
+    {
+      "fixture": "evaluation/evidence/2026-12-27-opinion-precedence/cases.json",
+      "before": {
+        "visitor": "fresh-3",
+        "turn": 3,
+        "input": "Why do you say that?",
+        "reply": "Which part do you want my opinion on?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair"
+        }
+      },
+      "after": {
+        "visitor": "fresh-3",
+        "turn": 3,
+        "input": "Why do you say that?",
+        "reply": "The man who paid for the apparatus and the man who found the thing may be two quite different gentlemen. A name ought not to confuse their offices.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [
+            "500:legacy:discovery-named-for-its-sponsor:authored_reason"
+          ],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "opinion_reason",
+          "superseded_route": "repair",
+          "covered": [
+            0
+          ],
+          "unhandled": [],
+          "basis_reply": "Good. We needn't go over the argument again.",
+          "topic_retained": true,
+          "verified_fact": false,
+          "durable_preference": false,
+          "commitment_created": false,
+          "assent_inferred": false
+        }
+      }
+    },
+    {
+      "fixture": "evaluation/evidence/2026-12-27-opinion-precedence/cases.json",
+      "before": {
+        "visitor": "previous-alias-3",
+        "turn": 4,
+        "input": "Why do you say that?",
+        "reply": "Which part do you want my opinion on?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair"
+        }
+      },
+      "after": {
+        "visitor": "previous-alias-3",
+        "turn": 4,
+        "input": "Why do you say that?",
+        "reply": "The man who paid for the apparatus and the man who found the thing may be two quite different gentlemen. A name ought not to confuse their offices.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [
+            "500:legacy:discovery-named-for-its-sponsor:authored_reason"
+          ],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "opinion_reason",
+          "superseded_route": "repair",
+          "covered": [
+            0
+          ],
+          "unhandled": [],
+          "basis_reply": "Good. We needn't go over the argument again.",
+          "topic_retained": true,
+          "verified_fact": false,
+          "durable_preference": false,
+          "commitment_created": false,
+          "assent_inferred": false
+        }
+      }
+    }
+  ]
+}

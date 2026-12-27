@@ -1,0 +1,114 @@
+{
+  "reason-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "Why?"
+  ],
+  "reason-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "I see your point.",
+    "Why do you say that?",
+    "Why?"
+  ],
+  "reason-2": [
+    "What do you think of a novel that punishes everybody?",
+    "How so?",
+    "Why?"
+  ],
+  "reason-3": [
+    "What do you think of an apprentice who talks back?",
+    "I see your point.",
+    "What makes you say that?",
+    "Why?"
+  ],
+  "reason-4": [
+    "What do you think of receiving an uninvited guest?",
+    "Why?",
+    "Why?"
+  ],
+  "reason-5": [
+    "What do you think of making a companion to order?",
+    "I see your point.",
+    "Why do you say that?",
+    "Why?"
+  ],
+  "reason-6": [
+    "What do you think of gin before breakfast?",
+    "How so?",
+    "Why?"
+  ],
+  "reason-7": [
+    "What do you think of discoveries made by amateurs?",
+    "I see your point.",
+    "What makes you say that?",
+    "Why?"
+  ],
+  "reason-8": [
+    "What do you think of suspecting oneself of vanity?",
+    "Why?",
+    "Why?"
+  ],
+  "reason-9": [
+    "What do you think of a tall tower as a place to work?",
+    "I see your point.",
+    "Why do you say that?",
+    "Why?"
+  ],
+  "reason-10": [
+    "What do you think of genteel coercion?",
+    "How so?",
+    "Why?"
+  ],
+  "reason-11": [
+    "What do you think of a wax figure mistaken for a living man?",
+    "I see your point.",
+    "What makes you say that?",
+    "Why?"
+  ],
+  "no_context": [
+    "Why?"
+  ],
+  "pivot": [
+    "What do you think of a discovery named for its sponsor?",
+    "What do you think of a polished instrument?",
+    "Why?"
+  ],
+  "released": [
+    "What do you think of a discovery named for its sponsor?",
+    "Never mind.",
+    "Why?"
+  ],
+  "quoted": [
+    "What do you think of a discovery named for its sponsor?",
+    "\"Why?\""
+  ],
+  "compound": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why? And what about supper?"
+  ],
+  "negation": [
+    "What do you think of a discovery named for its sponsor?",
+    "Don't tell me why."
+  ],
+  "intervening": [
+    "What do you think of a discovery named for its sponsor?",
+    "I am going home.",
+    "Why?"
+  ],
+  "unwritten": [
+    "What do you think of an elegant explanation?",
+    "Why?"
+  ],
+  "existing": [
+    "What do you think of a polished instrument?",
+    "Why?"
+  ],
+  "other-person": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why does my brother say that?"
+  ],
+  "two-topics": [
+    "What do you think of a discovery named for its sponsor? What do you think of a polished instrument?",
+    "Why?"
+  ]
+}
