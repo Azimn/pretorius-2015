@@ -39,10 +39,13 @@ def recall(pairs, raw):
     match = re.fullmatch(
         r"(?:which|what) (?:do|did) i (?:prefer|like) (?:on (quiet|busy) days|when it(?: is|'s) (quiet|busy))\??",
         raw, re.I)
-    if not match:
+    short = re.fullmatch(r"and (?:what about |on )?(quiet|busy) days\??", raw, re.I)
+    if not (match or short):
         return None
-    context = (match[1] or match[2]).lower()
+    context = (short[1] if short else match[1] or match[2]).lower()
+    if context not in dict(pairs):
+        return None
     names = {"proofs": "reading proofs", "hand_type": "setting type by hand",
              "wages": "the wages", "sewing": "sewing the sections",
              "spines": "repairing damaged spines"}
-    return f"You mentioned {names[dict(pairs)[context]]} on {context} days."
+    return context, f"You mentioned {names[dict(pairs)[context]]} on {context} days."

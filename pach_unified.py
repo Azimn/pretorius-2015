@@ -148,9 +148,13 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
         if (qualified and qualified[:2] == (self.visitor, previous)
                 and trace.get("route") == "repair"):
             from pach_delivered_motives import recall
-            line = recall(qualified[2], raw)
-            if line:
+            result = recall(qualified[2], raw)
+            if result:
+                context, line = result
                 self.history[-1] = (raw, line)
+                remaining = tuple(pair for pair in qualified[2] if pair[0] != context)
+                if remaining:
+                    self._qualified = (self.visitor, self.history[-1], remaining)
                 trace.update(route="qualified_recall", superseded_route="repair",
                              reason="adjacent visitor statement", covered=[0], unhandled=[],
                              retrieved=["contextual_motives"], durable_preference=False,

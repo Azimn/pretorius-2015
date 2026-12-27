@@ -40,3 +40,14 @@ class DeliveredMotives(unittest.TestCase):
             q = f"Which do I prefer when it is {key}?"
             self.assertIn(expected, v.turn(q)[0])
             self.assertNotEqual(v.turn(q)[1]["route"], "qualified_recall")
+
+    def test_contrasting_days(self):
+        for first, second in (("busy", "quiet"), ("quiet", "busy")):
+            v = RecollectionVisit(Individual(), "Guest")
+            v.turn("I am a printer.")
+            v.turn(ANSWER)
+            v.turn(f"Which do I prefer when it is {first}?")
+            line, trace = v.turn(f"And on {second} days?")
+            self.assertEqual(trace["route"], "qualified_recall")
+            self.assertIn("setting type" if second == "busy" else "reading proofs", line)
+            self.assertIsNone(v._qualified)
