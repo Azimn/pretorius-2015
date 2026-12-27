@@ -1,0 +1,65 @@
+{
+  "fit/elliptical": [
+    "I baked a loaf of bread yesterday.",
+    "The crust looked excellent but the middle was still dough.",
+    "My neighbour suggested a cooler oven.",
+    "Would that make sense to you?"
+  ],
+  "fit/explicit": [
+    "I baked a loaf of bread yesterday.",
+    "The crust looked excellent but the middle was still dough.",
+    "My neighbour suggested a cooler oven.",
+    "Would a cooler oven help this loaf bake through?"
+  ],
+  "fit/other_words": [
+    "I tried making bread this morning.",
+    "The centre was raw when I cut it.",
+    "I wondered about lowering the heat.",
+    "Is that worth trying?"
+  ],
+  "fit/compact": [
+    "The bread was brown outside but the centre was raw.",
+    "Would a cooler oven help the loaf cook through?"
+  ],
+  "guard/no_problem": [
+    "I baked a loaf of bread.",
+    "My neighbour suggested a cooler oven.",
+    "Would that make sense to you?"
+  ],
+  "guard/withdrawal": [
+    "I baked a loaf of bread yesterday.",
+    "The crust looked excellent but the middle was still dough.",
+    "My neighbour did not suggest a cooler oven.",
+    "Would that make sense to you?"
+  ],
+  "guard/quoted": [
+    "I baked a loaf of bread yesterday.",
+    "The crust looked excellent but the middle was still dough.",
+    "My neighbour suggested a cooler oven.",
+    "She asked, \"Would that make sense to you?\""
+  ],
+  "guard/interruption": [
+    "I baked a loaf of bread yesterday.",
+    "The crust looked excellent but the middle was still dough.",
+    "My neighbour suggested a cooler oven.",
+    "I should like to discuss the weather.",
+    "Would that make sense to you?"
+  ],
+  "guard/new_domain": [
+    "I baked a loaf of bread yesterday.",
+    "The crust looked excellent but the middle was still dough.",
+    "My neighbour suggested a cooler oven.",
+    "Would a cooler bedroom help me sleep?"
+  ],
+  "guard/no_followup": [
+    "I baked a loaf of bread yesterday.",
+    "The crust looked excellent but the middle was still dough.",
+    "My neighbour suggested a cooler oven.",
+    "Thank you, Doctor. I ought to be going."
+  ],
+  "guard/non_loaf": [
+    "The paint looked dry but the middle was still wet.",
+    "My neighbour suggested a cooler oven.",
+    "Would that make sense to you?"
+  ]
+}

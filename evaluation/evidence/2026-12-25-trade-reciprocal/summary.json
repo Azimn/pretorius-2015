@@ -1,0 +1,15 @@
+{
+  "paired_turns": 92,
+  "unchanged": 75,
+  "reciprocal_repairs_replaced": 13,
+  "other_differences": 4,
+  "historical": {
+    "total": 2291,
+    "unchanged": 2291,
+    "skipped": [
+      "evaluation/evidence/2026-12-12-referent-probe/probes.json"
+    ],
+    "changes": []
+  },
+  "full_test_log": "----------------------------------------------------------------------\nRan 319 tests in 2.546s\n\nOK\n"
+}

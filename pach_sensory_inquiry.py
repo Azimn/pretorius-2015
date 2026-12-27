@@ -53,6 +53,8 @@ class SensoryReport:
 class SensoryInquiryMixin:
     """Accept only a short, adjacent sequence; never store a world fact."""
 
+    report_rules = _REPORTS
+
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         self._sensory = None
@@ -70,7 +72,7 @@ class SensoryInquiryMixin:
                 or not self.history or self.history[-1] != (raw, reply)
                 or len(clauses(raw)) != 1 or _QUOTED.search(raw)):
             return reply, trace
-        body = clean(raw)
+        body = clean(self._recognition_text(raw))
         if any(p.match(body) for p in (_ENTITLEMENT, _OVERRIDE, _ROLE)):
             return reply, trace
 
@@ -78,7 +80,7 @@ class SensoryInquiryMixin:
         line = None
         stage = None
         if not raw.endswith("?"):
-            for kind, rule in _REPORTS:
+            for kind, rule in self.report_rules:
                 m = rule.fullmatch(body)
                 if m:
                     found = SensoryReport(kind, (m["detail"] or m.groupdict().get("noise")).lower())

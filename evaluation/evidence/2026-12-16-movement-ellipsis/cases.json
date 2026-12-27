@@ -1,0 +1,85 @@
+{
+  "window": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did, Doctor.",
+    "It disappeared beside the door. Does that tell you where it came from?"
+  ],
+  "paraphrase": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It shifted as I did."
+  ],
+  "bare": [
+    "It moved when I did, Doctor."
+  ],
+  "question": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did, Doctor?"
+  ],
+  "negation": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It never moved when I did."
+  ],
+  "third person": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when Edith did."
+  ],
+  "wrong object": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "The curtain moved when I did."
+  ],
+  "quote": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "Edith said \"It moved when I did.\""
+  ],
+  "compound": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did. May I take a chair?"
+  ],
+  "detour": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "May I take a chair?",
+    "It moved when I did, Doctor."
+  ],
+  "separate action": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "I closed the door.",
+    "It moved when I did, Doctor."
+  ],
+  "not yet requested": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "It moved when I did, Doctor."
+  ],
+  "original movement": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I moved, Doctor."
+  ],
+  "original stillness": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It stayed in the same place, Doctor."
+  ]
+}

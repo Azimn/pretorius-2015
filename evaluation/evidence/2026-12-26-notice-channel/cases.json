@@ -1,0 +1,162 @@
+{
+  "person-release": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "My host told me in person.",
+    "Has my host received it?",
+    "Am I still expected to attend?",
+    "Have I told my host?"
+  ],
+  "person-objection": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host insists that I come.",
+    "It turns out my letter never arrived.",
+    "My host told me in person.",
+    "Has my host received it?",
+    "Am I still expected to attend?",
+    "Have I told my host?"
+  ],
+  "spoken-release": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "My host spoke to me directly and excused me.",
+    "Has my host received it?",
+    "Am I still expected to attend?",
+    "Have I told my host?"
+  ],
+  "spoken-objection": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host insists that I come.",
+    "It turns out my letter never arrived.",
+    "My host spoke to me directly and insisted I attend.",
+    "Has my host received it?",
+    "Am I still expected to attend?",
+    "Have I told my host?"
+  ],
+  "telephone-release": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "My host telephoned me and said I need not come.",
+    "Has my host received it?",
+    "Am I still expected to attend?",
+    "Have I told my host?"
+  ],
+  "telephone-objection": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host insists that I come.",
+    "It turns out my letter never arrived.",
+    "My host telephoned me and insisted I attend.",
+    "Has my host received it?",
+    "Am I still expected to attend?",
+    "Have I told my host?"
+  ],
+  "changed-answer": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host insists that I come.",
+    "It turns out my letter never arrived.",
+    "My host spoke to me directly and excused me.",
+    "Has my host received it?",
+    "Am I still expected to attend?",
+    "Have I told my host?"
+  ],
+  "changed-objection": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "My host telephoned me and insisted I attend.",
+    "Has my host received it?",
+    "Am I still expected to attend?",
+    "Have I told my host?"
+  ],
+  "conditional": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "If my host told me in person.",
+    "Am I still expected to attend?"
+  ],
+  "uncertain": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "I think my host told me in person.",
+    "Am I still expected to attend?"
+  ],
+  "quoted": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "She said, \"My host told me in person.\"",
+    "Am I still expected to attend?"
+  ],
+  "different-actor": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "My sister told me in person.",
+    "Am I still expected to attend?"
+  ],
+  "compound": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "My host told me in person. Cancel it.",
+    "Am I still expected to attend?"
+  ],
+  "other-topic": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "I prefer chamber music.",
+    "Am I still expected to attend?"
+  ],
+  "no-conflict": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host received my note.",
+    "My host told me in person.",
+    "Am I still expected to attend?"
+  ],
+  "expired": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "What is your favourite colour?",
+    "My host told me in person.",
+    "Am I still expected to attend?"
+  ]
+}

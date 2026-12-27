@@ -1,0 +1,185 @@
+{
+  "petal-0": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "How would you paint flowers?",
+    "Should I copy the flower exactly?",
+    "Would you paint it in daylight?"
+  ],
+  "petal-1": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "How would you paint flowers?",
+    "Should I copy the flower exactly?",
+    "Would you start with a pencil?"
+  ],
+  "shadow-0": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "What if the shadow appears violet?"
+  ],
+  "shadow-1": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Would you use black for every shadow?"
+  ],
+  "type-0": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "Would you work more slowly?"
+  ],
+  "type-1": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "Would you check the spacing first?"
+  ],
+  "petal-0-repeat": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "How would you paint flowers?",
+    "Should I copy the flower exactly?",
+    "Would you paint it in daylight?",
+    "Would you paint it in daylight?"
+  ],
+  "petal-0-stale": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "How would you paint flowers?",
+    "Should I copy the flower exactly?",
+    "Good evening.",
+    "Would you paint it in daylight?"
+  ],
+  "petal-0-quote": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "How would you paint flowers?",
+    "Should I copy the flower exactly?",
+    "He asked, \"Would you paint it in daylight?\""
+  ],
+  "petal-0-compound": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "How would you paint flowers?",
+    "Should I copy the flower exactly?",
+    "Would you paint it in daylight? And why?"
+  ],
+  "petal-0-statement": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "How would you paint flowers?",
+    "Should I copy the flower exactly?",
+    "Would you paint it in daylight."
+  ],
+  "petal-0-wrong": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "How would you paint flowers?",
+    "Should I copy the flower exactly?",
+    "Would you use black for every shadow?"
+  ],
+  "petal-0-fresh": [
+    "Would you paint it in daylight?"
+  ],
+  "shadow-0-repeat": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "What if the shadow appears violet?",
+    "What if the shadow appears violet?"
+  ],
+  "shadow-0-stale": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Good evening.",
+    "What if the shadow appears violet?"
+  ],
+  "shadow-0-quote": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "He asked, \"What if the shadow appears violet?\""
+  ],
+  "shadow-0-compound": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "What if the shadow appears violet? And why?"
+  ],
+  "shadow-0-statement": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "What if the shadow appears violet."
+  ],
+  "shadow-0-wrong": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Would you check the spacing first?"
+  ],
+  "shadow-0-fresh": [
+    "What if the shadow appears violet?"
+  ],
+  "type-0-repeat": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "Would you work more slowly?",
+    "Would you work more slowly?"
+  ],
+  "type-0-stale": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "Good evening.",
+    "Would you work more slowly?"
+  ],
+  "type-0-quote": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "He asked, \"Would you work more slowly?\""
+  ],
+  "type-0-compound": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "Would you work more slowly? And why?"
+  ],
+  "type-0-statement": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "Would you work more slowly."
+  ],
+  "type-0-wrong": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "Would you use black for every shadow?"
+  ],
+  "type-0-fresh": [
+    "Would you work more slowly?"
+  ]
+}

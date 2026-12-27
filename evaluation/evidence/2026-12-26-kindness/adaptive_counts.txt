@@ -1,0 +1,4 @@
+baseline 1 {'habit': 9, 'concert': 8, 'supper': 8, 'flattering_letter': 8, 'repair': 75, 'overdue_loan': 8, 'observation': 4}
+baseline 2 {'habit': 9, 'repair': 77, 'flattering_letter': 8, 'overdue_loan': 8, 'supper': 8, 'concert': 8, 'observation': 2}
+candidate 1 {'habit': 10, 'concert': 8, 'supper': 8, 'flattering_letter': 8, 'repair': 62, 'overdue_loan': 8, 'kindness': 12, 'observation': 4}
+candidate 2 {'habit': 9, 'repair': 69, 'kindness': 8, 'flattering_letter': 8, 'overdue_loan': 8, 'supper': 8, 'concert': 8, 'observation': 2}

@@ -1,0 +1,2 @@
+prior {'observation': 5, 'repair': 20}
+candidate {'observation': 5, 'documentary_evidence': 16, 'repair': 4}

@@ -1,0 +1,130 @@
+{
+  "receipt-mistaken": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host received my note.",
+    "I was mistaken; my host has not received my note.",
+    "Has my host received it?",
+    "Am I still expected to attend?"
+  ],
+  "wrong-recipient": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host received my note.",
+    "I sent the note to the wrong person.",
+    "Have I told my host?",
+    "Am I still expected to attend?"
+  ],
+  "withdrawal-not-sent": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "I was mistaken; I never sent the note.",
+    "Have I told my host?",
+    "Am I still expected to attend?"
+  ],
+  "consent-retracted": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "My host has changed his mind and insists that I come.",
+    "Am I still expected to attend?"
+  ],
+  "objection-corrected": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host insists that I come.",
+    "I was mistaken; my host has agreed to release me.",
+    "Am I still expected to attend?"
+  ],
+  "only-ack": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "I misunderstood; my host only acknowledged my note.",
+    "Am I still expected to attend?"
+  ],
+  "uncertain-receipt": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host received my note.",
+    "I am not sure my host received my note after all.",
+    "Has my host received it?",
+    "Am I still expected to attend?"
+  ],
+  "unchanged-report": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host received my note.",
+    "I sent word that I must cancel.",
+    "Am I still expected to attend?"
+  ],
+  "uncertain-agreement": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "I am not sure my host agreed after all.",
+    "Am I still expected to attend?"
+  ],
+  "unaccepted": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I haven't promised anything.",
+    "I sent the note to the wrong person."
+  ],
+  "quoted": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host received my note.",
+    "She said, \"I sent the note to the wrong person.\""
+  ],
+  "hypothetical": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host received my note.",
+    "If I sent the note to the wrong person."
+  ],
+  "foreign": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host received my note.",
+    "My sister sent the note to the wrong person."
+  ],
+  "unrelated": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host received my note.",
+    "What is your favourite colour?",
+    "I sent the note to the wrong person."
+  ],
+  "compound": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host received my note.",
+    "I sent the note to the wrong person. Please cancel it for me."
+  ],
+  "other-notice": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host received my note.",
+    "I sent the invitation to the wrong person."
+  ],
+  "no-history": [
+    "I sent the note to the wrong person.",
+    "Has my host received it?"
+  ]
+}

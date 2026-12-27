@@ -1,0 +1,22 @@
+{
+  "paraphrase": [
+    "I heard a violinist last night who played beautifully until the last piece. Then something went wrong.",
+    "A string snapped. He continued playing, though the audience began to laugh.",
+    "Some laughed, others applauded him for finishing. I thought the applause rather patronizing.",
+    "He finished the piece. I cannot decide whether I admired his persistence or wished he would stop.",
+    "I thought the audience behaved rather badly.",
+    "I shall think about that next time I attend a concert."
+  ],
+  "interruption": [
+    "I heard a violinist last night who played beautifully until the last piece. Then something went wrong.",
+    "Good night.",
+    "A string snapped. He continued playing, though the audience began to laugh.",
+    "He finished the piece. I cannot decide whether I admired his persistence or wished he would stop."
+  ],
+  "isolated": [
+    "A string snapped. He continued playing, though the audience began to laugh.",
+    "Some laughed, others applauded him for finishing. I thought the applause rather patronizing.",
+    "I thought the audience behaved rather badly.",
+    "I shall think about that next time I attend a concert."
+  ]
+}

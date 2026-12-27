@@ -1,0 +1,16 @@
+{
+ "disagree-orchestra":["Do you like chamber music?","I prefer a full orchestra.","Good evening."],
+ "disagree-loud":["What sort of music do you like?","I prefer loud music.","Good evening."],
+ "disagree-quartet":["What do you think of chamber music?","I find chamber music rather dull.","Good evening."],
+ "dislike-question":["Do you like chamber music?","What sort of music do you dislike?","Good evening."],
+ "dislike-avoid":["What sort of music do you like?","What kind of music do you avoid?","Good evening."],
+ "painting-pivot":["I have taken up painting.","I liked the colours in the garden.","Do you paint flowers yourself?","Do you think the shadows should be green?","What do you think of chamber music?","I prefer a full orchestra.","Good evening."],
+ "negative-fresh":["I prefer a full orchestra.","What sort of music do you dislike?"],
+ "negative-expired":["Do you like chamber music?","Good evening.","I prefer a full orchestra."],
+ "negative-after-why":["Do you like chamber music?","Why?","I prefer loud music."],
+ "negative-quoted":["Do you like chamber music?","She said, \"I prefer loud music.\"","I prefer loud music."],
+ "negative-compound":["Do you like chamber music?","I prefer loud music, and you must agree.","I prefer loud music."],
+ "negative-negated":["Do you like chamber music?","I do not prefer loud music."],
+ "negative-other":["Do you like chamber music?","I prefer a different flower."],
+ "once-spent":["Do you like chamber music?","I prefer a full orchestra.","I prefer loud music."]
+}

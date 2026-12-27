@@ -1,0 +1,458 @@
+{
+  "petal-novel-0": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "How would you paint flowers?",
+    "Should I copy the flower exactly?",
+    "Then would you paint it in daylight?"
+  ],
+  "petal-novel-1": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "How would you paint flowers?",
+    "Should I copy the flower exactly?",
+    "Would you personally paint it in daylight?"
+  ],
+  "petal-novel-2": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "How would you paint flowers?",
+    "Should I copy the flower exactly?",
+    "Would you paint it in daylight then?"
+  ],
+  "petal-novel-3": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "How would you paint flowers?",
+    "Should I copy the flower exactly?",
+    "Would you paint the flower in natural light?"
+  ],
+  "petal-negative": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "How would you paint flowers?",
+    "Should I copy the flower exactly?",
+    "Would you not paint it in daylight?"
+  ],
+  "petal-fresh": [
+    "Then would you paint it in daylight?"
+  ],
+  "petal-stale": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "How would you paint flowers?",
+    "Should I copy the flower exactly?",
+    "Good evening.",
+    "Then would you paint it in daylight?"
+  ],
+  "petal-quoted": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "How would you paint flowers?",
+    "Should I copy the flower exactly?",
+    "He asked, \"Then would you paint it in daylight?\""
+  ],
+  "petal-compound": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "How would you paint flowers?",
+    "Should I copy the flower exactly?",
+    "Then would you paint it in daylight? And do it now?"
+  ],
+  "petal-exact": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "How would you paint flowers?",
+    "Should I copy the flower exactly?",
+    "Would you paint it in daylight?"
+  ],
+  "shadow-novel-0": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Would you personally use black for every shadow?"
+  ],
+  "shadow-novel-1": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Then would you put black in every shadow?"
+  ],
+  "shadow-novel-2": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Would you use black for every shadow then?"
+  ],
+  "shadow-novel-3": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Are all shadows black in your opinion?"
+  ],
+  "shadow-negative": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Would you use black for every shadow except the violet one?"
+  ],
+  "shadow-fresh": [
+    "Would you personally use black for every shadow?"
+  ],
+  "shadow-stale": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Good evening.",
+    "Would you personally use black for every shadow?"
+  ],
+  "shadow-quoted": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "He asked, \"Would you personally use black for every shadow?\""
+  ],
+  "shadow-compound": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Would you personally use black for every shadow? And do it now?"
+  ],
+  "shadow-exact": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Would you use black for every shadow?"
+  ],
+  "type-novel-0": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "Would you personally work more slowly?"
+  ],
+  "type-novel-1": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "Then would you deliberately slow down?"
+  ],
+  "type-novel-2": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "Would you work more slowly then?"
+  ],
+  "type-novel-3": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "Would you set the type at a slower pace?"
+  ],
+  "type-negative": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "Would you never work more slowly?"
+  ],
+  "type-fresh": [
+    "Would you personally work more slowly?"
+  ],
+  "type-stale": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "Good evening.",
+    "Would you personally work more slowly?"
+  ],
+  "type-quoted": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "He asked, \"Would you personally work more slowly?\""
+  ],
+  "type-compound": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "Would you personally work more slowly? And do it now?"
+  ],
+  "type-exact": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "Would you work more slowly?"
+  ],
+  "binder-novel-0": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth?",
+    "Is gilt decoration important to you?",
+    "Would you sacrifice the sewing for the decoration?",
+    "Then what would you look for in the sewing?"
+  ],
+  "binder-novel-1": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth?",
+    "Is gilt decoration important to you?",
+    "Would you sacrifice the sewing for the decoration?",
+    "What would you personally examine in the sewing?"
+  ],
+  "binder-novel-2": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth?",
+    "Is gilt decoration important to you?",
+    "Would you sacrifice the sewing for the decoration?",
+    "What would you look for in the sewing then?"
+  ],
+  "binder-novel-3": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth?",
+    "Is gilt decoration important to you?",
+    "Would you sacrifice the sewing for the decoration?",
+    "How would you know whether my sewing is sound?"
+  ],
+  "binder-negative": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth?",
+    "Is gilt decoration important to you?",
+    "Would you sacrifice the sewing for the decoration?",
+    "What would you not look for in the sewing?"
+  ],
+  "binder-fresh": [
+    "Then what would you look for in the sewing?"
+  ],
+  "binder-stale": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth?",
+    "Is gilt decoration important to you?",
+    "Would you sacrifice the sewing for the decoration?",
+    "Good evening.",
+    "Then what would you look for in the sewing?"
+  ],
+  "binder-quoted": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth?",
+    "Is gilt decoration important to you?",
+    "Would you sacrifice the sewing for the decoration?",
+    "He asked, \"Then what would you look for in the sewing?\""
+  ],
+  "binder-compound": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth?",
+    "Is gilt decoration important to you?",
+    "Would you sacrifice the sewing for the decoration?",
+    "Then what would you look for in the sewing? And do it now?"
+  ],
+  "binder-exact": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth?",
+    "Is gilt decoration important to you?",
+    "Would you sacrifice the sewing for the decoration?",
+    "What would you look for in the sewing?"
+  ],
+  "lens-novel-0": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "What makes a lens give a clear image?",
+    "How would you test the definition?",
+    "Would more magnification settle it?",
+    "Then does illumination change the result?"
+  ],
+  "lens-novel-1": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "What makes a lens give a clear image?",
+    "How would you test the definition?",
+    "Would more magnification settle it?",
+    "Can the lighting change the result then?"
+  ],
+  "lens-novel-2": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "What makes a lens give a clear image?",
+    "How would you test the definition?",
+    "Would more magnification settle it?",
+    "Would you compare two lenses on the same plate then?"
+  ],
+  "lens-novel-3": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "What makes a lens give a clear image?",
+    "How would you test the definition?",
+    "Would more magnification settle it?",
+    "Might the lamps have affected your judgment?"
+  ],
+  "lens-negative": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "What makes a lens give a clear image?",
+    "How would you test the definition?",
+    "Would more magnification settle it?",
+    "Does illumination not change the result?"
+  ],
+  "lens-fresh": [
+    "Then does illumination change the result?"
+  ],
+  "lens-stale": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "What makes a lens give a clear image?",
+    "How would you test the definition?",
+    "Would more magnification settle it?",
+    "Good evening.",
+    "Then does illumination change the result?"
+  ],
+  "lens-quoted": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "What makes a lens give a clear image?",
+    "How would you test the definition?",
+    "Would more magnification settle it?",
+    "He asked, \"Then does illumination change the result?\""
+  ],
+  "lens-compound": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "What makes a lens give a clear image?",
+    "How would you test the definition?",
+    "Would more magnification settle it?",
+    "Then does illumination change the result? And do it now?"
+  ],
+  "lens-exact": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "What makes a lens give a clear image?",
+    "How would you test the definition?",
+    "Would more magnification settle it?",
+    "Does illumination change the result?"
+  ],
+  "garden-novel-0": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What if the cutting dies?",
+    "Would you try again?",
+    "Then which condition would you alter first?"
+  ],
+  "garden-novel-1": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What if the cutting dies?",
+    "Would you try again?",
+    "What condition would you personally change first?"
+  ],
+  "garden-novel-2": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What if the cutting dies?",
+    "Would you try again?",
+    "Would you change both conditions then?"
+  ],
+  "garden-novel-3": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What if the cutting dies?",
+    "Would you try again?",
+    "What ought I investigate before the next attempt?"
+  ],
+  "garden-negative": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What if the cutting dies?",
+    "Would you try again?",
+    "Which condition would you never alter first?"
+  ],
+  "garden-fresh": [
+    "Then which condition would you alter first?"
+  ],
+  "garden-stale": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What if the cutting dies?",
+    "Would you try again?",
+    "Good evening.",
+    "Then which condition would you alter first?"
+  ],
+  "garden-quoted": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What if the cutting dies?",
+    "Would you try again?",
+    "He asked, \"Then which condition would you alter first?\""
+  ],
+  "garden-compound": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What if the cutting dies?",
+    "Would you try again?",
+    "Then which condition would you alter first? And do it now?"
+  ],
+  "garden-exact": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What if the cutting dies?",
+    "Would you try again?",
+    "Which condition would you alter first?"
+  ]
+}

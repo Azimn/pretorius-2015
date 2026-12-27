@@ -1,0 +1,19 @@
+# Context-bound motives, not permanent preferences
+
+Dec 26, 2026, 11:10 PM CT scheduled maintenance. Exact parent 7156ef02970712b23dda9cb49750504e8928b3d3. Recovered 410 source/control blobs from exact GitHub tree and prior backups; only the runner was modified among those blobs. Main 5ecc9a08aae14cf679e0c7ada9cd1e6f91fb0727 and integration handoff ba1ea86e30b281e0515f6ba74e5541926d07f57c untouched.
+
+A visitor may answer the Doctor's question with two preferences explicitly associated with different circumstances. The preceding mixed-motive recognizer treats this as out of scope rather than understanding the qualification. The baseline asks a generic question instead. A bounded typed context selector now admits only two distinct supported motive IDs, each paired with a distinct explicitly named context (quiet/busy days). It uses the delivered original question, not topic familiarity. The Doctor acknowledges the two assignments in an original period-styled reply, and consumes the visit-local slot; no inferred rank, durable preference, fact, commitment or model call. Unsupported contexts, negation, quotation, repeated IDs, same contexts, cross-domain, stale slots and compound requests abstain. Prior single and mixed answer routes remain intact.
+
+## Executed evidence
+
+17 fixed visits, 51 turns per arm; repair routes 15 to 9, six replaced generic repairs, one generic fallback rotation after an already-consumed question, 44 exact full rows excluding mode and elapsed time. Eleven entire control visits exact. Four output-dependent developer visitors, 12 turns each: baseline four generic repairs and four missed-answer corrections; candidate four contextual acknowledgments followed by four ordinary closings. The changed assignment is independently asserted in tests. Seven added unit tests; full suite 488 passing. No independent human fidelity assessment. Adaptive profiles and fixed inputs frozen before implementation; raw logs split into 4,500-byte chunks with SHA-256 verification.
+
+Example: a bookbinder enjoys repairing damaged spines on quiet days, sewing sections on busy days. "Ah, repairing spines on quiet days and the sewing on busy ones. The book, I dare say, is indifferent to the state of your afternoon." The response preserves both contexts rather than assuming all-day or permanent preference. This is limited authored language, not unrestricted contextual understanding.
+
+## Sources and portable interface
+
+Actual ALICE prior-output binding source: https://github.com/drwallace/aiml-en-us-foundation-alice/blob/06bf75be7749424de9a3239958cca8e3fe2340eb/that.aiml (2011 GPL header, blob 84bcc05eac52e6bb44d02bb8dee9a2ae3e1fe9ce, lines 1–45 inspected). Transfer only the previous-output conditional principle. Period context: Routledge's Manual of Etiquette, section IV https://www.gutenberg.org/cache/epub/12426/pg12426.html lines 785–803, adapting conversation to interlocutor and listening; edition not verified. No donor code or resulting dialogue imported. No audiovisual film review. Last fourth-cycle review d38cde2, next cycle due after this one.
+
+MINIMUS: pure contextual_motives_response(typed slot, raw) returns ordered (answer ID, circumstance ID) pairs and an authored reply or no match. The finite C99 equivalent can use the same typed delivered-question fence, admitted answer IDs and separate context labels, with no save-state write and a single consumption. Runtime adapter ContextualMotivesVisit opt-in hybrid-integrated-contextual-motives-offline. Native implementation, broad 85% adaptive gate and independent voice acceptance are not demonstrated. Next: test scoped clarification when an explicit contrast is ambiguous, without inferring missing context or overriding stronger prior routes.
+
+Historical replay: 5,694 of 5,694 exact rows, one incompatible fixture excluded as recorded in historical.json.

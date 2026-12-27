@@ -1,0 +1,64 @@
+{
+  "full": [
+    "I heard a violinist last evening who played beautifully until the last piece. Then everything went to pieces.",
+    "A string broke. He went on playing, though the audience began to laugh.",
+    "Some laughed, others applauded him for finishing. I thought the applause a little patronizing.",
+    "He finished the piece. I cannot decide whether I admired his persistence or wished he would stop.",
+    "I thought the audience behaved rather badly, actually.",
+    "I shall think about that next time I attend a concert."
+  ],
+  "short": [
+    "I heard a violinist last evening who played beautifully until the last piece. Then everything went to pieces.",
+    "He finished the piece. I cannot decide whether I admired his persistence or wished he would stop.",
+    "I thought the audience behaved rather badly, actually.",
+    "I shall think about that next time I attend a concert."
+  ],
+  "direct": [
+    "I heard a violinist last evening who played beautifully until the last piece. Then everything went to pieces.",
+    "A string broke. He went on playing, though the audience began to laugh.",
+    "He finished the piece. I cannot decide whether I admired his persistence or wished he would stop.",
+    "I shall think about that next time I attend a concert."
+  ],
+  "missing": [
+    "A string broke. He went on playing, though the audience began to laugh.",
+    "Some laughed, others applauded him for finishing. I thought the applause a little patronizing.",
+    "He finished the piece. I cannot decide whether I admired his persistence or wished he would stop.",
+    "I shall think about that next time I attend a concert."
+  ],
+  "pivot": [
+    "I heard a violinist last evening who played beautifully until the last piece. Then everything went to pieces.",
+    "What is your favourite colour?",
+    "A string broke. He went on playing, though the audience began to laugh.",
+    "He finished the piece. I cannot decide whether I admired his persistence or wished he would stop."
+  ],
+  "quoted": [
+    "She said, \"I heard a violinist last evening who played beautifully until the last piece. Then everything went to pieces.\"",
+    "A string broke. He went on playing, though the audience began to laugh."
+  ],
+  "negated": [
+    "I did not hear a violinist last evening.",
+    "A string broke. He went on playing, though the audience began to laugh."
+  ],
+  "compound": [
+    "I heard a violinist last evening who played beautifully until the last piece. Then everything went to pieces. What is your favourite colour?",
+    "A string broke. He went on playing, though the audience began to laugh."
+  ],
+  "repeat": [
+    "I heard a violinist last evening who played beautifully until the last piece. Then everything went to pieces.",
+    "A string broke. He went on playing, though the audience began to laugh.",
+    "A string broke. He went on playing, though the audience began to laugh.",
+    "He finished the piece. I cannot decide whether I admired his persistence or wished he would stop.",
+    "I shall think about that next time I attend a concert."
+  ],
+  "new_visitor": [
+    "He finished the piece. I cannot decide whether I admired his persistence or wished he would stop.",
+    "I thought the audience behaved rather badly, actually.",
+    "I shall think about that next time I attend a concert."
+  ],
+  "no_details": [
+    "I heard a violinist last evening who played beautifully until the last piece. Then everything went to pieces.",
+    "Some laughed, others applauded him for finishing. I thought the applause a little patronizing.",
+    "I thought the audience behaved rather badly, actually.",
+    "I shall think about that next time I attend a concert."
+  ]
+}

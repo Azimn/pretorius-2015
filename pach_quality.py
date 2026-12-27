@@ -147,8 +147,11 @@ _CHALLENGE=re.compile(r'(?:i (?:disagree|do not agree)(?: with you)?|i am not (?
 # A rejoinder is licensed by the actual preceding spoken card, never a
 # keyword left behind by a different subject. These follow-ups are semantic
 # branches of the same position, not automatic agreement or sympathy.
+WILDE_JUDGMENT = ("Exposure, perhaps. Blackmail, certainly not. Why should the lady "
+                  "collect a dividend on his dishonesty?")
+WILDE_EXAMPLE = "Take An Ideal Husband. A man spends years acquiring a reputation for honesty. What a splendid investment for anyone who wishes to blackmail him."
 FOLLOW = (
-    ("playwright", r"(?:(?:could|can|would) you )?(?:tell me more|give me an example|elaborate)", "Take An Ideal Husband. A man spends years acquiring a reputation for honesty. What a splendid investment for anyone who wishes to blackmail him."),
+    ("playwright", r"(?:(?:could|can|would) you )?(?:tell me more|give me an example|elaborate)", WILDE_EXAMPLE),
     ('company', r'i (?:rather )?prefer (?:company|people) (?:which|who|that) (?:do not contradict me|agree(?:s)? with me)', 'Then you and I might be a rather unfortunate combination. I have no intention of agreeing merely to make myself agreeable.'),
     ('liberty', r'(?:but )?what if (?:refusing|saying no|disagreeing) (?:would )?(?:costs?|cost) (?:you|me) (?:a|the|my) friendship', 'Then the friendship has been offered on rather peculiar terms. I would regret losing a friend; I should regret losing my independence rather more.'),
     ('book_gift', r'what if (?:the giver|the person who gave it to me) (?:has died|is dead|has gone)', 'Then I should be particularly reluctant to alter the book merely for the sake of its appearance. You can always buy a handsomer copy without destroying the association.'),
@@ -270,6 +273,16 @@ def propose(raw, recent, previous='', prior_key=None, indexes=None):
             # Accept only the literal public card or one of its authored
             # reasons/continuations in the last actually emitted response.
             licensed=EXISTING.get(previous)==prior_key or any(line in previous for line in (card.speech,card.reason,*[line for k,_,line in FOLLOW if k==prior_key]))
+            if (prior_key == "playwright" and previous == WILDE_EXAMPLE
+                    and re.fullmatch(r"(?:do you think he deserves it|does he deserve (?:it|that)|did he deserve it)", body)):
+                chosen.append((i, "playwright:judgment", WILDE_JUDGMENT, card.key))
+                continue
+            if (prior_key == "playwright" and previous == WILDE_JUDGMENT
+                    and re.fullmatch(r"what (?:should|ought) he (?:to )?have done(?: instead)?", body)):
+                line = ("Told his wife himself. A confession is a most disagreeable business, "
+                        "but it does deprive the blackmailer of the pleasure of making it for you.")
+                chosen.append((i, "playwright:alternative", line, card.key))
+                continue
             if licensed and (_WHY.fullmatch(body) or _CHALLENGE.fullmatch(body)):
                 if not any(card.reason in r for r in recent) and card.reason not in previous:
                     chosen.append((i,card.key+':reason',card.reason,card.key))

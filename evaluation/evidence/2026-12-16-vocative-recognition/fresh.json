@@ -1,0 +1,22 @@
+{
+ "cellar visitor": [
+   ["I heard a faint knock from the passage, Doctor."],
+   ["what did it sound like", "A little sharper than a footstep. Perhaps it was an echo, Doctor.", "Perhaps it was an echo, Doctor."],
+   ["echo", "Could the carpet dull the sound, Doctor?", "Would a carpet soften the echo, Doctor?"],
+   ["carpet", "It sounded fainter with the carpet laid, Doctor.", "Never mind, Doctor."],
+   ["followed", "There wasn't another knock after it.", "May I take a chair?"]
+ ],
+ "window visitor": [
+   ["I saw a white light in the window, Doctor."],
+   ["where", "Just above the lower sash. Perhaps it was a reflection, Doctor.", "Perhaps it was a reflection, Doctor."],
+   ["reflection", "What if I changed where I stood, Doctor?", "Would moving sideways make a difference, Doctor?"],
+   ["step", "It moved when I did, Doctor.", "Never mind, Doctor."],
+   ["vanish", "It disappeared beside the door. Does that tell you where it came from?", "May I take a chair?"]
+ ],
+ "untreated instrument mist": [
+   ["I heard a faint tap from the cellar, Doctor. May I take a chair?"],
+   ["Perhaps it was an echo."],
+   ["No, I did not hear a tap from the cellar, Doctor."],
+   ["Perhaps it was an echo."]
+ ]
+}

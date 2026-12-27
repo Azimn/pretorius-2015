@@ -1,0 +1,22 @@
+{
+  "turns": 204,
+  "identical_reply": 176,
+  "repair_replaced": 16,
+  "routes_before": {
+    "habit": 72,
+    "question_return": 26,
+    "reciprocal_interest": 23,
+    "reciprocal_objection": 23,
+    "objection_acknowledgment": 22,
+    "repair": 38
+  },
+  "routes_after": {
+    "habit": 61,
+    "question_return": 35,
+    "reciprocal_interest": 28,
+    "reciprocal_objection": 24,
+    "objection_acknowledgment": 23,
+    "topic_reentry": 11,
+    "repair": 22
+  }
+}

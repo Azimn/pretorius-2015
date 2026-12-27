@@ -1,0 +1,11 @@
+{
+  "kitchen": ["I tried baking bread this morning.", "The middle was dough when I cut it, Doctor.", "I wondered about lowering the oven temperature.", "Is that worth trying?"],
+  "sound": ["I heard a faint tap from the cellar, Doctor.", "Perhaps it was an echo.", "Would bare shelves change what I heard?", "It sounded sharper with the shelves empty."],
+  "light": ["I saw a pale light in the window.", "Perhaps it was a reflection, Doctor.", "Would moving sideways make a difference?", "It shifted when I moved."],
+  "instrument": ["The brass pointer shifted, Doctor.", "I tried it twice.", "The same result.", "Does that settle it?"],
+  "quoted": ["She told me, ‘I heard a faint tap from the cellar, Doctor.’", "Perhaps it was an echo."],
+  "third_person": ["I heard a faint tap from the cellar doctor.", "Perhaps it was an echo."],
+  "compound": ["I heard a faint tap from the cellar, Doctor. May I take a chair?", "Perhaps it was an echo."],
+  "denial": ["I did not hear a tap from the cellar, Doctor.", "Perhaps it was an echo."],
+  "closure": ["I heard a faint tap from the cellar.", "Never mind, Doctor.", "Perhaps it was an echo."]
+}

@@ -1,0 +1,11 @@
+# Trade dialogue: second adjacent followthrough (2026-12-25 15:10 CST)
+
+Parent: adeaa458abc929784aeccfb492a10ea02e675cb1. Exact source and fixture blobs recovered and hash-verified. Existing variant is unchanged; new opt-in offline CLI mode `hybrid-integrated-trade-followthrough-offline`.
+
+Observed four generic replies in the prior live CLI visit replay; a bounded answer now follows only a delivered trade_reciprocal turn, with exact visitor, history length, preceding pair, subject, single question, and no-call repair custody. New authored conditional explanations do not claim a past experience, verified personal fact, or action commitment.
+
+28 matched visit fixtures; 108 turns per arm. 12 target repairs replaced, 92 whole normalized rows identical, 4 subsequent generic repeat rotations. 16 custody mutations rejected. 2,383 prior CLI control rows identical (one non-CLI fixture skipped). 321 unit tests passed. Prior adaptive script replay: 4/20 generic repairs to 0/20, targeted and not held out. A new author-guided adaptive round reaches four further unanswered questions in 24 candidate turns (baseline 20 because it cannot advance the same branch): gilt decoration, testing lens definition, a dead cutting, what part of an old book to preserve. These are new observed gaps, not a statistically independent language-quality score.
+
+Period grounding, checked independently: Cockerell, *Bookbinding and the Care of Books*, leather decay and brittleness, especially pp. 267-270 (https://www.gutenberg.org/files/26672/26672-h/26672-h.htm); Hazen, *Popular Technology*, Optician sections 4-8 (https://www.gutenberg.org/files/40101/40101-h/40101-h.htm); Bailey, *Manual of Gardening*, rose-cutting example (https://www.gutenberg.org/cache/epub/9550/pg9550-images.html). The first reply is a conditional authored preference, not a claim of actual book ownership. No new film facts. No neural inference, native C99, human rating, production merge, or release.
+
+Reproduce: run `python -m unittest discover -q`, the paired CLI using cases.json, `replay_controls.py`, and `adaptive.py` with each mode. Raw JSONL evidence is partitioned by line count; concatenate each numbered sequence to recover the original file. SHA256SUMS records each archived component.

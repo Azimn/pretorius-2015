@@ -154,13 +154,24 @@ class RecollectionVisit(SensoryInquiryMixin, RecollectionMixin, NarrativeVisit):
         if trace.get("route") not in ("repair", "grounded_public"):
             return reply, trace
         prior = bound[2]
-        result = (testimony.follow(prior, raw) if isinstance(prior, testimony.ScientificEvidence)
-                  else testimony.begin(prior, raw))
+        import pach_documentary_evidence as documents
+        if isinstance(prior, testimony.ScientificEvidence):
+            result = testimony.follow(prior, raw)
+        elif isinstance(prior, documents.DocumentaryEvidence):
+            result = documents.follow(prior, raw)
+        else:
+            result = testimony.begin(prior, raw) or documents.begin(prior, raw)
         if not result:
             return reply, trace
         state, stage, line = result
         self.history[-1] = (raw, line)
         self._testimony = (self.visitor, self.history[-1], state)
+        if isinstance(state, documents.DocumentaryEvidence):
+            trace.update(superseded_route=trace["route"], route="documentary_evidence",
+                         reason="reported document", retrieved=["documentary_evidence:" + stage],
+                         covered=[0], unhandled=[], reported_basis=state.basis,
+                         document=state.document, document_inspected=False, verified_fact=False)
+            return line, trace
         trace.update(superseded_route=trace["route"], route="scientific_attribution",
                      reason="attributed scientific report", retrieved=["scientific_attribution:" + stage],
                      covered=[0], unhandled=[], reported_basis=state.basis,

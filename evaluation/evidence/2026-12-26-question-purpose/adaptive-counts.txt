@@ -1,0 +1,2 @@
+prior: habit 5, repair 15
+candidate: habit 5, question_purpose 5, question_return 5, motive_reciprocal 1, trade_reciprocal 3, repair 1

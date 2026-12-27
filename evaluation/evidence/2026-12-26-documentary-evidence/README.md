@@ -1,0 +1,18 @@
+# 2026-12-26 | Documentary evidence, not an additional observation
+
+Donor research only. Parent 05d89fe2b2161162ec4e3bb36ce6be99372bb72c, exact verified source reconstructed. Main independently advanced to 5ecc9a08aae14cf679e0c7ada9cd1e6f91fb0727 prior to this run; not edited or merged. This increment transfers scientific testimony from a named assistant to a reported written record, including conditions that differ or are absent. The original source stays a report. A notebook is not magically an experiment.
+
+## Mechanism and period basis
+
+- [TADS 3 conversation trees](https://www.tads.org/howto/t3conv.htm), sections The ConvNode object, Leaving a ConvNode: selected replies have a conversational position and unrecognized topic moves normally leave it. Use the delivered adjacent exchange as the binding, never freeze the visitor into a documentary tree. No donor code or dialogue copied.
+- John F. W. Herschel, [Preliminary Discourse on the Study of Natural Philosophy](https://www.gutenberg.org/cache/epub/54897/pg54897-images.html), 1830 work, sections 110–115: note conditions when recording, distinguish observing from recording, and scrutinize reports based on others' observations. Read primary text, especially sections 112/114. Neither source establishes film fidelity. No film viewing or listening claimed.
+- `pach_documentary_evidence.py`: immutable DocumentaryEvidence(visitor Report, entry Report, document, basis). Pure begin/follow accepts only explicit single record report for same subject/event as last delivered visitor observation, even if condition differs. Different polarity is a conflict between accounts. A missing condition is unknown, not demonstrated difference. Reported copy vs earlier trial vs unknown provenance are distinct. Rejoinders on proof and next inquiry depend on basis, condition and polarity. No assumption of direct document inspection, verified fact or verified observation count.
+- Opt-in `hybrid-integrated-documentary-evidence-offline` extends ScientificAttributionVisit, after stronger routes, zero-call repair only, no quoted/conditional/compound input; immediate delivered binding expires on topic pivot. No world write or automatic action. The pure begin/follow interface is the reusable MINIMUS Expression seam; no C99 or production integration claimed.
+
+## Executed comparison
+
+Fixed 15 visits, 61 turns each, cases frozen before implementation. Generic repairs 44 -> 12; 32 replaced by documentary thread replies, 28 exactly unchanged (mode/elapsed excluded). One expired generic repair changes stock wording after the pivot but is not falsely admitted. Six other guard visits exactly unchanged. Five response-contingent visits (25 turns each): prior 20 repairs, candidate 4 repairs, 16 documentary turns. New ledger phrasing remains unsupported, not silently counted as a pass. Actual logs split into byte parts; reconstruct with cat logs/[name].part-*; original full logs in private backup. All candidate replies reviewed for this fixture; no independent human fidelity or broad performance claim.
+
+Sample: "Then it is one account in two forms, not two observations. Do keep the distinction." This is newly authored, not a film line. The tool doesn't invent a book's author or conflate a dated record with a witnessed trial. Next consider natural clarification and neutral fact scope beyond the documentary grammar rather than expanding a long literal list. No claim of two fresh 120-turn 85% gates, voice ratings or native MINIMUS.
+
+Full regression: 452 tests passed in final run, fixed historical replay 5,414/5,414 exact outputs/traces, one non-CLI fixture excluded (listed in historical.json). Frozen inputs checked.

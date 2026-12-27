@@ -1,0 +1,18 @@
+{"visitor": "engraver", "turn": 1, "input": "Good evening.", "reply": "Good evening. Do come in.", "route": "habit", "calls": 0}
+{"visitor": "engraver", "turn": 2, "input": "My colleague lent me an atlas, and I have kept it longer than I meant to.", "reply": "Well, have you still got the thing, and is it in good order?", "route": "overdue_loan", "calls": 0}
+{"visitor": "engraver", "turn": 3, "input": "I have the atlas at home, quite unharmed.", "reply": "Good. Then the chief inconvenience is the delay. When can you return it?", "route": "overdue_loan", "calls": 0}
+{"visitor": "engraver", "turn": 4, "input": "I will return it tomorrow. I would rather not make a lengthy apology.", "reply": "Quite. The owner deserves the property, not a theatrical performance.", "route": "overdue_loan", "calls": 0}
+{"visitor": "engraver", "turn": 5, "input": "I shall return it tomorrow.", "reply": "Very well. Let us leave the matter with tomorrow.", "route": "overdue_loan", "calls": 0}
+{"visitor": "engraver", "turn": 6, "input": "Good night.", "reply": "Good night. Mind the step.", "route": "habit", "calls": 0}
+{"visitor": "retired_clerk", "turn": 1, "input": "Good evening.", "reply": "Good evening. Do come in.", "route": "habit", "calls": 0}
+{"visitor": "retired_clerk", "turn": 2, "input": "I borrowed an umbrella from my sister and have kept it rather too long.", "reply": "Well, have you still got the thing, and is it in good order?", "route": "overdue_loan", "calls": 0}
+{"visitor": "retired_clerk", "turn": 3, "input": "I have the umbrella at home, quite unharmed.", "reply": "Good. Then the chief inconvenience is the delay. When can you return it?", "route": "overdue_loan", "calls": 0}
+{"visitor": "retired_clerk", "turn": 4, "input": "I will return it tomorrow. I would rather not make a lengthy apology.", "reply": "Quite. The owner deserves the property, not a theatrical performance.", "route": "overdue_loan", "calls": 0}
+{"visitor": "retired_clerk", "turn": 5, "input": "I shall return it tomorrow.", "reply": "Very well. Let us leave the matter with tomorrow.", "route": "overdue_loan", "calls": 0}
+{"visitor": "retired_clerk", "turn": 6, "input": "Good night.", "reply": "Good night. Mind the step.", "route": "habit", "calls": 0}
+{"visitor": "quiet_visitor", "turn": 1, "input": "Good evening.", "reply": "Good evening. Do come in.", "route": "habit", "calls": 0}
+{"visitor": "quiet_visitor", "turn": 2, "input": "My friend lent me a dictionary and I have kept it longer than I intended.", "reply": "Well, have you still got the thing, and is it in good order?", "route": "overdue_loan", "calls": 0}
+{"visitor": "quiet_visitor", "turn": 3, "input": "I have the dictionary at home, quite unharmed.", "reply": "Good. Then the chief inconvenience is the delay. When can you return it?", "route": "overdue_loan", "calls": 0}
+{"visitor": "quiet_visitor", "turn": 4, "input": "I will return it tomorrow. I would rather not make a lengthy apology.", "reply": "Quite. The owner deserves the property, not a theatrical performance.", "route": "overdue_loan", "calls": 0}
+{"visitor": "quiet_visitor", "turn": 5, "input": "I shall return it tomorrow.", "reply": "Very well. Let us leave the matter with tomorrow.", "route": "overdue_loan", "calls": 0}
+{"visitor": "quiet_visitor", "turn": 6, "input": "Good night.", "reply": "Good night. Mind the step.", "route": "habit", "calls": 0}

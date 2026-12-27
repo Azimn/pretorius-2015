@@ -1,0 +1,130 @@
+{
+  "commission-unknown": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "My host sent word through a servant.",
+    "Am I still expected to attend?",
+    "Has my host received it?"
+  ],
+  "commission-release": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "My host sent word through a servant that I need not come.",
+    "Am I still expected to attend?",
+    "Has my host received it?"
+  ],
+  "commission-insist": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "My host sent word through a servant that I must attend.",
+    "Am I still expected to attend?",
+    "Has my host received it?"
+  ],
+  "bare-report": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "A servant told me I need not come.",
+    "Am I still expected to attend?",
+    "Has my host received it?"
+  ],
+  "clarification": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "My host sent word through a servant.",
+    "The servant says my host sent him to excuse me.",
+    "Am I still expected to attend?",
+    "Has my host received it?"
+  ],
+  "retraction": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "My host sent word through a servant that I need not come.",
+    "I am not sure my host sent the servant.",
+    "Am I still expected to attend?",
+    "Has my host received it?"
+  ],
+  "direct": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "My host sent word through a servant that I must attend.",
+    "My host has now told me directly that I need not come.",
+    "Am I still expected to attend?",
+    "Has my host received it?"
+  ],
+  "other-person": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "My sister sent word through a servant that I need not come.",
+    "Am I still expected to attend?"
+  ],
+  "quoted": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "She said, \"My host sent word through a servant.\"",
+    "Am I still expected to attend?"
+  ],
+  "conditional": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "If my host sent word through a servant that I need not come.",
+    "Am I still expected to attend?"
+  ],
+  "compound": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "My host sent word through a servant. Cancel my engagement.",
+    "Am I still expected to attend?"
+  ],
+  "negation": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "My host did not send word through a servant.",
+    "Am I still expected to attend?"
+  ],
+  "expired": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "What is your favourite colour?",
+    "My host sent word through a servant.",
+    "Am I still expected to attend?"
+  ]
+}

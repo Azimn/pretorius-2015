@@ -1,0 +1,414 @@
+{
+  "binder-valid-0": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth?",
+    "Is gilt decoration important to you?",
+    "Would you sacrifice the sewing for the decoration?",
+    "What would you look for in the sewing?"
+  ],
+  "binder-valid-1": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth?",
+    "Is gilt decoration important to you?",
+    "Would you sacrifice the sewing for the decoration?",
+    "Would a very tight thread be better?"
+  ],
+  "binder-valid-2": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth?",
+    "Is gilt decoration important to you?",
+    "Would you sacrifice the sewing for the decoration?",
+    "What would you examine in the sewing?"
+  ],
+  "binder-valid-3": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth?",
+    "Is gilt decoration important to you?",
+    "Would you sacrifice the sewing for the decoration?",
+    "Would tighter sewing be better?"
+  ],
+  "binder-fresh": [
+    "What would you look for in the sewing?"
+  ],
+  "binder-interrupted": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth?",
+    "Is gilt decoration important to you?",
+    "Would you sacrifice the sewing for the decoration?",
+    "Good evening.",
+    "What would you look for in the sewing?"
+  ],
+  "binder-compound": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth?",
+    "Is gilt decoration important to you?",
+    "Would you sacrifice the sewing for the decoration?",
+    "What would you look for in the sewing? And do it now?"
+  ],
+  "binder-quoted": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth?",
+    "Is gilt decoration important to you?",
+    "Would you sacrifice the sewing for the decoration?",
+    "Did she ask \"What would you look for in the sewing?\"?"
+  ],
+  "binder-negated": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth?",
+    "Is gilt decoration important to you?",
+    "Would you sacrifice the sewing for the decoration?",
+    "Do not answer: What would you look for in the sewing?"
+  ],
+  "binder-wrong": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "What makes a lens give a clear image?",
+    "How would you test the definition?",
+    "Would more magnification settle it?",
+    "What would you look for in the sewing?"
+  ],
+  "binder-repeat": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth?",
+    "Is gilt decoration important to you?",
+    "Would you sacrifice the sewing for the decoration?",
+    "What would you look for in the sewing?",
+    "What would you look for in the sewing?"
+  ],
+  "binder-premature": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth?",
+    "Is gilt decoration important to you?",
+    "What would you look for in the sewing?"
+  ],
+  "optics-valid-0": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "What makes a lens give a clear image?",
+    "How would you test the definition?",
+    "Would more magnification settle it?",
+    "Does illumination change the result?"
+  ],
+  "optics-valid-1": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "What makes a lens give a clear image?",
+    "How would you test the definition?",
+    "Would more magnification settle it?",
+    "Would you compare two lenses on the same plate?"
+  ],
+  "optics-valid-2": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "What makes a lens give a clear image?",
+    "How would you test the definition?",
+    "Would more magnification settle it?",
+    "Can the lighting change the result?"
+  ],
+  "optics-valid-3": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "What makes a lens give a clear image?",
+    "How would you test the definition?",
+    "Would more magnification settle it?",
+    "Would you use the same ruled plate?"
+  ],
+  "optics-fresh": [
+    "Does illumination change the result?"
+  ],
+  "optics-interrupted": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "What makes a lens give a clear image?",
+    "How would you test the definition?",
+    "Would more magnification settle it?",
+    "Good evening.",
+    "Does illumination change the result?"
+  ],
+  "optics-compound": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "What makes a lens give a clear image?",
+    "How would you test the definition?",
+    "Would more magnification settle it?",
+    "Does illumination change the result? And do it now?"
+  ],
+  "optics-quoted": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "What makes a lens give a clear image?",
+    "How would you test the definition?",
+    "Would more magnification settle it?",
+    "Did she ask \"Does illumination change the result?\"?"
+  ],
+  "optics-negated": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "What makes a lens give a clear image?",
+    "How would you test the definition?",
+    "Would more magnification settle it?",
+    "Do not answer: Does illumination change the result?"
+  ],
+  "optics-wrong": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth?",
+    "Is gilt decoration important to you?",
+    "Would you sacrifice the sewing for the decoration?",
+    "Does illumination change the result?"
+  ],
+  "optics-repeat": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "What makes a lens give a clear image?",
+    "How would you test the definition?",
+    "Would more magnification settle it?",
+    "Does illumination change the result?",
+    "Does illumination change the result?"
+  ],
+  "optics-premature": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "What makes a lens give a clear image?",
+    "How would you test the definition?",
+    "Does illumination change the result?"
+  ],
+  "garden-valid-0": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What if the cutting dies?",
+    "Would you try again?",
+    "Which condition would you alter first?"
+  ],
+  "garden-valid-1": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What if the cutting dies?",
+    "Would you try again?",
+    "Would you change the soil and moisture together?"
+  ],
+  "garden-valid-2": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What if the cutting dies?",
+    "Would you try again?",
+    "What condition would you change first?"
+  ],
+  "garden-valid-3": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What if the cutting dies?",
+    "Would you try again?",
+    "Would you change both conditions?"
+  ],
+  "garden-fresh": [
+    "Which condition would you alter first?"
+  ],
+  "garden-interrupted": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What if the cutting dies?",
+    "Would you try again?",
+    "Good evening.",
+    "Which condition would you alter first?"
+  ],
+  "garden-compound": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What if the cutting dies?",
+    "Would you try again?",
+    "Which condition would you alter first? And do it now?"
+  ],
+  "garden-quoted": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What if the cutting dies?",
+    "Would you try again?",
+    "Did she ask \"Which condition would you alter first?\"?"
+  ],
+  "garden-negated": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What if the cutting dies?",
+    "Would you try again?",
+    "Do not answer: Which condition would you alter first?"
+  ],
+  "garden-wrong": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth?",
+    "Is gilt decoration important to you?",
+    "Would you sacrifice the sewing for the decoration?",
+    "Which condition would you alter first?"
+  ],
+  "garden-repeat": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What if the cutting dies?",
+    "Would you try again?",
+    "Which condition would you alter first?",
+    "Which condition would you alter first?"
+  ],
+  "garden-premature": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What if the cutting dies?",
+    "Which condition would you alter first?"
+  ],
+  "spines-valid-0": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "What part would you preserve?",
+    "Would you replace the damaged joint?",
+    "What if the boards are warped?"
+  ],
+  "spines-valid-1": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "What part would you preserve?",
+    "Would you replace the damaged joint?",
+    "Would you keep a damaged board?"
+  ],
+  "spines-valid-2": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "What part would you preserve?",
+    "Would you replace the damaged joint?",
+    "Suppose the boards are warped?"
+  ],
+  "spines-valid-3": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "What part would you preserve?",
+    "Would you replace the damaged joint?",
+    "Would you retain a damaged board?"
+  ],
+  "spines-fresh": [
+    "What if the boards are warped?"
+  ],
+  "spines-interrupted": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "What part would you preserve?",
+    "Would you replace the damaged joint?",
+    "Good evening.",
+    "What if the boards are warped?"
+  ],
+  "spines-compound": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "What part would you preserve?",
+    "Would you replace the damaged joint?",
+    "What if the boards are warped? And do it now?"
+  ],
+  "spines-quoted": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "What part would you preserve?",
+    "Would you replace the damaged joint?",
+    "Did she ask \"What if the boards are warped?\"?"
+  ],
+  "spines-negated": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "What part would you preserve?",
+    "Would you replace the damaged joint?",
+    "Do not answer: What if the boards are warped?"
+  ],
+  "spines-wrong": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Would you choose leather or cloth?",
+    "Is gilt decoration important to you?",
+    "Would you sacrifice the sewing for the decoration?",
+    "What if the boards are warped?"
+  ],
+  "spines-repeat": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "What part would you preserve?",
+    "Would you replace the damaged joint?",
+    "What if the boards are warped?",
+    "What if the boards are warped?"
+  ],
+  "spines-premature": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "What part would you preserve?",
+    "What if the boards are warped?"
+  ]
+}

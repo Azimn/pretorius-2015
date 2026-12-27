@@ -1,0 +1,22 @@
+{
+ "printing":["I am a printer.","I like reading proofs and setting type by hand.","Good evening."],
+ "printing-reverse":["I work as a typesetter.","I enjoy setting the type by hand and correcting the proofs.","Good evening."],
+ "printing-pay":["I am a printer.","I like the wages and I like reading proofs.","Good evening."],
+ "painting":["I have taken up painting.","I liked the colours in the garden and I wanted to paint the light on the water.","Good evening."],
+ "painting-reverse":["I spend my evenings painting.","I wanted to paint the light on the water and I liked the colors in the garden.","Good evening."],
+ "binding-work":["I am a bookbinder.","I like sewing the sections and repairing damaged spines.","Good evening."],
+ "binding-hobby":["I have taken up binding books.","I enjoy repairing damaged spines and sewing the sections.","Good evening."],
+ "single":["I am a printer.","I like reading proofs.","Good evening."],
+ "negated":["I am a printer.","I like reading proofs and not setting type by hand.","Good evening."],
+ "duplicate":["I am a printer.","I like reading proofs and correcting the proofs.","Good evening."],
+ "mixed-domain":["I am a printer.","I like reading proofs and repairing damaged spines.","Good evening."],
+ "quote":["I am a bookbinder.","\"I like sewing the sections and repairing damaged spines.\"","Good evening."],
+ "compound":["I am a printer.","I like reading proofs and setting type by hand. Fetch my coat.","Good evening."],
+ "question":["I am a printer.","Do you like reading proofs and setting type by hand?","Good evening."],
+ "absent-slot":["Good evening.","I like reading proofs and setting type by hand.","Good evening."],
+ "pivot":["I am a printer.","Good evening.","I like reading proofs and setting type by hand."],
+ "uncertainty-first":["I am a printer.","I'm not sure.","I like reading proofs and setting type by hand."],
+ "conditional":["I am a printer.","I would like reading proofs and setting type by hand if I were a printer.","Good evening."],
+ "unqualified":["I am a printer.","reading proofs and setting type by hand.","Good evening."],
+ "repeat":["I am a printer.","I like reading proofs and setting type by hand.","I like reading proofs and setting type by hand."]
+}

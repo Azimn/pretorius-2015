@@ -1,0 +1,8 @@
+{
+  "frozen_cases": 33,
+  "matched_turns_per_arm": 162,
+  "target_repairs_replaced": 21,
+  "unchanged_reply_texts": 140,
+  "other_changed_replies": 1,
+  "zero_model_calls": true
+}

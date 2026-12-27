@@ -1,0 +1,2 @@
+prior {'habit': 3, 'social_obligation': 7, 'notice_phrasing': 10, 'notice_correction_transfer': 5, 'repair': 15}
+candidate {'habit': 3, 'social_obligation': 7, 'notice_phrasing': 10, 'notice_correction_transfer': 5, 'notice_channel': 12, 'repair': 3}

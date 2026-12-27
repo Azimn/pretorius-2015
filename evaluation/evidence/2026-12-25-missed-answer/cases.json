@@ -1,0 +1,23 @@
+{
+ "Eleanor":["I am a printer.","I prefer working at the press.","I was answering your question.","Reading the proofs.","Thank you."],
+ "Nora":["I have taken up painting.","My aunt gave me a paint box.","That was my answer to your question.","I wanted to paint the light on the water.","Good night."],
+ "press":["I work as a printer.","I prefer the press.","I was answering you.","Setting type by hand."],
+ "painting":["I took up painting.","My uncle gave me some brushes.","That was my answer.","My sister recommended it."],
+ "already-understood":["I am a printer.","Reading the proofs.","I was answering your question."],
+ "no-question":["I prefer working at the press.","I was answering your question."],
+ "wrong-origin":["I am a chemist.","I prefer working at the press.","I was answering your question."],
+ "detour":["I am a printer.","I prefer working at the press.","May I sit down?","I was answering your question."],
+ "quote":["I am a printer.","I prefer working at the press.","\"I was answering your question.\""],
+ "negation":["I am a printer.","I prefer working at the press.","I wasn't answering your question."],
+ "hypothetical":["I am a printer.","I prefer working at the press.","If I was answering your question."],
+ "compound":["I am a printer.","I prefer working at the press.","I was answering your question. Where is my coat?"],
+ "question":["I am a printer.","I prefer working at the press.","I was answering your question?"],
+ "third-party":["I am a printer.","I prefer working at the press.","He was answering your question."],
+ "quoted-answer":["I am a printer.","\"I prefer working at the press.\"","I was answering your question."],
+ "question-answer":["I am a printer.","Do you like working at the press?","I was answering your question."],
+ "duplicate":["I am a printer.","I prefer working at the press.","I was answering your question.","I was answering your question."],
+ "answer-detour":["I am a printer.","I prefer working at the press.","I was answering your question.","May I sit down?","Reading the proofs."],
+ "alternate-question":["I am a printer.","May I sit down?","I am a printer.","I prefer working at the press.","I was answering your question."],
+ "negative-answer":["I am a printer.","I do not like the press.","I was answering your question."],
+ "unknown-retry":["I have taken up painting.","My aunt gave me a paint box.","I was answering your question.","It was a gift.","I was answering your question."]
+}

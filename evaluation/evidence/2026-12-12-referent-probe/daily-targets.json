@@ -1,0 +1,182 @@
+[
+  {
+    "probe": "walk",
+    "target_turn": 9,
+    "arms": {
+      "original": {
+        "input": "I might go after lunch instead.",
+        "reply": "Put the difficulty to me plainly.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.01
+        }
+      },
+      "explicit": {
+        "input": "I might take my walk after lunch instead of before breakfast.",
+        "reply": "Put the difficulty to me plainly.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.0
+        }
+      },
+      "contrast": {
+        "input": "I might go to the station after lunch instead.",
+        "reply": "Put the difficulty to me plainly.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.01
+        }
+      }
+    }
+  },
+  {
+    "probe": "cooler-oven",
+    "target_turn": 6,
+    "arms": {
+      "original": {
+        "input": "Would that make sense to you?",
+        "reply": "Put the difficulty to me plainly.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.0
+        }
+      },
+      "explicit": {
+        "input": "Would using a cooler oven help bake the doughy middle of my bread?",
+        "reply": "Put the difficulty to me plainly.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.01
+        }
+      },
+      "contrast": {
+        "input": "Would using a cooler room help me sleep?",
+        "reply": "Put the difficulty to me plainly.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.01
+        }
+      }
+    }
+  },
+  {
+    "probe": "plan-correction",
+    "target_turn": 4,
+    "arms": {
+      "original": {
+        "input": "Actually, I mean that plans help me get started.",
+        "reply": "Which part do you want my opinion on?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.0
+        }
+      },
+      "explicit": {
+        "input": "Actually, I mean that making a plan helps me begin a task, not that I follow the plan.",
+        "reply": "Which part do you want my opinion on?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.01
+        }
+      },
+      "contrast": {
+        "input": "Actually, I mean that taking a rest helps me begin a task, not that I make a plan.",
+        "reply": "Which part do you want my opinion on?",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.01
+        }
+      }
+    }
+  },
+  {
+    "probe": "coin-duration",
+    "target_turn": 9,
+    "arms": {
+      "original": {
+        "input": "It must have been there for months.",
+        "reply": "Put the difficulty to me plainly.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.0
+        }
+      },
+      "explicit": {
+        "input": "The coin I found must have been in my coat pocket for months.",
+        "reply": "Put the difficulty to me plainly.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.01
+        }
+      },
+      "contrast": {
+        "input": "The letter I found must have been in my desk for months.",
+        "reply": "Put the difficulty to me plainly.",
+        "trace": {
+          "calls": 0,
+          "retrieved": [],
+          "rejected": [],
+          "reason": "no admissible authored fit; model disabled",
+          "recorded": null,
+          "route": "repair",
+          "elapsed_ms": 0.0
+        }
+      }
+    }
+  }
+]

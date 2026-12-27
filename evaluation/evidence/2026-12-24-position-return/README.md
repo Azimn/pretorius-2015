@@ -1,0 +1,15 @@
+# Position return-step observation, opt-in Expression donor
+
+December 24, 2026, 9:16 PM Central wake. Parent a6696efce0945c33e05d9374727b0bffa56dd9e7. The actual Doctor asks the visitor to take the same step back after a reported shift; the current reply to either outcome was a generic repair. This increment uses the existing Wilcox topic-bound responder mechanism (evaluation/WILCOX_SOURCE_METHOD.md); the spoken lines are original interpretation, not film quotes or new historical assertions.
+
+78 actual CLI turns per arm, 5 licensed results admitted (4 distinct reports and the first repeated report); 72 unchanged, one subsequent repair wording changes. 556 earlier CLI control turns exactly unchanged excluding timing/mode; one non-CLI list fixture excluded from this replay, still included wherever the existing unit suite exercises it. Baseline 281 unit tests; candidate 283, all pass. No inference. Source runtime and required fixtures reconstructed from pinned F67 archive plus verified differing source blobs and case files. No live/native MINIMUS interaction or independent human voice evaluation.
+
+Example: “It went back when I stepped back.” Before: “Which part do you want my opinion on?” After: “Back to its former position with you. Very interesting. It has followed you in both directions, but the source of the light is still a question.”
+
+The other outcome gets a cautious distinction, not automatic agreement. Controls cover missing invitation, only a disappearance, wrong observer/object, uncertainty, ambiguous fragment, quote, compound, question, detour, repeated result, altered prior pair, changed visitor and separate visit. The next-turn state expires regardless of outcome. The single prior public-pair receipt and participant/count are sufficient here; a native host must use its actual delivered receipt, not inferred generated text.
+
+## MINIMUS handoff
+
+Opt-in mode hybrid-integrated-position-return-offline; pach_position_return.PositionReturnVisit(Individual(), visitor).turn(text). Only the actual adjacent return-step invitation, a source-attributed visitor light report, and an unconfirmed reflection conjecture supply context. Route position_return, stage reported_return, experimental_control position, return_outcome returned/stayed, cause_confirmed false. Do not write the inferred cause to world facts. Native Expression should use the actual public response receipt, speaker and immediately subsequent result; do not force motor-policy action. No production changes.
+
+Reproduce from repository root: sha256sum -c evaluation/evidence/2026-12-24-position-return/cases.sha256; run evaluation/pach_visit.py separately with hybrid-integrated-position-loss-offline and hybrid-integrated-position-return-offline, the cases.json fixture, and new output files; python evaluation/evidence/2026-12-24-position-return/verify.py checks retained paired transcripts and executes older control cases; python -m unittest discover -q. Next: test direct objection to a reflection after a non-return without falsely confirming a cause.

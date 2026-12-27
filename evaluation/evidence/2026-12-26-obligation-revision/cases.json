@@ -1,0 +1,15 @@
+{
+ "tea-reversal":["My cousin invited me to tea, but I feel obliged to go.","I have already promised to attend.","Actually, I have not accepted yet.","Would it be rude to refuse?","I shall refuse the invitation."],
+ "lecture-reversal":["A colleague has invited me to a lecture, but I feel obliged to accept.","I have not accepted yet.","Correction: I had already accepted.","Would it be impolite to decline?","I think I shall decline."],
+ "concert-scoped":["My neighbor asked me to attend a concert, but I feel obliged to go.","I promised to go.","I misspoke. I have not accepted the invitation to a concert.","Would it be rude to refuse?"],
+ "supper-confirm":["A friend invited me to supper, but I feel obliged to accept.","I have accepted already.","Actually, I have already accepted.","Would it be rude to refuse?"],
+ "reception-intent":["My colleague asked me to attend a reception, but I feel obliged to attend.","I promised to go.","I intend to withdraw my acceptance.","Would it be rude to refuse?"],
+ "recital-intent":["My colleague asked me to attend a recital, but I feel obliged to attend.","I have not accepted yet.","I am thinking of accepting.","Would it be rude to refuse?"],
+ "dinner-unknown":["An old acquaintance has invited me to dinner. We have very little in common now, but I feel obliged to accept.","Actually, I haven't promised anything.","Would it be rude to refuse?"],
+ "mismatched":["My friend asked me to attend a lecture, but I feel obliged to accept.","I promised to go.","Actually, I have not accepted the invitation to tea.","Would it be rude to refuse?"],
+ "quoted":["My neighbor asked me to attend a concert, but I feel obliged to go.","I promised to go.","She said, \"Actually, I have not accepted yet.\"","Would it be rude to refuse?"],
+ "conditional":["My cousin invited me to tea, but I feel obliged to go.","I promised to go.","If I have not accepted yet.","Would it be rude to refuse?"],
+ "compound":["My cousin invited me to tea, but I feel obliged to go.","I promised to go.","Actually, I have not accepted yet. What is your favourite colour?","Would it be rude to refuse?"],
+ "closed":["My cousin invited me to tea, but I feel obliged to go.","I promised to go.","I think I shall decline.","Actually, I have not accepted yet."],
+ "unbound":["Actually, I have not accepted yet.","Would it be rude to refuse?"]
+}

@@ -1,0 +1,144 @@
+{
+  "cloud-question": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "How would you paint it?",
+    "But what if I prefer the clouds?"
+  ],
+  "cloud-statement": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "How would you paint it?",
+    "But I prefer painting the clouds."
+  ],
+  "sky-question": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "How would you paint it?",
+    "What if I would rather paint the sky?"
+  ],
+  "light-changes": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "How would you paint it?",
+    "But the light changes too quickly."
+  ],
+  "proof-oversight": [
+    "I am a printer.",
+    "Reading the proofs.",
+    "Do you read proofs yourself?",
+    "But an author can miss his own mistakes."
+  ],
+  "proof-errors": [
+    "I am a printer.",
+    "Reading the proofs.",
+    "Do you read proofs yourself?",
+    "But an author can overlook his own errors."
+  ],
+  "proof-report": [
+    "I am a printer.",
+    "Reading the proofs.",
+    "Do you read proofs yourself?",
+    "I missed a word in my own proof yesterday."
+  ],
+  "press-worn": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "But even inking cannot mend worn type."
+  ],
+  "press-ink": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "But good type cannot make up for uneven inking."
+  ],
+  "ink-reason": [
+    "I am a printer.",
+    "I enjoy the smell of ink.",
+    "Do you like the smell of ink?",
+    "But the smell tells you nothing about the impression."
+  ],
+  "wrong-subject": [
+    "I am a printer.",
+    "Reading the proofs.",
+    "Do you read proofs yourself?",
+    "But I prefer painting the clouds."
+  ],
+  "hypothetical": [
+    "I am a printer.",
+    "Reading the proofs.",
+    "Do you read proofs yourself?",
+    "If I missed a word in my own proof yesterday."
+  ],
+  "quote": [
+    "I am a printer.",
+    "Reading the proofs.",
+    "Do you read proofs yourself?",
+    "\u201cI missed a word in my own proof yesterday.\u201d"
+  ],
+  "negation": [
+    "I am a printer.",
+    "Reading the proofs.",
+    "Do you read proofs yourself?",
+    "I did not miss a word in my own proof yesterday."
+  ],
+  "hearsay": [
+    "I am a printer.",
+    "Reading the proofs.",
+    "Do you read proofs yourself?",
+    "My brother said I missed a word in my own proof yesterday."
+  ],
+  "compound": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "How would you paint it?",
+    "But what if I prefer the clouds? I must leave."
+  ],
+  "unrelated": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "How would you paint it?",
+    "But what if I prefer the theatre?"
+  ],
+  "closure-preserved": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "How would you paint it?",
+    "I do not agree."
+  ],
+  "unrelated-proof": [
+    "I am a printer.",
+    "Reading the proofs.",
+    "Do you read proofs yourself?",
+    "But the paper is expensive."
+  ],
+  "wrong-kind": [
+    "I am a printer.",
+    "I enjoy the smell of ink.",
+    "Do you like the smell of ink?",
+    "But even inking cannot mend worn type."
+  ],
+  "fresh": [
+    "But what if I prefer the clouds?"
+  ],
+  "detour": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "How would you paint it?",
+    "Good evening.",
+    "But what if I prefer the clouds?"
+  ],
+  "repeat": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "How would you paint it?",
+    "But what if I prefer the clouds?",
+    "But what if I prefer the clouds?"
+  ],
+  "no-reciprocal": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "But what if I prefer the clouds?"
+  ]
+}

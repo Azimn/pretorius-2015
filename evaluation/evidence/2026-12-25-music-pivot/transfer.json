@@ -1,0 +1,28 @@
+{
+  "music-after-terminal": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Supposing the shadow looks violet?",
+    "What if the shadow appears violet?",
+    "What do you think of chamber music?",
+    "Why is that?",
+    "Good evening."
+  ],
+  "novel-wrapper": [
+    "Good evening.",
+    "What kind of music do you like?",
+    "Why is that?",
+    "Why?"
+  ],
+  "negative-turn": [
+    "What do you think about chamber music?",
+    "What do you think about gardening?",
+    "Why?"
+  ],
+  "quoted": [
+    "I was told \"Do you like chamber music?\"",
+    "Why?"
+  ]
+}

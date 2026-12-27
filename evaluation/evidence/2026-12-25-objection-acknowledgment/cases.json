@@ -1,0 +1,230 @@
+{
+  "cloud-question-0": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "How would you paint it?",
+    "But what if I prefer the clouds?",
+    "Then I shall begin with the sky."
+  ],
+  "cloud-question-1": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "How would you paint it?",
+    "But what if I prefer the clouds?",
+    "I see what you mean."
+  ],
+  "cloud-question-2": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "How would you paint it?",
+    "But what if I prefer the clouds?",
+    "Fair enough."
+  ],
+  "cloud-question-3": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "How would you paint it?",
+    "But what if I prefer the clouds?",
+    "I still disagree."
+  ],
+  "cloud-question-4": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "How would you paint it?",
+    "But what if I prefer the clouds?",
+    "I shall begin with the water."
+  ],
+  "cloud-question-5": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "How would you paint it?",
+    "But what if I prefer the clouds?",
+    "She said \"Fair enough.\""
+  ],
+  "cloud-question-6": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "How would you paint it?",
+    "But what if I prefer the clouds?",
+    "Fair enough?"
+  ],
+  "cloud-question-7": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "How would you paint it?",
+    "But what if I prefer the clouds?",
+    "Fair enough. Good evening."
+  ],
+  "proof-errors-0": [
+    "I am a printer.",
+    "Reading the proofs.",
+    "Do you read proofs yourself?",
+    "But an author can overlook his own errors.",
+    "I see your point."
+  ],
+  "proof-errors-1": [
+    "I am a printer.",
+    "Reading the proofs.",
+    "Do you read proofs yourself?",
+    "But an author can overlook his own errors.",
+    "That seems reasonable."
+  ],
+  "proof-errors-2": [
+    "I am a printer.",
+    "Reading the proofs.",
+    "Do you read proofs yourself?",
+    "But an author can overlook his own errors.",
+    "That does not convince me."
+  ],
+  "proof-errors-3": [
+    "I am a printer.",
+    "Reading the proofs.",
+    "Do you read proofs yourself?",
+    "But an author can overlook his own errors.",
+    "I see."
+  ],
+  "proof-errors-4": [
+    "I am a printer.",
+    "Reading the proofs.",
+    "Do you read proofs yourself?",
+    "But an author can overlook his own errors.",
+    "I do not see your point."
+  ],
+  "proof-errors-5": [
+    "I am a printer.",
+    "Reading the proofs.",
+    "Do you read proofs yourself?",
+    "But an author can overlook his own errors.",
+    "My brother agrees."
+  ],
+  "proof-errors-6": [
+    "I am a printer.",
+    "Reading the proofs.",
+    "Do you read proofs yourself?",
+    "But an author can overlook his own errors.",
+    "I shall begin with the sky."
+  ],
+  "ink-reason-0": [
+    "I am a printer.",
+    "I enjoy the smell of ink.",
+    "Do you like the smell of ink?",
+    "But the smell tells you nothing about the impression.",
+    "Quite right."
+  ],
+  "ink-reason-1": [
+    "I am a printer.",
+    "I enjoy the smell of ink.",
+    "Do you like the smell of ink?",
+    "But the smell tells you nothing about the impression.",
+    "I understand."
+  ],
+  "ink-reason-2": [
+    "I am a printer.",
+    "I enjoy the smell of ink.",
+    "Do you like the smell of ink?",
+    "But the smell tells you nothing about the impression.",
+    "I cannot agree with that."
+  ],
+  "ink-reason-3": [
+    "I am a printer.",
+    "I enjoy the smell of ink.",
+    "Do you like the smell of ink?",
+    "But the smell tells you nothing about the impression.",
+    "That is not right."
+  ],
+  "press-worn-0": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "But even inking cannot mend worn type.",
+    "I see what you mean."
+  ],
+  "press-worn-1": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "But even inking cannot mend worn type.",
+    "Fair enough."
+  ],
+  "press-worn-2": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "But even inking cannot mend worn type.",
+    "Quite right."
+  ],
+  "press-worn-3": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "But even inking cannot mend worn type.",
+    "I shall try it tomorrow."
+  ],
+  "proof-report-0": [
+    "I am a printer.",
+    "Reading the proofs.",
+    "Do you read proofs yourself?",
+    "I missed a word in my own proof yesterday.",
+    "I see your point."
+  ],
+  "proof-report-1": [
+    "I am a printer.",
+    "Reading the proofs.",
+    "Do you read proofs yourself?",
+    "I missed a word in my own proof yesterday.",
+    "Quite right."
+  ],
+  "proof-report-2": [
+    "I am a printer.",
+    "Reading the proofs.",
+    "Do you read proofs yourself?",
+    "I missed a word in my own proof yesterday.",
+    "I did not miss any words."
+  ],
+  "light-changes-0": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "How would you paint it?",
+    "But the light changes too quickly.",
+    "I see your point."
+  ],
+  "light-changes-1": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "How would you paint it?",
+    "But the light changes too quickly.",
+    "I still disagree."
+  ],
+  "detour": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "How would you paint it?",
+    "But what if I prefer the clouds?",
+    "Good evening.",
+    "Fair enough."
+  ],
+  "repeat": [
+    "I am a printer.",
+    "Reading the proofs.",
+    "Do you read proofs yourself?",
+    "But an author can overlook his own errors.",
+    "I see your point.",
+    "I see your point."
+  ],
+  "fresh": [
+    "Fair enough."
+  ],
+  "unanswered": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "How would you paint it?",
+    "But what if I prefer the theatre?",
+    "Fair enough."
+  ],
+  "reciprocal-only": [
+    "I am a printer.",
+    "Reading the proofs.",
+    "Do you read proofs yourself?",
+    "I see your point."
+  ]
+}

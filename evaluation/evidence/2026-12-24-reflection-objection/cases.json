@@ -1,0 +1,118 @@
+{
+  "positive-0": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection."
+  ],
+  "positive-1": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "That doesn't sound like a reflection to me."
+  ],
+  "positive-2": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then I was wrong about the reflection."
+  ],
+  "positive-3": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Does that rule out a reflection?"
+  ],
+  "return-objection": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It went back when I stepped back.",
+    "Then it cannot have been a reflection."
+  ],
+  "fresh": [
+    "Then it cannot have been a reflection."
+  ],
+  "quote": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Edith said \"Then it cannot have been a reflection.\""
+  ],
+  "compound": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection, and I heard a knock."
+  ],
+  "uncertain": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "I wonder whether it was a reflection."
+  ],
+  "detour": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Do you like music?",
+    "Then it cannot have been a reflection."
+  ],
+  "repeat": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a reflection.",
+    "Then it cannot have been a reflection."
+  ],
+  "other-cause": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it cannot have been a candle."
+  ],
+  "positive-claim": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then it must have been a reflection."
+  ],
+  "wrong-object": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It moved when I did.",
+    "It stayed where it was when I stepped back.",
+    "Then the mirror cannot have been a reflection."
+  ],
+  "loss-only": [
+    "I saw a white light in the window, Doctor.",
+    "Perhaps it was a reflection, Doctor.",
+    "What if I changed where I stood, Doctor?",
+    "It vanished when I stepped sideways.",
+    "Then it cannot have been a reflection."
+  ]
+}

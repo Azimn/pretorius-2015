@@ -1,0 +1,96 @@
+{
+  "sent-word-ack": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host received my note.",
+    "Am I still expected to attend?"
+  ],
+  "written-consent": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I wrote to my host explaining that I cannot attend.",
+    "My host says I need not come.",
+    "Am I still expected to attend?"
+  ],
+  "cancel-no-notice": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I have cancelled my engagement.",
+    "My host has not yet replied.",
+    "Am I still expected to attend?"
+  ],
+  "sent-letter-object": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent my host a note saying I cannot attend.",
+    "My host insists that I come.",
+    "Am I still expected to attend?"
+  ],
+  "received-not-consent": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I withdrew my acceptance.",
+    "My host received my note.",
+    "My host says I need not come.",
+    "Am I still expected to attend?"
+  ],
+  "sent-without-proof": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "Has my host received it?"
+  ],
+  "reported-no-notice": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I have cancelled my engagement.",
+    "Have I told my host?"
+  ],
+  "unaccepted": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I haven't promised anything.",
+    "I sent word that I must cancel."
+  ],
+  "conditional": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "If I sent word that I must cancel."
+  ],
+  "negated": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I have not sent word that I must cancel."
+  ],
+  "foreign": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "She sent word that she must cancel."
+  ],
+  "quoted": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "He said, \"I sent word that I must cancel.\""
+  ],
+  "compound": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel. What is your favourite colour?"
+  ],
+  "bare-status": [
+    "My host received my note.",
+    "Am I still expected to attend?"
+  ],
+  "pivot": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "What is your favourite colour?",
+    "My host says I need not come."
+  ],
+  "intend": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I shall send word that I must cancel."
+  ]
+}

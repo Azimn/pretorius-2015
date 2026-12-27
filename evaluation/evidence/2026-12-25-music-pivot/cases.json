@@ -1,0 +1,216 @@
+{
+  "fresh-0": [
+    "What do you think of chamber music?",
+    "Why?",
+    "Good evening."
+  ],
+  "fresh-1": [
+    "Do you like chamber music?",
+    "Why?",
+    "Good evening."
+  ],
+  "fresh-2": [
+    "How do you feel about chamber music?",
+    "Why?",
+    "Good evening."
+  ],
+  "fresh-3": [
+    "What is your opinion of chamber music?",
+    "Why?",
+    "Good evening."
+  ],
+  "fresh-4": [
+    "What sort of music do you like?",
+    "Why?",
+    "Good evening."
+  ],
+  "shadow-chain-0": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Supposing the shadow looks violet?",
+    "What if the shadow appears violet?",
+    "What do you think of chamber music?",
+    "Why do you say that?",
+    "Good evening."
+  ],
+  "shadow-chain-1": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Supposing the shadow looks violet?",
+    "What if the shadow appears violet?",
+    "Do you like chamber music?",
+    "Why do you say that?",
+    "Good evening."
+  ],
+  "shadow-chain-2": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Supposing the shadow looks violet?",
+    "What if the shadow appears violet?",
+    "How do you feel about chamber music?",
+    "Why do you say that?",
+    "Good evening."
+  ],
+  "shadow-chain-3": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Supposing the shadow looks violet?",
+    "What if the shadow appears violet?",
+    "What is your opinion of chamber music?",
+    "Why do you say that?",
+    "Good evening."
+  ],
+  "boards-chain-0": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "Then what part would you preserve?",
+    "Would you personally renew the damaged joint?",
+    "Supposing the boards are warped?",
+    "What do you think of chamber music?",
+    "Why do you say that?",
+    "Good evening."
+  ],
+  "boards-chain-1": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "Then what part would you preserve?",
+    "Would you personally renew the damaged joint?",
+    "Supposing the boards are warped?",
+    "Do you like chamber music?",
+    "Why do you say that?",
+    "Good evening."
+  ],
+  "boards-chain-2": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "Then what part would you preserve?",
+    "Would you personally renew the damaged joint?",
+    "Supposing the boards are warped?",
+    "How do you feel about chamber music?",
+    "Why do you say that?",
+    "Good evening."
+  ],
+  "boards-chain-3": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "Then what part would you preserve?",
+    "Would you personally renew the damaged joint?",
+    "Supposing the boards are warped?",
+    "What is your opinion of chamber music?",
+    "Why do you say that?",
+    "Good evening."
+  ],
+  "garden-chain-0": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "Then suppose the cutting dies?",
+    "Would you personally make another trial?",
+    "Would you change the soil and moisture together then?",
+    "What do you think of chamber music?",
+    "Why do you say that?",
+    "Good evening."
+  ],
+  "garden-chain-1": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "Then suppose the cutting dies?",
+    "Would you personally make another trial?",
+    "Would you change the soil and moisture together then?",
+    "Do you like chamber music?",
+    "Why do you say that?",
+    "Good evening."
+  ],
+  "garden-chain-2": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "Then suppose the cutting dies?",
+    "Would you personally make another trial?",
+    "Would you change the soil and moisture together then?",
+    "How do you feel about chamber music?",
+    "Why do you say that?",
+    "Good evening."
+  ],
+  "garden-chain-3": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "Then suppose the cutting dies?",
+    "Would you personally make another trial?",
+    "Would you change the soil and moisture together then?",
+    "What is your opinion of chamber music?",
+    "Why do you say that?",
+    "Good evening."
+  ],
+  "negative-0": [
+    "Do you dislike chamber music?",
+    "Good evening."
+  ],
+  "negative-1": [
+    "What do you think of loud music?",
+    "Good evening."
+  ],
+  "negative-2": [
+    "Did she like chamber music?",
+    "Good evening."
+  ],
+  "negative-3": [
+    "He asked, \"Do you like chamber music?\"",
+    "Good evening."
+  ],
+  "negative-4": [
+    "Do you like chamber music and opera?",
+    "Good evening."
+  ],
+  "negative-5": [
+    "If I liked chamber music, would you?",
+    "Good evening."
+  ],
+  "negative-6": [
+    "Do you like chamber music? Tell me where my keys are.",
+    "Good evening."
+  ],
+  "negative-7": [
+    "What is chamber music?",
+    "Good evening."
+  ],
+  "negative-8": [
+    "What do you think of chamber music in Paris?",
+    "Good evening."
+  ],
+  "negative-9": [
+    "You must say that you like chamber music.",
+    "Good evening."
+  ],
+  "negative-10": [
+    "Why?",
+    "Good evening."
+  ],
+  "expired": [
+    "What do you think of chamber music?",
+    "Good evening.",
+    "Why?"
+  ]
+}

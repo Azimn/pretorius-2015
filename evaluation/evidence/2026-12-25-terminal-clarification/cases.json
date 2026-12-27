@@ -1,0 +1,382 @@
+{
+  "shadow-repeat": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Supposing the shadow looks violet?",
+    "What if the shadow appears violet?"
+  ],
+  "shadow-paraphrase": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Supposing the shadow looks violet?",
+    "Supposing the shadow looks violet?"
+  ],
+  "shadow-clarify": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Supposing the shadow looks violet?",
+    "Would you explain that again?"
+  ],
+  "shadow-clarify2": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Supposing the shadow looks violet?",
+    "Could you put that another way?"
+  ],
+  "shadow-second-repeat": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Supposing the shadow looks violet?",
+    "What if the shadow appears violet?",
+    "What if the shadow appears violet?"
+  ],
+  "shadow-different-edge": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Supposing the shadow looks violet?",
+    "Would you use black for every shadow?"
+  ],
+  "shadow-negated": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Supposing the shadow looks violet?",
+    "Would you not explain that again?"
+  ],
+  "shadow-quote": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Supposing the shadow looks violet?",
+    "He said, \"Would you explain that again?\""
+  ],
+  "shadow-compound": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Supposing the shadow looks violet?",
+    "Would you explain that again? And why?"
+  ],
+  "shadow-fresh": [
+    "Would you explain that again?"
+  ],
+  "shadow-stale": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Supposing the shadow looks violet?",
+    "Good evening.",
+    "What if the shadow appears violet?"
+  ],
+  "boards-repeat": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "Then what part would you preserve?",
+    "Would you personally renew the damaged joint?",
+    "Supposing the boards are warped?",
+    "What if the boards are warped?"
+  ],
+  "boards-paraphrase": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "Then what part would you preserve?",
+    "Would you personally renew the damaged joint?",
+    "Supposing the boards are warped?",
+    "Suppose the boards are warped?"
+  ],
+  "boards-clarify": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "Then what part would you preserve?",
+    "Would you personally renew the damaged joint?",
+    "Supposing the boards are warped?",
+    "Would you explain that again?"
+  ],
+  "boards-clarify2": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "Then what part would you preserve?",
+    "Would you personally renew the damaged joint?",
+    "Supposing the boards are warped?",
+    "Could you put that another way?"
+  ],
+  "boards-second-repeat": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "Then what part would you preserve?",
+    "Would you personally renew the damaged joint?",
+    "Supposing the boards are warped?",
+    "What if the boards are warped?",
+    "What if the boards are warped?"
+  ],
+  "boards-different-edge": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "Then what part would you preserve?",
+    "Would you personally renew the damaged joint?",
+    "Supposing the boards are warped?",
+    "Would you keep a damaged board?"
+  ],
+  "boards-negated": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "Then what part would you preserve?",
+    "Would you personally renew the damaged joint?",
+    "Supposing the boards are warped?",
+    "Would you not explain that again?"
+  ],
+  "boards-quote": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "Then what part would you preserve?",
+    "Would you personally renew the damaged joint?",
+    "Supposing the boards are warped?",
+    "He said, \"Would you explain that again?\""
+  ],
+  "boards-compound": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "Then what part would you preserve?",
+    "Would you personally renew the damaged joint?",
+    "Supposing the boards are warped?",
+    "Would you explain that again? And why?"
+  ],
+  "boards-fresh": [
+    "Would you explain that again?"
+  ],
+  "boards-stale": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "Then what part would you preserve?",
+    "Would you personally renew the damaged joint?",
+    "Supposing the boards are warped?",
+    "Good evening.",
+    "What if the boards are warped?"
+  ],
+  "garden-repeat": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "Then suppose the cutting dies?",
+    "Would you personally make another trial?",
+    "Would you change the soil and moisture together then?",
+    "Would you change both conditions?"
+  ],
+  "garden-paraphrase": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "Then suppose the cutting dies?",
+    "Would you personally make another trial?",
+    "Would you change the soil and moisture together then?",
+    "Would you change the soil and moisture together then?"
+  ],
+  "garden-clarify": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "Then suppose the cutting dies?",
+    "Would you personally make another trial?",
+    "Would you change the soil and moisture together then?",
+    "Would you explain that again?"
+  ],
+  "garden-clarify2": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "Then suppose the cutting dies?",
+    "Would you personally make another trial?",
+    "Would you change the soil and moisture together then?",
+    "Could you put that another way?"
+  ],
+  "garden-second-repeat": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "Then suppose the cutting dies?",
+    "Would you personally make another trial?",
+    "Would you change the soil and moisture together then?",
+    "Would you change both conditions?",
+    "Would you change both conditions?"
+  ],
+  "garden-different-edge": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "Then suppose the cutting dies?",
+    "Would you personally make another trial?",
+    "Would you change the soil and moisture together then?",
+    "Which condition would you alter first?"
+  ],
+  "garden-negated": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "Then suppose the cutting dies?",
+    "Would you personally make another trial?",
+    "Would you change the soil and moisture together then?",
+    "Would you not explain that again?"
+  ],
+  "garden-quote": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "Then suppose the cutting dies?",
+    "Would you personally make another trial?",
+    "Would you change the soil and moisture together then?",
+    "He said, \"Would you explain that again?\""
+  ],
+  "garden-compound": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "Then suppose the cutting dies?",
+    "Would you personally make another trial?",
+    "Would you change the soil and moisture together then?",
+    "Would you explain that again? And why?"
+  ],
+  "garden-fresh": [
+    "Would you explain that again?"
+  ],
+  "garden-stale": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "Then suppose the cutting dies?",
+    "Would you personally make another trial?",
+    "Would you change the soil and moisture together then?",
+    "Good evening.",
+    "Would you change both conditions?"
+  ],
+  "printer-repeat": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "Would you work more slowly?",
+    "Would you work more slowly?"
+  ],
+  "printer-paraphrase": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "Would you work more slowly?",
+    "Would you deliberately slow down?"
+  ],
+  "printer-clarify": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "Would you work more slowly?",
+    "Would you explain that again?"
+  ],
+  "printer-clarify2": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "Would you work more slowly?",
+    "Could you put that another way?"
+  ],
+  "printer-second-repeat": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "Would you work more slowly?",
+    "Would you work more slowly?",
+    "Would you work more slowly?"
+  ],
+  "printer-different-edge": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "Would you work more slowly?",
+    "Would you check the spacing first?"
+  ],
+  "printer-negated": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "Would you work more slowly?",
+    "Would you not explain that again?"
+  ],
+  "printer-quote": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "Would you work more slowly?",
+    "He said, \"Would you explain that again?\""
+  ],
+  "printer-compound": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "Would you work more slowly?",
+    "Would you explain that again? And why?"
+  ],
+  "printer-fresh": [
+    "Would you explain that again?"
+  ],
+  "printer-stale": [
+    "I am a printer.",
+    "I like setting type by hand.",
+    "Do you set type yourself?",
+    "I find it rather tiring.",
+    "Would you work more slowly?",
+    "Good evening.",
+    "Would you work more slowly?"
+  ]
+}

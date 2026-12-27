@@ -1,0 +1,40 @@
+evaluation/evidence/2026-12-06-film-opinions/probes.json 41 identical
+evaluation/evidence/2026-12-06-pach-observations/probes.json 32 identical
+evaluation/evidence/2026-12-07-evidence-return/probes.json 66 identical
+evaluation/evidence/2026-12-08-sensory-inquiry/probes.json 40 identical
+evaluation/evidence/2026-12-09-sensory-followthrough/probes.json 53 identical
+evaluation/evidence/2026-12-10-acoustic-correction/cases.json 63 identical
+evaluation/evidence/2026-12-11-donor-replay/cases.json 40 identical
+Non-CLI format, excluded: evaluation/evidence/2026-12-12-referent-probe/probes.json
+evaluation/evidence/2026-12-14-ordinary-proposal/probes.json 41 identical
+evaluation/evidence/2026-12-15-vocative-transfer/cases.json 27 identical
+evaluation/evidence/2026-12-16-knock-report/cases.json 24 identical
+evaluation/evidence/2026-12-16-movement-ellipsis/cases.json 55 identical
+evaluation/evidence/2026-12-24-position-loss/cases.json 74 identical
+evaluation/evidence/2026-12-24-position-return/cases.json 78 identical
+evaluation/evidence/2026-12-24-reflection-objection/cases.json 86 identical
+evaluation/evidence/2026-12-25-reflection-retrial/cases.json 100 identical
+Historical CLI controls identical: 820
+New paired actual CLI: 183 identical: 161
+('same', 8, 'Which part do you want my opinion on?', 'As before, then. Now the return step is the interesting one.', 'reflection_retrial_result')
+('same', 9, 'What is it you want to find out?', 'The same peculiarity, twice. That is worth considerably more than the first report. I still should not like to give the light a name.', 'reflection_retrial_result')
+('different', 8, 'Which part do you want my opinion on?', 'As before, then. Now the return step is the interesting one.', 'reflection_retrial_result')
+('different', 9, 'What is it you want to find out?', 'Ah! This time it followed you back. We have two quite different accounts of the return, then. A very inconvenient habit for a phenomenon.', 'reflection_retrial_result')
+('forward-variant', 8, 'Which part do you want my opinion on?', 'As before, then. Now the return step is the interesting one.', 'reflection_retrial_result')
+('forward-variant', 9, 'What is it you want to find out?', 'The same peculiarity, twice. That is worth considerably more than the first report. I still should not like to give the light a name.', 'reflection_retrial_result')
+('forward-only', 8, 'Which part do you want my opinion on?', 'As before, then. Now the return step is the interesting one.', 'reflection_retrial_result')
+('return-detour', 8, 'Which part do you want my opinion on?', 'As before, then. Now the return step is the interesting one.', 'reflection_retrial_result')
+('return-detour', 10, 'What is it you want to find out?', 'Which part do you want my opinion on?', 'repair')
+('return-quote', 8, 'Which part do you want my opinion on?', 'As before, then. Now the return step is the interesting one.', 'reflection_retrial_result')
+('return-quote', 9, 'What is it you want to find out?', 'Which part do you want my opinion on?', 'repair')
+('return-future', 8, 'Which part do you want my opinion on?', 'As before, then. Now the return step is the interesting one.', 'reflection_retrial_result')
+('return-future', 9, 'What is it you want to find out?', 'Which part do you want my opinion on?', 'repair')
+('return-question', 8, 'Which part do you want my opinion on?', 'As before, then. Now the return step is the interesting one.', 'reflection_retrial_result')
+('return-question', 9, 'What is it you want to find out?', 'Which part do you want my opinion on?', 'repair')
+('return-repeat', 8, 'Which part do you want my opinion on?', 'As before, then. Now the return step is the interesting one.', 'reflection_retrial_result')
+('return-repeat', 9, 'What is it you want to find out?', 'The same peculiarity, twice. That is worth considerably more than the first report. I still should not like to give the light a name.', 'reflection_retrial_result')
+('return-repeat', 10, 'Put the difficulty to me plainly.', 'Which part do you want my opinion on?', 'repair')
+('return-other', 8, 'Which part do you want my opinion on?', 'As before, then. Now the return step is the interesting one.', 'reflection_retrial_result')
+('return-other', 9, 'What is it you want to find out?', 'Which part do you want my opinion on?', 'repair')
+('return-compound', 8, 'Which part do you want my opinion on?', 'As before, then. Now the return step is the interesting one.', 'reflection_retrial_result')
+('return-compound', 9, 'What is it you want to find out?', 'Which part do you want my opinion on?', 'repair')

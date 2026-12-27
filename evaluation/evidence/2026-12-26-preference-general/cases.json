@@ -1,0 +1,60 @@
+{
+  "books": [
+    "What sort of books do you like?",
+    "Why do you say that?",
+    "What sort do you dislike?",
+    "Good evening."
+  ],
+  "art": [
+    "What kind of art do you prefer?",
+    "What sort do you dislike?",
+    "Why?",
+    "What kind of tea do you prefer?",
+    "Why?"
+  ],
+  "season": [
+    "Which season do you prefer?",
+    "Why is that?",
+    "What colour do you like?",
+    "What kind do you dislike?"
+  ],
+  "company": [
+    "What kind of company do you enjoy?",
+    "Why?",
+    "What kind of weather do you like?",
+    "Why do you say that?"
+  ],
+  "clothes": [
+    "What clothes do you prefer?",
+    "What sort do you dislike?"
+  ],
+  "negative_unknown": [
+    "What kind of motorcycles do you like?",
+    "Why?"
+  ],
+  "negative_quote": [
+    "She asked \"What kind of tea do you prefer?\"",
+    "Why?"
+  ],
+  "negative_compound": [
+    "What kind of tea do you prefer? And what about the tower?",
+    "Why?"
+  ],
+  "negative_interruption": [
+    "What kind of tea do you prefer?",
+    "Good evening.",
+    "Why?"
+  ],
+  "negative_mismatch": [
+    "What kind of art do you prefer?",
+    "Why do you like loud music?"
+  ],
+  "negative_named": [
+    "Do you like cats?",
+    "Why?"
+  ],
+  "negative_fresh": [
+    "What sort do you dislike?",
+    "Why?"
+  ]
+}

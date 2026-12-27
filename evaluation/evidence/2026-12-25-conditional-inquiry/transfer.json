@@ -1,0 +1,28 @@
+{
+  "garden-chain": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "Then suppose the cutting dies?",
+    "Would you personally make another trial?",
+    "Would you change the soil and moisture together then?"
+  ],
+  "boards-chain": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "Then what part would you preserve?",
+    "Would you personally renew the damaged joint?",
+    "Supposing the boards are warped?"
+  ],
+  "shadow-chain": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Supposing the shadow looks violet?",
+    "What if the shadow appears violet?"
+  ]
+}

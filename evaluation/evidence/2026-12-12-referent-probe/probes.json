@@ -1,0 +1,6 @@
+[
+ {"id":"walk", "visit":"visit-0","turn":9, "explicit":"I might take my walk after lunch instead of before breakfast.", "contrast":"I might go to the station after lunch instead."},
+ {"id":"cooler-oven", "visit":"visit-1","turn":6, "explicit":"Would using a cooler oven help bake the doughy middle of my bread?", "contrast":"Would using a cooler room help me sleep?"},
+ {"id":"plan-correction", "visit":"visit-3","turn":4, "explicit":"Actually, I mean that making a plan helps me begin a task, not that I follow the plan.", "contrast":"Actually, I mean that taking a rest helps me begin a task, not that I make a plan."},
+ {"id":"coin-duration", "visit":"visit-3","turn":9, "explicit":"The coin I found must have been in my coat pocket for months.", "contrast":"The letter I found must have been in my desk for months."}
+]

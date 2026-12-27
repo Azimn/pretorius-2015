@@ -1,0 +1,256 @@
+{
+  "dora-return": [
+    "I am a printer.",
+    "I enjoy the smell of ink.",
+    "Do you like the smell of ink?",
+    "But the smell tells you nothing about the impression.",
+    "Quite right.",
+    "Good evening.",
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "But good type cannot make up for uneven inking.",
+    "I still disagree.",
+    "I must leave."
+  ],
+  "proof-to-press": [
+    "I am a printer.",
+    "Reading the proofs.",
+    "Do you read proofs yourself?",
+    "But an author can overlook his own errors.",
+    "I see your point.",
+    "Good evening.",
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?"
+  ],
+  "press-to-proof": [
+    "I am a printer.",
+    "I prefer the press.",
+    "Do you know anything about printing?",
+    "But good type cannot make up for uneven inking.",
+    "Fair enough.",
+    "Good evening.",
+    "I am a printer.",
+    "Reading the proofs.",
+    "Do you read proofs yourself?"
+  ],
+  "ink-repeat": [
+    "I am a printer.",
+    "I enjoy the smell of ink.",
+    "Do you like the smell of ink?",
+    "But the smell tells you nothing about the impression.",
+    "Quite right.",
+    "Good evening.",
+    "I am a printer.",
+    "I enjoy the smell of ink.",
+    "Do you like the smell of ink?"
+  ],
+  "painting-return": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "How would you paint it?",
+    "But what if I prefer the clouds?",
+    "I still disagree.",
+    "Good evening.",
+    "I have taken up painting.",
+    "I like painting landscapes."
+  ],
+  "painting-repeat": [
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "How would you paint it?",
+    "But what if I prefer the clouds?",
+    "I still disagree.",
+    "Good evening.",
+    "I have taken up painting.",
+    "I wanted to paint the light on the water.",
+    "How would you paint it?"
+  ],
+  "parting-return": [
+    "I am a printer.",
+    "Reading the proofs.",
+    "Do you read proofs yourself?",
+    "But an author can overlook his own errors.",
+    "I see your point.",
+    "I must leave.",
+    "Good evening.",
+    "I am a printer.",
+    "I prefer the press."
+  ],
+  "alternate-disclosure": [
+    "I am a printer.",
+    "I enjoy the smell of ink.",
+    "Do you like the smell of ink?",
+    "But the smell tells you nothing about the impression.",
+    "Quite right.",
+    "Good evening.",
+    "I work as a typesetter.",
+    "Reading the proofs."
+  ],
+  "fresh": [
+    "Good evening.",
+    "I am a printer.",
+    "I prefer the press."
+  ],
+  "no-closure": [
+    "I am a printer.",
+    "I enjoy the smell of ink.",
+    "Do you like the smell of ink?",
+    "But the smell tells you nothing about the impression.",
+    "Good evening.",
+    "I am a printer.",
+    "I prefer the press."
+  ],
+  "no-greeting": [
+    "I am a printer.",
+    "I enjoy the smell of ink.",
+    "Do you like the smell of ink?",
+    "But the smell tells you nothing about the impression.",
+    "Quite right.",
+    "I am a printer.",
+    "I prefer the press."
+  ],
+  "detour": [
+    "I am a printer.",
+    "I enjoy the smell of ink.",
+    "Do you like the smell of ink?",
+    "But the smell tells you nothing about the impression.",
+    "Quite right.",
+    "Good evening.",
+    "I have received a letter.",
+    "I am a printer.",
+    "I prefer the press."
+  ],
+  "detour-before-greeting": [
+    "I am a printer.",
+    "I enjoy the smell of ink.",
+    "Do you like the smell of ink?",
+    "But the smell tells you nothing about the impression.",
+    "Quite right.",
+    "I have received a letter.",
+    "Good evening.",
+    "I am a printer.",
+    "I prefer the press."
+  ],
+  "other-subject": [
+    "I am a printer.",
+    "I enjoy the smell of ink.",
+    "Do you like the smell of ink?",
+    "But the smell tells you nothing about the impression.",
+    "Quite right.",
+    "Good evening.",
+    "I have taken up painting.",
+    "I wanted to paint the light on the water."
+  ],
+  "different-trade": [
+    "I am a printer.",
+    "I enjoy the smell of ink.",
+    "Do you like the smell of ink?",
+    "But the smell tells you nothing about the impression.",
+    "Quite right.",
+    "Good evening.",
+    "I am a clockmaker.",
+    "I prefer the press."
+  ],
+  "quote": [
+    "I am a printer.",
+    "I enjoy the smell of ink.",
+    "Do you like the smell of ink?",
+    "But the smell tells you nothing about the impression.",
+    "Quite right.",
+    "Good evening.",
+    "She said \"I am a printer.\"",
+    "I prefer the press."
+  ],
+  "negation": [
+    "I am a printer.",
+    "I enjoy the smell of ink.",
+    "Do you like the smell of ink?",
+    "But the smell tells you nothing about the impression.",
+    "Quite right.",
+    "Good evening.",
+    "I am not a printer.",
+    "I prefer the press."
+  ],
+  "question": [
+    "I am a printer.",
+    "I enjoy the smell of ink.",
+    "Do you like the smell of ink?",
+    "But the smell tells you nothing about the impression.",
+    "Quite right.",
+    "Good evening.",
+    "Am I a printer?",
+    "I prefer the press."
+  ],
+  "compound": [
+    "I am a printer.",
+    "I enjoy the smell of ink.",
+    "Do you like the smell of ink?",
+    "But the smell tells you nothing about the impression.",
+    "Quite right.",
+    "Good evening.",
+    "I am a printer. I have received a letter.",
+    "I prefer the press."
+  ],
+  "slot-detour": [
+    "I am a printer.",
+    "I enjoy the smell of ink.",
+    "Do you like the smell of ink?",
+    "But the smell tells you nothing about the impression.",
+    "Quite right.",
+    "Good evening.",
+    "I am a printer.",
+    "I have received a letter.",
+    "I prefer the press."
+  ],
+  "slot-repeat": [
+    "I am a printer.",
+    "I enjoy the smell of ink.",
+    "Do you like the smell of ink?",
+    "But the smell tells you nothing about the impression.",
+    "Quite right.",
+    "Good evening.",
+    "I am a printer.",
+    "I prefer the press.",
+    "I prefer the press."
+  ],
+  "greeting-repeat": [
+    "I am a printer.",
+    "I enjoy the smell of ink.",
+    "Do you like the smell of ink?",
+    "But the smell tells you nothing about the impression.",
+    "Quite right.",
+    "Good evening.",
+    "Good evening.",
+    "I am a printer.",
+    "I prefer the press."
+  ],
+  "fresh-paint": [
+    "Good evening.",
+    "I have taken up painting.",
+    "I wanted to paint the light on the water."
+  ],
+  "privacy": [
+    "I am a printer.",
+    "I enjoy the smell of ink.",
+    "Do you like the smell of ink?",
+    "But the smell tells you nothing about the impression.",
+    "Quite right.",
+    "I would rather not discuss it.",
+    "Good evening.",
+    "I am a printer.",
+    "I prefer the press."
+  ],
+  "unknown-answer": [
+    "I am a printer.",
+    "I enjoy the smell of ink.",
+    "Do you like the smell of ink?",
+    "But the smell tells you nothing about the impression.",
+    "Quite right.",
+    "Good evening.",
+    "I am a printer.",
+    "My employer refuses to buy a new press.",
+    "I prefer the press."
+  ]
+}

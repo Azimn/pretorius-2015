@@ -1,0 +1,16 @@
+{
+  "baseline": "b83b620346e5c1e3e64219e16e2ebc8a0a92f7e6",
+  "paired_turns": 79,
+  "targeted_repair_replacements": 22,
+  "unchanged_replies": 50,
+  "other_repair_wording_changes": 7,
+  "reconsiderations": 5,
+  "model_calls": 0,
+  "historical_unchanged": 1003,
+  "unit_tests": 291,
+  "mutations": 8,
+  "raw_sha256": {
+    "before": "62f5691a452438d543f5df9adde40d6a893a6c4e376e4bf8183157023b65eb0f",
+    "after": "9e1cd1695736ded303e8990cce5bc5b309bbccc9bd4a1a66b37237ac1f568eff"
+  }
+}

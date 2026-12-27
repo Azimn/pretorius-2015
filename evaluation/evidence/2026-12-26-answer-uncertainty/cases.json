@@ -1,0 +1,19 @@
+{
+"printer":["I am a printer.","I'm not sure.","I like reading proofs.","Do you read proofs yourself?"],
+"artist":["I have taken up painting.","I haven't decided yet.","I wanted to paint the light on the water."],
+"binder-work":["I am a bookbinder.","I can't quite say.","I like sewing the sections."],
+"binder-hobby":["I have taken up binding books.","I am not certain.","I like repairing damaged spines."],
+"optician":["I am an optician.","I don't know yet.","I like grinding lenses."],
+"gardener":["I have taken up gardening.","I really don't know.","I wanted to grow plants from cuttings."],
+"repeat":["I am a printer.","I'm not sure.","I still don't know.","I like reading proofs."],
+"decline":["I am an optician.","I would rather not answer.","I like grinding lenses."],
+"decline-after":["I am a printer.","I am not sure.","I would rather not answer.","I like reading proofs."],
+"other-scope":["I am a printer.","I'm not sure about the weather.","I like reading proofs."],
+"quoted":["I am a printer.","\"I'm not sure.\"","I like reading proofs."],
+"compound":["I am a printer.","I'm not sure. Fetch my coat.","I like reading proofs."],
+"no-slot":["Good evening.","I'm not sure.","I like reading proofs."],
+"question":["I am an optician.","Are you sure?","I like grinding lenses."],
+"direct":["I am a printer.","I like reading proofs.","Do you read proofs yourself?"],
+"pivot":["I am a printer.","I'm not sure.","Good evening.","I like reading proofs."],
+"comprehension-first":["I am a printer.","What do you mean?","I'm not sure.","I like reading proofs."]
+}

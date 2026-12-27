@@ -1,0 +1,18 @@
+{
+  "visits": 25,
+  "paired_turns": 57,
+  "outcomes": {
+    "exact": 41,
+    "question_return": 13,
+    "missed_answer_correction": 2,
+    "generic_rotation": 1
+  },
+  "adaptive": {
+    "before_turns": 21,
+    "after_turns": 17,
+    "before_repairs": 11,
+    "after_repairs": 4
+  },
+  "historical": 2234,
+  "tests": 317
+}

@@ -1,0 +1,1 @@
+{"visitor": "boards-stale", "mode": "hybrid-integrated-inquiry-paraphrase-offline", "turn": 8, "input": "What happens if the boards are warped?", "reply": "Which part do you want my opinion on?", "trace": {"calls": 0, "retrieved": [], "rejected": [], "reason": "no admissible authored fit; model disabled", "recorded": null, "route": "repair", "elapsed_ms": 0.01}}

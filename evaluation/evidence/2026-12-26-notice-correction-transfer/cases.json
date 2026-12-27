@@ -1,0 +1,157 @@
+{
+  "failed-arrival": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host received my note.",
+    "It turns out my letter never arrived.",
+    "Has my host received it?"
+  ],
+  "not-received": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host received my note.",
+    "Apparently my host did not receive the letter.",
+    "Has my host received it?"
+  ],
+  "uncertain-arrival": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host received my note.",
+    "I cannot be certain my letter reached my host.",
+    "Has my host received it?"
+  ],
+  "uncertain-ack": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host received my note.",
+    "I doubt that my note ever reached my host.",
+    "Has my host received it?"
+  ],
+  "consent-conflict": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "It turns out my letter never arrived.",
+    "Am I still expected to attend?"
+  ],
+  "objection-conflict": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host insists that I come.",
+    "Apparently my host did not receive the letter.",
+    "Am I still expected to attend?"
+  ],
+  "other-reply-conflict": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "I cannot be certain my letter reached my host.",
+    "Am I still expected to attend?"
+  ],
+  "release-reversal": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "My host now insists that I attend.",
+    "Am I still expected to attend?"
+  ],
+  "release-correction": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host insists that I come.",
+    "My host has agreed to let me withdraw after all.",
+    "Am I still expected to attend?"
+  ],
+  "ack-only": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "My host merely acknowledged my letter.",
+    "Am I still expected to attend?"
+  ],
+  "consent-uncertain": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host says I need not come.",
+    "I am uncertain whether my host has released me.",
+    "Am I still expected to attend?"
+  ],
+  "quote": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host received my note.",
+    "She said, \"It turns out my letter never arrived.\"",
+    "Am I still expected to attend?"
+  ],
+  "hypothetical": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host received my note.",
+    "If it turns out my letter never arrived.",
+    "Am I still expected to attend?"
+  ],
+  "other-letter": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host received my note.",
+    "It turns out my invitation never arrived.",
+    "Am I still expected to attend?"
+  ],
+  "foreign": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host received my note.",
+    "It turns out my sister\u2019s letter never arrived.",
+    "Am I still expected to attend?"
+  ],
+  "mixed": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host received my note.",
+    "It turns out my letter never arrived. Cancel it for me.",
+    "Am I still expected to attend?"
+  ],
+  "past": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host received my note.",
+    "Last year my letter never arrived.",
+    "Am I still expected to attend?"
+  ],
+  "negated": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host received my note.",
+    "It is not true that my letter never arrived.",
+    "Am I still expected to attend?"
+  ],
+  "expired": [
+    "My colleague asked me to attend a reception, but I feel obliged to go.",
+    "I promised to go.",
+    "I sent word that I must cancel.",
+    "My host received my note.",
+    "What is your favourite colour?",
+    "It turns out my letter never arrived."
+  ],
+  "no-frame": [
+    "It turns out my letter never arrived."
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "garden-exact": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What if the cutting dies?"
+  ],
+  "garden-happens": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What happens if the cutting dies?"
+  ],
+  "garden-happen": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What would happen if the cutting dies?"
+  ],
+  "garden-supposing": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "Supposing the cutting dies?"
+  ],
+  "garden-then-suppose": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "Then suppose the cutting dies?"
+  ],
+  "garden-negative": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What happens if not the cutting dies?"
+  ],
+  "garden-compound": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What happens if the cutting dies? And why?"
+  ],
+  "garden-quote": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "He asked, \"What happens if the cutting dies?\""
+  ],
+  "garden-wrong": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What happens if the clock stops?"
+  ],
+  "garden-statement": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "What happens if the cutting dies."
+  ],
+  "garden-fresh": [
+    "What happens if the cutting dies?"
+  ],
+  "garden-stale": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Would you try cuttings from a rose?",
+    "Good evening.",
+    "What happens if the cutting dies?"
+  ],
+  "shadow-exact": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "What if the shadow appears violet?"
+  ],
+  "shadow-happens": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "What happens if the shadow appears violet?"
+  ],
+  "shadow-happen": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "What would happen if the shadow appears violet?"
+  ],
+  "shadow-supposing": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Supposing the shadow appears violet?"
+  ],
+  "shadow-then-suppose": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Then suppose the shadow appears violet?"
+  ],
+  "shadow-negative": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "What happens if not the shadow appears violet?"
+  ],
+  "shadow-compound": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "What happens if the shadow appears violet? And why?"
+  ],
+  "shadow-quote": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "He asked, \"What happens if the shadow appears violet?\""
+  ],
+  "shadow-wrong": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "What happens if the clock stops?"
+  ],
+  "shadow-statement": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "What happens if the shadow appears violet."
+  ],
+  "shadow-fresh": [
+    "What happens if the shadow appears violet?"
+  ],
+  "shadow-stale": [
+    "I have taken up painting.",
+    "I liked the colours in the garden.",
+    "Do you paint flowers yourself?",
+    "Do you think the shadows should be green?",
+    "Good evening.",
+    "What happens if the shadow appears violet?"
+  ],
+  "boards-exact": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "What part would you preserve?",
+    "Would you renew the damaged joint?",
+    "What if the boards are warped?"
+  ],
+  "boards-happens": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "What part would you preserve?",
+    "Would you renew the damaged joint?",
+    "What happens if the boards are warped?"
+  ],
+  "boards-happen": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "What part would you preserve?",
+    "Would you renew the damaged joint?",
+    "What would happen if the boards are warped?"
+  ],
+  "boards-supposing": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "What part would you preserve?",
+    "Would you renew the damaged joint?",
+    "Supposing the boards are warped?"
+  ],
+  "boards-then-suppose": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "What part would you preserve?",
+    "Would you renew the damaged joint?",
+    "Then suppose the boards are warped?"
+  ],
+  "boards-negative": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "What part would you preserve?",
+    "Would you renew the damaged joint?",
+    "What happens if not the boards are warped?"
+  ],
+  "boards-compound": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "What part would you preserve?",
+    "Would you renew the damaged joint?",
+    "What happens if the boards are warped? And why?"
+  ],
+  "boards-quote": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "What part would you preserve?",
+    "Would you renew the damaged joint?",
+    "He asked, \"What happens if the boards are warped?\""
+  ],
+  "boards-wrong": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "What part would you preserve?",
+    "Would you renew the damaged joint?",
+    "What happens if the clock stops?"
+  ],
+  "boards-statement": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "What part would you preserve?",
+    "Would you renew the damaged joint?",
+    "What happens if the boards are warped."
+  ],
+  "boards-fresh": [
+    "What happens if the boards are warped?"
+  ],
+  "boards-stale": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "What if the leather is brittle?",
+    "What part would you preserve?",
+    "Would you renew the damaged joint?",
+    "Good evening.",
+    "What happens if the boards are warped?"
+  ]
+}

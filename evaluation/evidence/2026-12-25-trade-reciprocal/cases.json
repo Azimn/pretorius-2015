@@ -1,0 +1,154 @@
+{
+  "binder": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?"
+  ],
+  "binder-variant": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Does the binding of a book matter to you?"
+  ],
+  "binder-repeat": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you care how a book is bound?",
+    "Do you care how a book is bound?"
+  ],
+  "binder-fresh": [
+    "Do you care how a book is bound?"
+  ],
+  "binder-interrupted": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Good evening.",
+    "Do you care how a book is bound?"
+  ],
+  "binder-wrong": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "Do you use a microscope?"
+  ],
+  "optics": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?"
+  ],
+  "optics-variant": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you ever use a microscope?"
+  ],
+  "optics-repeat": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope?",
+    "Do you use a microscope?"
+  ],
+  "optics-fresh": [
+    "Do you use a microscope?"
+  ],
+  "optics-interrupted": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Good evening.",
+    "Do you use a microscope?"
+  ],
+  "optics-wrong": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Why not raise them from seed?"
+  ],
+  "garden": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?"
+  ],
+  "garden-variant": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not grow them from seed?"
+  ],
+  "garden-repeat": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Why not raise them from seed?",
+    "Why not raise them from seed?"
+  ],
+  "garden-fresh": [
+    "Why not raise them from seed?"
+  ],
+  "garden-interrupted": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Good evening.",
+    "Why not raise them from seed?"
+  ],
+  "garden-wrong": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "Would you replace a fine old cover?"
+  ],
+  "spines": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?"
+  ],
+  "spines-variant": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a good old cover?"
+  ],
+  "spines-repeat": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would you replace a fine old cover?",
+    "Would you replace a fine old cover?"
+  ],
+  "spines-fresh": [
+    "Would you replace a fine old cover?"
+  ],
+  "spines-interrupted": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Good evening.",
+    "Would you replace a fine old cover?"
+  ],
+  "spines-wrong": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Do you care how a book is bound?"
+  ],
+  "quoted": [
+    "I am a bookbinder.",
+    "I enjoy sewing the sections.",
+    "\"Do you care how a book is bound?\""
+  ],
+  "compound": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "Do you use a microscope, and do you read books?"
+  ],
+  "negated": [
+    "I work as an optician.",
+    "I like grinding lenses.",
+    "You do not use a microscope."
+  ],
+  "statement": [
+    "I have taken up gardening.",
+    "I wanted to raise plants from cuttings.",
+    "I raise them from seed."
+  ],
+  "third-party": [
+    "I spend my evenings binding books.",
+    "I like repairing damaged spines.",
+    "Would my sister replace a fine old cover?"
+  ],
+  "missed": [
+    "I am a bookbinder.",
+    "I like old books.",
+    "I was answering your question.",
+    "Sewing the sections.",
+    "Do you care how a book is bound?"
+  ]
+}
