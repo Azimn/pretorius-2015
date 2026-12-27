@@ -1,0 +1,63 @@
+{
+  "baseline": {
+    "turns": 480,
+    "exact": 468,
+    "before": {
+      "opinion500": 96,
+      "opinion_reason": 96,
+      "opinion_challenge": 96,
+      "challenge_evidence": 84,
+      "repair": 90,
+      "habit": 12,
+      "counterexample": 6
+    },
+    "after": {
+      "opinion500": 96,
+      "opinion_reason": 96,
+      "opinion_challenge": 96,
+      "challenge_evidence": 84,
+      "structured_claim": 12,
+      "repair": 78,
+      "habit": 12,
+      "counterexample": 6
+    }
+  },
+  "held-base": {
+    "turns": 30,
+    "exact": 26,
+    "before": {
+      "opinion500": 6,
+      "opinion_reason": 6,
+      "opinion_challenge": 6,
+      "challenge_evidence": 6,
+      "repair": 6
+    },
+    "after": {
+      "opinion500": 6,
+      "opinion_reason": 6,
+      "opinion_challenge": 6,
+      "challenge_evidence": 6,
+      "structured_claim": 4,
+      "repair": 2
+    }
+  },
+  "adaptive-base": {
+    "turns": 36,
+    "exact": 30,
+    "before": {
+      "opinion500": 6,
+      "opinion_reason": 6,
+      "opinion_challenge": 6,
+      "challenge_evidence": 6,
+      "repair": 12
+    },
+    "after": {
+      "opinion500": 9,
+      "opinion_reason": 6,
+      "opinion_challenge": 6,
+      "challenge_evidence": 6,
+      "structured_claim": 3,
+      "repair": 6
+    }
+  }
+}

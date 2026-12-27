@@ -1,0 +1,674 @@
+{
+  "new-0-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The financier personally observed the discovery first."
+  ],
+  "quote-0-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "\"The financier personally observed the discovery first.\""
+  ],
+  "question-0-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The financier personally observed the discovery first?"
+  ],
+  "pivot-0-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "Never mind.",
+    "The financier personally observed the discovery first."
+  ],
+  "without-proof-0-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "The financier personally observed the discovery first."
+  ],
+  "compound-0-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The financier personally observed the discovery first. What about supper?"
+  ],
+  "new-0-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The man paying for it was the first to observe the phenomenon."
+  ],
+  "quote-0-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "\"The man paying for it was the first to observe the phenomenon.\""
+  ],
+  "question-0-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The man paying for it was the first to observe the phenomenon?"
+  ],
+  "pivot-0-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "Never mind.",
+    "The man paying for it was the first to observe the phenomenon."
+  ],
+  "without-proof-0-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "The man paying for it was the first to observe the phenomenon."
+  ],
+  "compound-0-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The man paying for it was the first to observe the phenomenon. What about supper?"
+  ],
+  "negative-0-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The financier personally funded the discovery first."
+  ],
+  "negative-0-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The first to observe the phenomenon was not the sponsor."
+  ],
+  "wrong-topic-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The repeated trial produced a contrary reading."
+  ],
+  "exact-old-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself."
+  ],
+  "new-1-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The repeated trial produced a contrary reading."
+  ],
+  "quote-1-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "\"The repeated trial produced a contrary reading.\""
+  ],
+  "question-1-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The repeated trial produced a contrary reading?"
+  ],
+  "pivot-1-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "Never mind.",
+    "The repeated trial produced a contrary reading."
+  ],
+  "without-proof-1-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "The repeated trial produced a contrary reading."
+  ],
+  "compound-1-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The repeated trial produced a contrary reading. What about supper?"
+  ],
+  "new-1-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second experiment yielded a reverse result."
+  ],
+  "quote-1-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "\"The second experiment yielded a reverse result.\""
+  ],
+  "question-1-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second experiment yielded a reverse result?"
+  ],
+  "pivot-1-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "Never mind.",
+    "The second experiment yielded a reverse result."
+  ],
+  "without-proof-1-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "The second experiment yielded a reverse result."
+  ],
+  "compound-1-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second experiment yielded a reverse result. What about supper?"
+  ],
+  "negative-1-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The repeated trial produced a similar reading."
+  ],
+  "negative-1-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second experiment might yield a reverse result."
+  ],
+  "wrong-topic-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The assistant detected a defect in the apparatus."
+  ],
+  "exact-old-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result."
+  ],
+  "new-2-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The assistant detected a defect in the apparatus."
+  ],
+  "quote-2-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "\"The assistant detected a defect in the apparatus.\""
+  ],
+  "question-2-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The assistant detected a defect in the apparatus?"
+  ],
+  "pivot-2-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "Never mind.",
+    "The assistant detected a defect in the apparatus."
+  ],
+  "without-proof-2-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "The assistant detected a defect in the apparatus."
+  ],
+  "compound-2-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The assistant detected a defect in the apparatus. What about supper?"
+  ],
+  "new-2-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The pupil discovered a fault in the vessel."
+  ],
+  "quote-2-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "\"The pupil discovered a fault in the vessel.\""
+  ],
+  "question-2-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The pupil discovered a fault in the vessel?"
+  ],
+  "pivot-2-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "Never mind.",
+    "The pupil discovered a fault in the vessel."
+  ],
+  "without-proof-2-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "The pupil discovered a fault in the vessel."
+  ],
+  "compound-2-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The pupil discovered a fault in the vessel. What about supper?"
+  ],
+  "negative-2-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The assistant concealed a defect in the apparatus."
+  ],
+  "negative-2-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The pupil discovered a fault in the argument."
+  ],
+  "wrong-topic-2": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "An independent witness recorded identical readings."
+  ],
+  "exact-old-2": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel."
+  ],
+  "new-3-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "An independent witness recorded identical readings."
+  ],
+  "quote-3-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "\"An independent witness recorded identical readings.\""
+  ],
+  "question-3-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "An independent witness recorded identical readings?"
+  ],
+  "pivot-3-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "Never mind.",
+    "An independent witness recorded identical readings."
+  ],
+  "without-proof-3-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "An independent witness recorded identical readings."
+  ],
+  "compound-3-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "An independent witness recorded identical readings. What about supper?"
+  ],
+  "new-3-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "Another observer independently obtained matching figures."
+  ],
+  "quote-3-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "\"Another observer independently obtained matching figures.\""
+  ],
+  "question-3-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "Another observer independently obtained matching figures?"
+  ],
+  "pivot-3-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "Never mind.",
+    "Another observer independently obtained matching figures."
+  ],
+  "without-proof-3-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "Another observer independently obtained matching figures."
+  ],
+  "compound-3-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "Another observer independently obtained matching figures. What about supper?"
+  ],
+  "negative-3-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "An interested witness recorded identical readings."
+  ],
+  "negative-3-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "Another observer obtained different figures."
+  ],
+  "wrong-topic-3": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "He turned down the offer and retained his rooms."
+  ],
+  "exact-old-3": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result."
+  ],
+  "new-4-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He turned down the offer and retained his rooms."
+  ],
+  "quote-4-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "\"He turned down the offer and retained his rooms.\""
+  ],
+  "question-4-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He turned down the offer and retained his rooms?"
+  ],
+  "pivot-4-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "Never mind.",
+    "He turned down the offer and retained his rooms."
+  ],
+  "without-proof-4-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "He turned down the offer and retained his rooms."
+  ],
+  "compound-4-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He turned down the offer and retained his rooms. What about supper?"
+  ],
+  "new-4-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He declined the invitation and remained in his lodgings."
+  ],
+  "quote-4-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "\"He declined the invitation and remained in his lodgings.\""
+  ],
+  "question-4-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He declined the invitation and remained in his lodgings?"
+  ],
+  "pivot-4-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "Never mind.",
+    "He declined the invitation and remained in his lodgings."
+  ],
+  "without-proof-4-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "He declined the invitation and remained in his lodgings."
+  ],
+  "compound-4-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He declined the invitation and remained in his lodgings. What about supper?"
+  ],
+  "negative-4-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He accepted the offer and retained his rooms."
+  ],
+  "negative-4-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He turned down the offer and lost his rooms."
+  ],
+  "wrong-topic-4": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "The apparatus arrived upstairs intact."
+  ],
+  "exact-old-4": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging."
+  ],
+  "new-5-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The apparatus arrived upstairs intact."
+  ],
+  "quote-5-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "\"The apparatus arrived upstairs intact.\""
+  ],
+  "question-5-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The apparatus arrived upstairs intact?"
+  ],
+  "pivot-5-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "Never mind.",
+    "The apparatus arrived upstairs intact."
+  ],
+  "without-proof-5-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "The apparatus arrived upstairs intact."
+  ],
+  "compound-5-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The apparatus arrived upstairs intact. What about supper?"
+  ],
+  "new-5-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The equipment reached the summit without damage."
+  ],
+  "quote-5-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "\"The equipment reached the summit without damage.\""
+  ],
+  "question-5-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The equipment reached the summit without damage?"
+  ],
+  "pivot-5-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "Never mind.",
+    "The equipment reached the summit without damage."
+  ],
+  "without-proof-5-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "The equipment reached the summit without damage."
+  ],
+  "compound-5-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The equipment reached the summit without damage. What about supper?"
+  ],
+  "negative-5-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The apparatus arrived downstairs intact."
+  ],
+  "negative-5-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The equipment reached the summit with damage."
+  ],
+  "wrong-topic-5": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The financier personally observed the discovery first."
+  ],
+  "exact-old-5": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged."
+  ]
+}

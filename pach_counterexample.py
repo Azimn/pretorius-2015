@@ -41,6 +41,9 @@ class CounterexampleVisit(ChallengeEvidenceVisit):
         super().__init__(*args,**kwargs)
         self._counterexample=None
 
+    def _counter_line(self,raw,topic):
+        return counterexample(raw,topic)
+
     def turn(self,text):
         raw=text.strip()
         prior=self._question_binding()
@@ -56,7 +59,7 @@ class CounterexampleVisit(ChallengeEvidenceVisit):
                 and trace.get("calls")==0 and self.history[-1]==(raw,reply)):
             return reply,trace
         topic,kind=pending[1:]
-        line=counterexample(raw,topic)
+        line=self._counter_line(raw,topic)
         if line is None:return reply,trace
         self.history[-1]=(raw,line)
         self._missed_answer=None
