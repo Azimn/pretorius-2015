@@ -1,0 +1,17 @@
+{
+ "notebook_copy":["The needle moved.","My notebook records that the needle moved.","It is a copy of my account.","Does that prove it?","What would you try next?"],
+ "register_conflict":["The bell rang.","The laboratory register states that the bell did not ring.","It records an earlier trial.","Does that prove it?","What would you try next?"],
+ "journal_unknown":["The paper curled.","My journal records that the paper curled.","I do not know who wrote it.","Does that prove it?","What would you try next?"],
+ "condition_difference":["The mirror darkened under a load.","My notebook records that the mirror did not darken without a load.","It records an earlier trial.","Does that prove it?","What would you try next?"],
+ "same_condition":["The clasp held under a load.","The laboratory register states that the clasp held under a load.","It is a copy of my account.","Does that prove it?","What would you try next?"],
+ "different_condition":["The pointer moved.","My journal records that the pointer moved under a load.","It records an earlier trial.","Does that prove it?","What would you try next?"],
+ "source_correction":["The wheel turned.","My notebook records that the wheel turned.","It records an earlier trial.","Actually, it is a copy of my account.","Does that prove it?"],
+ "source_conflict":["The lens cleared.","My notebook records that the lens did not clear.","I do not know who wrote it.","Does that prove it?"],
+ "guard_quote":["The needle moved.","\"My notebook records that the needle moved.\"","It records an earlier trial."],
+ "guard_conditional":["The needle moved.","If my notebook records that the needle moved.","It records an earlier trial."],
+ "guard_other":["The needle moved.","My notebook records that the bell rang.","It records an earlier trial."],
+ "guard_event":["The needle moved.","My notebook records that the needle stopped.","It records an earlier trial."],
+ "guard_negation":["The needle moved.","My notebook does not record that the needle moved.","It records an earlier trial."],
+ "guard_pivot":["The needle moved.","My notebook records that the needle moved.","Good evening.","It records an earlier trial."],
+ "guard_compound":["The needle moved.","My notebook records that the needle moved. Fetch my coat.","It records an earlier trial."]
+}
