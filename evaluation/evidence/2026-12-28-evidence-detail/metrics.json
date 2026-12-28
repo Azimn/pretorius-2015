@@ -1,0 +1,53 @@
+{
+  "matched": {
+    "turns_per_arm": 546,
+    "repairs": [
+      66,
+      36
+    ],
+    "detail": {
+      "reported_result": 12,
+      "reported_document_content": 6,
+      "reported_inspection": 6,
+      "ancillary_detail": 6
+    },
+    "exact": 510,
+    "calls": [
+      0,
+      0
+    ]
+  },
+  "transfer-": {
+    "turns_per_arm": 270,
+    "repairs": [
+      30,
+      12
+    ],
+    "detail": {
+      "reported_result": 5,
+      "reported_inspection": 6,
+      "ancillary_detail": 6,
+      "reported_document_content": 1
+    },
+    "exact": 252,
+    "calls": [
+      0,
+      0
+    ]
+  },
+  "adaptive-": {
+    "turns_per_arm": 60,
+    "repairs": [
+      12,
+      6
+    ],
+    "detail": {
+      "reported_inspection": 6
+    },
+    "exact": 48,
+    "calls": [
+      0,
+      0
+    ]
+  }
+}
