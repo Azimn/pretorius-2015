@@ -1,0 +1,11 @@
+{
+  "matched_turns": 6642,
+  "exact_rows": 6462,
+  "repair_replacements": 120,
+  "repeat_wording": 60,
+  "routes": {
+    "reopened_testimony_verification": 60,
+    "reopened_testimony_threshold": 60
+  },
+  "cli_equal": 6642
+}
