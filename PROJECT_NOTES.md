@@ -130,3 +130,11 @@ A bounded question grammar distinguishes firsthand observation, established evid
 ### 2026-12-28: correction/source precedence (isolated donor)
 
 Opt-in `hybrid-integrated-source-correction-offline` preserves an immediately bound source question when an embedded "what I told you" clause erroneously activates correction uptake. The earlier mode remains the control. A full-turn testimony question, a correction with no reported correction payload or direct request, zero model calls and validated actor/source/assessment receipt are all required. The subsequent evidential threshold remains tied to that receipt; genuine corrections, intervening turns and unbound questions do not inherit it. Evidence under `evaluation/evidence/2026-12-28-source-correction/`. No native/production changes.
+
+### 2026-12-28 08:10 CT: testimony revision donor
+After a delivered assessment, source status or evidence threshold, an explicit
+same-topic correction now replaces only the conversational testimony. Opt-in
+`hybrid-integrated-report-revision-offline`, 108 positive tracks and 396 controls,
+9,378 matched replies, 324 repaired moves, 635 unit tests. See
+`evaluation/evidence/2026-12-28-report-revision/README.md`.
+No native merger, verified facts, durable belief changes, or production mutation.
