@@ -1,0 +1,72 @@
+{
+  "matched_turns": 2514,
+  "exact_rows": 2436,
+  "before": {
+    "opinion500": 180,
+    "opinion_reason": 162,
+    "opinion_challenge": 162,
+    "challenge_evidence": 162,
+    "counterexample": 162,
+    "claim_source": 162,
+    "claim_detail": 162,
+    "detail_judgment": 162,
+    "evidence_detail": 162,
+    "inspection_followup": 162,
+    "conditional_revision": 156,
+    "repair": 450,
+    "unresolved_return": 270
+  },
+  "after": {
+    "opinion500": 180,
+    "opinion_reason": 162,
+    "opinion_challenge": 162,
+    "challenge_evidence": 162,
+    "counterexample": 162,
+    "claim_source": 162,
+    "claim_detail": 162,
+    "detail_judgment": 162,
+    "evidence_detail": 162,
+    "inspection_followup": 162,
+    "conditional_revision": 156,
+    "repair": 390,
+    "unresolved_return": 270,
+    "reopened_reassessment": 60
+  },
+  "new_types": {
+    "conditional_reassessment": 54,
+    "revision_reserved": 6
+  },
+  "changed_other_rows": 18,
+  "adaptive_before": {
+    "opinion500": 6,
+    "opinion_reason": 6,
+    "opinion_challenge": 6,
+    "challenge_evidence": 6,
+    "counterexample": 6,
+    "claim_source": 6,
+    "claim_detail": 6,
+    "detail_judgment": 6,
+    "evidence_detail": 6,
+    "inspection_followup": 6,
+    "conditional_revision": 6,
+    "repair": 18,
+    "unresolved_return": 12
+  },
+  "adaptive_after": {
+    "opinion500": 12,
+    "opinion_reason": 6,
+    "opinion_challenge": 6,
+    "challenge_evidence": 6,
+    "counterexample": 6,
+    "claim_source": 6,
+    "claim_detail": 6,
+    "detail_judgment": 6,
+    "evidence_detail": 6,
+    "inspection_followup": 6,
+    "conditional_revision": 6,
+    "repair": 6,
+    "unresolved_return": 12,
+    "reopened_reassessment": 6
+  },
+  "cli_equal": 2514
+}
