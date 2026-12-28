@@ -41,7 +41,7 @@ class EvidenceThresholdVisit(SourceStatusVisit):
 
     def _threshold_ok(self,status,prior,view):
         if not self._valid_status(prior,view) or not self._valid(status):return False
-        selected=source_reply(status[2][0],view[1][3])
+        selected=self._select_source(status[2][0],view[1][3])
         return status[1]==prior[1]+1 and selected is not None and selected[1]==status[2][1]
 
     def _select_threshold(self, raw, topic, kind):

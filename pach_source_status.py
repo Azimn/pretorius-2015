@@ -39,6 +39,9 @@ class SourceStatusVisit(ReassessRepeatVisit):
                 _ASK.fullmatch(receipt[2][0]) is not None and
                 restatement(source[2], source[3]) == receipt[2][1])
 
+    def _select_source(self, raw, kind):
+        return source_reply(raw, kind)
+
     def turn(self,text):
         raw=text.strip()
         prior=self._question_binding()
@@ -56,7 +59,7 @@ class SourceStatusVisit(ReassessRepeatVisit):
         receipt, view = pending
         if not self._valid_status(receipt,view): return reply,trace
         assessment,(report,(_,closed),topic,kind),ack=view
-        selected=source_reply(raw,kind)
+        selected=self._select_source(raw,kind)
         if selected is None:return reply,trace
         mode,line=selected
         self.history[-1]=(raw,line)

@@ -1,0 +1,1154 @@
+[
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Have you personally examined that?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Have you personally examined that?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Did you observe the claim yourself?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Did you observe the claim yourself?",
+    "reply": "No. You have described the difficulty of the inquiry; I have examined nothing myself.",
+    "route": "source_status"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Is the finding established?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Is the finding established?",
+    "reply": "Certainly not. We have not even established the finding on which a judgment could rest.",
+    "route": "source_status"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Has this been demonstrated?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Has this been demonstrated?",
+    "reply": "Certainly not. We have not even established the finding on which a judgment could rest.",
+    "route": "source_status"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Are you depending on my testimony?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you depending on my testimony?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Is this based on my statement?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Is this based on my statement?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Is it merely my account?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Is it merely my account?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Did the sponsor witness that himself?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Did the sponsor witness that himself?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Did you examine the painting personally?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Did you examine the painting personally?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Is that not actually established?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Is that not actually established?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Does that depend on the sponsor?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Does that depend on the sponsor?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Are you relying on my account and my notes?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you relying on my account and my notes?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Have you personally examined that?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Have you personally examined that?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Did you observe the claim yourself?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Did you observe the claim yourself?",
+    "reply": "No. You have described the difficulty of the inquiry; I have examined nothing myself.",
+    "route": "source_status"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Is the finding established?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Is the finding established?",
+    "reply": "Certainly not. We have not even established the finding on which a judgment could rest.",
+    "route": "source_status"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Has this been demonstrated?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Has this been demonstrated?",
+    "reply": "Certainly not. We have not even established the finding on which a judgment could rest.",
+    "route": "source_status"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Are you depending on my testimony?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you depending on my testimony?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Is this based on my statement?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Is this based on my statement?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Is it merely my account?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Is it merely my account?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Did the sponsor witness that himself?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Did the sponsor witness that himself?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Did you examine the painting personally?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Did you examine the painting personally?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Is that not actually established?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Is that not actually established?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Does that depend on the sponsor?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Does that depend on the sponsor?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Are you relying on my account and my notes?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you relying on my account and my notes?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Have you personally examined that?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Have you personally examined that?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Did you observe the claim yourself?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Did you observe the claim yourself?",
+    "reply": "No. You have described the difficulty of the inquiry; I have examined nothing myself.",
+    "route": "source_status"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Is the finding established?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Is the finding established?",
+    "reply": "Certainly not. We have not even established the finding on which a judgment could rest.",
+    "route": "source_status"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Has this been demonstrated?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Has this been demonstrated?",
+    "reply": "Certainly not. We have not even established the finding on which a judgment could rest.",
+    "route": "source_status"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Are you depending on my testimony?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you depending on my testimony?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Is this based on my statement?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Is this based on my statement?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Is it merely my account?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Is it merely my account?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Did the sponsor witness that himself?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Did the sponsor witness that himself?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Did you examine the painting personally?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Did you examine the painting personally?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Is that not actually established?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Is that not actually established?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Does that depend on the sponsor?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Does that depend on the sponsor?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Are you relying on my account and my notes?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you relying on my account and my notes?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Have you personally examined that?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Have you personally examined that?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Did you observe the claim yourself?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Did you observe the claim yourself?",
+    "reply": "No. You have described the difficulty of the inquiry; I have examined nothing myself.",
+    "route": "source_status"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Is the finding established?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Is the finding established?",
+    "reply": "Certainly not. We have not even established the finding on which a judgment could rest.",
+    "route": "source_status"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Has this been demonstrated?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Has this been demonstrated?",
+    "reply": "Certainly not. We have not even established the finding on which a judgment could rest.",
+    "route": "source_status"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Are you depending on my testimony?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you depending on my testimony?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Is this based on my statement?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Is this based on my statement?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Is it merely my account?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Is it merely my account?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Did the sponsor witness that himself?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Did the sponsor witness that himself?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Did you examine the painting personally?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Did you examine the painting personally?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Is that not actually established?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Is that not actually established?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Does that depend on the sponsor?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Does that depend on the sponsor?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Are you relying on my account and my notes?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you relying on my account and my notes?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Have you personally examined that?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Have you personally examined that?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Did you observe the claim yourself?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Did you observe the claim yourself?",
+    "reply": "No. You have described the difficulty of the inquiry; I have examined nothing myself.",
+    "route": "source_status"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Is the finding established?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Is the finding established?",
+    "reply": "Certainly not. We have not even established the finding on which a judgment could rest.",
+    "route": "source_status"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Has this been demonstrated?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Has this been demonstrated?",
+    "reply": "Certainly not. We have not even established the finding on which a judgment could rest.",
+    "route": "source_status"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Are you depending on my testimony?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you depending on my testimony?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Is this based on my statement?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Is this based on my statement?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Is it merely my account?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Is it merely my account?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Did the sponsor witness that himself?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Did the sponsor witness that himself?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Did you examine the painting personally?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Did you examine the painting personally?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Is that not actually established?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Is that not actually established?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Does that depend on the sponsor?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Does that depend on the sponsor?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Are you relying on my account and my notes?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you relying on my account and my notes?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Have you personally examined that?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Have you personally examined that?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Did you observe the claim yourself?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Did you observe the claim yourself?",
+    "reply": "No. You have described the difficulty of the inquiry; I have examined nothing myself.",
+    "route": "source_status"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Is the finding established?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Is the finding established?",
+    "reply": "Certainly not. We have not even established the finding on which a judgment could rest.",
+    "route": "source_status"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Has this been demonstrated?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Has this been demonstrated?",
+    "reply": "Certainly not. We have not even established the finding on which a judgment could rest.",
+    "route": "source_status"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Are you depending on my testimony?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you depending on my testimony?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Is this based on my statement?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Is this based on my statement?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Is it merely my account?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "SourceIntentVisit",
+    "input": "Is it merely my account?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Did the sponsor witness that himself?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Did the sponsor witness that himself?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Did you examine the painting personally?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Did you examine the painting personally?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Is that not actually established?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Is that not actually established?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Does that depend on the sponsor?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Does that depend on the sponsor?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Are you relying on my account and my notes?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "negative",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you relying on my account and my notes?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  }
+]
