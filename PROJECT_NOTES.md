@@ -103,3 +103,5 @@ Added an opt-in offline repertory with twenty chapters of twenty-five distinct p
 - 2026-12-28: [Evidence-request uptake](evaluation/evidence/2026-12-28-judgment-uptake/README.md). 60 recovered matched repairs, 585 tests and 12,040 exact historical traces; opt-in donor only.
 
 - 2026-12-28: [Further-evidence detail](evaluation/evidence/2026-12-28-evidence-detail/README.md). 30 matched generic repairs replaced, 18 transfer repairs recovered, six inspection replies improved in adaptive visits; 589 tests passed. Subsequent reported findings still missed. Opt-in only.
+
+- 2026-12-28: [Inspection follow-through](evaluation/evidence/2026-12-28-inspection-followup/README.md). 30 matched repairs replaced, 13 transfer repairs recovered, six adaptive findings handled; 593 tests and 14,351 earlier traces unchanged. Conditional opinion revision remains missing. Opt-in only.

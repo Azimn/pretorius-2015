@@ -1,0 +1,56 @@
+{
+  "matched": {
+    "turns_per_arm": 732,
+    "repairs": [
+      78,
+      48
+    ],
+    "finding": {
+      "reported_finding": 12,
+      "reported_document_finding": 5,
+      "reported_counterfinding": 6,
+      "unresolved_inspection": 6,
+      "incomplete_document": 1
+    },
+    "exact": 696,
+    "calls": [
+      0,
+      0
+    ]
+  },
+  "transfer-": {
+    "turns_per_arm": 300,
+    "repairs": [
+      30,
+      17
+    ],
+    "finding": {
+      "reported_finding": 5,
+      "reported_counterfinding": 5,
+      "unresolved_inspection": 2,
+      "reported_document_finding": 1
+    },
+    "exact": 287,
+    "calls": [
+      0,
+      0
+    ]
+  },
+  "adaptive-": {
+    "turns_per_arm": 66,
+    "repairs": [
+      12,
+      6
+    ],
+    "finding": {
+      "reported_finding": 2,
+      "reported_counterfinding": 2,
+      "unresolved_inspection": 2
+    },
+    "exact": 54,
+    "calls": [
+      0,
+      0
+    ]
+  }
+}
