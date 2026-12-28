@@ -114,3 +114,5 @@ Opt-in conditional revision connects inspection responses to evidence-dependent 
 - 2026-12-28: Reopened reassessment candidate, 60 generic repairs replaced, 606 tests, 18,353 historical controls unchanged. See evaluation/evidence/2026-12-28-reopened-reassessment/README.md.
 
 - 2026-12-28: Reopened acknowledgment candidate, 162 generic repairs replaced, 610 tests, 20,867 historical controls unchanged. See evaluation/evidence/2026-12-28-reopened-ack/README.md.
+
+- 2026-12-28: Reassessment restatement candidate, 144 generic repairs replaced, 614 tests, 24,275/24,311 historical turns unchanged and 36 intended repeat repairs. See evaluation/evidence/2026-12-28-reassess-repeat/README.md.
