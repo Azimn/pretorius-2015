@@ -116,3 +116,5 @@ Opt-in conditional revision connects inspection responses to evidence-dependent 
 - 2026-12-28: Reopened acknowledgment candidate, 162 generic repairs replaced, 610 tests, 20,867 historical controls unchanged. See evaluation/evidence/2026-12-28-reopened-ack/README.md.
 
 - 2026-12-28: Reassessment restatement candidate, 144 generic repairs replaced, 614 tests, 24,275/24,311 historical turns unchanged and 36 intended repeat repairs. See evaluation/evidence/2026-12-28-reassess-repeat/README.md.
+
+- 2026-12-28: Source custody after provisional opinion, opt-in `hybrid-integrated-source-status-offline`, 216 generic repairs replaced, 618 tests, all 30,257 historical rows unchanged. See [evidence and MINIMUS interface](evaluation/evidence/2026-12-28-source-status/README.md).
