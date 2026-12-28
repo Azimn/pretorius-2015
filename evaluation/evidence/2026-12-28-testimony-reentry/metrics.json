@@ -1,0 +1,9 @@
+{
+  "matched_turns": 6570,
+  "exact_rows": 6480,
+  "targeted": 60,
+  "positive": 30,
+  "repeat_first": 30,
+  "repeat_wording": 30,
+  "cli_equal": 6570
+}
