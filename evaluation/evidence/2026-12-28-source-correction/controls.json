@@ -1,0 +1,260 @@
+{
+  "turns": 63155,
+  "changed": [
+    [
+      "2026-12-28-source-intent/cases.json",
+      "0-report-testimony-2",
+      "Are you relying on what I told you?",
+      "Quite right. I misunderstood you.",
+      "Precisely. I am considering your account provisionally. The thing itself has yet to be examined."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "0-report-testimony-2",
+      "What would count as proof?",
+      "Which part do you want my opinion on?",
+      "The observer's dated notes must connect the movement of the needle to its interpretation. The date of the payment is immaterial."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "0-counter-testimony-2",
+      "Are you relying on what I told you?",
+      "Quite right. I misunderstood you.",
+      "Precisely. I am considering your account provisionally. The thing itself has yet to be examined."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "0-counter-testimony-2",
+      "What would count as proof?",
+      "Which part do you want my opinion on?",
+      "The observer's dated notes must connect the movement of the needle to its interpretation. The date of the payment is immaterial."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "0-unknown-testimony-2",
+      "Are you relying on what I told you?",
+      "Quite right. I misunderstood you.",
+      "Your account describes an inconclusive inquiry, not what the result would have been."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "0-unknown-testimony-2",
+      "What would count as proof?",
+      "Which part do you want my opinion on?",
+      "First recover the observer's meaning from his dated notes; only then can we ask whether he discovered anything."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "1-report-testimony-2",
+      "Are you relying on what I told you?",
+      "Quite right. I misunderstood you.",
+      "Precisely. I am considering your account provisionally. The thing itself has yet to be examined."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "1-report-testimony-2",
+      "What would count as proof?",
+      "Which part do you want my opinion on?",
+      "I should want records of trials in which the apparatus was free to register an unwelcome result, and no hand could alter the record."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "1-counter-testimony-2",
+      "Are you relying on what I told you?",
+      "Quite right. I misunderstood you.",
+      "Precisely. I am considering your account provisionally. The thing itself has yet to be examined."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "1-counter-testimony-2",
+      "What would count as proof?",
+      "Which part do you want my opinion on?",
+      "I should want records of trials in which the apparatus was free to register an unwelcome result, and no hand could alter the record."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "1-unknown-testimony-2",
+      "Are you relying on what I told you?",
+      "Quite right. I misunderstood you.",
+      "Your account describes an inconclusive inquiry, not what the result would have been."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "1-unknown-testimony-2",
+      "What would count as proof?",
+      "Which part do you want my opinion on?",
+      "First establish whether the instrument could register either result. Its agreement with the experimenter proves very little by itself."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "2-report-testimony-2",
+      "Are you relying on what I told you?",
+      "Quite right. I misunderstood you.",
+      "Precisely. I am considering your account provisionally. The thing itself has yet to be examined."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "2-report-testimony-2",
+      "What would count as proof?",
+      "Which part do you want my opinion on?",
+      "Compare dated examinations of the vessel before and after use, and distinguish its condition from the conduct of the apprentice."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "2-counter-testimony-2",
+      "Are you relying on what I told you?",
+      "Quite right. I misunderstood you.",
+      "Precisely. I am considering your account provisionally. The thing itself has yet to be examined."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "2-counter-testimony-2",
+      "What would count as proof?",
+      "Which part do you want my opinion on?",
+      "Compare dated examinations of the vessel before and after use, and distinguish its condition from the conduct of the apprentice."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "2-unknown-testimony-2",
+      "Are you relying on what I told you?",
+      "Quite right. I misunderstood you.",
+      "Your account describes an inconclusive inquiry, not what the result would have been."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "2-unknown-testimony-2",
+      "What would count as proof?",
+      "Which part do you want my opinion on?",
+      "The vessel's condition before use must be established first. An accusation is an exceedingly poor substitute for that examination."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "3-report-testimony-2",
+      "Are you relying on what I told you?",
+      "Quite right. I misunderstood you.",
+      "Precisely. I am considering your account provisionally. The thing itself has yet to be examined."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "3-report-testimony-2",
+      "What would count as proof?",
+      "Which part do you want my opinion on?",
+      "Show me independently calibrated instruments and records made without reference to one another. Then the agreement may be worth something."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "3-counter-testimony-2",
+      "Are you relying on what I told you?",
+      "Quite right. I misunderstood you.",
+      "Precisely. I am considering your account provisionally. The thing itself has yet to be examined."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "3-counter-testimony-2",
+      "What would count as proof?",
+      "Which part do you want my opinion on?",
+      "Show me independently calibrated instruments and records made without reference to one another. Then the agreement may be worth something."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "3-unknown-testimony-2",
+      "Are you relying on what I told you?",
+      "Quite right. I misunderstood you.",
+      "Your account describes an inconclusive inquiry, not what the result would have been."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "3-unknown-testimony-2",
+      "What would count as proof?",
+      "Which part do you want my opinion on?",
+      "First ascertain how each instrument was calibrated and whether the observers could consult one another. Two signatures will not suffice."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "4-report-testimony-2",
+      "Are you relying on what I told you?",
+      "Quite right. I misunderstood you.",
+      "Precisely. I am considering your account provisionally. The thing itself has yet to be examined."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "4-report-testimony-2",
+      "What would count as proof?",
+      "Which part do you want my opinion on?",
+      "I should want the dates of refusal and lodging, the terms on which the lodging was held, and evidence of the reason for any change."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "4-counter-testimony-2",
+      "Are you relying on what I told you?",
+      "Quite right. I misunderstood you.",
+      "Precisely. I am considering your account provisionally. The thing itself has yet to be examined."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "4-counter-testimony-2",
+      "What would count as proof?",
+      "Which part do you want my opinion on?",
+      "I should want the dates of refusal and lodging, the terms on which the lodging was held, and evidence of the reason for any change."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "4-unknown-testimony-2",
+      "Are you relying on what I told you?",
+      "Quite right. I misunderstood you.",
+      "Your account describes an inconclusive inquiry, not what the result would have been."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "4-unknown-testimony-2",
+      "What would count as proof?",
+      "Which part do you want my opinion on?",
+      "First establish whether the lodging changed after the refusal. The reason for a change, if there was one, is a separate inquiry."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "5-report-testimony-2",
+      "Are you relying on what I told you?",
+      "Quite right. I misunderstood you.",
+      "Precisely. I am considering your account provisionally. The thing itself has yet to be examined."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "5-report-testimony-2",
+      "What would count as proof?",
+      "Which part do you want my opinion on?",
+      "I should compare recorded inspections before and after the ascent, in more than one trial. The hoist's ingenuity is not the test."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "5-counter-testimony-2",
+      "Are you relying on what I told you?",
+      "Quite right. I misunderstood you.",
+      "Precisely. I am considering your account provisionally. The thing itself has yet to be examined."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "5-counter-testimony-2",
+      "What would count as proof?",
+      "Which part do you want my opinion on?",
+      "I should compare recorded inspections before and after the ascent, in more than one trial. The hoist's ingenuity is not the test."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "5-unknown-testimony-2",
+      "Are you relying on what I told you?",
+      "Quite right. I misunderstood you.",
+      "Your account describes an inconclusive inquiry, not what the result would have been."
+    ],
+    [
+      "2026-12-28-source-intent/cases.json",
+      "5-unknown-testimony-2",
+      "What would count as proof?",
+      "Which part do you want my opinion on?",
+      "First ascertain the condition of the instrument on either side of the ascent. Without that comparison the arrangement cannot be judged."
+    ]
+  ],
+  "skipped": [
+    "2026-12-12-referent-probe/probes.json"
+  ]
+}

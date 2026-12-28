@@ -42,6 +42,9 @@ class SourceStatusVisit(ReassessRepeatVisit):
     def _select_source(self, raw, kind):
         return source_reply(raw, kind)
 
+    def _eligible_source_route(self, raw, trace):
+        return trace.get("route") == "repair"
+
     def turn(self,text):
         raw=text.strip()
         prior=self._question_binding()
@@ -53,7 +56,7 @@ class SourceStatusVisit(ReassessRepeatVisit):
             self._source_status=(current,self._repeat_view)
         elif trace.get("route")=="reassess_repeat" and repeat and self._valid_status(current,repeat):
             self._source_status=(current,repeat)
-        if not (pending and pending[0]==prior and trace.get("route")=="repair"
+        if not (pending and pending[0]==prior and self._eligible_source_route(raw,trace)
                 and trace.get("calls")==0 and self.history[-1]==(raw,reply)):
             return reply,trace
         receipt, view = pending
@@ -64,7 +67,10 @@ class SourceStatusVisit(ReassessRepeatVisit):
         mode,line=selected
         self.history[-1]=(raw,line)
         self._missed_answer=None
-        trace.update(route="source_status",superseded_route="repair",topic=topic,
+        superseded=trace["route"]
+        if superseded=="correction_repair":
+            trace["superseded_correction"]=trace.pop("correction")
+        trace.update(route="source_status",superseded_route=superseded,topic=topic,
                      retrieved=[BANK[topic].id+":source_status:"+mode],covered=[0],unhandled=[],
                      source_query=mode,source_status_turn=receipt[1],assessment_turn=assessment[1],
                      report_turn=report[1],closure_turn=closed[0][1],

@@ -1,0 +1,770 @@
+[
+  {
+    "topic": 0,
+    "expected": "source",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you relying on what I already told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 0,
+    "expected": "source",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you relying on what I already told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 0,
+    "expected": "source",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you depending on what I told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 0,
+    "expected": "source",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you depending on what I told you?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 0,
+    "expected": "source",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you basing that on what I told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 0,
+    "expected": "source",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you basing that on what I told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 0,
+    "expected": "source",
+    "configuration": "SourceIntentVisit",
+    "input": "Is that based on my account?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 0,
+    "expected": "source",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Is that based on my account?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 0,
+    "expected": "other",
+    "configuration": "SourceIntentVisit",
+    "input": "I told you the account was not reliable.",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 0,
+    "expected": "other",
+    "configuration": "SourceCorrectionVisit",
+    "input": "I told you the account was not reliable.",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 0,
+    "expected": "other",
+    "configuration": "SourceIntentVisit",
+    "input": "I told you that yesterday. Why?",
+    "reply": "Quite. I haven't a satisfactory explanation for that yet.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 0,
+    "expected": "other",
+    "configuration": "SourceCorrectionVisit",
+    "input": "I told you that yesterday. Why?",
+    "reply": "Quite. I haven't a satisfactory explanation for that yet.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 0,
+    "expected": "other",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you depending on what he told you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "other",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you depending on what he told you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "other",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you relying on what I told you about the garden?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 0,
+    "expected": "other",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you relying on what I told you about the garden?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 1,
+    "expected": "source",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you relying on what I already told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 1,
+    "expected": "source",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you relying on what I already told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 1,
+    "expected": "source",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you depending on what I told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 1,
+    "expected": "source",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you depending on what I told you?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 1,
+    "expected": "source",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you basing that on what I told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 1,
+    "expected": "source",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you basing that on what I told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 1,
+    "expected": "source",
+    "configuration": "SourceIntentVisit",
+    "input": "Is that based on my account?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 1,
+    "expected": "source",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Is that based on my account?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 1,
+    "expected": "other",
+    "configuration": "SourceIntentVisit",
+    "input": "I told you the account was not reliable.",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 1,
+    "expected": "other",
+    "configuration": "SourceCorrectionVisit",
+    "input": "I told you the account was not reliable.",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 1,
+    "expected": "other",
+    "configuration": "SourceIntentVisit",
+    "input": "I told you that yesterday. Why?",
+    "reply": "Quite. I haven't a satisfactory explanation for that yet.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 1,
+    "expected": "other",
+    "configuration": "SourceCorrectionVisit",
+    "input": "I told you that yesterday. Why?",
+    "reply": "Quite. I haven't a satisfactory explanation for that yet.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 1,
+    "expected": "other",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you depending on what he told you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "other",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you depending on what he told you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "other",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you relying on what I told you about the garden?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 1,
+    "expected": "other",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you relying on what I told you about the garden?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 2,
+    "expected": "source",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you relying on what I already told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 2,
+    "expected": "source",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you relying on what I already told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 2,
+    "expected": "source",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you depending on what I told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 2,
+    "expected": "source",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you depending on what I told you?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 2,
+    "expected": "source",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you basing that on what I told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 2,
+    "expected": "source",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you basing that on what I told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 2,
+    "expected": "source",
+    "configuration": "SourceIntentVisit",
+    "input": "Is that based on my account?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 2,
+    "expected": "source",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Is that based on my account?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 2,
+    "expected": "other",
+    "configuration": "SourceIntentVisit",
+    "input": "I told you the account was not reliable.",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 2,
+    "expected": "other",
+    "configuration": "SourceCorrectionVisit",
+    "input": "I told you the account was not reliable.",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 2,
+    "expected": "other",
+    "configuration": "SourceIntentVisit",
+    "input": "I told you that yesterday. Why?",
+    "reply": "Quite. I haven't a satisfactory explanation for that yet.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 2,
+    "expected": "other",
+    "configuration": "SourceCorrectionVisit",
+    "input": "I told you that yesterday. Why?",
+    "reply": "Quite. I haven't a satisfactory explanation for that yet.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 2,
+    "expected": "other",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you depending on what he told you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "other",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you depending on what he told you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "other",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you relying on what I told you about the garden?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 2,
+    "expected": "other",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you relying on what I told you about the garden?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 3,
+    "expected": "source",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you relying on what I already told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 3,
+    "expected": "source",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you relying on what I already told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 3,
+    "expected": "source",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you depending on what I told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 3,
+    "expected": "source",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you depending on what I told you?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 3,
+    "expected": "source",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you basing that on what I told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 3,
+    "expected": "source",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you basing that on what I told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 3,
+    "expected": "source",
+    "configuration": "SourceIntentVisit",
+    "input": "Is that based on my account?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 3,
+    "expected": "source",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Is that based on my account?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 3,
+    "expected": "other",
+    "configuration": "SourceIntentVisit",
+    "input": "I told you the account was not reliable.",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 3,
+    "expected": "other",
+    "configuration": "SourceCorrectionVisit",
+    "input": "I told you the account was not reliable.",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 3,
+    "expected": "other",
+    "configuration": "SourceIntentVisit",
+    "input": "I told you that yesterday. Why?",
+    "reply": "Quite. I haven't a satisfactory explanation for that yet.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 3,
+    "expected": "other",
+    "configuration": "SourceCorrectionVisit",
+    "input": "I told you that yesterday. Why?",
+    "reply": "Quite. I haven't a satisfactory explanation for that yet.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 3,
+    "expected": "other",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you depending on what he told you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "other",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you depending on what he told you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "other",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you relying on what I told you about the garden?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 3,
+    "expected": "other",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you relying on what I told you about the garden?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 4,
+    "expected": "source",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you relying on what I already told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 4,
+    "expected": "source",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you relying on what I already told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 4,
+    "expected": "source",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you depending on what I told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 4,
+    "expected": "source",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you depending on what I told you?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 4,
+    "expected": "source",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you basing that on what I told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 4,
+    "expected": "source",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you basing that on what I told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 4,
+    "expected": "source",
+    "configuration": "SourceIntentVisit",
+    "input": "Is that based on my account?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 4,
+    "expected": "source",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Is that based on my account?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 4,
+    "expected": "other",
+    "configuration": "SourceIntentVisit",
+    "input": "I told you the account was not reliable.",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 4,
+    "expected": "other",
+    "configuration": "SourceCorrectionVisit",
+    "input": "I told you the account was not reliable.",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 4,
+    "expected": "other",
+    "configuration": "SourceIntentVisit",
+    "input": "I told you that yesterday. Why?",
+    "reply": "Quite. I haven't a satisfactory explanation for that yet.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 4,
+    "expected": "other",
+    "configuration": "SourceCorrectionVisit",
+    "input": "I told you that yesterday. Why?",
+    "reply": "Quite. I haven't a satisfactory explanation for that yet.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 4,
+    "expected": "other",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you depending on what he told you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "other",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you depending on what he told you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "other",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you relying on what I told you about the garden?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 4,
+    "expected": "other",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you relying on what I told you about the garden?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 5,
+    "expected": "source",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you relying on what I already told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 5,
+    "expected": "source",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you relying on what I already told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 5,
+    "expected": "source",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you depending on what I told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 5,
+    "expected": "source",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you depending on what I told you?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 5,
+    "expected": "source",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you basing that on what I told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 5,
+    "expected": "source",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you basing that on what I told you?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 5,
+    "expected": "source",
+    "configuration": "SourceIntentVisit",
+    "input": "Is that based on my account?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 5,
+    "expected": "source",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Is that based on my account?",
+    "reply": "Your account describes an inconclusive inquiry, not what the result would have been.",
+    "route": "source_status"
+  },
+  {
+    "topic": 5,
+    "expected": "other",
+    "configuration": "SourceIntentVisit",
+    "input": "I told you the account was not reliable.",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 5,
+    "expected": "other",
+    "configuration": "SourceCorrectionVisit",
+    "input": "I told you the account was not reliable.",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 5,
+    "expected": "other",
+    "configuration": "SourceIntentVisit",
+    "input": "I told you that yesterday. Why?",
+    "reply": "Quite. I haven't a satisfactory explanation for that yet.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 5,
+    "expected": "other",
+    "configuration": "SourceCorrectionVisit",
+    "input": "I told you that yesterday. Why?",
+    "reply": "Quite. I haven't a satisfactory explanation for that yet.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 5,
+    "expected": "other",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you depending on what he told you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "other",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you depending on what he told you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "other",
+    "configuration": "SourceIntentVisit",
+    "input": "Are you relying on what I told you about the garden?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  },
+  {
+    "topic": 5,
+    "expected": "other",
+    "configuration": "SourceCorrectionVisit",
+    "input": "Are you relying on what I told you about the garden?",
+    "reply": "Quite right. I misunderstood you.",
+    "route": "correction_repair"
+  }
+]

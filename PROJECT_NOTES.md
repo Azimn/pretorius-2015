@@ -126,3 +126,7 @@ Opt-in conditional revision connects inspection responses to evidence-dependent 
 ## 2026-12-28 source-intent donor (opt-in)
 
 A bounded question grammar distinguishes firsthand observation, established evidence and visitor testimony in the currently bound reassessment. The same selector validates the answer receipt for the existing evidence-threshold follow-up. No native state or production mode is modified. See evaluation/evidence/2026-12-28-source-intent/README.md for executed comparisons, collision and transfer limitations.
+
+### 2026-12-28: correction/source precedence (isolated donor)
+
+Opt-in `hybrid-integrated-source-correction-offline` preserves an immediately bound source question when an embedded "what I told you" clause erroneously activates correction uptake. The earlier mode remains the control. A full-turn testimony question, a correction with no reported correction payload or direct request, zero model calls and validated actor/source/assessment receipt are all required. The subsequent evidential threshold remains tied to that receipt; genuine corrections, intervening turns and unbound questions do not inherit it. Evidence under `evaluation/evidence/2026-12-28-source-correction/`. No native/production changes.
