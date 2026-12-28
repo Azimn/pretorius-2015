@@ -105,3 +105,6 @@ Added an opt-in offline repertory with twenty chapters of twenty-five distinct p
 - 2026-12-28: [Further-evidence detail](evaluation/evidence/2026-12-28-evidence-detail/README.md). 30 matched generic repairs replaced, 18 transfer repairs recovered, six inspection replies improved in adaptive visits; 589 tests passed. Subsequent reported findings still missed. Opt-in only.
 
 - 2026-12-28: [Inspection follow-through](evaluation/evidence/2026-12-28-inspection-followup/README.md). 30 matched repairs replaced, 13 transfer repairs recovered, six adaptive findings handled; 593 tests and 14,351 earlier traces unchanged. Conditional opinion revision remains missing. Opt-in only.
+
+## December 28 UTC: conditional reconsideration
+Opt-in conditional revision connects inspection responses to evidence-dependent reconsideration or explicitly unresolved closure. See [qualification evidence](evaluation/evidence/2026-12-28-conditional-revision/README.md). 60 generic repairs replaced in 2004 matched turns, six adaptive visits improved, 596 tests and 15,383 preserved controls. No durable beliefs or production changed.
