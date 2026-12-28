@@ -112,3 +112,5 @@ Opt-in conditional revision connects inspection responses to evidence-dependent 
 - 2026-12-28 UTC: bounded unresolved inquiry return, opt-in `hybrid-integrated-unresolved-return-offline`. See [execution and MINIMUS handoff](evaluation/evidence/2026-12-28-unresolved-return/README.md): 48 new contextual replies in 966 matched turns, 602 tests, 17,387 historical controls unchanged. No production promotion.
 
 - 2026-12-28: Reopened reassessment candidate, 60 generic repairs replaced, 606 tests, 18,353 historical controls unchanged. See evaluation/evidence/2026-12-28-reopened-reassessment/README.md.
+
+- 2026-12-28: Reopened acknowledgment candidate, 162 generic repairs replaced, 610 tests, 20,867 historical controls unchanged. See evaluation/evidence/2026-12-28-reopened-ack/README.md.
