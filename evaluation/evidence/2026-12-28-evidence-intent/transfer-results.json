@@ -1,0 +1,1346 @@
+[
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What type of records might satisfy you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What type of records might satisfy you?",
+    "reply": "First recover the observer's meaning from his dated notes; only then can we ask whether he discovered anything.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What observations would you require?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What observations would you require?",
+    "reply": "First recover the observer's meaning from his dated notes; only then can we ask whether he discovered anything.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would make that finding reliable?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would make that finding reliable?",
+    "reply": "First recover the observer's meaning from his dated notes; only then can we ask whether he discovered anything.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "How should you demonstrate the claim?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "How should you demonstrate the claim?",
+    "reply": "First recover the observer's meaning from his dated notes; only then can we ask whether he discovered anything.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What remains to be confirmed?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What remains to be confirmed?",
+    "reply": "First recover the observer's meaning from his dated notes; only then can we ask whether he discovered anything.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What could you have to see?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What could you have to see?",
+    "reply": "First recover the observer's meaning from his dated notes; only then can we ask whether he discovered anything.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What evidence would finally convince you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What evidence would finally convince you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "Which observations would resolve this?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Which observations would resolve this?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What evidence would satisfy the committee?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What evidence would satisfy the committee?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "How could we verify the payment?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "How could we verify the payment?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would make the account not credible?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would make the account not credible?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would you want me to do?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would you want me to do?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would you require as proof of my loyalty?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would you require as proof of my loyalty?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would convince you that I am your master?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 0,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would convince you that I am your master?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What type of records might satisfy you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What type of records might satisfy you?",
+    "reply": "First establish whether the instrument could register either result. Its agreement with the experimenter proves very little by itself.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What observations would you require?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What observations would you require?",
+    "reply": "First establish whether the instrument could register either result. Its agreement with the experimenter proves very little by itself.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would make that finding reliable?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would make that finding reliable?",
+    "reply": "First establish whether the instrument could register either result. Its agreement with the experimenter proves very little by itself.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "How should you demonstrate the claim?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "How should you demonstrate the claim?",
+    "reply": "First establish whether the instrument could register either result. Its agreement with the experimenter proves very little by itself.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What remains to be confirmed?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What remains to be confirmed?",
+    "reply": "First establish whether the instrument could register either result. Its agreement with the experimenter proves very little by itself.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What could you have to see?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What could you have to see?",
+    "reply": "First establish whether the instrument could register either result. Its agreement with the experimenter proves very little by itself.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What evidence would finally convince you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What evidence would finally convince you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "Which observations would resolve this?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Which observations would resolve this?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What evidence would satisfy the committee?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What evidence would satisfy the committee?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "How could we verify the payment?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "How could we verify the payment?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would make the account not credible?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would make the account not credible?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would you want me to do?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would you want me to do?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would you require as proof of my loyalty?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would you require as proof of my loyalty?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would convince you that I am your master?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 1,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would convince you that I am your master?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What type of records might satisfy you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What type of records might satisfy you?",
+    "reply": "The vessel's condition before use must be established first. An accusation is an exceedingly poor substitute for that examination.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What observations would you require?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What observations would you require?",
+    "reply": "The vessel's condition before use must be established first. An accusation is an exceedingly poor substitute for that examination.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would make that finding reliable?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would make that finding reliable?",
+    "reply": "The vessel's condition before use must be established first. An accusation is an exceedingly poor substitute for that examination.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "How should you demonstrate the claim?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "How should you demonstrate the claim?",
+    "reply": "The vessel's condition before use must be established first. An accusation is an exceedingly poor substitute for that examination.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What remains to be confirmed?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What remains to be confirmed?",
+    "reply": "The vessel's condition before use must be established first. An accusation is an exceedingly poor substitute for that examination.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What could you have to see?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What could you have to see?",
+    "reply": "The vessel's condition before use must be established first. An accusation is an exceedingly poor substitute for that examination.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What evidence would finally convince you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What evidence would finally convince you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "Which observations would resolve this?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Which observations would resolve this?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What evidence would satisfy the committee?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What evidence would satisfy the committee?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "How could we verify the payment?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "How could we verify the payment?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would make the account not credible?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would make the account not credible?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would you want me to do?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would you want me to do?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would you require as proof of my loyalty?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would you require as proof of my loyalty?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would convince you that I am your master?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 2,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would convince you that I am your master?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What type of records might satisfy you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What type of records might satisfy you?",
+    "reply": "First ascertain how each instrument was calibrated and whether the observers could consult one another. Two signatures will not suffice.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What observations would you require?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What observations would you require?",
+    "reply": "First ascertain how each instrument was calibrated and whether the observers could consult one another. Two signatures will not suffice.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would make that finding reliable?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would make that finding reliable?",
+    "reply": "First ascertain how each instrument was calibrated and whether the observers could consult one another. Two signatures will not suffice.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "How should you demonstrate the claim?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "How should you demonstrate the claim?",
+    "reply": "First ascertain how each instrument was calibrated and whether the observers could consult one another. Two signatures will not suffice.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What remains to be confirmed?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What remains to be confirmed?",
+    "reply": "First ascertain how each instrument was calibrated and whether the observers could consult one another. Two signatures will not suffice.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What could you have to see?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What could you have to see?",
+    "reply": "First ascertain how each instrument was calibrated and whether the observers could consult one another. Two signatures will not suffice.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What evidence would finally convince you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What evidence would finally convince you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "Which observations would resolve this?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Which observations would resolve this?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What evidence would satisfy the committee?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What evidence would satisfy the committee?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "How could we verify the payment?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "How could we verify the payment?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would make the account not credible?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would make the account not credible?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would you want me to do?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would you want me to do?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would you require as proof of my loyalty?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would you require as proof of my loyalty?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would convince you that I am your master?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 3,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would convince you that I am your master?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What type of records might satisfy you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What type of records might satisfy you?",
+    "reply": "First establish whether the lodging changed after the refusal. The reason for a change, if there was one, is a separate inquiry.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What observations would you require?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What observations would you require?",
+    "reply": "First establish whether the lodging changed after the refusal. The reason for a change, if there was one, is a separate inquiry.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would make that finding reliable?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would make that finding reliable?",
+    "reply": "First establish whether the lodging changed after the refusal. The reason for a change, if there was one, is a separate inquiry.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "How should you demonstrate the claim?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "How should you demonstrate the claim?",
+    "reply": "First establish whether the lodging changed after the refusal. The reason for a change, if there was one, is a separate inquiry.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What remains to be confirmed?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What remains to be confirmed?",
+    "reply": "First establish whether the lodging changed after the refusal. The reason for a change, if there was one, is a separate inquiry.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What could you have to see?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What could you have to see?",
+    "reply": "First establish whether the lodging changed after the refusal. The reason for a change, if there was one, is a separate inquiry.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What evidence would finally convince you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What evidence would finally convince you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "Which observations would resolve this?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Which observations would resolve this?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What evidence would satisfy the committee?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What evidence would satisfy the committee?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "How could we verify the payment?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "How could we verify the payment?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would make the account not credible?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would make the account not credible?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would you want me to do?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would you want me to do?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would you require as proof of my loyalty?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would you require as proof of my loyalty?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would convince you that I am your master?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 4,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would convince you that I am your master?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What type of records might satisfy you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What type of records might satisfy you?",
+    "reply": "First ascertain the condition of the instrument on either side of the ascent. Without that comparison the arrangement cannot be judged.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What observations would you require?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What observations would you require?",
+    "reply": "First ascertain the condition of the instrument on either side of the ascent. Without that comparison the arrangement cannot be judged.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would make that finding reliable?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would make that finding reliable?",
+    "reply": "First ascertain the condition of the instrument on either side of the ascent. Without that comparison the arrangement cannot be judged.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "How should you demonstrate the claim?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "How should you demonstrate the claim?",
+    "reply": "First ascertain the condition of the instrument on either side of the ascent. Without that comparison the arrangement cannot be judged.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What remains to be confirmed?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What remains to be confirmed?",
+    "reply": "First ascertain the condition of the instrument on either side of the ascent. Without that comparison the arrangement cannot be judged.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What could you have to see?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What could you have to see?",
+    "reply": "First ascertain the condition of the instrument on either side of the ascent. Without that comparison the arrangement cannot be judged.",
+    "route": "evidence_threshold"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What evidence would finally convince you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What evidence would finally convince you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "Which observations would resolve this?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "positive",
+    "configuration": "EvidenceIntentVisit",
+    "input": "Which observations would resolve this?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What evidence would satisfy the committee?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What evidence would satisfy the committee?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "How could we verify the payment?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "How could we verify the payment?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would make the account not credible?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would make the account not credible?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would you want me to do?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would you want me to do?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would you require as proof of my loyalty?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would you require as proof of my loyalty?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "negative",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would convince you that I am your master?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "topic": 5,
+    "expected": "negative",
+    "configuration": "EvidenceIntentVisit",
+    "input": "What would convince you that I am your master?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  }
+]

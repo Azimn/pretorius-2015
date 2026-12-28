@@ -1,0 +1,53 @@
+{
+  "matched_turns": 7686,
+  "exact_rows": 7416,
+  "before": {
+    "opinion500": 468,
+    "opinion_reason": 450,
+    "opinion_challenge": 450,
+    "challenge_evidence": 450,
+    "counterexample": 450,
+    "claim_source": 450,
+    "claim_detail": 450,
+    "detail_judgment": 450,
+    "evidence_detail": 450,
+    "inspection_followup": 450,
+    "conditional_revision": 450,
+    "repair": 918,
+    "unresolved_return": 900,
+    "reopened_reassessment": 450,
+    "source_status": 450
+  },
+  "after": {
+    "opinion500": 468,
+    "opinion_reason": 450,
+    "opinion_challenge": 450,
+    "challenge_evidence": 450,
+    "counterexample": 450,
+    "claim_source": 450,
+    "claim_detail": 450,
+    "detail_judgment": 450,
+    "evidence_detail": 450,
+    "inspection_followup": 450,
+    "conditional_revision": 450,
+    "repair": 666,
+    "unresolved_return": 900,
+    "reopened_reassessment": 450,
+    "source_status": 450,
+    "evidence_threshold": 252
+  },
+  "new_groups": {
+    "fresh": 126,
+    "development": 108,
+    "repeat": 18
+  },
+  "changed_other_rows": 18,
+  "cli_equal": 7686,
+  "transfer": {
+    "EvidenceThresholdVisit/positive/False": 48,
+    "EvidenceIntentVisit/positive/True": 36,
+    "EvidenceIntentVisit/positive/False": 12,
+    "EvidenceThresholdVisit/negative/False": 36,
+    "EvidenceIntentVisit/negative/False": 36
+  }
+}

@@ -44,6 +44,9 @@ class EvidenceThresholdVisit(SourceStatusVisit):
         selected=source_reply(status[2][0],view[1][3])
         return status[1]==prior[1]+1 and selected is not None and selected[1]==status[2][1]
 
+    def _select_threshold(self, raw, topic, kind):
+        return threshold_reply(raw, topic, kind)
+
     def turn(self,text):
         raw=text.strip()
         prior=self._question_binding()
@@ -59,7 +62,7 @@ class EvidenceThresholdVisit(SourceStatusVisit):
         status,previous,view=pending
         if not self._threshold_ok(status,previous,view):return reply,trace
         assessment,(report,(_,closed),topic,kind),ack=view
-        selected=threshold_reply(raw,topic,kind)
+        selected=self._select_threshold(raw,topic,kind)
         if selected is None:return reply,trace
         mode,line=selected
         self.history[-1]=(raw,line)

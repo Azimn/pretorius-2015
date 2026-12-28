@@ -120,3 +120,5 @@ Opt-in conditional revision connects inspection responses to evidence-dependent 
 - 2026-12-28: Source custody after provisional opinion, opt-in `hybrid-integrated-source-status-offline`, 216 generic repairs replaced, 618 tests, all 30,257 historical rows unchanged. See [evidence and MINIMUS interface](evaluation/evidence/2026-12-28-source-status/README.md).
 
 - 2026-12-28: Evidence threshold candidate, opt-in `hybrid-integrated-evidence-threshold-offline`, 216 generic repairs replaced, 622 tests, 39,023 historical rows unchanged. Six untuned paraphrases still fail. See [evidence and MINIMUS transfer](evaluation/evidence/2026-12-28-evidence-threshold/README.md).
+
+- 2026-12-28: Bounded evidence-question grammar, opt-in `hybrid-integrated-evidence-intent-offline`, 252 generic repairs replaced, 625 tests, all 48,305 historical rows unchanged. Post-implementation transfer 36/48 positives, zero false routes across 36 contrasts. See [evidence and MINIMUS handoff](evaluation/evidence/2026-12-28-evidence-intent/README.md).
