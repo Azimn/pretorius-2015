@@ -1,0 +1,86 @@
+[
+  {
+    "case": "0",
+    "configuration": "SourceStatusVisit",
+    "input": "What might convince you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "case": "0",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What might convince you?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "case": "1",
+    "configuration": "SourceStatusVisit",
+    "input": "What evidence would you need?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "case": "1",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What evidence would you need?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "case": "2",
+    "configuration": "SourceStatusVisit",
+    "input": "What do we still need to establish?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "case": "2",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What do we still need to establish?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "case": "3",
+    "configuration": "SourceStatusVisit",
+    "input": "What would make the report credible?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "case": "3",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would make the report credible?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "case": "4",
+    "configuration": "SourceStatusVisit",
+    "input": "What would you look for?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "case": "4",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "What would you look for?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "case": "5",
+    "configuration": "SourceStatusVisit",
+    "input": "How could we establish the truth of it?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  },
+  {
+    "case": "5",
+    "configuration": "EvidenceThresholdVisit",
+    "input": "How could we establish the truth of it?",
+    "reply": "Which part do you want my opinion on?",
+    "route": "repair"
+  }
+]

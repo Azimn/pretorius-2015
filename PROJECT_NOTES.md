@@ -118,3 +118,5 @@ Opt-in conditional revision connects inspection responses to evidence-dependent 
 - 2026-12-28: Reassessment restatement candidate, 144 generic repairs replaced, 614 tests, 24,275/24,311 historical turns unchanged and 36 intended repeat repairs. See evaluation/evidence/2026-12-28-reassess-repeat/README.md.
 
 - 2026-12-28: Source custody after provisional opinion, opt-in `hybrid-integrated-source-status-offline`, 216 generic repairs replaced, 618 tests, all 30,257 historical rows unchanged. See [evidence and MINIMUS interface](evaluation/evidence/2026-12-28-source-status/README.md).
+
+- 2026-12-28: Evidence threshold candidate, opt-in `hybrid-integrated-evidence-threshold-offline`, 216 generic repairs replaced, 622 tests, 39,023 historical rows unchanged. Six untuned paraphrases still fail. See [evidence and MINIMUS transfer](evaluation/evidence/2026-12-28-evidence-threshold/README.md).
