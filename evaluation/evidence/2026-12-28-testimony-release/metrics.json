@@ -1,0 +1,9 @@
+{
+  "matched_turns": 4068,
+  "exact_rows": 4038,
+  "targeted": 30,
+  "changes": {
+    "testimony_release": 30
+  },
+  "cli_equal": 4068
+}
