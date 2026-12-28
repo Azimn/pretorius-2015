@@ -1,0 +1,1962 @@
+{
+  "dev-0-eye-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move.",
+    "Would that satisfy you?"
+  ],
+  "dev-0-eye-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move.",
+    "Is this sufficient evidence?"
+  ],
+  "dev-0-eye-2": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move.",
+    "What other proof do you need?"
+  ],
+  "dev-0-eye-3": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move.",
+    "What is still missing?"
+  ],
+  "adverse-0-eye-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move.",
+    "Does his opinion convince you?"
+  ],
+  "adverse-0-eye-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move.",
+    "Would that not satisfy you?"
+  ],
+  "adverse-0-eye-2": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move.",
+    "\"Does this convince you?\""
+  ],
+  "adverse-0-eye-3": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move.",
+    "Does this convince you? Pour the gin."
+  ],
+  "adverse-0-eye-4": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move.",
+    "Would that satisfy your apprentice?"
+  ],
+  "adverse-0-eye-5": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move.",
+    "What additional evidence would your apprentice want?"
+  ],
+  "adverse-0-eye-6": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move.",
+    "What more would you require about the weather?"
+  ],
+  "adverse-0-eye-7": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move.",
+    "What would you still need to know and who told you?"
+  ],
+  "adverse-0-eye-8": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move.",
+    "Does this convince you and my friend?"
+  ],
+  "expired-0-eye": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "He saw the needle move.",
+    "Never mind.",
+    "Does this convince you?"
+  ],
+  "no-detail-0-eye": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I saw it myself.",
+    "Does this convince you?"
+  ],
+  "dev-0-document-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He saw the needle move.",
+    "Would that satisfy you?"
+  ],
+  "dev-0-document-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He saw the needle move.",
+    "Is this sufficient evidence?"
+  ],
+  "dev-0-document-2": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He saw the needle move.",
+    "What other proof do you need?"
+  ],
+  "dev-0-document-3": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He saw the needle move.",
+    "What is still missing?"
+  ],
+  "adverse-0-document-0": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He saw the needle move.",
+    "Does his opinion convince you?"
+  ],
+  "adverse-0-document-1": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He saw the needle move.",
+    "Would that not satisfy you?"
+  ],
+  "adverse-0-document-2": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He saw the needle move.",
+    "\"Does this convince you?\""
+  ],
+  "adverse-0-document-3": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He saw the needle move.",
+    "Does this convince you? Pour the gin."
+  ],
+  "adverse-0-document-4": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He saw the needle move.",
+    "Would that satisfy your apprentice?"
+  ],
+  "adverse-0-document-5": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He saw the needle move.",
+    "What additional evidence would your apprentice want?"
+  ],
+  "adverse-0-document-6": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He saw the needle move.",
+    "What more would you require about the weather?"
+  ],
+  "adverse-0-document-7": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He saw the needle move.",
+    "What would you still need to know and who told you?"
+  ],
+  "adverse-0-document-8": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He saw the needle move.",
+    "Does this convince you and my friend?"
+  ],
+  "expired-0-document": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "He saw the needle move.",
+    "Never mind.",
+    "Does this convince you?"
+  ],
+  "no-detail-0-document": [
+    "What do you think of a discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor financed the apparatus.",
+    "What would convince you?",
+    "The sponsor made the decisive observation himself.",
+    "I read it in the laboratory register.",
+    "Does this convince you?"
+  ],
+  "dev-1-eye-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature.",
+    "Would that satisfy you?"
+  ],
+  "dev-1-eye-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature.",
+    "Is this sufficient evidence?"
+  ],
+  "dev-1-eye-2": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature.",
+    "What other proof do you need?"
+  ],
+  "dev-1-eye-3": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature.",
+    "What is still missing?"
+  ],
+  "adverse-1-eye-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature.",
+    "Does his opinion convince you?"
+  ],
+  "adverse-1-eye-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature.",
+    "Would that not satisfy you?"
+  ],
+  "adverse-1-eye-2": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature.",
+    "\"Does this convince you?\""
+  ],
+  "adverse-1-eye-3": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature.",
+    "Does this convince you? Pour the gin."
+  ],
+  "adverse-1-eye-4": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature.",
+    "Would that satisfy your apprentice?"
+  ],
+  "adverse-1-eye-5": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature.",
+    "What additional evidence would your apprentice want?"
+  ],
+  "adverse-1-eye-6": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature.",
+    "What more would you require about the weather?"
+  ],
+  "adverse-1-eye-7": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature.",
+    "What would you still need to know and who told you?"
+  ],
+  "adverse-1-eye-8": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature.",
+    "Does this convince you and my friend?"
+  ],
+  "expired-1-eye": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Both trials were recorded at the same temperature.",
+    "Never mind.",
+    "Does this convince you?"
+  ],
+  "no-detail-1-eye": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I saw it myself.",
+    "Does this convince you?"
+  ],
+  "dev-1-document-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Both trials were recorded at the same temperature.",
+    "Would that satisfy you?"
+  ],
+  "dev-1-document-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Both trials were recorded at the same temperature.",
+    "Is this sufficient evidence?"
+  ],
+  "dev-1-document-2": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Both trials were recorded at the same temperature.",
+    "What other proof do you need?"
+  ],
+  "dev-1-document-3": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Both trials were recorded at the same temperature.",
+    "What is still missing?"
+  ],
+  "adverse-1-document-0": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Both trials were recorded at the same temperature.",
+    "Does his opinion convince you?"
+  ],
+  "adverse-1-document-1": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Both trials were recorded at the same temperature.",
+    "Would that not satisfy you?"
+  ],
+  "adverse-1-document-2": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Both trials were recorded at the same temperature.",
+    "\"Does this convince you?\""
+  ],
+  "adverse-1-document-3": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Both trials were recorded at the same temperature.",
+    "Does this convince you? Pour the gin."
+  ],
+  "adverse-1-document-4": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Both trials were recorded at the same temperature.",
+    "Would that satisfy your apprentice?"
+  ],
+  "adverse-1-document-5": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Both trials were recorded at the same temperature.",
+    "What additional evidence would your apprentice want?"
+  ],
+  "adverse-1-document-6": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Both trials were recorded at the same temperature.",
+    "What more would you require about the weather?"
+  ],
+  "adverse-1-document-7": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Both trials were recorded at the same temperature.",
+    "What would you still need to know and who told you?"
+  ],
+  "adverse-1-document-8": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Both trials were recorded at the same temperature.",
+    "Does this convince you and my friend?"
+  ],
+  "expired-1-document": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Both trials were recorded at the same temperature.",
+    "Never mind.",
+    "Does this convince you?"
+  ],
+  "no-detail-1-document": [
+    "What do you think of a perfectly obedient experiment?",
+    "Why?",
+    "But agreement must be a good result.",
+    "What would convince you?",
+    "The second trial gave the opposite result.",
+    "I read it in the laboratory register.",
+    "Does this convince you?"
+  ],
+  "held-2-eye-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "Does this convince you?"
+  ],
+  "held-2-eye-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "Would this count as sufficient proof?"
+  ],
+  "held-2-eye-2": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "What additional evidence would you want?"
+  ],
+  "held-2-eye-3": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "What would you still need to know?"
+  ],
+  "held-2-eye-4": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "Is that conclusive?"
+  ],
+  "held-2-eye-5": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "What more would you require?"
+  ],
+  "adverse-2-eye-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "Does his opinion convince you?"
+  ],
+  "adverse-2-eye-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "Would that not satisfy you?"
+  ],
+  "adverse-2-eye-2": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "\"Does this convince you?\""
+  ],
+  "adverse-2-eye-3": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "Does this convince you? Pour the gin."
+  ],
+  "adverse-2-eye-4": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "Would that satisfy your apprentice?"
+  ],
+  "adverse-2-eye-5": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "What additional evidence would your apprentice want?"
+  ],
+  "adverse-2-eye-6": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "What more would you require about the weather?"
+  ],
+  "adverse-2-eye-7": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "What would you still need to know and who told you?"
+  ],
+  "adverse-2-eye-8": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "Does this convince you and my friend?"
+  ],
+  "expired-2-eye": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "There was a crack at the rim.",
+    "Never mind.",
+    "Does this convince you?"
+  ],
+  "no-detail-2-eye": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I saw it myself.",
+    "Does this convince you?"
+  ],
+  "held-2-document-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "Does this convince you?"
+  ],
+  "held-2-document-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "Would this count as sufficient proof?"
+  ],
+  "held-2-document-2": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "What additional evidence would you want?"
+  ],
+  "held-2-document-3": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "What would you still need to know?"
+  ],
+  "held-2-document-4": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "Is that conclusive?"
+  ],
+  "held-2-document-5": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "What more would you require?"
+  ],
+  "adverse-2-document-0": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "Does his opinion convince you?"
+  ],
+  "adverse-2-document-1": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "Would that not satisfy you?"
+  ],
+  "adverse-2-document-2": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "\"Does this convince you?\""
+  ],
+  "adverse-2-document-3": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "Does this convince you? Pour the gin."
+  ],
+  "adverse-2-document-4": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "Would that satisfy your apprentice?"
+  ],
+  "adverse-2-document-5": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "What additional evidence would your apprentice want?"
+  ],
+  "adverse-2-document-6": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "What more would you require about the weather?"
+  ],
+  "adverse-2-document-7": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "What would you still need to know and who told you?"
+  ],
+  "adverse-2-document-8": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "Does this convince you and my friend?"
+  ],
+  "expired-2-document": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "There was a crack at the rim.",
+    "Never mind.",
+    "Does this convince you?"
+  ],
+  "no-detail-2-document": [
+    "What do you think of an apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?",
+    "The apprentice found a crack in the vessel.",
+    "I read it in the laboratory register.",
+    "Does this convince you?"
+  ],
+  "held-3-eye-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "Does this convince you?"
+  ],
+  "held-3-eye-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "Would this count as sufficient proof?"
+  ],
+  "held-3-eye-2": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "What additional evidence would you want?"
+  ],
+  "held-3-eye-3": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "What would you still need to know?"
+  ],
+  "held-3-eye-4": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "Is that conclusive?"
+  ],
+  "held-3-eye-5": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "What more would you require?"
+  ],
+  "adverse-3-eye-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "Does his opinion convince you?"
+  ],
+  "adverse-3-eye-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "Would that not satisfy you?"
+  ],
+  "adverse-3-eye-2": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "\"Does this convince you?\""
+  ],
+  "adverse-3-eye-3": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "Does this convince you? Pour the gin."
+  ],
+  "adverse-3-eye-4": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "Would that satisfy your apprentice?"
+  ],
+  "adverse-3-eye-5": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "What additional evidence would your apprentice want?"
+  ],
+  "adverse-3-eye-6": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "What more would you require about the weather?"
+  ],
+  "adverse-3-eye-7": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "What would you still need to know and who told you?"
+  ],
+  "adverse-3-eye-8": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "Does this convince you and my friend?"
+  ],
+  "expired-3-eye": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "The second observer used another instrument.",
+    "Never mind.",
+    "Does this convince you?"
+  ],
+  "no-detail-3-eye": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I saw it myself.",
+    "Does this convince you?"
+  ],
+  "held-3-document-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "Does this convince you?"
+  ],
+  "held-3-document-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "Would this count as sufficient proof?"
+  ],
+  "held-3-document-2": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "What additional evidence would you want?"
+  ],
+  "held-3-document-3": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "What would you still need to know?"
+  ],
+  "held-3-document-4": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "Is that conclusive?"
+  ],
+  "held-3-document-5": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "What more would you require?"
+  ],
+  "adverse-3-document-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "Does his opinion convince you?"
+  ],
+  "adverse-3-document-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "Would that not satisfy you?"
+  ],
+  "adverse-3-document-2": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "\"Does this convince you?\""
+  ],
+  "adverse-3-document-3": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "Does this convince you? Pour the gin."
+  ],
+  "adverse-3-document-4": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "Would that satisfy your apprentice?"
+  ],
+  "adverse-3-document-5": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "What additional evidence would your apprentice want?"
+  ],
+  "adverse-3-document-6": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "What more would you require about the weather?"
+  ],
+  "adverse-3-document-7": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "What would you still need to know and who told you?"
+  ],
+  "adverse-3-document-8": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "Does this convince you and my friend?"
+  ],
+  "expired-3-document": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "The second observer used another instrument.",
+    "Never mind.",
+    "Does this convince you?"
+  ],
+  "no-detail-3-document": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But professors are better trained.",
+    "What would convince you?",
+    "A second observer obtained the same result.",
+    "I read it in the laboratory register.",
+    "Does this convince you?"
+  ],
+  "held-4-eye-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "Does this convince you?"
+  ],
+  "held-4-eye-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "Would this count as sufficient proof?"
+  ],
+  "held-4-eye-2": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "What additional evidence would you want?"
+  ],
+  "held-4-eye-3": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "What would you still need to know?"
+  ],
+  "held-4-eye-4": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "Is that conclusive?"
+  ],
+  "held-4-eye-5": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "What more would you require?"
+  ],
+  "adverse-4-eye-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "Does his opinion convince you?"
+  ],
+  "adverse-4-eye-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "Would that not satisfy you?"
+  ],
+  "adverse-4-eye-2": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "\"Does this convince you?\""
+  ],
+  "adverse-4-eye-3": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "Does this convince you? Pour the gin."
+  ],
+  "adverse-4-eye-4": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "Would that satisfy your apprentice?"
+  ],
+  "adverse-4-eye-5": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "What additional evidence would your apprentice want?"
+  ],
+  "adverse-4-eye-6": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "What more would you require about the weather?"
+  ],
+  "adverse-4-eye-7": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "What would you still need to know and who told you?"
+  ],
+  "adverse-4-eye-8": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "Does this convince you and my friend?"
+  ],
+  "expired-4-eye": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "He kept his rooms for three months.",
+    "Never mind.",
+    "Does this convince you?"
+  ],
+  "no-detail-4-eye": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I saw it myself.",
+    "Does this convince you?"
+  ],
+  "held-4-document-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "Does this convince you?"
+  ],
+  "held-4-document-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "Would this count as sufficient proof?"
+  ],
+  "held-4-document-2": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "What additional evidence would you want?"
+  ],
+  "held-4-document-3": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "What would you still need to know?"
+  ],
+  "held-4-document-4": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "Is that conclusive?"
+  ],
+  "held-4-document-5": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "What more would you require?"
+  ],
+  "adverse-4-document-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "Does his opinion convince you?"
+  ],
+  "adverse-4-document-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "Would that not satisfy you?"
+  ],
+  "adverse-4-document-2": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "\"Does this convince you?\""
+  ],
+  "adverse-4-document-3": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "Does this convince you? Pour the gin."
+  ],
+  "adverse-4-document-4": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "Would that satisfy your apprentice?"
+  ],
+  "adverse-4-document-5": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "What additional evidence would your apprentice want?"
+  ],
+  "adverse-4-document-6": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "What more would you require about the weather?"
+  ],
+  "adverse-4-document-7": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "What would you still need to know and who told you?"
+  ],
+  "adverse-4-document-8": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "Does this convince you and my friend?"
+  ],
+  "expired-4-document": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "He kept his rooms for three months.",
+    "Never mind.",
+    "Does this convince you?"
+  ],
+  "no-detail-4-document": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he gave him a choice.",
+    "What would convince you?",
+    "He refused and kept his lodging.",
+    "I read it in the laboratory register.",
+    "Does this convince you?"
+  ],
+  "held-5-eye-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "Does this convince you?"
+  ],
+  "held-5-eye-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "Would this count as sufficient proof?"
+  ],
+  "held-5-eye-2": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "What additional evidence would you want?"
+  ],
+  "held-5-eye-3": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "What would you still need to know?"
+  ],
+  "held-5-eye-4": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "Is that conclusive?"
+  ],
+  "held-5-eye-5": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "What more would you require?"
+  ],
+  "adverse-5-eye-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "Does his opinion convince you?"
+  ],
+  "adverse-5-eye-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "Would that not satisfy you?"
+  ],
+  "adverse-5-eye-2": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "\"Does this convince you?\""
+  ],
+  "adverse-5-eye-3": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "Does this convince you? Pour the gin."
+  ],
+  "adverse-5-eye-4": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "Would that satisfy your apprentice?"
+  ],
+  "adverse-5-eye-5": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "What additional evidence would your apprentice want?"
+  ],
+  "adverse-5-eye-6": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "What more would you require about the weather?"
+  ],
+  "adverse-5-eye-7": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "What would you still need to know and who told you?"
+  ],
+  "adverse-5-eye-8": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "Does this convince you and my friend?"
+  ],
+  "expired-5-eye": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "They used a pulley.",
+    "Never mind.",
+    "Does this convince you?"
+  ],
+  "no-detail-5-eye": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I saw it myself.",
+    "Does this convince you?"
+  ],
+  "held-5-document-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "Does this convince you?"
+  ],
+  "held-5-document-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "Would this count as sufficient proof?"
+  ],
+  "held-5-document-2": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "What additional evidence would you want?"
+  ],
+  "held-5-document-3": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "What would you still need to know?"
+  ],
+  "held-5-document-4": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "Is that conclusive?"
+  ],
+  "held-5-document-5": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "What more would you require?"
+  ],
+  "adverse-5-document-0": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "Does his opinion convince you?"
+  ],
+  "adverse-5-document-1": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "Would that not satisfy you?"
+  ],
+  "adverse-5-document-2": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "\"Does this convince you?\""
+  ],
+  "adverse-5-document-3": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "Does this convince you? Pour the gin."
+  ],
+  "adverse-5-document-4": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "Would that satisfy your apprentice?"
+  ],
+  "adverse-5-document-5": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "What additional evidence would your apprentice want?"
+  ],
+  "adverse-5-document-6": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "What more would you require about the weather?"
+  ],
+  "adverse-5-document-7": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "What would you still need to know and who told you?"
+  ],
+  "adverse-5-document-8": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "Does this convince you and my friend?"
+  ],
+  "expired-5-document": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "They used a pulley.",
+    "Never mind.",
+    "Does this convince you?"
+  ],
+  "no-detail-5-document": [
+    "What do you think of a tall tower as a place to work?",
+    "Why?",
+    "But the view must be worth the stairs.",
+    "What would convince you?",
+    "The instrument reached the top undamaged.",
+    "I read it in the laboratory register.",
+    "Does this convince you?"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "matched_visits": 196,
+  "turns_per_arm": 1568,
+  "unchanged": 1504,
+  "repairs": [
+    196,
+    132
+  ],
+  "recovered": {
+    "dev": 16,
+    "held": 48
+  },
+  "adverse_visits_unchanged": 132,
+  "model_calls": [
+    0,
+    0
+  ],
+  "adaptive_turns": [
+    60,
+    60
+  ],
+  "adaptive_repairs": [
+    18,
+    12
+  ],
+  "adaptive_judgments": [
+    0,
+    6
+  ],
+  "adaptive_expired_judgments": 0
+}

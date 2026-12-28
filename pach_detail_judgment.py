@@ -45,6 +45,7 @@ def detail_judgment(raw,topic,source,detail):
     return None
 
 class DetailJudgmentVisit(ClaimDetailVisit):
+    select_judgment=staticmethod(detail_judgment)
     def __init__(self,*args,**kwargs):
         super().__init__(*args,**kwargs)
         self._detail_judgment=None
@@ -62,7 +63,7 @@ class DetailJudgmentVisit(ClaimDetailVisit):
                 and trace.get("calls")==0 and self.history[-1]==(raw,reply)):
             return reply,trace
         topic,source,claim,source_statement,detail=pending[1:]
-        result=detail_judgment(raw,topic,source,detail)
+        result=self.select_judgment(raw,topic,source,detail)
         if result is None:return reply,trace
         kind,line=result
         self.history[-1]=(raw,line)
