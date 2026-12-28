@@ -138,3 +138,6 @@ same-topic correction now replaces only the conversational testimony. Opt-in
 9,378 matched replies, 324 repaired moves, 635 unit tests. See
 `evaluation/evidence/2026-12-28-report-revision/README.md`.
 No native merger, verified facts, durable belief changes, or production mutation.
+
+### 2026-12-28 09:10 CT: distinct competing testimony
+Opt-in `hybrid-integrated-competing-reports-offline` binds a second attributed opposite finding to a delivered actor-local opinion assessment/source/threshold without treating it as a correction or verified fact. 5,616 matched turns, 252 targeted repair replacements, 639 tests and 76,585 prior exact turns. See [qualification and native Expression handoff](evaluation/evidence/2026-12-28-competing-reports/README.md). No native or production change.

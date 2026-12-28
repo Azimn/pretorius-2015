@@ -1,0 +1,52 @@
+{
+  "matched_turns": 5616,
+  "exact_rows": 5292,
+  "targeted": 252,
+  "generic_wording_changes": 72,
+  "changes": {
+    "repair -> competing_report": 108,
+    "repair -> competing_choice": 72,
+    "repair -> competing_verification": 72,
+    "repair -> repair": 72
+  },
+  "cli_equal": 5616,
+  "before": {
+    "opinion500": 396,
+    "opinion_reason": 288,
+    "opinion_challenge": 288,
+    "challenge_evidence": 288,
+    "counterexample": 288,
+    "claim_source": 288,
+    "claim_detail": 288,
+    "detail_judgment": 288,
+    "evidence_detail": 288,
+    "inspection_followup": 288,
+    "conditional_revision": 288,
+    "repair": 1188,
+    "unresolved_return": 576,
+    "reopened_reassessment": 288,
+    "source_status": 192,
+    "evidence_threshold": 96
+  },
+  "after": {
+    "opinion500": 396,
+    "opinion_reason": 288,
+    "opinion_challenge": 288,
+    "challenge_evidence": 288,
+    "counterexample": 288,
+    "claim_source": 288,
+    "claim_detail": 288,
+    "detail_judgment": 288,
+    "evidence_detail": 288,
+    "inspection_followup": 288,
+    "conditional_revision": 288,
+    "repair": 936,
+    "unresolved_return": 576,
+    "reopened_reassessment": 288,
+    "competing_report": 108,
+    "competing_choice": 72,
+    "competing_verification": 72,
+    "source_status": 192,
+    "evidence_threshold": 96
+  }
+}
