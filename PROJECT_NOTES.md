@@ -141,3 +141,6 @@ No native merger, verified facts, durable belief changes, or production mutation
 
 ### 2026-12-28 09:10 CT: distinct competing testimony
 Opt-in `hybrid-integrated-competing-reports-offline` binds a second attributed opposite finding to a delivered actor-local opinion assessment/source/threshold without treating it as a correction or verified fact. 5,616 matched turns, 252 targeted repair replacements, 639 tests and 76,585 prior exact turns. See [qualification and native Expression handoff](evaluation/evidence/2026-12-28-competing-reports/README.md). No native or production change.
+
+### 2026-12-28 10:10 CT: report source dependence (experimental)
+`pach_source_dependence.py` adds an actor-bound, one-use distinction between reported common/copy source, separate observations and unknown dependence after a competing-reports comparison. It cannot verify observations or modify cognition/world state. See [matched evidence](evaluation/evidence/2026-12-28-source-dependence/README.md): 432 targeted repairs, 8,964 matched turns, 642 full tests. Three unfamiliar adaptive paraphrases still fail. Native MINIMUS and production untouched.

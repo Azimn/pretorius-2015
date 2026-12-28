@@ -1,0 +1,25 @@
+# Actor-local source dependence, 2026-12-28 10:10 CT wake
+
+Baseline da5291d9e163bea0aa72ecb6f27f0df6f3c63238, tree e0d064803d8d215ab0d1b81ad1cf3b460f1cf6fd. All 686 recovered source/control blobs matched Git object hashes. Experimental classical Expression donor only.
+
+The prior competing-reports mode asked whether one account derived from another but returned generic clarification when the visitor actually answered. This change accepts three bounded cases after the exact delivered comparison: a reported common/copy source, reported separate observations, and acknowledged unknown dependence. The new response draws a conditional inference, not a finding. A subsequent verification question explicitly denies independent examination. Both testimony receipts and the relationship statement survive in the trace without changing any world state, belief, commitment or fact. No relation admitted following a pivot, in a fresh visit, after a mismatched actor, or on quoted, speculative, mixed-demand or unsupported text.
+
+Example: after a disputed needle deflection and comparison, visitor: “The second account was copied from the first.” Candidate: “Then we may have two versions of a single observation. A copy has no right to the dignity of a second experiment.” On asking whether independent observation was established, Pretorius distinguishes the visitor's report from examining the records.
+
+## Fourth-cycle donor review
+
+- [PARRY and DOCTOR, RFC 439, pp. 4-6](https://www.rfc-editor.org/rfc/rfc439.txt): actual repeated questions, explicit request to change subjects and return to racetrack narrative demonstrate generic repair and topic persistence are different. Do not borrow PARRY's psychopathology or wording. Here, consume the source relation opportunity only once and permit ordinary topic pivots.
+- [Wilcox, Suzette](https://github.com/ChatScript/ChatScript/blob/master/WIKI/PAPERS/Suzette-The-Most-Human-Computer.md), actual contextual conversation examples: response interpretation changes according to immediately preceding question; use a delivered comparison receipt rather than unrestricted word matching. [ChatScript repository](https://github.com/ChatScript/ChatScript) identifies [MIT license](https://github.com/ChatScript/ChatScript/blob/master/license.txt); no source code or dialogue imported.
+- [ALICE Foundation AIML 2.0 draft specification, Graphmaster](https://github.com/AIML-Foundation/AIML-2.0-Spec/blob/master/aiml.md): input/previous reply/topic matching illustrates finite context anchoring. Use original authored lines and actor-specific validated receipt indexes; no copied templates. No native ChatScript implementation or benchmark run.
+- [J. S. Mill, System of Logic, Book III, approximate generalizations, section 5](https://www.gutenberg.org/files/27942/27942-h/27942-h.html): weight of testimony depends on circumstances and potential error; distinguish two accounts from two verified observations. McClelland cue sheet remains a film seek lead only. No verified film audiovisual review or independent voice judgment.
+
+## Development results
+
+468 frozen matched tracks, 216 positive, 180 adverse, 36 expired and 36 fresh. 8,964 actual offline responses per arm, actual candidate CLI matches all 8,964. 432 generic repairs replaced (216 relationship acknowledgments, 216 verification boundaries); all other 8,532 rows exact including traces. Zero inference calls. No false positives in the 252 adverse/expired/fresh tracks. Six response-contingent development visitors: three covered forms succeeded in the candidate and zero baseline; three naive paraphrases still failed in both (copied earlier account, worked on their own, cannot tell independence). No claim of unseen independent transfer or quality gate.
+
+## MINIMUS interface
+`SourceDependenceVisit(Individual(), actor).turn(text)`, opt-in `hybrid-integrated-source-dependence-offline` CLI. Native C99 equivalent: validate actor and delivered competing-account comparison receipt, accept a single explicit reported relation, keep two report IDs and one new source relation receipt, consume on next turn and distinguish the report from independently examined evidence. No native integration, main or production modifications. Next: explicit disagreement over an observation versus disagreement over interpretation, or ordinary visitor paraphrases; do not confuse source dependence with verification.
+
+Reproduce: python -m unittest discover -q; python evaluation/evidence/2026-12-28-source-dependence/replay.py baseline/candidate (separate runs); python -m evaluation.pach_visit --mode hybrid-integrated-source-dependence-offline --cases evaluation/evidence/2026-12-28-source-dependence/cases.json --output evaluation/evidence/2026-12-28-source-dependence/cli.jsonl; run compare.py, adaptive.py, replay_controls.py. Raw transcripts reconstructed using cat transcripts.zip.part-* > transcripts.zip; unzip and sha256sum -c raw.sha256.
+Full regression: 642 tests passed.
+Historical regression: all 82,903 prior matched turns exact; one earlier non-dictionary probe file skipped, as in preceding runs.
