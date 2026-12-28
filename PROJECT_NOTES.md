@@ -144,3 +144,5 @@ Opt-in `hybrid-integrated-competing-reports-offline` binds a second attributed o
 
 ### 2026-12-28 10:10 CT: report source dependence (experimental)
 `pach_source_dependence.py` adds an actor-bound, one-use distinction between reported common/copy source, separate observations and unknown dependence after a competing-reports comparison. It cannot verify observations or modify cognition/world state. See [matched evidence](evaluation/evidence/2026-12-28-source-dependence/README.md): 432 targeted repairs, 8,964 matched turns, 642 full tests. Three unfamiliar adaptive paraphrases still fail. Native MINIMUS and production untouched.
+
+- 2026-12-28: Observation vs interpretation donor, opt-in `hybrid-integrated-observation-dispute-offline`. 432 targeted matched repair replacements, 8532 unchanged, 8964 actual CLI replies equal; no model calls. Three fresh paraphrases still fail. See evaluation/evidence/2026-12-28-observation-dispute/README.md.
