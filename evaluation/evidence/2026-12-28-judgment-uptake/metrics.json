@@ -1,0 +1,56 @@
+{
+  "matched": {
+    "turns_per_arm": 714,
+    "repairs": [
+      84,
+      48
+    ],
+    "uptake": {
+      "intention": 18,
+      "unavailable": 6,
+      "declined": 6,
+      "reported_possession": 6
+    },
+    "exact": 672,
+    "calls": [
+      0,
+      0
+    ]
+  },
+  "transfer-": {
+    "turns_per_arm": 486,
+    "repairs": [
+      54,
+      30
+    ],
+    "uptake": {
+      "intention": 6,
+      "unavailable": 6,
+      "declined": 6,
+      "reported_possession": 6
+    },
+    "exact": 462,
+    "calls": [
+      0,
+      0
+    ]
+  },
+  "adaptive-": {
+    "turns_per_arm": 60,
+    "repairs": [
+      12,
+      7
+    ],
+    "uptake": {
+      "intention": 2,
+      "unavailable": 1,
+      "declined": 1,
+      "reported_possession": 1
+    },
+    "exact": 50,
+    "calls": [
+      0,
+      0
+    ]
+  }
+}

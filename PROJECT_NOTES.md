@@ -99,3 +99,5 @@ Added an opt-in offline repertory with twenty chapters of twenty-five distinct p
 - 2026-12-12: [Explicit-referent probe](evaluation/evidence/2026-12-12-referent-probe/README.md). Four known misses still failed when visitors stated the intended referent directly on main and the daily research branch. No runtime change.
 
 - 2026-12-14: [Ordinary proposal experiment](evaluation/evidence/2026-12-14-ordinary-proposal/README.md). A scoped, period-grounded responder handles four fixed proposal phrasings; 360 historical replay turns unchanged, 276 tests passed. Improvised seven-turn visit did not improve: a natural vocative blocked the report and the explicit follow-up still failed. Opt-in only.
+
+- 2026-12-28: [Evidence-request uptake](evaluation/evidence/2026-12-28-judgment-uptake/README.md). 60 recovered matched repairs, 585 tests and 12,040 exact historical traces; opt-in donor only.
