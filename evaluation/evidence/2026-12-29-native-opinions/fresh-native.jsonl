@@ -1,0 +1,10 @@
+{"visitor": "What do you think of a perfectly obedient experiment?", "host_selection": null, "result": {"id": "500:evidence:perfectly-obedient-experiment", "speech": "An experiment that always agrees with me has become either very fortunate or very badly brought up."}}
+{"visitor": "A curious view. Why?", "host_selection": null, "result": {"id": null, "speech": null}}
+{"visitor": "How do you feel about a polished instrument?", "host_selection": null, "result": {"id": "500:workshop:polished-instrument", "speech": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth."}}
+{"visitor": "Why?", "host_selection": ["500:workshop:polished-instrument", "why"], "result": {"id": "500:workshop:polished-instrument", "speech": "Polishing belongs to the case. I had hoped your confidence belonged to the instrument inside it."}}
+{"visitor": "Would you be impressed by a beautiful but inaccurate instrument?", "host_selection": null, "result": {"id": null, "speech": null}}
+{"visitor": "Tell me what you think of negative results", "host_selection": null, "result": {"id": "500:evidence:negative-results", "speech": "A result which disappoints me is not obliged to be useless."}}
+{"visitor": "Do you mean that every failure is evidence?", "host_selection": null, "result": {"id": null, "speech": null}}
+{"visitor": "What about negative results?", "host_selection": null, "result": {"id": null, "speech": null}}
+{"visitor": "What do you think of negative results? And who invented the microscope?", "host_selection": null, "result": {"id": null, "speech": null}}
+{"visitor": "What do you think of an unlabelled jar?", "host_selection": null, "result": {"id": "500:evidence:unlabelled-jar", "speech": "I don't care how confident you are of its contents. Put it aside until we know which jar it is."}}

@@ -1,0 +1,4 @@
+   text	   data	    bss	    dec	    hex	filename
+ 133580	  24592	      8	 158180	  269e4	/tmp/p99.so
+ 155758	  25032	     24	 180814	  2c24e	/tmp/p99host
+  20025	    944	     24	  20993	   5201	/tmp/p99old

@@ -1,0 +1,10 @@
+/tmp/p99-i386.o: ELF 32-bit LSB relocatable, Intel i386, version 1 (SYSV), not stripped
+   text	   data	    bss	    dec	    hex	filename
+ 107032	      0	      0	 107032	  1a218	/tmp/p99-i386.o
+         U memchr
+         U memcmp
+         U strlen
+         U strncmp
+opinions.c:10:12:compare_span	64	dynamic,bounded
+opinions.c:14:19:p99_render	64	dynamic,bounded
+opinions.c:30:19:p99_direct	1280	dynamic,bounded

@@ -1,0 +1,27 @@
+{
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "rows_per_repeat": 15000,
+  "measure": {
+    "python_lookup": {
+      "cpu_us_per_call": [
+        25.087811266666666,
+        27.593809933333333,
+        26.186632533333334,
+        25.5295468,
+        25.4397734
+      ],
+      "median": 25.5295468
+    },
+    "native_ctypes": {
+      "cpu_us_per_call": [
+        2.6102361333333333,
+        2.619842866666666,
+        2.681998333333333,
+        2.623337666666667,
+        2.7026804666666666
+      ],
+      "median": 2.623337666666667
+    }
+  },
+  "note": "Lookup and returned ID/speech only; ctypes overhead included; not full visitor runtime or memory budget. Modern host."
+}
