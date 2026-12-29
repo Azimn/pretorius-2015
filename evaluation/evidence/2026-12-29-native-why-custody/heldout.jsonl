@@ -1,0 +1,11 @@
+{"case": "prior_receipt_content", "refused": 4, "unchanged": true}
+{"case": "prior_request_hash", "refused": 4, "unchanged": true}
+{"case": "current_text_same_shape", "refused": 4, "unchanged": true}
+{"case": "prior_input_rewrite", "refused": 4, "unchanged": true}
+{"case": "prior_source_disowned", "refused": 4, "unchanged": true}
+{"case": "current_source_disowned", "refused": 4, "unchanged": true}
+{"case": "current_actor_change", "refused": 4, "unchanged": true}
+{"case": "new_version_alias", "refused": 4, "unchanged": true}
+{"case": "new_intent_rewrite", "refused": 4, "unchanged": true}
+{"case": "new_card_rewrite", "refused": 4, "unchanged": true}
+{"case": "old_receipt_unack", "refused": 4, "unchanged": true}

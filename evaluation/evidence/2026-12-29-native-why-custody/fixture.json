@@ -1,0 +1,20 @@
+[
+ {"id":"same-actor-why","expect":true},
+ {"id":"same-actor-phrase","q":"Why do you say that?","expect":true},
+ {"id":"different-actor","actor":"Rosa Brandl"},
+ {"id":"missing-reason","prior_q":"What do you think of a perfectly obedient experiment?"},
+ {"id":"unacknowledged","mutation":"UPDATE emissions SET state='prepared'"},
+ {"id":"wrong-sink","mutation":"UPDATE emissions SET sink_id='other'"},
+ {"id":"unowned-self-heard","mutation":"DELETE FROM fixture_owned WHERE id='self-m'"},
+ {"id":"bad-native-request","mutation":"UPDATE minimus_native_requests SET input_sha='fake'"},
+ {"id":"wrong-self-heard-content","mutation":"UPDATE memories SET text='wrong' WHERE id='self-m'"},
+ {"id":"wrong-prior-event-actor","mutation":"UPDATE events SET payload_json=json_set(payload_json,'$.actor','Rosa Brandl') WHERE id='old-h'"},
+ {"id":"protected-prior","mutation":"UPDATE memories SET tags_json='[\"protected\"]' WHERE id='old-mh'"},
+ {"id":"stale-prior","mutation":"UPDATE memories SET created_tick=2 WHERE id='self-m'"},
+ {"id":"wrong-prior-card","mutation":"UPDATE meta SET value=json_set(value,'$.reply_opinion_id','500:evidence:perfectly-obedient-experiment') WHERE key LIKE 'expression:tower-intent:policy_%'"},
+ {"id":"intervening-speaker","mutation":"INSERT INTO memories SELECT 'interposed',source_event_id,source,3,kind,active,external,evidence_class,text,tags_json FROM memories WHERE id='old-mh'; INSERT INTO fixture_owned VALUES('interposed')"},
+ {"id":"compound","q":"Why? And are you tired?"},
+ {"id":"unrelated-question","q":"Why are flowers red?"},
+ {"id":"quoted","q":"She asked: Why?"},
+ {"id":"direct-new-topic","q":"What do you think of a perfectly obedient experiment?","direct":true}
+]

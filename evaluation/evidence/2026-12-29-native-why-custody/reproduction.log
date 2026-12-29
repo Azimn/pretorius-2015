@@ -1,0 +1,12 @@
+fixture.json: OK
+candidate-reply.h: OK
+candidate-situated.h: OK
+candidate-slice.h: OK
+reply.patch: OK
+situated.patch: OK
+Earlier 51 source-bound rows preserved exactly, with missing request column supplied.
+   text	   data	    bss	    dec	    hex	filename
+ 158962	  25000	     16	 183978	  2ceaa	/tmp/tmp.nIMLrpkWA9/old/host
+ 168153	  25008	     16	 193177	  2f299	/tmp/tmp.nIMLrpkWA9/new/off
+ 168064	  25008	     16	 193088	  2f240	/tmp/tmp.nIMLrpkWA9/new/on
+54 source-bound rows and 44 held-out refusals; UBSan matched.
