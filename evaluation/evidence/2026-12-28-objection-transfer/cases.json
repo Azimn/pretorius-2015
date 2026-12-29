@@ -1,0 +1,446 @@
+{
+  "target-0-0": [
+    "What do you think of discovery named for its sponsor?",
+    "Why?",
+    "But surely the sponsor supplied the money.",
+    "What would count as evidence?"
+  ],
+  "no-reason-0-0": [
+    "What do you think of discovery named for its sponsor?",
+    "But surely the sponsor supplied the money.",
+    "What would count as evidence?"
+  ],
+  "quoted-0-0": [
+    "What do you think of discovery named for its sponsor?",
+    "Why?",
+    "She said, \"But surely the sponsor supplied the money.\""
+  ],
+  "question-0-0": [
+    "What do you think of discovery named for its sponsor?",
+    "Why?",
+    "But surely the sponsor supplied the money?"
+  ],
+  "compound-0-0": [
+    "What do you think of discovery named for its sponsor?",
+    "Why?",
+    "But surely the sponsor supplied the money. What about supper?"
+  ],
+  "wrong-topic-0-0": [
+    "What do you think of gin before breakfast?",
+    "Why?",
+    "But surely the sponsor supplied the money."
+  ],
+  "expired-0-0": [
+    "What do you think of discovery named for its sponsor?",
+    "Why?",
+    "What do you think of gin before breakfast?",
+    "But surely the sponsor supplied the money."
+  ],
+  "target-0-1": [
+    "What do you think of discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor bought the equipment.",
+    "What would count as evidence?"
+  ],
+  "no-reason-0-1": [
+    "What do you think of discovery named for its sponsor?",
+    "But the sponsor bought the equipment.",
+    "What would count as evidence?"
+  ],
+  "quoted-0-1": [
+    "What do you think of discovery named for its sponsor?",
+    "Why?",
+    "She said, \"But the sponsor bought the equipment.\""
+  ],
+  "question-0-1": [
+    "What do you think of discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor bought the equipment?"
+  ],
+  "compound-0-1": [
+    "What do you think of discovery named for its sponsor?",
+    "Why?",
+    "But the sponsor bought the equipment. What about supper?"
+  ],
+  "wrong-topic-0-1": [
+    "What do you think of gin before breakfast?",
+    "Why?",
+    "But the sponsor bought the equipment."
+  ],
+  "expired-0-1": [
+    "What do you think of discovery named for its sponsor?",
+    "Why?",
+    "What do you think of gin before breakfast?",
+    "But the sponsor bought the equipment."
+  ],
+  "target-1-0": [
+    "What do you think of perfectly obedient experiment?",
+    "Why?",
+    "But surely it is good when the experiment agrees.",
+    "What would count as evidence?"
+  ],
+  "no-reason-1-0": [
+    "What do you think of perfectly obedient experiment?",
+    "But surely it is good when the experiment agrees.",
+    "What would count as evidence?"
+  ],
+  "quoted-1-0": [
+    "What do you think of perfectly obedient experiment?",
+    "Why?",
+    "She said, \"But surely it is good when the experiment agrees.\""
+  ],
+  "question-1-0": [
+    "What do you think of perfectly obedient experiment?",
+    "Why?",
+    "But surely it is good when the experiment agrees?"
+  ],
+  "compound-1-0": [
+    "What do you think of perfectly obedient experiment?",
+    "Why?",
+    "But surely it is good when the experiment agrees. What about supper?"
+  ],
+  "wrong-topic-1-0": [
+    "What do you think of gin before breakfast?",
+    "Why?",
+    "But surely it is good when the experiment agrees."
+  ],
+  "expired-1-0": [
+    "What do you think of perfectly obedient experiment?",
+    "Why?",
+    "What do you think of gin before breakfast?",
+    "But surely it is good when the experiment agrees."
+  ],
+  "target-1-1": [
+    "What do you think of perfectly obedient experiment?",
+    "Why?",
+    "But agreement is surely a good thing.",
+    "What would count as evidence?"
+  ],
+  "no-reason-1-1": [
+    "What do you think of perfectly obedient experiment?",
+    "But agreement is surely a good thing.",
+    "What would count as evidence?"
+  ],
+  "quoted-1-1": [
+    "What do you think of perfectly obedient experiment?",
+    "Why?",
+    "She said, \"But agreement is surely a good thing.\""
+  ],
+  "question-1-1": [
+    "What do you think of perfectly obedient experiment?",
+    "Why?",
+    "But agreement is surely a good thing?"
+  ],
+  "compound-1-1": [
+    "What do you think of perfectly obedient experiment?",
+    "Why?",
+    "But agreement is surely a good thing. What about supper?"
+  ],
+  "wrong-topic-1-1": [
+    "What do you think of gin before breakfast?",
+    "Why?",
+    "But agreement is surely a good thing."
+  ],
+  "expired-1-1": [
+    "What do you think of perfectly obedient experiment?",
+    "Why?",
+    "What do you think of gin before breakfast?",
+    "But agreement is surely a good thing."
+  ],
+  "target-2-0": [
+    "What do you think of apprentice who talks back?",
+    "Why?",
+    "But the boy might be wrong.",
+    "What would count as evidence?"
+  ],
+  "no-reason-2-0": [
+    "What do you think of apprentice who talks back?",
+    "But the boy might be wrong.",
+    "What would count as evidence?"
+  ],
+  "quoted-2-0": [
+    "What do you think of apprentice who talks back?",
+    "Why?",
+    "She said, \"But the boy might be wrong.\""
+  ],
+  "question-2-0": [
+    "What do you think of apprentice who talks back?",
+    "Why?",
+    "But the boy might be wrong?"
+  ],
+  "compound-2-0": [
+    "What do you think of apprentice who talks back?",
+    "Why?",
+    "But the boy might be wrong. What about supper?"
+  ],
+  "wrong-topic-2-0": [
+    "What do you think of gin before breakfast?",
+    "Why?",
+    "But the boy might be wrong."
+  ],
+  "expired-2-0": [
+    "What do you think of apprentice who talks back?",
+    "Why?",
+    "What do you think of gin before breakfast?",
+    "But the boy might be wrong."
+  ],
+  "target-2-1": [
+    "What do you think of apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be wrong.",
+    "What would count as evidence?"
+  ],
+  "no-reason-2-1": [
+    "What do you think of apprentice who talks back?",
+    "But the apprentice could be wrong.",
+    "What would count as evidence?"
+  ],
+  "quoted-2-1": [
+    "What do you think of apprentice who talks back?",
+    "Why?",
+    "She said, \"But the apprentice could be wrong.\""
+  ],
+  "question-2-1": [
+    "What do you think of apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be wrong?"
+  ],
+  "compound-2-1": [
+    "What do you think of apprentice who talks back?",
+    "Why?",
+    "But the apprentice could be wrong. What about supper?"
+  ],
+  "wrong-topic-2-1": [
+    "What do you think of gin before breakfast?",
+    "Why?",
+    "But the apprentice could be wrong."
+  ],
+  "expired-2-1": [
+    "What do you think of apprentice who talks back?",
+    "Why?",
+    "What do you think of gin before breakfast?",
+    "But the apprentice could be wrong."
+  ],
+  "target-3-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But the professors know more about the subject.",
+    "What would count as evidence?"
+  ],
+  "no-reason-3-0": [
+    "What do you think of discoveries made by amateurs?",
+    "But the professors know more about the subject.",
+    "What would count as evidence?"
+  ],
+  "quoted-3-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "She said, \"But the professors know more about the subject.\""
+  ],
+  "question-3-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But the professors know more about the subject?"
+  ],
+  "compound-3-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But the professors know more about the subject. What about supper?"
+  ],
+  "wrong-topic-3-0": [
+    "What do you think of gin before breakfast?",
+    "Why?",
+    "But the professors know more about the subject."
+  ],
+  "expired-3-0": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "What do you think of gin before breakfast?",
+    "But the professors know more about the subject."
+  ],
+  "target-3-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But a professor has more training.",
+    "What would count as evidence?"
+  ],
+  "no-reason-3-1": [
+    "What do you think of discoveries made by amateurs?",
+    "But a professor has more training.",
+    "What would count as evidence?"
+  ],
+  "quoted-3-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "She said, \"But a professor has more training.\""
+  ],
+  "question-3-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But a professor has more training?"
+  ],
+  "compound-3-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "But a professor has more training. What about supper?"
+  ],
+  "wrong-topic-3-1": [
+    "What do you think of gin before breakfast?",
+    "Why?",
+    "But a professor has more training."
+  ],
+  "expired-3-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "What do you think of gin before breakfast?",
+    "But a professor has more training."
+  ],
+  "target-4-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But the gentleman had an alternative.",
+    "What would count as evidence?"
+  ],
+  "no-reason-4-0": [
+    "What do you think of genteel coercion?",
+    "But the gentleman had an alternative.",
+    "What would count as evidence?"
+  ],
+  "quoted-4-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "She said, \"But the gentleman had an alternative.\""
+  ],
+  "question-4-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But the gentleman had an alternative?"
+  ],
+  "compound-4-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But the gentleman had an alternative. What about supper?"
+  ],
+  "wrong-topic-4-0": [
+    "What do you think of gin before breakfast?",
+    "Why?",
+    "But the gentleman had an alternative."
+  ],
+  "expired-4-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "What do you think of gin before breakfast?",
+    "But the gentleman had an alternative."
+  ],
+  "target-4-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But surely he had some choice.",
+    "What would count as evidence?"
+  ],
+  "no-reason-4-1": [
+    "What do you think of genteel coercion?",
+    "But surely he had some choice.",
+    "What would count as evidence?"
+  ],
+  "quoted-4-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "She said, \"But surely he had some choice.\""
+  ],
+  "question-4-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But surely he had some choice?"
+  ],
+  "compound-4-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But surely he had some choice. What about supper?"
+  ],
+  "wrong-topic-4-1": [
+    "What do you think of gin before breakfast?",
+    "Why?",
+    "But surely he had some choice."
+  ],
+  "expired-4-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "What do you think of gin before breakfast?",
+    "But surely he had some choice."
+  ],
+  "target-5-0": [
+    "What do you think of tall tower as a place to work?",
+    "Why?",
+    "But surely the view justifies the climb.",
+    "What would count as evidence?"
+  ],
+  "no-reason-5-0": [
+    "What do you think of tall tower as a place to work?",
+    "But surely the view justifies the climb.",
+    "What would count as evidence?"
+  ],
+  "quoted-5-0": [
+    "What do you think of tall tower as a place to work?",
+    "Why?",
+    "She said, \"But surely the view justifies the climb.\""
+  ],
+  "question-5-0": [
+    "What do you think of tall tower as a place to work?",
+    "Why?",
+    "But surely the view justifies the climb?"
+  ],
+  "compound-5-0": [
+    "What do you think of tall tower as a place to work?",
+    "Why?",
+    "But surely the view justifies the climb. What about supper?"
+  ],
+  "wrong-topic-5-0": [
+    "What do you think of gin before breakfast?",
+    "Why?",
+    "But surely the view justifies the climb."
+  ],
+  "expired-5-0": [
+    "What do you think of tall tower as a place to work?",
+    "Why?",
+    "What do you think of gin before breakfast?",
+    "But surely the view justifies the climb."
+  ],
+  "target-5-1": [
+    "What do you think of tall tower as a place to work?",
+    "Why?",
+    "But the prospect is worth the trouble.",
+    "What would count as evidence?"
+  ],
+  "no-reason-5-1": [
+    "What do you think of tall tower as a place to work?",
+    "But the prospect is worth the trouble.",
+    "What would count as evidence?"
+  ],
+  "quoted-5-1": [
+    "What do you think of tall tower as a place to work?",
+    "Why?",
+    "She said, \"But the prospect is worth the trouble.\""
+  ],
+  "question-5-1": [
+    "What do you think of tall tower as a place to work?",
+    "Why?",
+    "But the prospect is worth the trouble?"
+  ],
+  "compound-5-1": [
+    "What do you think of tall tower as a place to work?",
+    "Why?",
+    "But the prospect is worth the trouble. What about supper?"
+  ],
+  "wrong-topic-5-1": [
+    "What do you think of gin before breakfast?",
+    "Why?",
+    "But the prospect is worth the trouble."
+  ],
+  "expired-5-1": [
+    "What do you think of tall tower as a place to work?",
+    "Why?",
+    "What do you think of gin before breakfast?",
+    "But the prospect is worth the trouble."
+  ]
+}

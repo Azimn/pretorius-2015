@@ -167,3 +167,13 @@ remain unsupported. See [evidence](evaluation/evidence/2026-12-28-coercion-chall
 No native or production change; zero model calls.
 Historical comparison: 138,747 compatible rows, exactly 20 intended changes
 in the previous ordinary-reason fixture and 138,727 exact controls.
+
+### 2026-12-28 23:10 CT: ordinary objection transfer
+Opt-in topic-scoped assertion grammar reuses all six previous reason/challenge
+pairs and delivered-reason custody. 24 repairs replaced in 276 matched rows;
+252 unchanged, 682 tests, 138,839 exact prior controls. Six novel compositional
+forms reached rejoinders; six less predictable phrasings failed. Broad reused
+240-turn adaptive control is unchanged, 117 repair-pattern matches each arm.
+See [evidence and MINIMUS donor seam](evaluation/evidence/2026-12-28-objection-transfer/README.md).
+Next focus: ordinary social topic opening and decline/quiet company, not more
+coercion phrase variants. No native or production change, zero model calls.
