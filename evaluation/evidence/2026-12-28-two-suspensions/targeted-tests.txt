@@ -1,0 +1,8 @@
+test_fresh_visit_has_no_receipt (test_pach_two_suspensions.TestTwoSuspensions.test_fresh_visit_has_no_receipt) ... ok
+test_matched (test_pach_two_suspensions.TestTwoSuspensions.test_matched) ... ok
+test_tamper (test_pach_two_suspensions.TestTwoSuspensions.test_tamper) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 5.323s
+
+OK

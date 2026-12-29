@@ -1,0 +1,12 @@
+{
+  "matched_turns": 3552,
+  "visits": 72,
+  "exact_rows": 3504,
+  "repair_replacements": 36,
+  "generic_repair_wording_changes": 12,
+  "negative_or_latest_unchanged_visits": 48,
+  "cli_equal": 3552,
+  "adaptive_before": 0,
+  "adaptive_after": 6,
+  "adaptive_per_arm": 6
+}
