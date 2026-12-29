@@ -1,0 +1,69 @@
+{
+  "full": [
+    "An old acquaintance has invited me to dinner. We have very little in common now, but I feel obliged to accept.",
+    "We knew one another through work years ago. We have not spoken for months.",
+    "There is no quarrel between us. I simply have other things I would rather do.",
+    "I'm not sure I can tell you more about that.",
+    "I had a tiring afternoon and find that conversation is a rather mixed blessing tonight."
+  ],
+  "opening": [
+    "An old acquaintance has invited me to dinner. We have very little in common now, but I feel obliged to accept.",
+    "I cannot say whether I accepted."
+  ],
+  "preference": [
+    "An old acquaintance has invited me to dinner. We have very little in common now, but I feel obliged to accept.",
+    "There is no quarrel between us. I simply have other things I would rather do.",
+    "I don't recall whether I gave my word."
+  ],
+  "unknown_judgment": [
+    "An old acquaintance has invited me to dinner. We have very little in common now, but I feel obliged to accept.",
+    "Would it be rude to refuse?",
+    "I'm not sure I can tell you more about that."
+  ],
+  "repeat": [
+    "An old acquaintance has invited me to dinner. We have very little in common now, but I feel obliged to accept.",
+    "There is no quarrel between us. I simply have other things I would rather do.",
+    "I'm not sure I can tell you more about that.",
+    "I'm not sure I can tell you more about that."
+  ],
+  "other": [
+    "I'm not sure I can tell you more about that."
+  ],
+  "pivot": [
+    "An old acquaintance has invited me to dinner. We have very little in common now, but I feel obliged to accept.",
+    "There is no quarrel between us. I simply have other things I would rather do.",
+    "What is your favorite music?",
+    "I'm not sure I can tell you more about that."
+  ],
+  "quoted": [
+    "An old acquaintance has invited me to dinner. We have very little in common now, but I feel obliged to accept.",
+    "There is no quarrel between us. I simply have other things I would rather do.",
+    "He said \"I cannot say whether I accepted.\""
+  ],
+  "compound": [
+    "An old acquaintance has invited me to dinner. We have very little in common now, but I feel obliged to accept.",
+    "There is no quarrel between us. I simply have other things I would rather do.",
+    "I'm not sure I can tell you more about that. Please accept it for me."
+  ],
+  "accepted": [
+    "An old acquaintance has invited me to dinner. We have very little in common now, but I feel obliged to accept.",
+    "I have already promised to attend.",
+    "I'm not sure I can tell you more about that."
+  ],
+  "unaccepted": [
+    "An old acquaintance has invited me to dinner. We have very little in common now, but I feel obliged to accept.",
+    "I have not accepted yet.",
+    "I'm not sure I can tell you more about that."
+  ],
+  "other_uncertainty": [
+    "An old acquaintance has invited me to dinner. We have very little in common now, but I feel obliged to accept.",
+    "There is no quarrel between us. I simply have other things I would rather do.",
+    "I am not sure whether the clock works."
+  ],
+  "promise_correction": [
+    "An old acquaintance has invited me to dinner. We have very little in common now, but I feel obliged to accept.",
+    "I have already promised to attend.",
+    "Actually, I have not accepted the invitation to dinner yet.",
+    "I'm not sure I can tell you more about that."
+  ]
+}

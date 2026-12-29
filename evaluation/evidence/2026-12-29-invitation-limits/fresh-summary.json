@@ -1,0 +1,14 @@
+{
+  "baseline": {
+    "turns": 16,
+    "repairs": 13,
+    "calls": 0,
+    "meta": 0
+  },
+  "candidate": {
+    "turns": 16,
+    "repairs": 10,
+    "calls": 0,
+    "meta": 0
+  }
+}
