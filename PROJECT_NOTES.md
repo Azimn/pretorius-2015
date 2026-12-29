@@ -222,3 +222,14 @@ Two tea closures still fail. [Evidence and donor interface](evaluation/evidence/
 No promotion or production/native MINIMUS changes.
 
 693 tests passed; 139,267 compatible historical controls unchanged.
+
+### 2026-12-29 comparison questions and release
+
+Opt-in `hybrid-integrated-comparison-conversation-offline` admits direct
+questions into the existing sensory comparison lifecycle and respects
+a visitor's adjacent request to end a completed comparison.
+25 repairs replaced across 41 matched turns; fresh 16 to 4 repair
+matches across 20 turns per arm. Reused broad adaptive 87 to 83 repairs,
+228/240 normalized rows exact, zero inference. 696 tests passed; 139,296
+historical compatible rows exact. [Evidence and MINIMUS donor interface](evaluation/evidence/2026-12-29-comparison-conversation/README.md).
+Native MINIMUS and production untouched; no broad qualification.

@@ -1,0 +1,15 @@
+{
+ "tea_question": ["Does the cup make a difference to the taste of tea?", "The tea came from the same pot. Both cups were clean.", "The thicker cup seemed to keep the tea warm longer. I did not measure it.", "I think I shall simply enjoy my tea.", "What do you think of genteel coercion?"],
+ "ink_question": ["Can the surface of the paper affect the colour of the ink?", "The ink came from the same bottle. Both specimens were dry.", "The ink seemed darker on the rough paper. I did not measure it.", "I would rather leave the comparison there."],
+ "sound_question": ["Can the furnishings of a room affect how clearly a voice is heard?", "The same person spoke. Both rooms were quiet.", "The voice seemed clearer in the furnished room. I did not measure it.", "I think I shall leave the question there."],
+ "preference_close": ["I am told that ink looks darker on smooth paper than on rough paper. I cannot decide.", "I prefer the rough paper, but I cannot say that it is the colour I prefer.", "I would rather leave the comparison there."],
+ "result_close": ["I have heard that tea tastes different in a china cup than in an earthenware one. I cannot decide.", "The tea came from the same pot. Both cups were clean.", "The thicker cup seemed to keep the tea warm longer. I did not measure it.", "I think I shall simply enjoy my tea."],
+ "unbound": ["I think I shall simply enjoy my tea.", "I would rather leave the comparison there."],
+ "expiry": ["Does the cup make a difference to the taste of tea?", "The tea came from the same pot. Both cups were clean.", "The thicker cup seemed to keep the tea warm longer. I did not measure it.", "What do you think of genteel coercion?", "I think I shall simply enjoy my tea."],
+ "wrong_domain": ["Can the surface of the paper affect the colour of the ink?", "The ink came from the same bottle. Both specimens were dry.", "The ink seemed darker on the rough paper. I did not measure it.", "I think I shall simply enjoy my tea."],
+ "premature": ["Does the cup make a difference to the taste of tea?", "I think I shall simply enjoy my tea."],
+ "quoted": ["She asked \"Does the cup make a difference to the taste of tea?\""],
+ "negated": ["Does the cup not make a difference to the taste of tea?"],
+ "compound": ["Does the cup make a difference to the taste of tea? Tell me the result."],
+ "repeat": ["Does the cup make a difference to the taste of tea?", "The tea came from the same pot. Both cups were clean.", "The thicker cup seemed to keep the tea warm longer. I did not measure it.", "I think I shall simply enjoy my tea.", "I think I shall simply enjoy my tea."]
+}
