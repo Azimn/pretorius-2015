@@ -1,0 +1,19 @@
+[
+ {"id":"rosa-direct","actor":"Rosa Brandl","q":"What do you think of a perfectly obedient experiment?","expected":"An experiment that always agrees with me has become either very fortunate or very badly brought up.","bind":true,"card":true},
+ {"id":"henry-direct","actor":"Henry Frankenstein","q":"How do you feel about a polished instrument?","expected":"I admire a handsome instrument. I will admire it considerably more when it tells me the truth.","bind":true,"card":true},
+ {"id":"unknown","q":"What is the price of a blue comet?","bind":true},
+ {"id":"indirect","q":"Would you be impressed by a beautiful but inaccurate instrument?","bind":true},
+ {"id":"compound","q":"What do you think of a perfectly obedient experiment? And why?","bind":true},
+ {"id":"quoted","mutation":"quoted","bind":false},
+ {"id":"protected","mutation":"protected","bind":false},
+ {"id":"not-owned","mutation":"not_owned","bind":false},
+ {"id":"deferred","mutation":"deferred","bind":false},
+ {"id":"superseded","mutation":"superseded","bind":false},
+ {"id":"offer-mismatch","mutation":"wrong_offer","bind":false},
+ {"id":"event-actor-mismatch","mutation":"wrong_actor","bind":false},
+ {"id":"heard-digest-mismatch","mutation":"wrong_digest","bind":false},
+ {"id":"source-mismatch","mutation":"wrong_source","bind":false},
+ {"id":"visitor-version-request","mutation":"inject_renderer","bind":true,"expected":"An experiment that always agrees with me has become either very fortunate or very badly brought up.","card":true},
+ {"id":"condition-control","q":"Are you tired?","observation":"I feel worn out.","bind":true,"condition":true},
+ {"id":"topic-missing","mutation":"no_context","bind":false}
+]

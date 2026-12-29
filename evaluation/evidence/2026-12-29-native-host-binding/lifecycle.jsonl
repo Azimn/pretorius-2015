@@ -1,0 +1,5 @@
+{"case":"rosa-direct","old_preview_ack_replay":"rejected_no_writes","mutated_metadata":5,"disabled_build_ack":"resolved","enabled_disabled_replay":"exact_no_writes","unrelated_actor":"unchanged"}
+{"case":"henry-direct","old_preview_ack_replay":"rejected_no_writes","mutated_metadata":5,"disabled_build_ack":"resolved","enabled_disabled_replay":"exact_no_writes","unrelated_actor":"unchanged"}
+{"case":"unknown","old_preview_ack_replay":"rejected_no_writes","mutated_metadata":5,"disabled_build_ack":"resolved","enabled_disabled_replay":"exact_no_writes","unrelated_actor":"unchanged"}
+{"case":"condition-control","old_preview_ack_replay":"rejected_no_writes","mutated_metadata":5,"disabled_build_ack":"resolved","enabled_disabled_replay":"exact_no_writes","unrelated_actor":"unchanged"}
+{"case":"visitor-version-request","old_preview_ack_replay":"rejected_no_writes","mutated_metadata":5,"disabled_build_ack":"resolved","enabled_disabled_replay":"exact_no_writes","unrelated_actor":"unchanged"}

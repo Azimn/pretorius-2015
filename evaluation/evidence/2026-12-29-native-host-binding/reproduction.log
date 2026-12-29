@@ -1,0 +1,7 @@
+fixture.json: OK
+lifecycle_fixture.json: OK
+candidate-certified_situated.h: OK
+trusted-binding.patch: OK
+baseline-slice.h: OK
+candidate-slice.h: OK
+51 actual situated preparation/intent rows, five version custody scenarios, UBSan and preguard downgrade counterexample reproduced.

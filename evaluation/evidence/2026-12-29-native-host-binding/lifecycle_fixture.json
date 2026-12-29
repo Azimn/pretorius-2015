@@ -1,0 +1,7 @@
+[
+ {"id":"rosa-direct","expected_old":"reject","expected_off":"ack","expected_on":"replay"},
+ {"id":"henry-direct","expected_old":"reject","expected_off":"ack","expected_on":"replay"},
+ {"id":"unknown","expected_old":"reject","expected_off":"ack","expected_on":"replay"},
+ {"id":"condition-control","expected_old":"reject","expected_off":"ack","expected_on":"replay"},
+ {"id":"visitor-version-request","expected_old":"reject","expected_off":"ack","expected_on":"replay"}
+]

@@ -1,0 +1,5 @@
+Modern x86-64 laboratory executables including SQLite harness; not target RAM or Pentium III qualification.
+   text	   data	    bss	    dec	    hex	filename
+  22253	    848	     16	  23117	   5a4d	/tmp/p22bins/baseline
+ 158124	  25000	     16	 183140	  2cb64	/tmp/p22bins/off
+ 158572	  25000	     16	 183588	  2cd24	/tmp/p22bins/on

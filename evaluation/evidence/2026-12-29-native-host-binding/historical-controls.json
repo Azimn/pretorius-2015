@@ -1,0 +1,15 @@
+{
+  "turns": 139793,
+  "changed": [],
+  "skipped": [
+    "2026-12-12-referent-probe/probes.json",
+    "2026-12-29-native-renderer/cases.json:tired",
+    "2026-12-29-native-renderer/cases.json:hunger",
+    "2026-12-29-native-renderer/cases.json:not_tired",
+    "2026-12-29-native-renderer/cases.json:not_hungry",
+    "2026-12-29-native-renderer/cases.json:quoted",
+    "2026-12-29-native-renderer/cases.json:conflicting",
+    "2026-12-29-native-renderer/cases.json:third_person",
+    "2026-12-29-native-renderer/cases.json:unknown"
+  ]
+}

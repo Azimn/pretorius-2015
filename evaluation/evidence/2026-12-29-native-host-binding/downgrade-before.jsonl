@@ -1,0 +1,2 @@
+{"case": "rosa-direct", "old_binary_exit": 0, "policy_status": "resolved", "incoming_status": "unresolved", "db_unchanged": false}
+{"case": "condition-control", "old_binary_exit": 0, "policy_status": "resolved", "incoming_status": "responded", "db_unchanged": false}
