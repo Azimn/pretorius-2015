@@ -1,0 +1,26 @@
+{
+  "cpu_us_per_preparation": {
+    "baseline": [
+      813.488,
+      797.004,
+      800.733
+    ],
+    "candidate_legacy": [
+      946.273,
+      1058.568,
+      1300.06
+    ],
+    "candidate_optin": [
+      837.18,
+      903.048,
+      838.361
+    ]
+  },
+  "medians": {
+    "baseline": 800.733,
+    "candidate_legacy": 1058.568,
+    "candidate_optin": 838.361
+  },
+  "iterations_per_repeat": 3000,
+  "measurement": "clock() process CPU with SQLite savepoint, rollback and SHA256; modern host not Pentium III"
+}

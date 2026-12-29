@@ -1,0 +1,10 @@
+{
+ "tired":{"question":"Are you tired?","observation":"I feel worn out.","condition":1},
+ "hunger":{"question":"Do you need food?","observation":"I am painfully hungry.","condition":2},
+ "not_tired":{"question":"Are you worn out?","observation":"I am not tired.","condition":3},
+ "not_hungry":{"question":"Are you hungry?","observation":"I am not hungry.","condition":4},
+ "quoted":{"question":"Are you tired?","observation":"Henry said \"I feel worn out.\"","condition":0},
+ "conflicting":{"question":"Are you hungry?","observation":"I am painfully hungry. I am not hungry.","condition":0},
+ "third_person":{"question":"Is Henry tired?","observation":"I feel worn out.","condition":0},
+ "unknown":{"question":"Do you need food?","observation":"I feel well.","condition":0}
+}

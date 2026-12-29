@@ -1,0 +1,68 @@
+--- a/research/minimus/runtime/certified_reply.h
++++ b/research/minimus/runtime/certified_reply.h
+@@ -4,6 +4,29 @@
+ /* Append values: prior persisted reply_condition values retain their meaning. */
+ enum co_condition { CO_UNKNOWN, CO_TIRED, CO_HUNGRY, CO_NOT_TIRED, CO_NOT_HUNGRY };
+ static const char *const co_answers[]={co_reply_uncertainty_text,"Yes, I am tired.","Yes, I am hungry.","No, I am not tired.","No, I am not hungry."};
++/* Optional renderer ID must be selected by the trusted host, never a visitor.
++ * Legacy records without it retain the original bytes. Version IDs are immutable.
++ * This helper selects wording only after the existing grounding query. */
++static const char *const co_pretorius_answers_v1[]={co_reply_uncertainty_text,
++ "Yes. I find fatigue a singularly inconvenient interruption.",
++ "I am, yes. A meal would not come amiss.",
++ "No. Fatigue is not my difficulty.",
++ "No, thank you. I am not hungry."};
++static int co_reply_renderer(sqlite3 *db,const char *policy,int *renderer){
++ sqlite3_stmt *q=NULL;int ok=0;
++ if(sqlite3_prepare_v2(db,"SELECT json_type(value,'$.reply_renderer'),json_extract(value,'$.reply_renderer') FROM main.meta WHERE key='expression:tower-intent:'||?1",-1,&q,NULL)!=SQLITE_OK||!TEXT(1,policy)||sqlite3_step(q)!=SQLITE_ROW)goto done;
++ if(sqlite3_column_type(q,0)==SQLITE_NULL)*renderer=0;
++ else if(eq(q,0,"text")&&eq(q,1,"pretorius-c99-v1"))*renderer=1;
++ else goto done;
++ ok=sqlite3_step(q)==SQLITE_DONE;
++ done:sqlite3_finalize(q);return ok;
++}
++static const char *co_reply_text(int renderer,int condition){
++ if(condition<CO_UNKNOWN||condition>CO_NOT_HUNGRY)return NULL;
++ if(renderer==0)return co_answers[condition];
++ if(renderer==1)return co_pretorius_answers_v1[condition];
++ return NULL;
++}
+ /* Mixed quoted observations lack per-speaker spans. Keep them uncertain. */
+ static int co_reply_condition(sqlite3 *db,const char *policy,int *grounded){
+  sqlite3_stmt *q=NULL;int ok=0;
+@@ -37,10 +60,9 @@
+  done:sqlite3_finalize(q);return ok;
+ }
+ static int co_reply_realize(sqlite3 *db,const char *policy,const char *key){
+- sqlite3_stmt *q=NULL;char hash[65];int ok=0,grounded=0;const char *text;
++ sqlite3_stmt *q=NULL;char hash[65];int ok=0,grounded=0,renderer=0;const char *text;
+  if(!co_reply_condition(db,policy,&grounded))goto done;
+- if(grounded<CO_UNKNOWN||grounded>CO_NOT_HUNGRY)goto done;
+- text=co_answers[grounded];
++ if(!co_reply_renderer(db,policy,&renderer)||!(text=co_reply_text(renderer,grounded)))goto done;
+  hex_digest((const unsigned char*)text,strlen(text),hash);
+  if(sqlite3_prepare_v2(db,"UPDATE main.emissions SET content=?2,content_sha256=?3 WHERE delivery_key=?1 AND state='prepared'",-1,&q,NULL)!=SQLITE_OK||!TEXT(1,key)||!TEXT(2,text)||!TEXT(3,hash)||sqlite3_step(q)!=SQLITE_DONE||sqlite3_changes(db)!=1)goto done;
+  sqlite3_finalize(q);q=NULL;
+@@ -51,17 +73,18 @@
+ /* The caller owns the existing authenticated ACK transaction. An old
+  * candidate on a non-reply emission is audit context only, never consumed. */
+ static int co_reply_intention(sqlite3 *db,const char *policy,const char *key,const min_receipt *receipt,int state,const char *memory,const char *event){
+- sqlite3_stmt *q=NULL;char hash[65];int rc,ok=0;char *incoming=NULL;const char *v,*text;
++ sqlite3_stmt *q=NULL;char hash[65];int rc,ok=0,renderer=0,condition=CO_UNKNOWN,legacy_condition=0;char *incoming=NULL;const char *v,*text;
+  if(sqlite3_prepare_v2(db,"SELECT json_extract(value,'$.intent'),json_extract(value,'$.reply_condition') FROM main.meta WHERE key='expression:tower-intent:'||?1",-1,&q,NULL)!=SQLITE_OK||!TEXT(1,policy)||sqlite3_step(q)!=SQLITE_ROW)goto done;
+  if(eq(q,0,"grounded_condition_reply")){
+-  if(sqlite3_column_type(q,1)==SQLITE_NULL)text=co_answers[CO_TIRED];
+-  else if(sqlite3_column_type(q,1)==SQLITE_INTEGER&&(sqlite3_column_int64(q,1)==CO_TIRED||sqlite3_column_int64(q,1)==CO_HUNGRY||sqlite3_column_int64(q,1)==CO_NOT_TIRED||sqlite3_column_int64(q,1)==CO_NOT_HUNGRY))text=co_answers[sqlite3_column_int(q,1)];
++  if(sqlite3_column_type(q,1)==SQLITE_NULL){condition=CO_TIRED;legacy_condition=1;}
++  else if(sqlite3_column_type(q,1)==SQLITE_INTEGER&&(sqlite3_column_int64(q,1)==CO_TIRED||sqlite3_column_int64(q,1)==CO_HUNGRY||sqlite3_column_int64(q,1)==CO_NOT_TIRED||sqlite3_column_int64(q,1)==CO_NOT_HUNGRY))condition=sqlite3_column_int(q,1);
+   else goto done;
+  }
+- else if(eq(q,0,"uncertainty_reply"))text=co_reply_uncertainty_text;
++ else if(eq(q,0,"uncertainty_reply"))condition=CO_UNKNOWN;
+  else{ok=sqlite3_step(q)==SQLITE_DONE;goto done;}
+  if(sqlite3_step(q)!=SQLITE_DONE)goto done;
+  sqlite3_finalize(q);q=NULL;
++ if(!co_reply_renderer(db,policy,&renderer)||(renderer!=0&&legacy_condition)||!(text=co_reply_text(renderer,condition)))goto done;
+  hex_digest((const unsigned char*)text,strlen(text),hash);
+  if(strcmp(hash,receipt->digest)||receipt->tick>=LLONG_MAX-1||(state!=1&&state!=3)||((memory==NULL)!=(event==NULL)))goto done;
+  if(sqlite3_prepare_v2(db,"SELECT i.key FROM main.meta p JOIN main.meta i ON i.key='expression:event-intent:'||json_extract(p.value,'$.reply_candidate.event_id') WHERE p.key='expression:tower-intent:'||?1 AND json_extract(i.value,'$.event_id')=json_extract(p.value,'$.reply_candidate.event_id') AND json_extract(i.value,'$.actor')=json_extract(p.value,'$.reply_candidate.actor') AND json_extract(i.value,'$.memory_id')=json_extract(p.value,'$.reply_candidate.memory_id') AND json_extract(i.value,'$.content_sha256')=json_extract(p.value,'$.reply_candidate.content_sha256') AND json_extract(i.value,'$.intent')='consider_reply' AND ((?2=1 AND json_extract(i.value,'$.status')='unresolved') OR (?2=3 AND json_extract(i.value,'$.status')='responded' AND json_extract(i.value,'$.reply_delivery_key')=?3 AND json_extract(i.value,'$.resolved_tick')=?4 AND json_extract(i.value,'$.reply_memory_id')=json_extract(p.value,'$.self_heard_memory_id') AND json_extract(i.value,'$.reply_event_id')=json_extract(p.value,'$.self_heard_event_id')))",-1,&q,NULL)!=SQLITE_OK||!TEXT(1,policy)||!INT(2,state)||!TEXT(3,key)||!INT(4,receipt->tick+1))goto done;
