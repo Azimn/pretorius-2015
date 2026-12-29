@@ -257,3 +257,16 @@ across 20 turns per arm. Reused broad adaptive 67 to 51/240 repairs,
 historical compatible rows exact.
 [Evidence and MINIMUS Expression donor interface](evaluation/evidence/2026-12-29-literary-judgment/README.md).
 No promotion or native/production change.
+
+### 2026-12-29 garden judgment
+
+Opt-in `hybrid-integrated-garden-judgment-offline` distinguishes a
+reported seasonal display, owner's pride, rationale, visitor preference
+and closure. No observed-garden, soil diagnosis or action claim.
+25 routes replaced across 45 matched turns; fresh 16 to 4 repairs
+across 20 turns per arm. Broad adaptive 51 to 35/240 repairs,
+224 exact normalized rows, zero inference. Full regression 705 tests,
+139,456 historical compatible rows exact; final two wording adjustments
+requalified through focused tests, adaptive replay and CLI.
+[Evidence, donor recalibration and MINIMUS Expression interface](evaluation/evidence/2026-12-29-garden-judgment/README.md).
+No promotion or native/production change.

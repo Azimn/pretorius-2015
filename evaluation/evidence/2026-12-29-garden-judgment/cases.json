@@ -1,0 +1,75 @@
+{
+  "display": [
+    "My neighbor has filled his garden with plants that all flower at once. Very impressive for a week, rather desolate afterward.",
+    "Mostly tulips. He has a magnificent row of them beside the wall.",
+    "He refuses to plant anything that flowers later because he thinks the arrangement would be spoiled.",
+    "I should prefer a garden that has something to offer throughout the year.",
+    "I shall leave him to his tulips."
+  ],
+  "pride": [
+    "My neighbor has filled his garden with plants that all flower at once. Very impressive for a week, rather desolate afterward.",
+    "He is exceptionally proud of the display.",
+    "I should prefer a garden that has something to offer throughout the year.",
+    "I shall leave him to his tulips."
+  ],
+  "uncertain": [
+    "My neighbor has filled his garden with plants that all flower at once. Very impressive for a week, rather desolate afterward.",
+    "He is exceptionally proud of the display.",
+    "I'm not sure I can tell you more about that.",
+    "I shall leave him to his tulips."
+  ],
+  "alternate": [
+    "My neighbour has filled her garden with flowers that all bloom at once. Splendid for a fortnight, rather bare afterwards.",
+    "She is rather proud of the display.",
+    "I should prefer a garden that has something to offer throughout the year.",
+    "I shall leave her to her tulips."
+  ],
+  "wrong_actor": [
+    "My neighbor has filled his garden with plants that all flower at once. Very impressive for a week, rather desolate afterward.",
+    "She is exceptionally proud of the display.",
+    "I shall leave him to his tulips."
+  ],
+  "unbound": [
+    "He is exceptionally proud of the display.",
+    "I should prefer a garden that has something to offer throughout the year.",
+    "I shall leave him to his tulips."
+  ],
+  "repeat": [
+    "My neighbor has filled his garden with plants that all flower at once. Very impressive for a week, rather desolate afterward.",
+    "He is exceptionally proud of the display.",
+    "He is exceptionally proud of the display.",
+    "I should prefer a garden that has something to offer throughout the year."
+  ],
+  "compound": [
+    "My neighbor has filled his garden with plants that all flower at once. Very impressive for a week, rather desolate afterward.",
+    "He is exceptionally proud of the display. Tell me what to plant.",
+    "I shall leave him to his tulips."
+  ],
+  "negated": [
+    "My neighbor has filled his garden with plants that all flower at once. Very impressive for a week, rather desolate afterward.",
+    "He is not exceptionally proud of the display.",
+    "I shall leave him to his tulips."
+  ],
+  "quoted": [
+    "She said, \"My neighbor has filled his garden with plants that all flower at once. Very impressive for a week, rather desolate afterward.\"",
+    "He is exceptionally proud of the display."
+  ],
+  "wrong_closure": [
+    "My neighbor has filled his garden with plants that all flower at once. Very impressive for a week, rather desolate afterward.",
+    "I shall leave her to her tulips."
+  ],
+  "expired": [
+    "My neighbor has filled his garden with plants that all flower at once. Very impressive for a week, rather desolate afterward.",
+    "What do you think of genteel coercion?",
+    "He is exceptionally proud of the display."
+  ],
+  "unrelated": [
+    "My neighbor has filled his garden with plants that flower in different seasons.",
+    "He is exceptionally proud of the display."
+  ],
+  "unknown_detail": [
+    "My neighbor has filled his garden with plants that all flower at once. Very impressive for a week, rather desolate afterward.",
+    "Mostly roses. The soil is terrible.",
+    "I should prefer a garden that has something to offer throughout the year."
+  ]
+}
