@@ -12,7 +12,7 @@ CASES = Path(__file__).parent / "evaluation/evidence/2026-12-10-acoustic-correct
 class AcousticCorrectionTest(unittest.TestCase):
     def test_cases_and_adverse_controls(self):
         positive = {"Edith", "in_one_breath", "continuation", "brief", "denial"}
-        cases = json.loads(CASES.read_text())
+        cases = json.loads(CASES.read_text(encoding="utf-8"))
         for key, lines in cases.items():
             new = AcousticCorrectionVisit(Individual(), key)
             old = SensoryFollowthroughVisit(Individual(), key)
@@ -38,7 +38,7 @@ class AcousticCorrectionTest(unittest.TestCase):
 
     def test_correction_cannot_fire_twice(self):
         v = AcousticCorrectionVisit(Individual(), "repeat")
-        case = json.loads(CASES.read_text())["brief"]
+        case = json.loads(CASES.read_text(encoding="utf-8"))["brief"]
         for line in case[:-1]:
             v.turn(line)
         self.assertEqual(v.turn(case[-1])[1]["route"], "acoustic_correction")

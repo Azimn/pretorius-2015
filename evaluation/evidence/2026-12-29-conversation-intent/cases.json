@@ -1,0 +1,18 @@
+{
+ "letter":["I have a letter to answer, but I do not know what to say.","I wasn't asking a question.","I prefer to write letters by hand."],
+ "library":["I have been trying to keep my books in order.","I was only telling you about it.","I had a tiring afternoon."],
+ "hobby":["I took up gardening last autumn.","I meant to tell you, not ask you anything.","Good night."],
+ "personal":["My neighbour came to call, but I would rather have been alone.","I was only telling you about it.","I would rather not discuss it."],
+ "invite":["My friend invited me to dinner, but I feel obliged to go.","I wasn't asking you to advise me.","Good night."],
+ "invite_second":["My cousin invited me to supper, but I feel obliged to go.","I had no wish for advice.","What is your favorite music?"],
+ "unbound":["I was only telling you about it."],
+ "question_prior":["What is your favorite music?","I wasn't asking a question."],
+ "wrong_kind":["I have been trying to keep my books in order.","I wasn't asking you to advise me."],
+ "quoted":["I have been trying to keep my books in order.","He said \"I wasn't asking a question.\""],
+ "compound":["I have been trying to keep my books in order.","I wasn't asking a question. Please tell me what to do."],
+ "conditional":["I have been trying to keep my books in order.","If I wasn't asking a question, would you object?"],
+ "repeat":["I have been trying to keep my books in order.","I was only telling you about it.","I was only telling you about it."],
+ "pivot":["I have been trying to keep my books in order.","Good night.","I was only telling you about it."],
+ "known_question":["My colleague asked me to attend a lecture, but I feel obliged to go.","I wasn't asking you to advise me."],
+ "third_person":["I have been trying to keep my books in order.","She wasn't asking a question."]
+}

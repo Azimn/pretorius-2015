@@ -1,0 +1,26 @@
+# Conversational intent correction: a visitor is not an advice request
+Dec 29 hourly Expression donor cycle. Exact baseline 4c8baff8c35b9d25badf7f44235f1599d9f01ea9; archive manifest verified, 1,109 files. Opt-in only.
+
+## Evidence and mechanism
+The new defect emerged in ordinary disclosures and legacy unsolicited advice, not from a request to expand persona or cognition. Period reference: Emily Post, Etiquette (1922), chapter VII, Conversation / Need of Reciprocity (https://www.gutenberg.org/files/14314/14314-h/14314-h.htm): a social exchange should allow the other speaker room rather than reduce them to an audience. Historical behavioral donor: actual PARRY/DOCTOR dialogue, RFC 439, pp. 2–4 (https://www.rfc-editor.org/rfc/rfc439.html), exhibits disregard of topic/probing corrections and escalating repetitive questions. Reuse the signal that discourse purpose has changed, not their scripts or pathology. Pretorius's speech is original, not imported text or verified film dialogue.
+
+A visitor-scoped exact delivered prior pair admits only the appropriate full-turn correction: a previously unhandled first-person declaration met by a repair question, or the known legacy invitation advice met by an explicit rejection of advice. Existing substantive responses take precedence. One adjacent replacement only; no new visitor facts, permanent preferences, promises or action. Correct the conversational intent without solving the underlying question. Unbound, quoted, conditional, compound, wrong intent kind, unrelated prior question, third person, changed/cross-visitor receipts and repeated corrections do not trigger the intervention. Invitation obligation slot is cleared when advice is declined.
+
+## Executed dialogue
+Frozen 16 visits / 39 matched input turns: baseline 31 generic repair matches, candidate 24; seven advice/intent corrections now get a bounded original reply. Three later generic variants change due to fallback round-robin; not additional successes. 39/39 CLI input-reply pairs match, zero model calls or meta matches. Example:
+- Visitor: I have been trying to keep my books in order.
+- Doctor: Which part do you want my opinion on?
+- Visitor: I was only telling you about it.
+- Doctor: Quite. I have mistaken a conversation for an examination. You needn't put it in the form of a question.
+
+This is a local repair of the mistaken purpose, not a complete conversation. The separate advice line preserves his own opinion while yielding the decision to the visitor. Original 240-turn adaptive development control remains 240/240 exact (zero generic repairs), which cannot establish generalization.
+
+New author-aware response-contingent visitor trials: five different cards, 20 turns per arm, 14 to 11 generic repairs. Two misses at opening correction (non-first-person garden declaration and an unfamiliar paraphrase about the afternoon); all three successful correction paths relapse into generic repair on the subsequent newly volunteered social detail. These are serious limits: the Doctor can stop interrogating for one turn but has not learned how to follow a fresh conversation without a question. Do not tune the frozen fresh set. Build and test an actually usable non-interrogative continuation with independent source/topic grounding, rather than celebrating a declining repair count. No independent human score, native MINIMUS, or audiovisual verification.
+
+## MINIMUS Expression handoff
+pach_conversation_intent.py exports intent_response(raw, prior_kind) and original LINES; no new ontology. Integration needs one exact per-visitor prior delivered pair and a typed route receipt (question repair vs unsolicited advice), full-input guard and one-turn consumption; no model call, no physical action, and no persistent preference update. CLI mode hybrid-integrated-conversation-intent-offline. All old modes remain untouched. Retain raw xz transcripts, frozen cases, response-contingent scripts, summary and regression. Run python evaluation/pach_visit.py --mode hybrid-integrated-conversation-intent-offline --cases evaluation/evidence/2026-12-29-conversation-intent/cases.json --output /tmp/intent.jsonl; compare run.py baseline/candidate; broad.py; fresh.py; replay_controls.py; python -m unittest discover -q.
+
+## Previous CI portability blocker
+Previous branch-head GitHub Actions run 52562748568: historical dialogue, developmental voice stability, selective plasticity and Ubuntu developmental tests passed; Windows job 162633989190 failed two acoustic-correction fixture reads using default cp1252, not a conversational mismatch. Explicit UTF-8 fixture reads now preserve original bytes and assertions. Reproduced the old cp1252 decode error locally and emulated default cp1252 on the corrected test: both affected tests pass (windows-encoding-probe.log). Real Windows runner still must execute this revision; no Windows qualification claimed. This test-only change was made after the full Linux regression began, so focused re-execution is reported separately.
+
+Full Linux regression: 720 tests passed in 243.801 seconds. All 139,693 compatible historical string-input rows unchanged; existing structured referent fixture excluded. Windows fixture correction separately tested as above.
