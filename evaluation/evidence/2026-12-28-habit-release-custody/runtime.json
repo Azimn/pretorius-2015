@@ -1,0 +1,12 @@
+{
+  "python": "3.12.16 (main, Dec  8 2026, 22:30:23) [Clang 23.1.3 ]",
+  "platform": "Linux",
+  "architecture": "x86_64",
+  "source_sha256": {
+    "pach_habit_release_custody.py": "f4bbe17d9ef251a03613ff7fc22f34848e1d8a60f9d1985c9a6ca8e2fb697eda",
+    "pach_testimony_reentry.py": "e96e6988c95897076a884f24d87bbbdc1ccb3b76907b5ad9d3d0b2d54649ea22",
+    "test_pach_habit_release_custody.py": "ebabcfbdd934aa611a1825d9dba3330b98792dc47bcb99eafaf8b005b8c62e8c",
+    "evaluation/pach_visit.py": "7acf07f948cb4160d0c54dfca0d837547a08dd84601214e37da4dcb85cb06a11"
+  },
+  "parent": "d774f0e01dcb5e4d48838fb43996a3633e32b8d2"
+}

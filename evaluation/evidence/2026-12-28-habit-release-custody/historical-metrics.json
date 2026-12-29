@@ -1,0 +1,15 @@
+{
+  "turns": 125953,
+  "exact": 125687,
+  "routes": {
+    "habit -> habit": 98,
+    "repair -> testimony_reentry": 62,
+    "repair -> reopened_testimony_threshold": 24,
+    "repair -> criteria_then_verification": 4,
+    "repair -> reopened_testimony_verification": 14,
+    "repair -> repair": 64
+  },
+  "skipped": [
+    "2026-12-12-referent-probe/probes.json"
+  ]
+}

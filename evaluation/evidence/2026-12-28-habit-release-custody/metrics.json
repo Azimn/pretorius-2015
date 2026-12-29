@@ -1,0 +1,11 @@
+{
+  "matched_turns": 2309,
+  "visits": 53,
+  "exact_rows": 2261,
+  "unchanged_delivered_release": 12,
+  "repair_replacements": 36,
+  "negative_visits": 29,
+  "cli_equal": 2309,
+  "adaptive_before": 0,
+  "adaptive_after": 6
+}

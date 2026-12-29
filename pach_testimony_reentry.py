@@ -30,11 +30,14 @@ class TestimonyReentryVisit(TestimonyReleaseVisit):
     def __init__(self,*a,**kw):
         super().__init__(*a,**kw);self._suspended_testimony=None
 
+    def _valid_release_reply(self,receipt):
+        return receipt[2][1]==_RELEASE_LINE
+
     def _release_chain(self,slot,receipt):
         prior,pair,topic=slot
         if not(self._valid_pair(pair) and self._valid(prior) and self._valid(receipt)
                and prior[1]+1==receipt[1] and is_release(receipt[2][0])
-               and receipt[2][1]==_RELEASE_LINE):return None
+               and self._valid_release_reply(receipt)):return None
         _,_,choice,r,b,_=pair
         # Verify exact original inquiry topic; no authority from a loose receipt label.
         _,record=choice
