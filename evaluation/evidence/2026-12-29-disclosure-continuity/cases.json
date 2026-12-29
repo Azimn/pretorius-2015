@@ -1,0 +1,20 @@
+{
+"novel":["I spent the afternoon arranging flowers.","I was only telling you about it.","It was quite enjoyable.","I had never done it before.","Let's leave the matter there.","Good night."],
+"routine":["I visited the library on Monday.","I wasn't asking a question.","It was rather tedious.","I do it every week.","Let us talk of something else.","Good night."],
+"surprise":["I examined the old engravings this morning.","I meant to tell you, not ask you anything.","I found it quite surprising.","It was not what I expected.","I think we have said enough about that."],
+"close_direct":["I attended a recital last evening.","I wasn't asking you a question.","Let us leave the subject there.","Good night."],
+"close_valuation":["I took tea with my cousin.","I was only telling you about it.","I found it quite agreeable.","Enough of that for now."],
+"not_question":["I went to a shop.","I wasn't asking a question.","It was interesting.","Had I never done it before?"],
+"negated_routine":["I went to a shop.","I wasn't asking a question.","It was interesting.","I do not do it every week."],
+"quoted":["I went to a shop.","I wasn't asking a question.","It was interesting.","He said, \"I had never done it before.\""],
+"hypothetical":["I went to a shop.","I wasn't asking a question.","It was interesting.","If I had never done it before."],
+"compound":["I went to a shop.","I wasn't asking a question.","It was interesting.","I had never done it before and I was terribly upset."],
+"unbound":["I had never done it before.","Enough of that for now."],
+"pivot":["I went to a shop.","I wasn't asking a question.","It was interesting.","What is your occupation?","I had never done it before."],
+"repeated":["I went to a shop.","I wasn't asking a question.","It was interesting.","I had never done it before.","I had never done it before."],
+"after_close":["I went to a shop.","I wasn't asking a question.","It was interesting.","Let us leave the subject there.","I had never done it before."],
+"other_subject":["I went to a shop.","I wasn't asking a question.","It was interesting.","My sister had never done it before."],
+"correction":["I went to a shop.","I wasn't asking a question.","It was interesting.","Actually, I meant the other shop.","I had never done it before."],
+"other_action":["I went to a shop.","I wasn't asking a question.","It was interesting.","Would you do it every week?"],
+"closure_compound":["I went to a shop.","I wasn't asking a question.","It was interesting.","Let us leave the subject there, but what about your experiment?"]
+}

@@ -1,0 +1,27 @@
+{
+  "fixed": {
+    "turns": 79,
+    "changed_rows": 11,
+    "new_routes": 9,
+    "repair_cadence_changes": 2,
+    "baseline_repairs": 42,
+    "candidate_repairs": 33,
+    "cli_equal_spoken": 79,
+    "candidate_calls": 0,
+    "candidate_meta": 0
+  },
+  "fresh": {
+    "baseline": {
+      "turns": 25,
+      "repairs": 10,
+      "new_routes": 0,
+      "calls": 0
+    },
+    "candidate": {
+      "turns": 25,
+      "repairs": 6,
+      "new_routes": 4,
+      "calls": 0
+    }
+  }
+}

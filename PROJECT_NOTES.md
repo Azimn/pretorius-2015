@@ -270,3 +270,5 @@ across 20 turns per arm. Broad adaptive 51 to 35/240 repairs,
 requalified through focused tests, adaptive replay and CLI.
 [Evidence, donor recalibration and MINIMUS Expression interface](evaluation/evidence/2026-12-29-garden-judgment/README.md).
 No promotion or native/production change.
+
+2026-12-29 13:10 CT: isolated disclosure continuity after visitor intent correction and an appraisal. Nine new responses across 79 matched turns; generic repairs 42 to 33, two residual fallback wording changes. Five pre-frozen adaptive cards, repairs 10 to 6; third-person detail remains a miss. 240 earlier adaptive rows exact, 728 full tests and 139,793 earlier controls exact. Zero inference. [Evidence and donor interface](evaluation/evidence/2026-12-29-disclosure-continuity/README.md). Reviewed actual PARRY, AIML and ChatScript examples and period etiquette. No film playback, human qualification or native merge; next prioritize actual native port or broader subject-specific topic response over isolated narrow lines.
