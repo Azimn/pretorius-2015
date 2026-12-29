@@ -1,0 +1,77 @@
+{
+  "detail": [
+    "A colleague tells me that a spot appeared on a glass plate only after he breathed upon it. He insists that proves his theory.",
+    "The plate was clear beforehand. The spot appeared within a few seconds.",
+    "He has not tried a second plate. He takes the first result as sufficient.",
+    "He says repeating it would be a waste of time. I am not convinced.",
+    "I'll suggest that he separate the result from his explanation."
+  ],
+  "observation": [
+    "A colleague tells me that a spot appeared on a glass plate only after he breathed upon it. He insists that proves his theory.",
+    "The observation seems real enough. I don't know what it proves.",
+    "He says repeating it would be a waste of time. I am not convinced.",
+    "I'll suggest that he separate the result from his explanation."
+  ],
+  "uncertain": [
+    "A colleague tells me that a spot appeared on a glass plate only after he breathed upon it. He insists that proves his theory.",
+    "The observation seems real enough. I don't know what it proves.",
+    "I'm not sure I can tell you more about that.",
+    "I'll suggest that he separate the result from his explanation."
+  ],
+  "alternate": [
+    "A colleague reports that a spot appeared on a glass plate after she breathed on it. She insists it proves her theory.",
+    "She has not tried a second plate. She takes the first result as sufficient.",
+    "She says repeating it would be a waste of time. I am not convinced.",
+    "I'll suggest that he separate the result from his explanation."
+  ],
+  "wrong_actor": [
+    "A colleague reports that a spot appeared on a glass plate after she breathed on it. She insists it proves her theory.",
+    "He has not tried a second plate. He takes the first result as sufficient.",
+    "I'll suggest that he separate the result from his explanation."
+  ],
+  "unbound": [
+    "The plate was clear beforehand. The spot appeared within a few seconds.",
+    "He has not tried a second plate. He takes the first result as sufficient.",
+    "He says repeating it would be a waste of time. I am not convinced.",
+    "I'll suggest that he separate the result from his explanation."
+  ],
+  "repeat": [
+    "A colleague tells me that a spot appeared on a glass plate only after he breathed upon it. He insists that proves his theory.",
+    "The plate was clear beforehand. The spot appeared within a few seconds.",
+    "The plate was clear beforehand. The spot appeared within a few seconds.",
+    "He has not tried a second plate. He takes the first result as sufficient."
+  ],
+  "compound": [
+    "A colleague tells me that a spot appeared on a glass plate only after he breathed upon it. He insists that proves his theory.",
+    "The plate was clear beforehand. The spot appeared within a few seconds. What should I paint?",
+    "He has not tried a second plate. He takes the first result as sufficient."
+  ],
+  "negated": [
+    "A colleague tells me that a spot appeared on a glass plate only after he breathed upon it. He insists that proves his theory.",
+    "The plate was not clear beforehand. The spot appeared within a few seconds.",
+    "He has not tried a second plate. He takes the first result as sufficient."
+  ],
+  "quoted": [
+    "He said, \"A colleague tells me that a spot appeared on a glass plate only after he breathed upon it. He insists that proves his theory.\"",
+    "The plate was clear beforehand. The spot appeared within a few seconds."
+  ],
+  "expired": [
+    "A colleague tells me that a spot appeared on a glass plate only after he breathed upon it. He insists that proves his theory.",
+    "What do you think of genteel coercion?",
+    "The observation seems real enough. I don't know what it proves."
+  ],
+  "reopened": [
+    "A colleague tells me that a spot appeared on a glass plate only after he breathed upon it. He insists that proves his theory.",
+    "I'll suggest that he separate the result from his explanation.",
+    "The observation seems real enough. I don't know what it proves."
+  ],
+  "unknown": [
+    "A colleague tells me that a spot appeared on a glass plate only after he breathed upon it. He insists that proves his theory.",
+    "It was acid on the glass.",
+    "He has not tried a second plate. He takes the first result as sufficient."
+  ],
+  "unrelated": [
+    "A colleague tells me a spot appeared on a photograph after exposure. He insists it proves his theory.",
+    "The observation seems real enough. I don't know what it proves."
+  ]
+}
