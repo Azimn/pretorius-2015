@@ -1,0 +1,146 @@
+{
+  "positive-0-0": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered him a choice.",
+    "What would convince you?"
+  ],
+  "positive-0-1": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he did offer him a choice.",
+    "What would convince you?"
+  ],
+  "positive-0-2": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he was given a choice.",
+    "What would convince you?"
+  ],
+  "positive-0-3": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But the gentleman had a choice.",
+    "What would convince you?"
+  ],
+  "positive-0-4": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he did have a choice.",
+    "What would convince you?"
+  ],
+  "positive-1-0": [
+    "What do you think of genteel coercion?",
+    "Could you explain the reasoning behind that?",
+    "But he offered him a choice.",
+    "What would convince you?"
+  ],
+  "positive-1-1": [
+    "What do you think of genteel coercion?",
+    "Could you explain the reasoning behind that?",
+    "But he did offer him a choice.",
+    "What would convince you?"
+  ],
+  "positive-1-2": [
+    "What do you think of genteel coercion?",
+    "Could you explain the reasoning behind that?",
+    "But he was given a choice.",
+    "What would convince you?"
+  ],
+  "positive-1-3": [
+    "What do you think of genteel coercion?",
+    "Could you explain the reasoning behind that?",
+    "But the gentleman had a choice.",
+    "What would convince you?"
+  ],
+  "positive-1-4": [
+    "What do you think of genteel coercion?",
+    "Could you explain the reasoning behind that?",
+    "But he did have a choice.",
+    "What would convince you?"
+  ],
+  "positive-2-0": [
+    "What do you think of genteel coercion?",
+    "I don't quite follow your reasoning.",
+    "But he offered him a choice.",
+    "What would convince you?"
+  ],
+  "positive-2-1": [
+    "What do you think of genteel coercion?",
+    "I don't quite follow your reasoning.",
+    "But he did offer him a choice.",
+    "What would convince you?"
+  ],
+  "positive-2-2": [
+    "What do you think of genteel coercion?",
+    "I don't quite follow your reasoning.",
+    "But he was given a choice.",
+    "What would convince you?"
+  ],
+  "positive-2-3": [
+    "What do you think of genteel coercion?",
+    "I don't quite follow your reasoning.",
+    "But the gentleman had a choice.",
+    "What would convince you?"
+  ],
+  "positive-2-4": [
+    "What do you think of genteel coercion?",
+    "I don't quite follow your reasoning.",
+    "But he did have a choice.",
+    "What would convince you?"
+  ],
+  "control-quoted": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "He said, \"But he offered him a choice.\""
+  ],
+  "control-negated": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he never offered him a choice."
+  ],
+  "control-question": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered him a choice?"
+  ],
+  "control-compound": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered him a choice. What about supper?"
+  ],
+  "control-external": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered him a choice of wine."
+  ],
+  "control-existing": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered a choice."
+  ],
+  "control-fresh": [
+    "But he offered him a choice."
+  ],
+  "control-without-reason": [
+    "What do you think of genteel coercion?",
+    "But he offered him a choice."
+  ],
+  "control-other-topic": [
+    "What do you think of apprentice who talks back?",
+    "Why?",
+    "But he offered him a choice."
+  ],
+  "control-expired": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "What do you think of gin before breakfast?",
+    "But he offered him a choice."
+  ],
+  "control-repeat": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "But he offered a choice.",
+    "But he offered him a choice."
+  ]
+}

@@ -41,6 +41,9 @@ class OpinionChallengeVisit(OpinionReasonVisit):
         super().__init__(*args, **kwargs)
         self._reason_challenge = None
 
+    def _challenge_for(self, raw, topic):
+        return opinion_challenge(raw, topic)
+
     def turn(self, text):
         raw = text.strip()
         prior = self._question_binding()
@@ -54,7 +57,7 @@ class OpinionChallengeVisit(OpinionReasonVisit):
                 and trace.get("calls") == 0 and self.history[-1] == (raw, reply)):
             return reply, trace
         topic = pending[1]
-        line = opinion_challenge(raw, topic)
+        line = self._challenge_for(raw, topic)
         if line is None:
             return reply, trace
         self.history[-1] = (raw, line)

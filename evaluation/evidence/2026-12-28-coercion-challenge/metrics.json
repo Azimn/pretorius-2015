@@ -1,0 +1,11 @@
+{
+  "visits": 26,
+  "turns": 92,
+  "changed": {
+    "opinion_challenge": 15,
+    "challenge_evidence": 15
+  },
+  "unchanged": 62,
+  "cli_parity": 92,
+  "calls": 0
+}

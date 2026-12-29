@@ -1,0 +1,148 @@
+{
+  "turns": 138747,
+  "changed": [
+    [
+      "2026-12-28-ordinary-reason/cases.json",
+      "10-direct-0",
+      "But he offered him a choice.",
+      "Which part do you want my opinion on?",
+      "Did he? I should like to see what happened when the other gentleman chose the less agreeable alternative."
+    ],
+    [
+      "2026-12-28-ordinary-reason/cases.json",
+      "10-direct-0",
+      "What would convince you?",
+      "What is it you want to find out?",
+      "Let him refuse the invitation and retain what he had before it was made. That would tell me rather more about the freedom of his choice."
+    ],
+    [
+      "2026-12-28-ordinary-reason/cases.json",
+      "10-ack-0",
+      "But he offered him a choice.",
+      "Which part do you want my opinion on?",
+      "Did he? I should like to see what happened when the other gentleman chose the less agreeable alternative."
+    ],
+    [
+      "2026-12-28-ordinary-reason/cases.json",
+      "10-ack-0",
+      "What would convince you?",
+      "What is it you want to find out?",
+      "Let him refuse the invitation and retain what he had before it was made. That would tell me rather more about the freedom of his choice."
+    ],
+    [
+      "2026-12-28-ordinary-reason/cases.json",
+      "10-direct-1",
+      "But he offered him a choice.",
+      "Which part do you want my opinion on?",
+      "Did he? I should like to see what happened when the other gentleman chose the less agreeable alternative."
+    ],
+    [
+      "2026-12-28-ordinary-reason/cases.json",
+      "10-direct-1",
+      "What would convince you?",
+      "What is it you want to find out?",
+      "Let him refuse the invitation and retain what he had before it was made. That would tell me rather more about the freedom of his choice."
+    ],
+    [
+      "2026-12-28-ordinary-reason/cases.json",
+      "10-ack-1",
+      "But he offered him a choice.",
+      "Which part do you want my opinion on?",
+      "Did he? I should like to see what happened when the other gentleman chose the less agreeable alternative."
+    ],
+    [
+      "2026-12-28-ordinary-reason/cases.json",
+      "10-ack-1",
+      "What would convince you?",
+      "What is it you want to find out?",
+      "Let him refuse the invitation and retain what he had before it was made. That would tell me rather more about the freedom of his choice."
+    ],
+    [
+      "2026-12-28-ordinary-reason/cases.json",
+      "10-direct-2",
+      "But he offered him a choice.",
+      "Which part do you want my opinion on?",
+      "Did he? I should like to see what happened when the other gentleman chose the less agreeable alternative."
+    ],
+    [
+      "2026-12-28-ordinary-reason/cases.json",
+      "10-direct-2",
+      "What would convince you?",
+      "What is it you want to find out?",
+      "Let him refuse the invitation and retain what he had before it was made. That would tell me rather more about the freedom of his choice."
+    ],
+    [
+      "2026-12-28-ordinary-reason/cases.json",
+      "10-ack-2",
+      "But he offered him a choice.",
+      "Which part do you want my opinion on?",
+      "Did he? I should like to see what happened when the other gentleman chose the less agreeable alternative."
+    ],
+    [
+      "2026-12-28-ordinary-reason/cases.json",
+      "10-ack-2",
+      "What would convince you?",
+      "What is it you want to find out?",
+      "Let him refuse the invitation and retain what he had before it was made. That would tell me rather more about the freedom of his choice."
+    ],
+    [
+      "2026-12-28-ordinary-reason/cases.json",
+      "10-direct-3",
+      "But he offered him a choice.",
+      "Which part do you want my opinion on?",
+      "Did he? I should like to see what happened when the other gentleman chose the less agreeable alternative."
+    ],
+    [
+      "2026-12-28-ordinary-reason/cases.json",
+      "10-direct-3",
+      "What would convince you?",
+      "What is it you want to find out?",
+      "Let him refuse the invitation and retain what he had before it was made. That would tell me rather more about the freedom of his choice."
+    ],
+    [
+      "2026-12-28-ordinary-reason/cases.json",
+      "10-ack-3",
+      "But he offered him a choice.",
+      "Which part do you want my opinion on?",
+      "Did he? I should like to see what happened when the other gentleman chose the less agreeable alternative."
+    ],
+    [
+      "2026-12-28-ordinary-reason/cases.json",
+      "10-ack-3",
+      "What would convince you?",
+      "What is it you want to find out?",
+      "Let him refuse the invitation and retain what he had before it was made. That would tell me rather more about the freedom of his choice."
+    ],
+    [
+      "2026-12-28-ordinary-reason/cases.json",
+      "10-direct-4",
+      "But he offered him a choice.",
+      "Which part do you want my opinion on?",
+      "Did he? I should like to see what happened when the other gentleman chose the less agreeable alternative."
+    ],
+    [
+      "2026-12-28-ordinary-reason/cases.json",
+      "10-direct-4",
+      "What would convince you?",
+      "What is it you want to find out?",
+      "Let him refuse the invitation and retain what he had before it was made. That would tell me rather more about the freedom of his choice."
+    ],
+    [
+      "2026-12-28-ordinary-reason/cases.json",
+      "10-ack-4",
+      "But he offered him a choice.",
+      "Which part do you want my opinion on?",
+      "Did he? I should like to see what happened when the other gentleman chose the less agreeable alternative."
+    ],
+    [
+      "2026-12-28-ordinary-reason/cases.json",
+      "10-ack-4",
+      "What would convince you?",
+      "What is it you want to find out?",
+      "Let him refuse the invitation and retain what he had before it was made. That would tell me rather more about the freedom of his choice."
+    ]
+  ],
+  "skipped": [
+    "2026-12-12-referent-probe/probes.json"
+  ]
+}

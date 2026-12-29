@@ -157,3 +157,13 @@ with exact prior-turn/acknowledgment custody and the original one-use guard.
 remain explicit limitations. See [execution evidence and MINIMUS Expression
 handoff](evaluation/evidence/2026-12-28-ordinary-reason/README.md). No new
 opinions, world state, model calls, native deployment or main merge.
+
+### 2026-12-28 22:10 CT: ordinary choice objection
+An opt-in `CoercionChallengeVisit` recognizes an ordinary choice objection
+only after an actually delivered actor-local coercion reason, then uses the
+existing challenge and criterion. 30 targeted repairs in 92 matched turns,
+62 exact rows, all CLI traces equal, 679 tests. Two genuinely new wordings
+remain unsupported. See [evidence](evaluation/evidence/2026-12-28-coercion-challenge/README.md).
+No native or production change; zero model calls.
+Historical comparison: 138,747 compatible rows, exactly 20 intended changes
+in the previous ordinary-reason fixture and 138,727 exact controls.
