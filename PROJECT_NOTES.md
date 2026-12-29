@@ -209,3 +209,16 @@ unhandled. See [evidence](evaluation/evidence/2026-12-29-privacy-closure/README.
 No promotion or native/production change.
 
 690 tests passed; 139,225 compatible historical controls identical.
+
+### 2026-12-29 sensory comparison
+
+Opt-in `hybrid-integrated-sensory-comparison-offline`: source-bound
+comparison of cup/taste, paper/ink and room/voice; distinguish visitor
+preference, unmeasured impressions and causal evidence. One adjacent
+receipt, no verified fact or physical action. Matched CLI 18 repairs
+replaced; fresh response-contingent probes 8 to 2 repair routes; broad
+adaptive cohorts 99 to 87 repair-pattern matches, 226/240 rows identical.
+Two tea closures still fail. [Evidence and donor interface](evaluation/evidence/2026-12-29-sensory-comparison/README.md).
+No promotion or production/native MINIMUS changes.
+
+693 tests passed; 139,267 compatible historical controls unchanged.

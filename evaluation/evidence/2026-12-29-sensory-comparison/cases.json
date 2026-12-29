@@ -1,0 +1,15 @@
+{
+ "tea_report": ["I am told that tea tastes different in a china cup than in a thick earthenware one. I have never been able to decide.", "The tea came from the same pot. Both cups were clean.", "The thicker cup seemed to keep the tea warm longer. I did not measure it.", "What do you think of genteel coercion?", "Why?"],
+ "tea_preference": ["I have heard that tea tastes different in a china cup than in an earthenware one. I cannot decide.", "I prefer the china cup, but I cannot say that it is the taste I prefer.", "I think I shall simply enjoy my tea."],
+ "ink_report": ["I am told that ink looks darker on smooth paper than on rough paper. I have never been able to decide.", "The ink came from the same bottle. Both specimens were dry.", "The ink seemed darker on the rough paper. I did not measure it."],
+ "sound_report": ["I have heard that a voice sounds clearer in a bare room than in a furnished room. I cannot decide.", "The same person spoke. Both rooms were quiet.", "The voice seemed clearer in the bare room. I did not measure it."],
+ "preference_ink": ["I have heard that ink looks darker on smooth paper than on rough paper. I cannot decide.", "I prefer the smooth paper, but I cannot say that it is the colour I prefer."],
+ "preference_sound": ["I am told that a voice sounds clearer in a bare room than in a furnished room. I have never been able to decide.", "I prefer the furnished room, but I cannot say that it is the sound I prefer."],
+ "wrong_report": ["I am told that tea tastes different in a china cup than in a thick earthenware one. I have never been able to decide.", "The same person spoke. Both rooms were quiet."],
+ "unbound": ["The tea came from the same pot. Both cups were clean.", "The thicker cup seemed to keep the tea warm longer. I did not measure it."],
+ "expiry": ["I have heard that tea tastes different in a china cup than in an earthenware one. I cannot decide.", "What do you think of genteel coercion?", "The tea came from the same pot. Both cups were clean."],
+ "quoted": ["She said \"I have heard that tea tastes different in a china cup than in an earthenware one. I cannot decide.\""],
+ "question": ["I am told that tea tastes different in a china cup than in a thick earthenware one. I have never been able to decide?"],
+ "compound": ["I have heard that tea tastes different in a china cup than in an earthenware one. I cannot decide. Give me your experimental results."],
+ "negative": ["I am told that tea does not taste different in a china cup than in a thick earthenware one. I have never been able to decide."]
+}
