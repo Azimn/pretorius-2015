@@ -195,3 +195,17 @@ behavior change, not broad qualification. All 687 unit tests passed.
 See [evidence and reusable donor interface](evaluation/evidence/2026-12-29-quiet-company/README.md).
 All 139,115 compatible historical control rows are unchanged; one structured
 referent probe is explicitly excluded. No production or native MINIMUS change.
+
+### 2026-12-29 privacy closure
+
+Opt-in `hybrid-integrated-privacy-closure-offline` respects a visitor's
+distinct request for privacy after an actual quiet-company decline.
+Bounded same-actor receipt, no substantive route override, no durable
+facts or inferred physiology. Matched CLI: seven repairs replaced.
+New response-contingent visits: 12 to 4 repairs. Reused broad adaptive
+cohorts: 109 to 99 repair matches, zero model calls. A courtesy response
+returns after each of five privacy replies; unrelated tea claims remain
+unhandled. See [evidence](evaluation/evidence/2026-12-29-privacy-closure/README.md).
+No promotion or native/production change.
+
+690 tests passed; 139,225 compatible historical controls identical.

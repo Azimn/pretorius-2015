@@ -1,0 +1,13 @@
+{
+  "privacy1": ["I should like a little silence.", "I am not ill, merely tired.", "I would rather not discuss the details.", "I'm not sure I can tell you more about that.", "What do you think of genteel coercion?", "Why?"],
+  "privacy2": ["A little quiet company would be welcome.", "No need to ask me about it.", "I would prefer to keep that to myself.", "I cannot tell you any more about it.", "Good night."],
+  "privacy3": ["I would appreciate some quiet company.", "I do not much wish to explain.", "I would rather not go into it.", "I have nothing further to say about it.", "What do you think of genteel coercion?"],
+  "expiry": ["I should like a little silence.", "I am not ill, merely tired.", "What do you think of genteel coercion?", "I would rather not discuss the details."],
+  "duplicate": ["I should like a little silence.", "I would rather not discuss the details.", "I would rather not discuss the details."],
+  "unbound": ["I would rather not discuss the details.", "I'm not sure I can tell you more about that."],
+  "compound": ["I should like a little silence.", "I am not ill, merely tired.", "I would rather not discuss the details. What did you observe?"],
+  "quote": ["I should like a little silence.", "I am not ill, merely tired.", "She said \"I would prefer to keep that to myself.\""],
+  "question": ["I should like a little silence.", "I am not ill, merely tired.", "I would prefer to keep that to myself?"],
+  "uncertain_only": ["I should like a little silence.", "I am not ill, merely tired.", "I'm not sure I can tell you more about that."],
+  "new_subject": ["I should like a little silence.", "I am not ill, merely tired.", "I would rather not discuss the details.", "What do you think of genteel coercion?", "I cannot tell you any more about it."]
+}
