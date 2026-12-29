@@ -233,3 +233,15 @@ matches across 20 turns per arm. Reused broad adaptive 87 to 83 repairs,
 228/240 normalized rows exact, zero inference. 696 tests passed; 139,296
 historical compatible rows exact. [Evidence and MINIMUS donor interface](evaluation/evidence/2026-12-29-comparison-conversation/README.md).
 Native MINIMUS and production untouched; no broad qualification.
+
+### 2026-12-29 portrait judgment
+
+Opt-in `hybrid-integrated-portrait-judgment-offline` separates a reported
+sitter complaint from conjecture about flattery and appraisal of the
+painting. Only adjacent delivered same-actor custody, no asserted sight
+or motives. 27 repairs replaced across 50 matched turns, fresh 16 to 4
+repair-pattern matches across 20 turns per arm. Reused broad adaptive
+83 to 67 repairs, 220/240 normalized rows equal; zero inference.
+699 full tests passed; 139,337 historical compatible rows exact.
+[Evidence and donor interface](evaluation/evidence/2026-12-29-portrait-judgment/README.md).
+No promotion or native MINIMUS/production change.

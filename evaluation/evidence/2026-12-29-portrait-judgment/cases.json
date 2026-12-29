@@ -1,0 +1,82 @@
+{
+  "age_motive": [
+    "A portrait of a mutual acquaintance has been exhibited. He says the painter has made him look much too old.",
+    "I suspect he wanted a more flattering version of himself.",
+    "It is rather a good painting all the same."
+  ],
+  "likeness": [
+    "A portrait of a mutual acquaintance has been exhibited. He says the painter has made him look much too old.",
+    "The resemblance is very good, as far as I can see.",
+    "I cannot entirely blame him. Most of us prefer a flattering portrait.",
+    "It is rather a good painting all the same."
+  ],
+  "female_sitter": [
+    "A portrait of a friend has been displayed. She complains that the artist has made her look too old.",
+    "I suspect she hoped for a more flattering likeness.",
+    "It is rather a good painting all the same."
+  ],
+  "uncertainty": [
+    "A portrait of a mutual acquaintance has been exhibited. He says the painter has made him look much too old.",
+    "I suspect he wanted a more flattering version of himself.",
+    "I'm not sure I can tell you more about that.",
+    "It is rather a good painting all the same."
+  ],
+  "promise": [
+    "A portrait of a mutual acquaintance has been exhibited. He says the painter has made him look much too old.",
+    "He wanted a likeness, or so he said before the sitting.",
+    "It is rather a good painting all the same."
+  ],
+  "negative_judgment": [
+    "A portrait of a mutual acquaintance has been exhibited. He says the painter has made him look much too old.",
+    "The resemblance is very good, as far as I can see.",
+    "The painting itself is rather poor."
+  ],
+  "wrong_actor": [
+    "A portrait of a friend has been displayed. She complains that the artist has made her look too old.",
+    "I suspect he wanted a more flattering version of himself.",
+    "It is rather a good painting all the same."
+  ],
+  "expiry": [
+    "A portrait of a mutual acquaintance has been exhibited. He says the painter has made him look much too old.",
+    "What do you think of genteel coercion?",
+    "I suspect he wanted a more flattering version of himself.",
+    "It is rather a good painting all the same."
+  ],
+  "unbound": [
+    "I suspect he wanted a more flattering version of himself.",
+    "It is rather a good painting all the same.",
+    "The resemblance is very good, as far as I can see.",
+    "I cannot entirely blame him. Most of us prefer a flattering portrait."
+  ],
+  "quoted": [
+    "She said \"A portrait of a mutual acquaintance has been exhibited. He says the painter has made him look much too old.\"",
+    "I suspect he wanted a more flattering version of himself.",
+    "It is rather a good painting all the same."
+  ],
+  "negated": [
+    "A portrait of a mutual acquaintance has not been exhibited. He says the painter has made him look much too old.",
+    "I suspect he wanted a more flattering version of himself.",
+    "It is rather a good painting all the same."
+  ],
+  "compound": [
+    "A portrait of a mutual acquaintance has been exhibited. He says the painter has made him look much too old. Tell me how to sell it.",
+    "I suspect he wanted a more flattering version of himself.",
+    "It is rather a good painting all the same."
+  ],
+  "wrong_subject": [
+    "A portrait of a mutual acquaintance has been exhibited. He says the painter has made him look much too old.",
+    "I suspect the painter wanted a more flattering version of himself.",
+    "It is rather a good painting all the same."
+  ],
+  "repeat": [
+    "A portrait of a mutual acquaintance has been exhibited. He says the painter has made him look much too old.",
+    "I suspect he wanted a more flattering version of himself.",
+    "I suspect he wanted a more flattering version of himself.",
+    "It is rather a good painting all the same."
+  ],
+  "closure": [
+    "A portrait of a mutual acquaintance has been exhibited. He says the painter has made him look much too old.",
+    "It is rather a good painting all the same.",
+    "It is rather a good painting all the same."
+  ]
+}
