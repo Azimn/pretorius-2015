@@ -1,0 +1,18 @@
+{
+  "visits": 214,
+  "turns": 687,
+  "unchanged": 447,
+  "control_visits": 94,
+  "route_changes": {
+    "repair->opinion_reason": 120,
+    "repair->opinion_challenge": 50,
+    "repair->challenge_evidence": 50,
+    "repair->repair": 20
+  },
+  "cli_parity": 687,
+  "residual_calls": 0,
+  "fresh": {
+    "baseline": 0,
+    "candidate": 5
+  }
+}

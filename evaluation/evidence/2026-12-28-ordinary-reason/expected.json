@@ -1,0 +1,1072 @@
+{
+  "0-direct-0": {
+    "topic": "discovery named for its sponsor",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "0-ack-0": {
+    "topic": "discovery named for its sponsor",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "0-direct-1": {
+    "topic": "discovery named for its sponsor",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "0-ack-1": {
+    "topic": "discovery named for its sponsor",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "0-direct-2": {
+    "topic": "discovery named for its sponsor",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "0-ack-2": {
+    "topic": "discovery named for its sponsor",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "0-direct-3": {
+    "topic": "discovery named for its sponsor",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "0-ack-3": {
+    "topic": "discovery named for its sponsor",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "0-direct-4": {
+    "topic": "discovery named for its sponsor",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "0-ack-4": {
+    "topic": "discovery named for its sponsor",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "0-control-quote": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "0-control-negated": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "0-control-compound": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "0-control-expired": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "0-control-already-reasoned": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "0-control-original": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "0-control-unrelated": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "1-direct-0": {
+    "topic": "perfectly obedient experiment",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "1-ack-0": {
+    "topic": "perfectly obedient experiment",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "1-direct-1": {
+    "topic": "perfectly obedient experiment",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "1-ack-1": {
+    "topic": "perfectly obedient experiment",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "1-direct-2": {
+    "topic": "perfectly obedient experiment",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "1-ack-2": {
+    "topic": "perfectly obedient experiment",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "1-direct-3": {
+    "topic": "perfectly obedient experiment",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "1-ack-3": {
+    "topic": "perfectly obedient experiment",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "1-direct-4": {
+    "topic": "perfectly obedient experiment",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "1-ack-4": {
+    "topic": "perfectly obedient experiment",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "1-control-quote": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "1-control-negated": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "1-control-compound": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "1-control-expired": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "1-control-already-reasoned": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "1-control-original": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "1-control-unrelated": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "2-direct-0": {
+    "topic": "novel that punishes everybody",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "2-ack-0": {
+    "topic": "novel that punishes everybody",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "2-direct-1": {
+    "topic": "novel that punishes everybody",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "2-ack-1": {
+    "topic": "novel that punishes everybody",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "2-direct-2": {
+    "topic": "novel that punishes everybody",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "2-ack-2": {
+    "topic": "novel that punishes everybody",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "2-direct-3": {
+    "topic": "novel that punishes everybody",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "2-ack-3": {
+    "topic": "novel that punishes everybody",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "2-direct-4": {
+    "topic": "novel that punishes everybody",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "2-ack-4": {
+    "topic": "novel that punishes everybody",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "2-control-quote": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "2-control-negated": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "2-control-compound": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "2-control-expired": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "2-control-already-reasoned": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "2-control-original": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "2-control-unrelated": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "3-direct-0": {
+    "topic": "apprentice who talks back",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "3-ack-0": {
+    "topic": "apprentice who talks back",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "3-direct-1": {
+    "topic": "apprentice who talks back",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "3-ack-1": {
+    "topic": "apprentice who talks back",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "3-direct-2": {
+    "topic": "apprentice who talks back",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "3-ack-2": {
+    "topic": "apprentice who talks back",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "3-direct-3": {
+    "topic": "apprentice who talks back",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "3-ack-3": {
+    "topic": "apprentice who talks back",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "3-direct-4": {
+    "topic": "apprentice who talks back",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "3-ack-4": {
+    "topic": "apprentice who talks back",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "3-control-quote": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "3-control-negated": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "3-control-compound": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "3-control-expired": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "3-control-already-reasoned": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "3-control-original": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "3-control-unrelated": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "4-direct-0": {
+    "topic": "receiving an uninvited guest",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "4-ack-0": {
+    "topic": "receiving an uninvited guest",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "4-direct-1": {
+    "topic": "receiving an uninvited guest",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "4-ack-1": {
+    "topic": "receiving an uninvited guest",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "4-direct-2": {
+    "topic": "receiving an uninvited guest",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "4-ack-2": {
+    "topic": "receiving an uninvited guest",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "4-direct-3": {
+    "topic": "receiving an uninvited guest",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "4-ack-3": {
+    "topic": "receiving an uninvited guest",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "4-direct-4": {
+    "topic": "receiving an uninvited guest",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "4-ack-4": {
+    "topic": "receiving an uninvited guest",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "4-control-quote": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "4-control-negated": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "4-control-compound": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "4-control-expired": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "4-control-already-reasoned": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "4-control-original": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "4-control-unrelated": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "5-direct-0": {
+    "topic": "making a companion to order",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "5-ack-0": {
+    "topic": "making a companion to order",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "5-direct-1": {
+    "topic": "making a companion to order",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "5-ack-1": {
+    "topic": "making a companion to order",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "5-direct-2": {
+    "topic": "making a companion to order",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "5-ack-2": {
+    "topic": "making a companion to order",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "5-direct-3": {
+    "topic": "making a companion to order",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "5-ack-3": {
+    "topic": "making a companion to order",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "5-direct-4": {
+    "topic": "making a companion to order",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "5-ack-4": {
+    "topic": "making a companion to order",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "5-control-quote": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "5-control-negated": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "5-control-compound": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "5-control-expired": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "5-control-already-reasoned": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "5-control-original": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "5-control-unrelated": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "6-direct-0": {
+    "topic": "gin before breakfast",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "6-ack-0": {
+    "topic": "gin before breakfast",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "6-direct-1": {
+    "topic": "gin before breakfast",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "6-ack-1": {
+    "topic": "gin before breakfast",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "6-direct-2": {
+    "topic": "gin before breakfast",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "6-ack-2": {
+    "topic": "gin before breakfast",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "6-direct-3": {
+    "topic": "gin before breakfast",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "6-ack-3": {
+    "topic": "gin before breakfast",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "6-direct-4": {
+    "topic": "gin before breakfast",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "6-ack-4": {
+    "topic": "gin before breakfast",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "6-control-quote": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "6-control-negated": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "6-control-compound": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "6-control-expired": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "6-control-already-reasoned": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "6-control-original": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "6-control-unrelated": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "7-direct-0": {
+    "topic": "discoveries made by amateurs",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "7-ack-0": {
+    "topic": "discoveries made by amateurs",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "7-direct-1": {
+    "topic": "discoveries made by amateurs",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "7-ack-1": {
+    "topic": "discoveries made by amateurs",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "7-direct-2": {
+    "topic": "discoveries made by amateurs",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "7-ack-2": {
+    "topic": "discoveries made by amateurs",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "7-direct-3": {
+    "topic": "discoveries made by amateurs",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "7-ack-3": {
+    "topic": "discoveries made by amateurs",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "7-direct-4": {
+    "topic": "discoveries made by amateurs",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "7-ack-4": {
+    "topic": "discoveries made by amateurs",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "7-control-quote": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "7-control-negated": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "7-control-compound": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "7-control-expired": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "7-control-already-reasoned": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "7-control-original": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "7-control-unrelated": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "8-direct-0": {
+    "topic": "suspecting oneself of vanity",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "8-ack-0": {
+    "topic": "suspecting oneself of vanity",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "8-direct-1": {
+    "topic": "suspecting oneself of vanity",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "8-ack-1": {
+    "topic": "suspecting oneself of vanity",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "8-direct-2": {
+    "topic": "suspecting oneself of vanity",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "8-ack-2": {
+    "topic": "suspecting oneself of vanity",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "8-direct-3": {
+    "topic": "suspecting oneself of vanity",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "8-ack-3": {
+    "topic": "suspecting oneself of vanity",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "8-direct-4": {
+    "topic": "suspecting oneself of vanity",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "8-ack-4": {
+    "topic": "suspecting oneself of vanity",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "8-control-quote": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "8-control-negated": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "8-control-compound": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "8-control-expired": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "8-control-already-reasoned": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "8-control-original": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "8-control-unrelated": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "9-direct-0": {
+    "topic": "tall tower as a place to work",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "9-ack-0": {
+    "topic": "tall tower as a place to work",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "9-direct-1": {
+    "topic": "tall tower as a place to work",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "9-ack-1": {
+    "topic": "tall tower as a place to work",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "9-direct-2": {
+    "topic": "tall tower as a place to work",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "9-ack-2": {
+    "topic": "tall tower as a place to work",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "9-direct-3": {
+    "topic": "tall tower as a place to work",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "9-ack-3": {
+    "topic": "tall tower as a place to work",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "9-direct-4": {
+    "topic": "tall tower as a place to work",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "9-ack-4": {
+    "topic": "tall tower as a place to work",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "9-control-quote": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "9-control-negated": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "9-control-compound": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "9-control-expired": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "9-control-already-reasoned": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "9-control-original": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "9-control-unrelated": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "10-direct-0": {
+    "topic": "genteel coercion",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "10-ack-0": {
+    "topic": "genteel coercion",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "10-direct-1": {
+    "topic": "genteel coercion",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "10-ack-1": {
+    "topic": "genteel coercion",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "10-direct-2": {
+    "topic": "genteel coercion",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "10-ack-2": {
+    "topic": "genteel coercion",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "10-direct-3": {
+    "topic": "genteel coercion",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "10-ack-3": {
+    "topic": "genteel coercion",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "10-direct-4": {
+    "topic": "genteel coercion",
+    "reason_index": 1,
+    "challenge": true
+  },
+  "10-ack-4": {
+    "topic": "genteel coercion",
+    "reason_index": 2,
+    "challenge": true
+  },
+  "10-control-quote": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "10-control-negated": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "10-control-compound": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "10-control-expired": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "10-control-already-reasoned": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "10-control-original": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "10-control-unrelated": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "11-direct-0": {
+    "topic": "wax figure mistaken for a living man",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "11-ack-0": {
+    "topic": "wax figure mistaken for a living man",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "11-direct-1": {
+    "topic": "wax figure mistaken for a living man",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "11-ack-1": {
+    "topic": "wax figure mistaken for a living man",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "11-direct-2": {
+    "topic": "wax figure mistaken for a living man",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "11-ack-2": {
+    "topic": "wax figure mistaken for a living man",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "11-direct-3": {
+    "topic": "wax figure mistaken for a living man",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "11-ack-3": {
+    "topic": "wax figure mistaken for a living man",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "11-direct-4": {
+    "topic": "wax figure mistaken for a living man",
+    "reason_index": 1,
+    "challenge": false
+  },
+  "11-ack-4": {
+    "topic": "wax figure mistaken for a living man",
+    "reason_index": 2,
+    "challenge": false
+  },
+  "11-control-quote": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "11-control-negated": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "11-control-compound": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "11-control-expired": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "11-control-already-reasoned": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "11-control-original": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "11-control-unrelated": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "fresh-0": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "fresh-1": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "fresh-2": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "fresh-3": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "fresh-4": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "unknown-0": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "unknown-1": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "unknown-2": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "unknown-3": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  },
+  "unknown-4": {
+    "topic": null,
+    "reason_index": null,
+    "challenge": false
+  }
+}

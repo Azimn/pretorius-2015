@@ -33,6 +33,9 @@ class OpinionReasonVisit(OpinionPrecedenceVisit):
         super().__init__(*args,**kwargs)
         self._reason_after_ack=None
 
+    def _reason_for(self,raw,topic,used):
+        return opinion_reason(raw,topic,used)
+
     def turn(self,text):
         raw=text.strip()
         before=self._question_binding()
@@ -48,7 +51,7 @@ class OpinionReasonVisit(OpinionPrecedenceVisit):
                 and trace.get("calls")==0 and self.history[-1]==(raw,reply)):
             return reply,trace
         _,topic,used=prior
-        line=opinion_reason(raw,topic,used)
+        line=self._reason_for(raw,topic,used)
         if line is None:return reply,trace
         self.history[-1]=(raw,line)
         self.bank_topic=topic

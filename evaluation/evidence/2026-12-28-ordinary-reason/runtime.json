@@ -1,0 +1,10 @@
+{
+  "python": "3.12.16",
+  "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "logical_cpus": 9,
+  "model_calls": 0,
+  "network": false,
+  "baseline": "42803f9ded8f6d3938f1acd8cdba9a7521093511",
+  "mode": "hybrid-integrated-ordinary-reason-offline"
+}

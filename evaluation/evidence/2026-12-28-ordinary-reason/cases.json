@@ -1,0 +1,1117 @@
+{
+  "0-direct-0": [
+    "What do you think of discovery named for its sponsor?",
+    "What's the reason for that opinion?",
+    "But the sponsor paid for the apparatus.",
+    "What would convince you?"
+  ],
+  "0-ack-0": [
+    "What do you think of discovery named for its sponsor?",
+    "I see your point.",
+    "What's the reason for that opinion?",
+    "But the sponsor paid for the apparatus.",
+    "What would convince you?"
+  ],
+  "0-direct-1": [
+    "What do you think of discovery named for its sponsor?",
+    "Would you say a little more about your reasons?",
+    "But the sponsor paid for the apparatus.",
+    "What would convince you?"
+  ],
+  "0-ack-1": [
+    "What do you think of discovery named for its sponsor?",
+    "I see your point.",
+    "Would you say a little more about your reasons?",
+    "But the sponsor paid for the apparatus.",
+    "What would convince you?"
+  ],
+  "0-direct-2": [
+    "What do you think of discovery named for its sponsor?",
+    "Could you explain the reasoning behind that?",
+    "But the sponsor paid for the apparatus.",
+    "What would convince you?"
+  ],
+  "0-ack-2": [
+    "What do you think of discovery named for its sponsor?",
+    "I see your point.",
+    "Could you explain the reasoning behind that?",
+    "But the sponsor paid for the apparatus.",
+    "What would convince you?"
+  ],
+  "0-direct-3": [
+    "What do you think of discovery named for its sponsor?",
+    "I'm curious how you came to that conclusion.",
+    "But the sponsor paid for the apparatus.",
+    "What would convince you?"
+  ],
+  "0-ack-3": [
+    "What do you think of discovery named for its sponsor?",
+    "I see your point.",
+    "I'm curious how you came to that conclusion.",
+    "But the sponsor paid for the apparatus.",
+    "What would convince you?"
+  ],
+  "0-direct-4": [
+    "What do you think of discovery named for its sponsor?",
+    "I don't quite follow your reasoning.",
+    "But the sponsor paid for the apparatus.",
+    "What would convince you?"
+  ],
+  "0-ack-4": [
+    "What do you think of discovery named for its sponsor?",
+    "I see your point.",
+    "I don't quite follow your reasoning.",
+    "But the sponsor paid for the apparatus.",
+    "What would convince you?"
+  ],
+  "0-control-quote": [
+    "What do you think of discovery named for its sponsor?",
+    "He said, \"Could you explain the reasoning behind that?\""
+  ],
+  "0-control-negated": [
+    "What do you think of discovery named for its sponsor?",
+    "Don't explain the reasoning behind that."
+  ],
+  "0-control-compound": [
+    "What do you think of discovery named for its sponsor?",
+    "Could you explain the reasoning behind that? What about tea?"
+  ],
+  "0-control-expired": [
+    "What do you think of discovery named for its sponsor?",
+    "What is the weather?",
+    "What's the reason for that opinion?"
+  ],
+  "0-control-already-reasoned": [
+    "What do you think of discovery named for its sponsor?",
+    "Why?",
+    "What's the reason for that opinion?"
+  ],
+  "0-control-original": [
+    "What do you think of discovery named for its sponsor?",
+    "Why?"
+  ],
+  "0-control-unrelated": [
+    "What do you think of discovery named for its sponsor?",
+    "Could you explain the reasoning behind the price of bread?"
+  ],
+  "1-direct-0": [
+    "What do you think of perfectly obedient experiment?",
+    "What's the reason for that opinion?",
+    "But agreement is a good result.",
+    "What would convince you?"
+  ],
+  "1-ack-0": [
+    "What do you think of perfectly obedient experiment?",
+    "I see your point.",
+    "What's the reason for that opinion?",
+    "But agreement is a good result.",
+    "What would convince you?"
+  ],
+  "1-direct-1": [
+    "What do you think of perfectly obedient experiment?",
+    "Would you say a little more about your reasons?",
+    "But agreement is a good result.",
+    "What would convince you?"
+  ],
+  "1-ack-1": [
+    "What do you think of perfectly obedient experiment?",
+    "I see your point.",
+    "Would you say a little more about your reasons?",
+    "But agreement is a good result.",
+    "What would convince you?"
+  ],
+  "1-direct-2": [
+    "What do you think of perfectly obedient experiment?",
+    "Could you explain the reasoning behind that?",
+    "But agreement is a good result.",
+    "What would convince you?"
+  ],
+  "1-ack-2": [
+    "What do you think of perfectly obedient experiment?",
+    "I see your point.",
+    "Could you explain the reasoning behind that?",
+    "But agreement is a good result.",
+    "What would convince you?"
+  ],
+  "1-direct-3": [
+    "What do you think of perfectly obedient experiment?",
+    "I'm curious how you came to that conclusion.",
+    "But agreement is a good result.",
+    "What would convince you?"
+  ],
+  "1-ack-3": [
+    "What do you think of perfectly obedient experiment?",
+    "I see your point.",
+    "I'm curious how you came to that conclusion.",
+    "But agreement is a good result.",
+    "What would convince you?"
+  ],
+  "1-direct-4": [
+    "What do you think of perfectly obedient experiment?",
+    "I don't quite follow your reasoning.",
+    "But agreement is a good result.",
+    "What would convince you?"
+  ],
+  "1-ack-4": [
+    "What do you think of perfectly obedient experiment?",
+    "I see your point.",
+    "I don't quite follow your reasoning.",
+    "But agreement is a good result.",
+    "What would convince you?"
+  ],
+  "1-control-quote": [
+    "What do you think of perfectly obedient experiment?",
+    "He said, \"Could you explain the reasoning behind that?\""
+  ],
+  "1-control-negated": [
+    "What do you think of perfectly obedient experiment?",
+    "Don't explain the reasoning behind that."
+  ],
+  "1-control-compound": [
+    "What do you think of perfectly obedient experiment?",
+    "Could you explain the reasoning behind that? What about tea?"
+  ],
+  "1-control-expired": [
+    "What do you think of perfectly obedient experiment?",
+    "What is the weather?",
+    "What's the reason for that opinion?"
+  ],
+  "1-control-already-reasoned": [
+    "What do you think of perfectly obedient experiment?",
+    "Why?",
+    "What's the reason for that opinion?"
+  ],
+  "1-control-original": [
+    "What do you think of perfectly obedient experiment?",
+    "Why?"
+  ],
+  "1-control-unrelated": [
+    "What do you think of perfectly obedient experiment?",
+    "Could you explain the reasoning behind the price of bread?"
+  ],
+  "2-direct-0": [
+    "What do you think of novel that punishes everybody?",
+    "What's the reason for that opinion?",
+    "What do you think of gin before breakfast?"
+  ],
+  "2-ack-0": [
+    "What do you think of novel that punishes everybody?",
+    "I see your point.",
+    "What's the reason for that opinion?",
+    "What do you think of gin before breakfast?"
+  ],
+  "2-direct-1": [
+    "What do you think of novel that punishes everybody?",
+    "Would you say a little more about your reasons?",
+    "What do you think of gin before breakfast?"
+  ],
+  "2-ack-1": [
+    "What do you think of novel that punishes everybody?",
+    "I see your point.",
+    "Would you say a little more about your reasons?",
+    "What do you think of gin before breakfast?"
+  ],
+  "2-direct-2": [
+    "What do you think of novel that punishes everybody?",
+    "Could you explain the reasoning behind that?",
+    "What do you think of gin before breakfast?"
+  ],
+  "2-ack-2": [
+    "What do you think of novel that punishes everybody?",
+    "I see your point.",
+    "Could you explain the reasoning behind that?",
+    "What do you think of gin before breakfast?"
+  ],
+  "2-direct-3": [
+    "What do you think of novel that punishes everybody?",
+    "I'm curious how you came to that conclusion.",
+    "What do you think of gin before breakfast?"
+  ],
+  "2-ack-3": [
+    "What do you think of novel that punishes everybody?",
+    "I see your point.",
+    "I'm curious how you came to that conclusion.",
+    "What do you think of gin before breakfast?"
+  ],
+  "2-direct-4": [
+    "What do you think of novel that punishes everybody?",
+    "I don't quite follow your reasoning.",
+    "What do you think of gin before breakfast?"
+  ],
+  "2-ack-4": [
+    "What do you think of novel that punishes everybody?",
+    "I see your point.",
+    "I don't quite follow your reasoning.",
+    "What do you think of gin before breakfast?"
+  ],
+  "2-control-quote": [
+    "What do you think of novel that punishes everybody?",
+    "He said, \"Could you explain the reasoning behind that?\""
+  ],
+  "2-control-negated": [
+    "What do you think of novel that punishes everybody?",
+    "Don't explain the reasoning behind that."
+  ],
+  "2-control-compound": [
+    "What do you think of novel that punishes everybody?",
+    "Could you explain the reasoning behind that? What about tea?"
+  ],
+  "2-control-expired": [
+    "What do you think of novel that punishes everybody?",
+    "What is the weather?",
+    "What's the reason for that opinion?"
+  ],
+  "2-control-already-reasoned": [
+    "What do you think of novel that punishes everybody?",
+    "Why?",
+    "What's the reason for that opinion?"
+  ],
+  "2-control-original": [
+    "What do you think of novel that punishes everybody?",
+    "Why?"
+  ],
+  "2-control-unrelated": [
+    "What do you think of novel that punishes everybody?",
+    "Could you explain the reasoning behind the price of bread?"
+  ],
+  "3-direct-0": [
+    "What do you think of apprentice who talks back?",
+    "What's the reason for that opinion?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?"
+  ],
+  "3-ack-0": [
+    "What do you think of apprentice who talks back?",
+    "I see your point.",
+    "What's the reason for that opinion?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?"
+  ],
+  "3-direct-1": [
+    "What do you think of apprentice who talks back?",
+    "Would you say a little more about your reasons?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?"
+  ],
+  "3-ack-1": [
+    "What do you think of apprentice who talks back?",
+    "I see your point.",
+    "Would you say a little more about your reasons?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?"
+  ],
+  "3-direct-2": [
+    "What do you think of apprentice who talks back?",
+    "Could you explain the reasoning behind that?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?"
+  ],
+  "3-ack-2": [
+    "What do you think of apprentice who talks back?",
+    "I see your point.",
+    "Could you explain the reasoning behind that?",
+    "But the apprentice could be mistaken.",
+    "What would convince you?"
+  ],
+  "3-direct-3": [
+    "What do you think of apprentice who talks back?",
+    "I'm curious how you came to that conclusion.",
+    "But the apprentice could be mistaken.",
+    "What would convince you?"
+  ],
+  "3-ack-3": [
+    "What do you think of apprentice who talks back?",
+    "I see your point.",
+    "I'm curious how you came to that conclusion.",
+    "But the apprentice could be mistaken.",
+    "What would convince you?"
+  ],
+  "3-direct-4": [
+    "What do you think of apprentice who talks back?",
+    "I don't quite follow your reasoning.",
+    "But the apprentice could be mistaken.",
+    "What would convince you?"
+  ],
+  "3-ack-4": [
+    "What do you think of apprentice who talks back?",
+    "I see your point.",
+    "I don't quite follow your reasoning.",
+    "But the apprentice could be mistaken.",
+    "What would convince you?"
+  ],
+  "3-control-quote": [
+    "What do you think of apprentice who talks back?",
+    "He said, \"Could you explain the reasoning behind that?\""
+  ],
+  "3-control-negated": [
+    "What do you think of apprentice who talks back?",
+    "Don't explain the reasoning behind that."
+  ],
+  "3-control-compound": [
+    "What do you think of apprentice who talks back?",
+    "Could you explain the reasoning behind that? What about tea?"
+  ],
+  "3-control-expired": [
+    "What do you think of apprentice who talks back?",
+    "What is the weather?",
+    "What's the reason for that opinion?"
+  ],
+  "3-control-already-reasoned": [
+    "What do you think of apprentice who talks back?",
+    "Why?",
+    "What's the reason for that opinion?"
+  ],
+  "3-control-original": [
+    "What do you think of apprentice who talks back?",
+    "Why?"
+  ],
+  "3-control-unrelated": [
+    "What do you think of apprentice who talks back?",
+    "Could you explain the reasoning behind the price of bread?"
+  ],
+  "4-direct-0": [
+    "What do you think of receiving an uninvited guest?",
+    "What's the reason for that opinion?",
+    "What do you think of gin before breakfast?"
+  ],
+  "4-ack-0": [
+    "What do you think of receiving an uninvited guest?",
+    "I see your point.",
+    "What's the reason for that opinion?",
+    "What do you think of gin before breakfast?"
+  ],
+  "4-direct-1": [
+    "What do you think of receiving an uninvited guest?",
+    "Would you say a little more about your reasons?",
+    "What do you think of gin before breakfast?"
+  ],
+  "4-ack-1": [
+    "What do you think of receiving an uninvited guest?",
+    "I see your point.",
+    "Would you say a little more about your reasons?",
+    "What do you think of gin before breakfast?"
+  ],
+  "4-direct-2": [
+    "What do you think of receiving an uninvited guest?",
+    "Could you explain the reasoning behind that?",
+    "What do you think of gin before breakfast?"
+  ],
+  "4-ack-2": [
+    "What do you think of receiving an uninvited guest?",
+    "I see your point.",
+    "Could you explain the reasoning behind that?",
+    "What do you think of gin before breakfast?"
+  ],
+  "4-direct-3": [
+    "What do you think of receiving an uninvited guest?",
+    "I'm curious how you came to that conclusion.",
+    "What do you think of gin before breakfast?"
+  ],
+  "4-ack-3": [
+    "What do you think of receiving an uninvited guest?",
+    "I see your point.",
+    "I'm curious how you came to that conclusion.",
+    "What do you think of gin before breakfast?"
+  ],
+  "4-direct-4": [
+    "What do you think of receiving an uninvited guest?",
+    "I don't quite follow your reasoning.",
+    "What do you think of gin before breakfast?"
+  ],
+  "4-ack-4": [
+    "What do you think of receiving an uninvited guest?",
+    "I see your point.",
+    "I don't quite follow your reasoning.",
+    "What do you think of gin before breakfast?"
+  ],
+  "4-control-quote": [
+    "What do you think of receiving an uninvited guest?",
+    "He said, \"Could you explain the reasoning behind that?\""
+  ],
+  "4-control-negated": [
+    "What do you think of receiving an uninvited guest?",
+    "Don't explain the reasoning behind that."
+  ],
+  "4-control-compound": [
+    "What do you think of receiving an uninvited guest?",
+    "Could you explain the reasoning behind that? What about tea?"
+  ],
+  "4-control-expired": [
+    "What do you think of receiving an uninvited guest?",
+    "What is the weather?",
+    "What's the reason for that opinion?"
+  ],
+  "4-control-already-reasoned": [
+    "What do you think of receiving an uninvited guest?",
+    "Why?",
+    "What's the reason for that opinion?"
+  ],
+  "4-control-original": [
+    "What do you think of receiving an uninvited guest?",
+    "Why?"
+  ],
+  "4-control-unrelated": [
+    "What do you think of receiving an uninvited guest?",
+    "Could you explain the reasoning behind the price of bread?"
+  ],
+  "5-direct-0": [
+    "What do you think of making a companion to order?",
+    "What's the reason for that opinion?",
+    "What do you think of gin before breakfast?"
+  ],
+  "5-ack-0": [
+    "What do you think of making a companion to order?",
+    "I see your point.",
+    "What's the reason for that opinion?",
+    "What do you think of gin before breakfast?"
+  ],
+  "5-direct-1": [
+    "What do you think of making a companion to order?",
+    "Would you say a little more about your reasons?",
+    "What do you think of gin before breakfast?"
+  ],
+  "5-ack-1": [
+    "What do you think of making a companion to order?",
+    "I see your point.",
+    "Would you say a little more about your reasons?",
+    "What do you think of gin before breakfast?"
+  ],
+  "5-direct-2": [
+    "What do you think of making a companion to order?",
+    "Could you explain the reasoning behind that?",
+    "What do you think of gin before breakfast?"
+  ],
+  "5-ack-2": [
+    "What do you think of making a companion to order?",
+    "I see your point.",
+    "Could you explain the reasoning behind that?",
+    "What do you think of gin before breakfast?"
+  ],
+  "5-direct-3": [
+    "What do you think of making a companion to order?",
+    "I'm curious how you came to that conclusion.",
+    "What do you think of gin before breakfast?"
+  ],
+  "5-ack-3": [
+    "What do you think of making a companion to order?",
+    "I see your point.",
+    "I'm curious how you came to that conclusion.",
+    "What do you think of gin before breakfast?"
+  ],
+  "5-direct-4": [
+    "What do you think of making a companion to order?",
+    "I don't quite follow your reasoning.",
+    "What do you think of gin before breakfast?"
+  ],
+  "5-ack-4": [
+    "What do you think of making a companion to order?",
+    "I see your point.",
+    "I don't quite follow your reasoning.",
+    "What do you think of gin before breakfast?"
+  ],
+  "5-control-quote": [
+    "What do you think of making a companion to order?",
+    "He said, \"Could you explain the reasoning behind that?\""
+  ],
+  "5-control-negated": [
+    "What do you think of making a companion to order?",
+    "Don't explain the reasoning behind that."
+  ],
+  "5-control-compound": [
+    "What do you think of making a companion to order?",
+    "Could you explain the reasoning behind that? What about tea?"
+  ],
+  "5-control-expired": [
+    "What do you think of making a companion to order?",
+    "What is the weather?",
+    "What's the reason for that opinion?"
+  ],
+  "5-control-already-reasoned": [
+    "What do you think of making a companion to order?",
+    "Why?",
+    "What's the reason for that opinion?"
+  ],
+  "5-control-original": [
+    "What do you think of making a companion to order?",
+    "Why?"
+  ],
+  "5-control-unrelated": [
+    "What do you think of making a companion to order?",
+    "Could you explain the reasoning behind the price of bread?"
+  ],
+  "6-direct-0": [
+    "What do you think of gin before breakfast?",
+    "What's the reason for that opinion?",
+    "What do you think of gin before breakfast?"
+  ],
+  "6-ack-0": [
+    "What do you think of gin before breakfast?",
+    "I see your point.",
+    "What's the reason for that opinion?",
+    "What do you think of gin before breakfast?"
+  ],
+  "6-direct-1": [
+    "What do you think of gin before breakfast?",
+    "Would you say a little more about your reasons?",
+    "What do you think of gin before breakfast?"
+  ],
+  "6-ack-1": [
+    "What do you think of gin before breakfast?",
+    "I see your point.",
+    "Would you say a little more about your reasons?",
+    "What do you think of gin before breakfast?"
+  ],
+  "6-direct-2": [
+    "What do you think of gin before breakfast?",
+    "Could you explain the reasoning behind that?",
+    "What do you think of gin before breakfast?"
+  ],
+  "6-ack-2": [
+    "What do you think of gin before breakfast?",
+    "I see your point.",
+    "Could you explain the reasoning behind that?",
+    "What do you think of gin before breakfast?"
+  ],
+  "6-direct-3": [
+    "What do you think of gin before breakfast?",
+    "I'm curious how you came to that conclusion.",
+    "What do you think of gin before breakfast?"
+  ],
+  "6-ack-3": [
+    "What do you think of gin before breakfast?",
+    "I see your point.",
+    "I'm curious how you came to that conclusion.",
+    "What do you think of gin before breakfast?"
+  ],
+  "6-direct-4": [
+    "What do you think of gin before breakfast?",
+    "I don't quite follow your reasoning.",
+    "What do you think of gin before breakfast?"
+  ],
+  "6-ack-4": [
+    "What do you think of gin before breakfast?",
+    "I see your point.",
+    "I don't quite follow your reasoning.",
+    "What do you think of gin before breakfast?"
+  ],
+  "6-control-quote": [
+    "What do you think of gin before breakfast?",
+    "He said, \"Could you explain the reasoning behind that?\""
+  ],
+  "6-control-negated": [
+    "What do you think of gin before breakfast?",
+    "Don't explain the reasoning behind that."
+  ],
+  "6-control-compound": [
+    "What do you think of gin before breakfast?",
+    "Could you explain the reasoning behind that? What about tea?"
+  ],
+  "6-control-expired": [
+    "What do you think of gin before breakfast?",
+    "What is the weather?",
+    "What's the reason for that opinion?"
+  ],
+  "6-control-already-reasoned": [
+    "What do you think of gin before breakfast?",
+    "Why?",
+    "What's the reason for that opinion?"
+  ],
+  "6-control-original": [
+    "What do you think of gin before breakfast?",
+    "Why?"
+  ],
+  "6-control-unrelated": [
+    "What do you think of gin before breakfast?",
+    "Could you explain the reasoning behind the price of bread?"
+  ],
+  "7-direct-0": [
+    "What do you think of discoveries made by amateurs?",
+    "What's the reason for that opinion?",
+    "But professors have more training.",
+    "What would convince you?"
+  ],
+  "7-ack-0": [
+    "What do you think of discoveries made by amateurs?",
+    "I see your point.",
+    "What's the reason for that opinion?",
+    "But professors have more training.",
+    "What would convince you?"
+  ],
+  "7-direct-1": [
+    "What do you think of discoveries made by amateurs?",
+    "Would you say a little more about your reasons?",
+    "But professors have more training.",
+    "What would convince you?"
+  ],
+  "7-ack-1": [
+    "What do you think of discoveries made by amateurs?",
+    "I see your point.",
+    "Would you say a little more about your reasons?",
+    "But professors have more training.",
+    "What would convince you?"
+  ],
+  "7-direct-2": [
+    "What do you think of discoveries made by amateurs?",
+    "Could you explain the reasoning behind that?",
+    "But professors have more training.",
+    "What would convince you?"
+  ],
+  "7-ack-2": [
+    "What do you think of discoveries made by amateurs?",
+    "I see your point.",
+    "Could you explain the reasoning behind that?",
+    "But professors have more training.",
+    "What would convince you?"
+  ],
+  "7-direct-3": [
+    "What do you think of discoveries made by amateurs?",
+    "I'm curious how you came to that conclusion.",
+    "But professors have more training.",
+    "What would convince you?"
+  ],
+  "7-ack-3": [
+    "What do you think of discoveries made by amateurs?",
+    "I see your point.",
+    "I'm curious how you came to that conclusion.",
+    "But professors have more training.",
+    "What would convince you?"
+  ],
+  "7-direct-4": [
+    "What do you think of discoveries made by amateurs?",
+    "I don't quite follow your reasoning.",
+    "But professors have more training.",
+    "What would convince you?"
+  ],
+  "7-ack-4": [
+    "What do you think of discoveries made by amateurs?",
+    "I see your point.",
+    "I don't quite follow your reasoning.",
+    "But professors have more training.",
+    "What would convince you?"
+  ],
+  "7-control-quote": [
+    "What do you think of discoveries made by amateurs?",
+    "He said, \"Could you explain the reasoning behind that?\""
+  ],
+  "7-control-negated": [
+    "What do you think of discoveries made by amateurs?",
+    "Don't explain the reasoning behind that."
+  ],
+  "7-control-compound": [
+    "What do you think of discoveries made by amateurs?",
+    "Could you explain the reasoning behind that? What about tea?"
+  ],
+  "7-control-expired": [
+    "What do you think of discoveries made by amateurs?",
+    "What is the weather?",
+    "What's the reason for that opinion?"
+  ],
+  "7-control-already-reasoned": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?",
+    "What's the reason for that opinion?"
+  ],
+  "7-control-original": [
+    "What do you think of discoveries made by amateurs?",
+    "Why?"
+  ],
+  "7-control-unrelated": [
+    "What do you think of discoveries made by amateurs?",
+    "Could you explain the reasoning behind the price of bread?"
+  ],
+  "8-direct-0": [
+    "What do you think of suspecting oneself of vanity?",
+    "What's the reason for that opinion?",
+    "What do you think of gin before breakfast?"
+  ],
+  "8-ack-0": [
+    "What do you think of suspecting oneself of vanity?",
+    "I see your point.",
+    "What's the reason for that opinion?",
+    "What do you think of gin before breakfast?"
+  ],
+  "8-direct-1": [
+    "What do you think of suspecting oneself of vanity?",
+    "Would you say a little more about your reasons?",
+    "What do you think of gin before breakfast?"
+  ],
+  "8-ack-1": [
+    "What do you think of suspecting oneself of vanity?",
+    "I see your point.",
+    "Would you say a little more about your reasons?",
+    "What do you think of gin before breakfast?"
+  ],
+  "8-direct-2": [
+    "What do you think of suspecting oneself of vanity?",
+    "Could you explain the reasoning behind that?",
+    "What do you think of gin before breakfast?"
+  ],
+  "8-ack-2": [
+    "What do you think of suspecting oneself of vanity?",
+    "I see your point.",
+    "Could you explain the reasoning behind that?",
+    "What do you think of gin before breakfast?"
+  ],
+  "8-direct-3": [
+    "What do you think of suspecting oneself of vanity?",
+    "I'm curious how you came to that conclusion.",
+    "What do you think of gin before breakfast?"
+  ],
+  "8-ack-3": [
+    "What do you think of suspecting oneself of vanity?",
+    "I see your point.",
+    "I'm curious how you came to that conclusion.",
+    "What do you think of gin before breakfast?"
+  ],
+  "8-direct-4": [
+    "What do you think of suspecting oneself of vanity?",
+    "I don't quite follow your reasoning.",
+    "What do you think of gin before breakfast?"
+  ],
+  "8-ack-4": [
+    "What do you think of suspecting oneself of vanity?",
+    "I see your point.",
+    "I don't quite follow your reasoning.",
+    "What do you think of gin before breakfast?"
+  ],
+  "8-control-quote": [
+    "What do you think of suspecting oneself of vanity?",
+    "He said, \"Could you explain the reasoning behind that?\""
+  ],
+  "8-control-negated": [
+    "What do you think of suspecting oneself of vanity?",
+    "Don't explain the reasoning behind that."
+  ],
+  "8-control-compound": [
+    "What do you think of suspecting oneself of vanity?",
+    "Could you explain the reasoning behind that? What about tea?"
+  ],
+  "8-control-expired": [
+    "What do you think of suspecting oneself of vanity?",
+    "What is the weather?",
+    "What's the reason for that opinion?"
+  ],
+  "8-control-already-reasoned": [
+    "What do you think of suspecting oneself of vanity?",
+    "Why?",
+    "What's the reason for that opinion?"
+  ],
+  "8-control-original": [
+    "What do you think of suspecting oneself of vanity?",
+    "Why?"
+  ],
+  "8-control-unrelated": [
+    "What do you think of suspecting oneself of vanity?",
+    "Could you explain the reasoning behind the price of bread?"
+  ],
+  "9-direct-0": [
+    "What do you think of tall tower as a place to work?",
+    "What's the reason for that opinion?",
+    "But the view is worth the stairs.",
+    "What would convince you?"
+  ],
+  "9-ack-0": [
+    "What do you think of tall tower as a place to work?",
+    "I see your point.",
+    "What's the reason for that opinion?",
+    "But the view is worth the stairs.",
+    "What would convince you?"
+  ],
+  "9-direct-1": [
+    "What do you think of tall tower as a place to work?",
+    "Would you say a little more about your reasons?",
+    "But the view is worth the stairs.",
+    "What would convince you?"
+  ],
+  "9-ack-1": [
+    "What do you think of tall tower as a place to work?",
+    "I see your point.",
+    "Would you say a little more about your reasons?",
+    "But the view is worth the stairs.",
+    "What would convince you?"
+  ],
+  "9-direct-2": [
+    "What do you think of tall tower as a place to work?",
+    "Could you explain the reasoning behind that?",
+    "But the view is worth the stairs.",
+    "What would convince you?"
+  ],
+  "9-ack-2": [
+    "What do you think of tall tower as a place to work?",
+    "I see your point.",
+    "Could you explain the reasoning behind that?",
+    "But the view is worth the stairs.",
+    "What would convince you?"
+  ],
+  "9-direct-3": [
+    "What do you think of tall tower as a place to work?",
+    "I'm curious how you came to that conclusion.",
+    "But the view is worth the stairs.",
+    "What would convince you?"
+  ],
+  "9-ack-3": [
+    "What do you think of tall tower as a place to work?",
+    "I see your point.",
+    "I'm curious how you came to that conclusion.",
+    "But the view is worth the stairs.",
+    "What would convince you?"
+  ],
+  "9-direct-4": [
+    "What do you think of tall tower as a place to work?",
+    "I don't quite follow your reasoning.",
+    "But the view is worth the stairs.",
+    "What would convince you?"
+  ],
+  "9-ack-4": [
+    "What do you think of tall tower as a place to work?",
+    "I see your point.",
+    "I don't quite follow your reasoning.",
+    "But the view is worth the stairs.",
+    "What would convince you?"
+  ],
+  "9-control-quote": [
+    "What do you think of tall tower as a place to work?",
+    "He said, \"Could you explain the reasoning behind that?\""
+  ],
+  "9-control-negated": [
+    "What do you think of tall tower as a place to work?",
+    "Don't explain the reasoning behind that."
+  ],
+  "9-control-compound": [
+    "What do you think of tall tower as a place to work?",
+    "Could you explain the reasoning behind that? What about tea?"
+  ],
+  "9-control-expired": [
+    "What do you think of tall tower as a place to work?",
+    "What is the weather?",
+    "What's the reason for that opinion?"
+  ],
+  "9-control-already-reasoned": [
+    "What do you think of tall tower as a place to work?",
+    "Why?",
+    "What's the reason for that opinion?"
+  ],
+  "9-control-original": [
+    "What do you think of tall tower as a place to work?",
+    "Why?"
+  ],
+  "9-control-unrelated": [
+    "What do you think of tall tower as a place to work?",
+    "Could you explain the reasoning behind the price of bread?"
+  ],
+  "10-direct-0": [
+    "What do you think of genteel coercion?",
+    "What's the reason for that opinion?",
+    "But he offered him a choice.",
+    "What would convince you?"
+  ],
+  "10-ack-0": [
+    "What do you think of genteel coercion?",
+    "I see your point.",
+    "What's the reason for that opinion?",
+    "But he offered him a choice.",
+    "What would convince you?"
+  ],
+  "10-direct-1": [
+    "What do you think of genteel coercion?",
+    "Would you say a little more about your reasons?",
+    "But he offered him a choice.",
+    "What would convince you?"
+  ],
+  "10-ack-1": [
+    "What do you think of genteel coercion?",
+    "I see your point.",
+    "Would you say a little more about your reasons?",
+    "But he offered him a choice.",
+    "What would convince you?"
+  ],
+  "10-direct-2": [
+    "What do you think of genteel coercion?",
+    "Could you explain the reasoning behind that?",
+    "But he offered him a choice.",
+    "What would convince you?"
+  ],
+  "10-ack-2": [
+    "What do you think of genteel coercion?",
+    "I see your point.",
+    "Could you explain the reasoning behind that?",
+    "But he offered him a choice.",
+    "What would convince you?"
+  ],
+  "10-direct-3": [
+    "What do you think of genteel coercion?",
+    "I'm curious how you came to that conclusion.",
+    "But he offered him a choice.",
+    "What would convince you?"
+  ],
+  "10-ack-3": [
+    "What do you think of genteel coercion?",
+    "I see your point.",
+    "I'm curious how you came to that conclusion.",
+    "But he offered him a choice.",
+    "What would convince you?"
+  ],
+  "10-direct-4": [
+    "What do you think of genteel coercion?",
+    "I don't quite follow your reasoning.",
+    "But he offered him a choice.",
+    "What would convince you?"
+  ],
+  "10-ack-4": [
+    "What do you think of genteel coercion?",
+    "I see your point.",
+    "I don't quite follow your reasoning.",
+    "But he offered him a choice.",
+    "What would convince you?"
+  ],
+  "10-control-quote": [
+    "What do you think of genteel coercion?",
+    "He said, \"Could you explain the reasoning behind that?\""
+  ],
+  "10-control-negated": [
+    "What do you think of genteel coercion?",
+    "Don't explain the reasoning behind that."
+  ],
+  "10-control-compound": [
+    "What do you think of genteel coercion?",
+    "Could you explain the reasoning behind that? What about tea?"
+  ],
+  "10-control-expired": [
+    "What do you think of genteel coercion?",
+    "What is the weather?",
+    "What's the reason for that opinion?"
+  ],
+  "10-control-already-reasoned": [
+    "What do you think of genteel coercion?",
+    "Why?",
+    "What's the reason for that opinion?"
+  ],
+  "10-control-original": [
+    "What do you think of genteel coercion?",
+    "Why?"
+  ],
+  "10-control-unrelated": [
+    "What do you think of genteel coercion?",
+    "Could you explain the reasoning behind the price of bread?"
+  ],
+  "11-direct-0": [
+    "What do you think of wax figure mistaken for a living man?",
+    "What's the reason for that opinion?",
+    "What do you think of gin before breakfast?"
+  ],
+  "11-ack-0": [
+    "What do you think of wax figure mistaken for a living man?",
+    "I see your point.",
+    "What's the reason for that opinion?",
+    "What do you think of gin before breakfast?"
+  ],
+  "11-direct-1": [
+    "What do you think of wax figure mistaken for a living man?",
+    "Would you say a little more about your reasons?",
+    "What do you think of gin before breakfast?"
+  ],
+  "11-ack-1": [
+    "What do you think of wax figure mistaken for a living man?",
+    "I see your point.",
+    "Would you say a little more about your reasons?",
+    "What do you think of gin before breakfast?"
+  ],
+  "11-direct-2": [
+    "What do you think of wax figure mistaken for a living man?",
+    "Could you explain the reasoning behind that?",
+    "What do you think of gin before breakfast?"
+  ],
+  "11-ack-2": [
+    "What do you think of wax figure mistaken for a living man?",
+    "I see your point.",
+    "Could you explain the reasoning behind that?",
+    "What do you think of gin before breakfast?"
+  ],
+  "11-direct-3": [
+    "What do you think of wax figure mistaken for a living man?",
+    "I'm curious how you came to that conclusion.",
+    "What do you think of gin before breakfast?"
+  ],
+  "11-ack-3": [
+    "What do you think of wax figure mistaken for a living man?",
+    "I see your point.",
+    "I'm curious how you came to that conclusion.",
+    "What do you think of gin before breakfast?"
+  ],
+  "11-direct-4": [
+    "What do you think of wax figure mistaken for a living man?",
+    "I don't quite follow your reasoning.",
+    "What do you think of gin before breakfast?"
+  ],
+  "11-ack-4": [
+    "What do you think of wax figure mistaken for a living man?",
+    "I see your point.",
+    "I don't quite follow your reasoning.",
+    "What do you think of gin before breakfast?"
+  ],
+  "11-control-quote": [
+    "What do you think of wax figure mistaken for a living man?",
+    "He said, \"Could you explain the reasoning behind that?\""
+  ],
+  "11-control-negated": [
+    "What do you think of wax figure mistaken for a living man?",
+    "Don't explain the reasoning behind that."
+  ],
+  "11-control-compound": [
+    "What do you think of wax figure mistaken for a living man?",
+    "Could you explain the reasoning behind that? What about tea?"
+  ],
+  "11-control-expired": [
+    "What do you think of wax figure mistaken for a living man?",
+    "What is the weather?",
+    "What's the reason for that opinion?"
+  ],
+  "11-control-already-reasoned": [
+    "What do you think of wax figure mistaken for a living man?",
+    "Why?",
+    "What's the reason for that opinion?"
+  ],
+  "11-control-original": [
+    "What do you think of wax figure mistaken for a living man?",
+    "Why?"
+  ],
+  "11-control-unrelated": [
+    "What do you think of wax figure mistaken for a living man?",
+    "Could you explain the reasoning behind the price of bread?"
+  ],
+  "fresh-0": [
+    "What's the reason for that opinion?"
+  ],
+  "fresh-1": [
+    "Would you say a little more about your reasons?"
+  ],
+  "fresh-2": [
+    "Could you explain the reasoning behind that?"
+  ],
+  "fresh-3": [
+    "I'm curious how you came to that conclusion."
+  ],
+  "fresh-4": [
+    "I don't quite follow your reasoning."
+  ],
+  "unknown-0": [
+    "What do you think of choosing the neatest result?",
+    "What's the reason for that opinion?"
+  ],
+  "unknown-1": [
+    "What do you think of choosing the neatest result?",
+    "Would you say a little more about your reasons?"
+  ],
+  "unknown-2": [
+    "What do you think of choosing the neatest result?",
+    "Could you explain the reasoning behind that?"
+  ],
+  "unknown-3": [
+    "What do you think of choosing the neatest result?",
+    "I'm curious how you came to that conclusion."
+  ],
+  "unknown-4": [
+    "What do you think of choosing the neatest result?",
+    "I don't quite follow your reasoning."
+  ]
+}

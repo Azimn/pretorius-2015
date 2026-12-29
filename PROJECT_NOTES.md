@@ -148,3 +148,12 @@ Opt-in `hybrid-integrated-competing-reports-offline` binds a second attributed o
 - 2026-12-28: Observation vs interpretation donor, opt-in `hybrid-integrated-observation-dispute-offline`. 432 targeted matched repair replacements, 8532 unchanged, 8964 actual CLI replies equal; no model calls. Three fresh paraphrases still fail. See evaluation/evidence/2026-12-28-observation-dispute/README.md.
 
 2026-12-28 12:10 CT: two-axis testimony, opt-in `pach_two_axis_testimony.TwoAxisTestimonyVisit`. Retains reported source independence and observation-versus-interpretation as separate claims in either adjacent order, tied to the exact returned comparison. 216 frozen visits/3,996 matched turns, 144 repairs replaced, 3,852 exact, 3,996 CLI replies equal; 650 tests and 100,831 unchanged prior traces. Six adaptive development pairs: three transfer, three unsupported paraphrases fail. [Evidence](evaluation/evidence/2026-12-28-two-axis-testimony/README.md). No native MINIMUS or independent voice qualification; preserve prior modes. Next test transfer to ordinary paraphrases with explicit exclusion and dialogue topic release.
+
+### 2026-12-28 21:10 CT: ordinary reason requests
+The existing 12 authored reasons have a new opt-in ordinary request entrance,
+with exact prior-turn/acknowledgment custody and the original one-use guard.
+120 reasons and 100 downstream challenge/criterion repairs recovered in
+687 matched turns; 20 generic repair changes and 10 failed challenge tracks
+remain explicit limitations. See [execution evidence and MINIMUS Expression
+handoff](evaluation/evidence/2026-12-28-ordinary-reason/README.md). No new
+opinions, world state, model calls, native deployment or main merge.
