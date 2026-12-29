@@ -1,0 +1,674 @@
+{
+  "0-single-0": {
+    "route": "testimony_reentry",
+    "topic": "discovery named for its sponsor"
+  },
+  "0-single-quoted": {
+    "route": null,
+    "topic": null
+  },
+  "0-single-negated": {
+    "route": null,
+    "topic": null
+  },
+  "0-single-compound": {
+    "route": null,
+    "topic": null
+  },
+  "0-single-other": {
+    "route": null,
+    "topic": null
+  },
+  "0-single-1": {
+    "route": "testimony_reentry",
+    "topic": "discovery named for its sponsor"
+  },
+  "0-single-2": {
+    "route": "testimony_reentry",
+    "topic": "discovery named for its sponsor"
+  },
+  "0-single-3": {
+    "route": "testimony_reentry",
+    "topic": "discovery named for its sponsor"
+  },
+  "0-earlier-0": {
+    "route": "earlier_testimony_reentry",
+    "topic": "discovery named for its sponsor"
+  },
+  "0-earlier-quoted": {
+    "route": null,
+    "topic": null
+  },
+  "0-earlier-negated": {
+    "route": null,
+    "topic": null
+  },
+  "0-earlier-compound": {
+    "route": null,
+    "topic": null
+  },
+  "0-earlier-other": {
+    "route": null,
+    "topic": null
+  },
+  "0-earlier-1": {
+    "route": "earlier_testimony_reentry",
+    "topic": "discovery named for its sponsor"
+  },
+  "0-earlier-2": {
+    "route": "earlier_testimony_reentry",
+    "topic": "discovery named for its sponsor"
+  },
+  "0-earlier-3": {
+    "route": "earlier_testimony_reentry",
+    "topic": "discovery named for its sponsor"
+  },
+  "0-latest-0": {
+    "route": "testimony_reentry",
+    "topic": "perfectly obedient experiment"
+  },
+  "0-latest-quoted": {
+    "route": null,
+    "topic": null
+  },
+  "0-latest-negated": {
+    "route": null,
+    "topic": null
+  },
+  "0-latest-compound": {
+    "route": null,
+    "topic": null
+  },
+  "0-latest-other": {
+    "route": null,
+    "topic": null
+  },
+  "0-latest-1": {
+    "route": "testimony_reentry",
+    "topic": "perfectly obedient experiment"
+  },
+  "0-latest-2": {
+    "route": "testimony_reentry",
+    "topic": "perfectly obedient experiment"
+  },
+  "0-latest-3": {
+    "route": "testimony_reentry",
+    "topic": "perfectly obedient experiment"
+  },
+  "0-uncertain": {
+    "route": null,
+    "topic": null
+  },
+  "0-expire": {
+    "route": null,
+    "topic": null
+  },
+  "0-fresh": {
+    "route": null,
+    "topic": null
+  },
+  "0-old-canonical": {
+    "route": null,
+    "topic": null
+  },
+  "1-single-0": {
+    "route": "testimony_reentry",
+    "topic": "perfectly obedient experiment"
+  },
+  "1-single-quoted": {
+    "route": null,
+    "topic": null
+  },
+  "1-single-negated": {
+    "route": null,
+    "topic": null
+  },
+  "1-single-compound": {
+    "route": null,
+    "topic": null
+  },
+  "1-single-other": {
+    "route": null,
+    "topic": null
+  },
+  "1-single-1": {
+    "route": "testimony_reentry",
+    "topic": "perfectly obedient experiment"
+  },
+  "1-single-2": {
+    "route": "testimony_reentry",
+    "topic": "perfectly obedient experiment"
+  },
+  "1-single-3": {
+    "route": "testimony_reentry",
+    "topic": "perfectly obedient experiment"
+  },
+  "1-earlier-0": {
+    "route": "earlier_testimony_reentry",
+    "topic": "perfectly obedient experiment"
+  },
+  "1-earlier-quoted": {
+    "route": null,
+    "topic": null
+  },
+  "1-earlier-negated": {
+    "route": null,
+    "topic": null
+  },
+  "1-earlier-compound": {
+    "route": null,
+    "topic": null
+  },
+  "1-earlier-other": {
+    "route": null,
+    "topic": null
+  },
+  "1-earlier-1": {
+    "route": "earlier_testimony_reentry",
+    "topic": "perfectly obedient experiment"
+  },
+  "1-earlier-2": {
+    "route": "earlier_testimony_reentry",
+    "topic": "perfectly obedient experiment"
+  },
+  "1-earlier-3": {
+    "route": "earlier_testimony_reentry",
+    "topic": "perfectly obedient experiment"
+  },
+  "1-latest-0": {
+    "route": "testimony_reentry",
+    "topic": "apprentice who talks back"
+  },
+  "1-latest-quoted": {
+    "route": null,
+    "topic": null
+  },
+  "1-latest-negated": {
+    "route": null,
+    "topic": null
+  },
+  "1-latest-compound": {
+    "route": null,
+    "topic": null
+  },
+  "1-latest-other": {
+    "route": null,
+    "topic": null
+  },
+  "1-latest-1": {
+    "route": "testimony_reentry",
+    "topic": "apprentice who talks back"
+  },
+  "1-latest-2": {
+    "route": "testimony_reentry",
+    "topic": "apprentice who talks back"
+  },
+  "1-latest-3": {
+    "route": "testimony_reentry",
+    "topic": "apprentice who talks back"
+  },
+  "1-uncertain": {
+    "route": null,
+    "topic": null
+  },
+  "1-expire": {
+    "route": null,
+    "topic": null
+  },
+  "1-fresh": {
+    "route": null,
+    "topic": null
+  },
+  "1-old-canonical": {
+    "route": null,
+    "topic": null
+  },
+  "2-single-0": {
+    "route": "testimony_reentry",
+    "topic": "apprentice who talks back"
+  },
+  "2-single-quoted": {
+    "route": null,
+    "topic": null
+  },
+  "2-single-negated": {
+    "route": null,
+    "topic": null
+  },
+  "2-single-compound": {
+    "route": null,
+    "topic": null
+  },
+  "2-single-other": {
+    "route": null,
+    "topic": null
+  },
+  "2-single-1": {
+    "route": "testimony_reentry",
+    "topic": "apprentice who talks back"
+  },
+  "2-single-2": {
+    "route": "testimony_reentry",
+    "topic": "apprentice who talks back"
+  },
+  "2-single-3": {
+    "route": "testimony_reentry",
+    "topic": "apprentice who talks back"
+  },
+  "2-earlier-0": {
+    "route": "earlier_testimony_reentry",
+    "topic": "apprentice who talks back"
+  },
+  "2-earlier-quoted": {
+    "route": null,
+    "topic": null
+  },
+  "2-earlier-negated": {
+    "route": null,
+    "topic": null
+  },
+  "2-earlier-compound": {
+    "route": null,
+    "topic": null
+  },
+  "2-earlier-other": {
+    "route": null,
+    "topic": null
+  },
+  "2-earlier-1": {
+    "route": "earlier_testimony_reentry",
+    "topic": "apprentice who talks back"
+  },
+  "2-earlier-2": {
+    "route": "earlier_testimony_reentry",
+    "topic": "apprentice who talks back"
+  },
+  "2-earlier-3": {
+    "route": "earlier_testimony_reentry",
+    "topic": "apprentice who talks back"
+  },
+  "2-latest-0": {
+    "route": "testimony_reentry",
+    "topic": "discoveries made by amateurs"
+  },
+  "2-latest-quoted": {
+    "route": null,
+    "topic": null
+  },
+  "2-latest-negated": {
+    "route": null,
+    "topic": null
+  },
+  "2-latest-compound": {
+    "route": null,
+    "topic": null
+  },
+  "2-latest-other": {
+    "route": null,
+    "topic": null
+  },
+  "2-latest-1": {
+    "route": "testimony_reentry",
+    "topic": "discoveries made by amateurs"
+  },
+  "2-latest-2": {
+    "route": "testimony_reentry",
+    "topic": "discoveries made by amateurs"
+  },
+  "2-latest-3": {
+    "route": "testimony_reentry",
+    "topic": "discoveries made by amateurs"
+  },
+  "2-uncertain": {
+    "route": null,
+    "topic": null
+  },
+  "2-expire": {
+    "route": null,
+    "topic": null
+  },
+  "2-fresh": {
+    "route": null,
+    "topic": null
+  },
+  "2-old-canonical": {
+    "route": null,
+    "topic": null
+  },
+  "3-single-0": {
+    "route": "testimony_reentry",
+    "topic": "discoveries made by amateurs"
+  },
+  "3-single-quoted": {
+    "route": null,
+    "topic": null
+  },
+  "3-single-negated": {
+    "route": null,
+    "topic": null
+  },
+  "3-single-compound": {
+    "route": null,
+    "topic": null
+  },
+  "3-single-other": {
+    "route": null,
+    "topic": null
+  },
+  "3-single-1": {
+    "route": "testimony_reentry",
+    "topic": "discoveries made by amateurs"
+  },
+  "3-single-2": {
+    "route": "testimony_reentry",
+    "topic": "discoveries made by amateurs"
+  },
+  "3-single-3": {
+    "route": "testimony_reentry",
+    "topic": "discoveries made by amateurs"
+  },
+  "3-earlier-0": {
+    "route": "earlier_testimony_reentry",
+    "topic": "discoveries made by amateurs"
+  },
+  "3-earlier-quoted": {
+    "route": null,
+    "topic": null
+  },
+  "3-earlier-negated": {
+    "route": null,
+    "topic": null
+  },
+  "3-earlier-compound": {
+    "route": null,
+    "topic": null
+  },
+  "3-earlier-other": {
+    "route": null,
+    "topic": null
+  },
+  "3-earlier-1": {
+    "route": "earlier_testimony_reentry",
+    "topic": "discoveries made by amateurs"
+  },
+  "3-earlier-2": {
+    "route": "earlier_testimony_reentry",
+    "topic": "discoveries made by amateurs"
+  },
+  "3-earlier-3": {
+    "route": "earlier_testimony_reentry",
+    "topic": "discoveries made by amateurs"
+  },
+  "3-latest-0": {
+    "route": "testimony_reentry",
+    "topic": "genteel coercion"
+  },
+  "3-latest-quoted": {
+    "route": null,
+    "topic": null
+  },
+  "3-latest-negated": {
+    "route": null,
+    "topic": null
+  },
+  "3-latest-compound": {
+    "route": null,
+    "topic": null
+  },
+  "3-latest-other": {
+    "route": null,
+    "topic": null
+  },
+  "3-latest-1": {
+    "route": "testimony_reentry",
+    "topic": "genteel coercion"
+  },
+  "3-latest-2": {
+    "route": "testimony_reentry",
+    "topic": "genteel coercion"
+  },
+  "3-latest-3": {
+    "route": "testimony_reentry",
+    "topic": "genteel coercion"
+  },
+  "3-uncertain": {
+    "route": null,
+    "topic": null
+  },
+  "3-expire": {
+    "route": null,
+    "topic": null
+  },
+  "3-fresh": {
+    "route": null,
+    "topic": null
+  },
+  "3-old-canonical": {
+    "route": null,
+    "topic": null
+  },
+  "4-single-0": {
+    "route": "testimony_reentry",
+    "topic": "genteel coercion"
+  },
+  "4-single-quoted": {
+    "route": null,
+    "topic": null
+  },
+  "4-single-negated": {
+    "route": null,
+    "topic": null
+  },
+  "4-single-compound": {
+    "route": null,
+    "topic": null
+  },
+  "4-single-other": {
+    "route": null,
+    "topic": null
+  },
+  "4-single-1": {
+    "route": "testimony_reentry",
+    "topic": "genteel coercion"
+  },
+  "4-single-2": {
+    "route": "testimony_reentry",
+    "topic": "genteel coercion"
+  },
+  "4-single-3": {
+    "route": "testimony_reentry",
+    "topic": "genteel coercion"
+  },
+  "4-earlier-0": {
+    "route": "earlier_testimony_reentry",
+    "topic": "genteel coercion"
+  },
+  "4-earlier-quoted": {
+    "route": null,
+    "topic": null
+  },
+  "4-earlier-negated": {
+    "route": null,
+    "topic": null
+  },
+  "4-earlier-compound": {
+    "route": null,
+    "topic": null
+  },
+  "4-earlier-other": {
+    "route": null,
+    "topic": null
+  },
+  "4-earlier-1": {
+    "route": "earlier_testimony_reentry",
+    "topic": "genteel coercion"
+  },
+  "4-earlier-2": {
+    "route": "earlier_testimony_reentry",
+    "topic": "genteel coercion"
+  },
+  "4-earlier-3": {
+    "route": "earlier_testimony_reentry",
+    "topic": "genteel coercion"
+  },
+  "4-latest-0": {
+    "route": "testimony_reentry",
+    "topic": "tall tower as a place to work"
+  },
+  "4-latest-quoted": {
+    "route": null,
+    "topic": null
+  },
+  "4-latest-negated": {
+    "route": null,
+    "topic": null
+  },
+  "4-latest-compound": {
+    "route": null,
+    "topic": null
+  },
+  "4-latest-other": {
+    "route": null,
+    "topic": null
+  },
+  "4-latest-1": {
+    "route": "testimony_reentry",
+    "topic": "tall tower as a place to work"
+  },
+  "4-latest-2": {
+    "route": "testimony_reentry",
+    "topic": "tall tower as a place to work"
+  },
+  "4-latest-3": {
+    "route": "testimony_reentry",
+    "topic": "tall tower as a place to work"
+  },
+  "4-uncertain": {
+    "route": null,
+    "topic": null
+  },
+  "4-expire": {
+    "route": null,
+    "topic": null
+  },
+  "4-fresh": {
+    "route": null,
+    "topic": null
+  },
+  "4-old-canonical": {
+    "route": null,
+    "topic": null
+  },
+  "5-single-0": {
+    "route": "testimony_reentry",
+    "topic": "tall tower as a place to work"
+  },
+  "5-single-quoted": {
+    "route": null,
+    "topic": null
+  },
+  "5-single-negated": {
+    "route": null,
+    "topic": null
+  },
+  "5-single-compound": {
+    "route": null,
+    "topic": null
+  },
+  "5-single-other": {
+    "route": null,
+    "topic": null
+  },
+  "5-single-1": {
+    "route": "testimony_reentry",
+    "topic": "tall tower as a place to work"
+  },
+  "5-single-2": {
+    "route": "testimony_reentry",
+    "topic": "tall tower as a place to work"
+  },
+  "5-single-3": {
+    "route": "testimony_reentry",
+    "topic": "tall tower as a place to work"
+  },
+  "5-earlier-0": {
+    "route": "earlier_testimony_reentry",
+    "topic": "tall tower as a place to work"
+  },
+  "5-earlier-quoted": {
+    "route": null,
+    "topic": null
+  },
+  "5-earlier-negated": {
+    "route": null,
+    "topic": null
+  },
+  "5-earlier-compound": {
+    "route": null,
+    "topic": null
+  },
+  "5-earlier-other": {
+    "route": null,
+    "topic": null
+  },
+  "5-earlier-1": {
+    "route": "earlier_testimony_reentry",
+    "topic": "tall tower as a place to work"
+  },
+  "5-earlier-2": {
+    "route": "earlier_testimony_reentry",
+    "topic": "tall tower as a place to work"
+  },
+  "5-earlier-3": {
+    "route": "earlier_testimony_reentry",
+    "topic": "tall tower as a place to work"
+  },
+  "5-latest-0": {
+    "route": "testimony_reentry",
+    "topic": "discovery named for its sponsor"
+  },
+  "5-latest-quoted": {
+    "route": null,
+    "topic": null
+  },
+  "5-latest-negated": {
+    "route": null,
+    "topic": null
+  },
+  "5-latest-compound": {
+    "route": null,
+    "topic": null
+  },
+  "5-latest-other": {
+    "route": null,
+    "topic": null
+  },
+  "5-latest-1": {
+    "route": "testimony_reentry",
+    "topic": "discovery named for its sponsor"
+  },
+  "5-latest-2": {
+    "route": "testimony_reentry",
+    "topic": "discovery named for its sponsor"
+  },
+  "5-latest-3": {
+    "route": "testimony_reentry",
+    "topic": "discovery named for its sponsor"
+  },
+  "5-uncertain": {
+    "route": null,
+    "topic": null
+  },
+  "5-expire": {
+    "route": null,
+    "topic": null
+  },
+  "5-fresh": {
+    "route": null,
+    "topic": null
+  },
+  "5-old-canonical": {
+    "route": null,
+    "topic": null
+  }
+}

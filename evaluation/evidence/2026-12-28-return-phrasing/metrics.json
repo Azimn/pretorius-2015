@@ -1,0 +1,24 @@
+{
+  "matched_turns": 6246,
+  "visits": 168,
+  "exact_rows": 6102,
+  "positive_returns": 72,
+  "baseline_correct": 0,
+  "parser_only_correct": 60,
+  "candidate_correct": 72,
+  "route_changes": {
+    "opinion500 -> testimony_reentry": 8,
+    "repair -> reopened_testimony_verification": 48,
+    "repair -> testimony_reentry": 40,
+    "opinion500 -> earlier_testimony_reentry": 4,
+    "repair -> earlier_testimony_status": 24,
+    "repair -> earlier_testimony_reentry": 20
+  },
+  "negative_and_original_unchanged_visits": 96,
+  "cli_equal": 6246,
+  "fresh": {
+    "TwoSuspensionsVisit": 0,
+    "ReturnPhrasingVisit": 6
+  },
+  "fresh_per_arm": 6
+}

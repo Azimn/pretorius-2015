@@ -77,7 +77,7 @@ class TwoSuspensionsVisit(HabitReleaseCustodyVisit):
         if not earlier:return reply,trace
         first,span,second=earlier
         topic=first[1][2]
-        if (second and valid_turn and route=="repair" and return_topic(raw)==topic
+        if (second and valid_turn and route=="repair" and self._return_topic(raw)==topic
                 and span and prior==span[-1]):
             _,_,r,b,_,_=first
             line="Ah, the earlier question. "+_REL[r]+" "+_BASIS[b]+" Neither account has been established."

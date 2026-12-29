@@ -1,0 +1,17 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "cpu": "INTEL(R) XEON(R) PLATINUM 8573C",
+  "model_calls": 0,
+  "native_c99_executed": false,
+  "human_evaluation": false,
+  "evaluation": "author-aware runtime replay and response-contingent recombination",
+  "parent_commit": "434fe538b23adfa4293e7d7985c002dd58390a8c",
+  "parent_tree": "ec430b6ec6d2f4473ef2f20cb12b78567e0ecd9b",
+  "source_blobs": {
+    "pach_testimony_reentry.py": "5322cb69d44dafc9cbdf907a2ff9cd3e7404d7c5",
+    "pach_reopened_testimony.py": "40c3e357ec73cea9950fc8e8a71b8f583b200cbc",
+    "pach_two_suspensions.py": "e3583f35db6fccc90ae881be4815be3f20b916d4",
+    "evaluation/pach_visit.py": "8a4b51fdf9f504e8cdd38fec067a1be27527c470"
+  }
+}

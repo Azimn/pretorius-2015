@@ -23,7 +23,7 @@ class ReopenedTestimonyVisit(TestimonyReentryVisit):
         if not(self._valid(receipt) and self._valid(close) and
                all(self._valid(x) for x in chain+gaps) and
                self._release_chain(slot,close)==(r,b,chain) and
-               receipt[1]==close[1]+len(gaps)+1 and return_topic(receipt[2][0])==topic and
+               receipt[1]==close[1]+len(gaps)+1 and self._return_topic(receipt[2][0])==topic and
                receipt[2][1]=="Very well, let us return to those accounts. "+_REL[r]+" "+_BASIS[b]+" Neither account has been established."):
             return False
         return verification is None or (

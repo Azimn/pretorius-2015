@@ -30,6 +30,9 @@ class TestimonyReentryVisit(TestimonyReleaseVisit):
     def __init__(self,*a,**kw):
         super().__init__(*a,**kw);self._suspended_testimony=None
 
+    def _return_topic(self,raw):
+        return return_topic(raw)
+
     def _valid_release_reply(self,receipt):
         return receipt[2][1]==_RELEASE_LINE
 
@@ -93,7 +96,7 @@ class TestimonyReentryVisit(TestimonyReleaseVisit):
             self._suspended_testimony=(close,slot,r,b,chain,gaps+(self._question_binding(),))
             return reply,trace
         if not(route=="repair" and trace.get("calls")==0 and self.history[-1]==(raw,reply)
-               and return_topic(raw)==topic):
+               and self._return_topic(raw)==topic):
             return reply,trace
         line="Very well, let us return to those accounts. "+_REL[r]+" "+_BASIS[b]+" Neither account has been established."
         self.history[-1]=(raw,line);self._missed_answer=None
