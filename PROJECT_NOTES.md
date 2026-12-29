@@ -245,3 +245,15 @@ repair-pattern matches across 20 turns per arm. Reused broad adaptive
 699 full tests passed; 139,337 historical compatible rows exact.
 [Evidence and donor interface](evaluation/evidence/2026-12-29-portrait-judgment/README.md).
 No promotion or native MINIMUS/production change.
+
+### 2026-12-29 literary judgment
+
+Opt-in `hybrid-integrated-literary-judgment-offline` distinguishes
+reported fictional conduct, reader appraisal and unknown authorial intent.
+Scoped same-actor delivered receipt; no claim of having read the book.
+33 repairs replaced across 69 matched turns; fresh 16 to 4 repairs
+across 20 turns per arm. Reused broad adaptive 67 to 51/240 repairs,
+224 exact normalized rows, zero inference. 702 tests passed and 139,387
+historical compatible rows exact.
+[Evidence and MINIMUS Expression donor interface](evaluation/evidence/2026-12-29-literary-judgment/README.md).
+No promotion or native/production change.

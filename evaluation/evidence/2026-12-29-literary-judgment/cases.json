@@ -1,0 +1,105 @@
+{
+  "judgment": [
+    "I finished a novel in which the least admirable character was the only one who acted decently at the end.",
+    "The ending struck me as less interesting than the rest of the book.",
+    "I wonder if the author was afraid that the readers would approve of the wrong person.",
+    "I shall look for a better book."
+  ],
+  "reported_action": [
+    "I finished a novel in which the least admirable character was the only one who acted decently at the end.",
+    "He returned something valuable that the respectable hero had quietly taken.",
+    "The author nevertheless punished him in the final chapter and rewarded the hero.",
+    "I shall look for a better book."
+  ],
+  "detail_then_opinion": [
+    "I finished a novel in which the least admirable character was the only one who acted decently at the end.",
+    "He returned something valuable that the respectable hero had quietly taken.",
+    "The ending struck me as less interesting than the rest of the book.",
+    "I wonder if the author was afraid that the readers would approve of the wrong person.",
+    "I shall look for a better book."
+  ],
+  "opposite": [
+    "I read a story in which the most respectable character was the only one who acted dishonourably at the end.",
+    "The ending struck me as less interesting than the rest of the book.",
+    "I wonder if the author was afraid that the readers would approve of the wrong person.",
+    "I shall look for a better book."
+  ],
+  "positive": [
+    "I finished a novel in which the least admirable character was the only one who acted decently at the end.",
+    "The ending struck me as more interesting than the rest of the book.",
+    "I shall look for a better book."
+  ],
+  "closure": [
+    "I finished a novel in which the least admirable character was the only one who acted decently at the end.",
+    "I shall look for a better book.",
+    "I shall look for a better book."
+  ],
+  "uncertainty": [
+    "I finished a novel in which the least admirable character was the only one who acted decently at the end.",
+    "The ending struck me as less interesting than the rest of the book.",
+    "I'm not sure I can tell you more about that.",
+    "I shall look for a better book."
+  ],
+  "repeat": [
+    "I finished a novel in which the least admirable character was the only one who acted decently at the end.",
+    "The ending struck me as less interesting than the rest of the book.",
+    "The ending struck me as less interesting than the rest of the book.",
+    "I wonder if the author was afraid that the readers would approve of the wrong person.",
+    "I shall look for a better book."
+  ],
+  "out_of_order": [
+    "I finished a novel in which the least admirable character was the only one who acted decently at the end.",
+    "The author nevertheless punished him in the final chapter and rewarded the hero.",
+    "I wonder if the author was afraid that the readers would approve of the wrong person.",
+    "I shall look for a better book."
+  ],
+  "wrong_direction": [
+    "I read a story in which the most respectable character was the only one who acted dishonourably at the end.",
+    "He returned something valuable that the respectable hero had quietly taken.",
+    "I wonder if the author was afraid that the readers would approve of the wrong person.",
+    "I shall look for a better book."
+  ],
+  "expiry": [
+    "I finished a novel in which the least admirable character was the only one who acted decently at the end.",
+    "What do you think of genteel coercion?",
+    "The ending struck me as less interesting than the rest of the book.",
+    "I wonder if the author was afraid that the readers would approve of the wrong person.",
+    "I shall look for a better book."
+  ],
+  "unbound": [
+    "I wonder if the author was afraid that the readers would approve of the wrong person.",
+    "The ending struck me as less interesting than the rest of the book.",
+    "He returned something valuable that the respectable hero had quietly taken.",
+    "The author nevertheless punished him in the final chapter and rewarded the hero.",
+    "I'm not sure I can tell you more about that.",
+    "I shall look for a better book."
+  ],
+  "quoted": [
+    "She said \"I finished a novel in which the least admirable character was the only one who acted decently at the end.\"",
+    "The ending struck me as less interesting than the rest of the book.",
+    "I wonder if the author was afraid that the readers would approve of the wrong person.",
+    "I shall look for a better book."
+  ],
+  "negated": [
+    "I finished a novel in which the least admirable character was not the only one who acted decently at the end.",
+    "The ending struck me as less interesting than the rest of the book.",
+    "I wonder if the author was afraid that the readers would approve of the wrong person.",
+    "I shall look for a better book."
+  ],
+  "compound": [
+    "I finished a novel in which the least admirable character was the only one who acted decently at the end. Tell me what it was called.",
+    "The ending struck me as less interesting than the rest of the book.",
+    "I wonder if the author was afraid that the readers would approve of the wrong person.",
+    "I shall look for a better book."
+  ],
+  "unsupported_author_fact": [
+    "I finished a novel in which the least admirable character was the only one who acted decently at the end.",
+    "The author certainly feared that readers would approve of the wrong person.",
+    "I shall look for a better book."
+  ],
+  "other_work": [
+    "I finished a novel in which the least admirable character was the only one who acted decently at the end.",
+    "The painter was afraid that the readers would approve of the wrong person.",
+    "I shall look for a better book."
+  ]
+}
