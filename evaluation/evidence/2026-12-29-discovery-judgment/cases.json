@@ -1,0 +1,87 @@
+{
+  "details": [
+    "A young man in our department has made a discovery which I suspect he values chiefly because it has annoyed his superior.",
+    "The result contradicts a fairly old account of the experiment.",
+    "Two other people have seen the effect, though they disagree about the explanation.",
+    "His superior is rather more concerned with the young man's manner than with his result.",
+    "I hope somebody will examine the evidence properly."
+  ],
+  "observation": [
+    "A young man in our department has made a discovery which I suspect he values chiefly because it has annoyed his superior.",
+    "The result may be valuable regardless of his reasons for pursuing it.",
+    "His superior is rather more concerned with the young man's manner than with his result.",
+    "I hope somebody will examine the evidence properly."
+  ],
+  "uncertain": [
+    "A young man in our department has made a discovery which I suspect he values chiefly because it has annoyed his superior.",
+    "The result may be valuable regardless of his reasons for pursuing it.",
+    "I'm not sure I can tell you more about that.",
+    "I hope somebody will examine the evidence properly."
+  ],
+  "alternate": [
+    "A young woman in our laboratory has made a discovery which I suspect she values chiefly because it has annoyed her superior.",
+    "The result may be valuable regardless of her reasons for pursuing it.",
+    "Her superior is rather more concerned with the young woman's manner than with her result.",
+    "I hope somebody will examine the evidence properly."
+  ],
+  "wrong_actor": [
+    "A young woman in our laboratory has made a discovery which I suspect she values chiefly because it has annoyed her superior.",
+    "The result may be valuable regardless of his reasons for pursuing it.",
+    "I hope somebody will examine the evidence properly."
+  ],
+  "unbound": [
+    "The result contradicts a fairly old account of the experiment.",
+    "Two other people have seen the effect, though they disagree about the explanation.",
+    "His superior is rather more concerned with the young man's manner than with his result.",
+    "I hope somebody will examine the evidence properly."
+  ],
+  "repeat": [
+    "A young man in our department has made a discovery which I suspect he values chiefly because it has annoyed his superior.",
+    "The result contradicts a fairly old account of the experiment.",
+    "The result contradicts a fairly old account of the experiment.",
+    "Two other people have seen the effect, though they disagree about the explanation."
+  ],
+  "compound": [
+    "A young man in our department has made a discovery which I suspect he values chiefly because it has annoyed his superior.",
+    "The result contradicts a fairly old account of the experiment. What should I paint?",
+    "Two other people have seen the effect, though they disagree about the explanation."
+  ],
+  "negated": [
+    "A young man in our department has made a discovery which I suspect he values chiefly because it has annoyed his superior.",
+    "The result does not contradict a fairly old account of the experiment.",
+    "Two other people have seen the effect, though they disagree about the explanation."
+  ],
+  "quoted": [
+    "He said, \"A young man in our department has made a discovery which I suspect he values chiefly because it has annoyed his superior.\"",
+    "The result contradicts a fairly old account of the experiment."
+  ],
+  "expired": [
+    "A young man in our department has made a discovery which I suspect he values chiefly because it has annoyed his superior.",
+    "What do you think of genteel coercion?",
+    "The result may be valuable regardless of his reasons for pursuing it."
+  ],
+  "closed": [
+    "A young man in our department has made a discovery which I suspect he values chiefly because it has annoyed his superior.",
+    "I hope somebody will examine the evidence properly.",
+    "The result may be valuable regardless of his reasons for pursuing it."
+  ],
+  "unknown": [
+    "A young man in our department has made a discovery which I suspect he values chiefly because it has annoyed his superior.",
+    "He mixed the samples with acid.",
+    "Two other people have seen the effect, though they disagree about the explanation."
+  ],
+  "unrelated": [
+    "A young man in our department made a discovery. His superior is delighted.",
+    "The result may be valuable regardless of his reasons for pursuing it."
+  ],
+  "answer_after_detail": [
+    "A young man in our department has made a discovery which I suspect he values chiefly because it has annoyed his superior.",
+    "The result contradicts a fairly old account of the experiment.",
+    "The result may be valuable regardless of his reasons for pursuing it.",
+    "I hope somebody will examine the evidence properly."
+  ],
+  "mismatched_opening": [
+    "A young woman in our laboratory has made a discovery which I suspect he values chiefly because it has annoyed her superior.",
+    "The result may be valuable regardless of her reasons for pursuing it."
+  ]
+}
