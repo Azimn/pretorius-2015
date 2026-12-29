@@ -1,0 +1,77 @@
+{
+  "broad": [
+    "My hall clock stops whenever I move it onto a particular shelf. On the mantel it works perfectly.",
+    "I cannot tell whether the shelf or the clock is at fault.",
+    "It seems that the position matters, at least.",
+    "I'm not sure I can tell you more about that.",
+    "I shall have the clockmaker look at it."
+  ],
+  "details": [
+    "My hall clock stops whenever I move it onto a particular shelf. On the mantel it works perfectly.",
+    "It stops within a minute. The shelf appears level to my eye.",
+    "I tried turning it around on the shelf, and it ran for an hour.",
+    "It seems that the position matters, at least.",
+    "I shall have the clockmaker look at it."
+  ],
+  "uncertainty": [
+    "My hall clock stops whenever I move it onto a particular shelf. On the mantel it works perfectly.",
+    "I cannot tell whether the shelf or the clock is at fault.",
+    "I'm not sure I can tell you more about that.",
+    "I shall have the clockmaker look at it."
+  ],
+  "alternate": [
+    "My mantel clock stops whenever I move it onto a particular shelf. On the mantel it works perfectly.",
+    "I cannot tell whether the shelf or the clock is at fault.",
+    "It seems that the position matters, at least.",
+    "I shall have the clockmaker look at it."
+  ],
+  "unbound": [
+    "It seems that the position matters, at least.",
+    "I'm not sure I can tell you more about that.",
+    "I shall have the clockmaker look at it."
+  ],
+  "expired": [
+    "My hall clock stops whenever I move it onto a particular shelf. On the mantel it works perfectly.",
+    "I cannot tell whether the shelf or the clock is at fault.",
+    "What do you think of genteel coercion?",
+    "It seems that the position matters, at least."
+  ],
+  "quoted": [
+    "My hall clock stops whenever I move it onto a particular shelf. On the mantel it works perfectly.",
+    "I cannot tell whether the shelf or the clock is at fault.",
+    "He said, \"It seems that the position matters, at least.\"",
+    "I'm not sure I can tell you more about that."
+  ],
+  "negated": [
+    "My hall clock stops whenever I move it onto a particular shelf. On the mantel it works perfectly.",
+    "I cannot tell whether the shelf or the clock is at fault.",
+    "It seems that the position does not matter, at least.",
+    "I'm not sure I can tell you more about that."
+  ],
+  "compound": [
+    "My hall clock stops whenever I move it onto a particular shelf. On the mantel it works perfectly.",
+    "I cannot tell whether the shelf or the clock is at fault.",
+    "It seems that the position matters, at least. What should I paint?",
+    "I'm not sure I can tell you more about that."
+  ],
+  "repeat": [
+    "My hall clock stops whenever I move it onto a particular shelf. On the mantel it works perfectly.",
+    "I cannot tell whether the shelf or the clock is at fault.",
+    "It seems that the position matters, at least.",
+    "It seems that the position matters, at least.",
+    "I'm not sure I can tell you more about that."
+  ],
+  "closed": [
+    "My hall clock stops whenever I move it onto a particular shelf. On the mantel it works perfectly.",
+    "I cannot tell whether the shelf or the clock is at fault.",
+    "It seems that the position matters, at least.",
+    "I shall have the clockmaker look at it.",
+    "I'm not sure I can tell you more about that."
+  ],
+  "different_clock": [
+    "My hall clock stops whenever I move it onto a particular shelf. On the mantel it works perfectly.",
+    "I cannot tell whether the shelf or the clock is at fault.",
+    "My kitchen clock is quite different.",
+    "It seems that the position matters, at least."
+  ]
+}

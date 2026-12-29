@@ -1,0 +1,17 @@
+{
+  "cli": {
+    "pairs": 51,
+    "equal": 51,
+    "calls": 0
+  },
+  "baseline": {
+    "turns": 15,
+    "repairs": 9,
+    "calls": 0
+  },
+  "candidate": {
+    "turns": 15,
+    "repairs": 4,
+    "calls": 0
+  }
+}
