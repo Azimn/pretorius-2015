@@ -1,0 +1,20 @@
+{
+"enjoyment":["I spent the morning arranging my albums.","I wasn't asking a question.","I enjoyed it.","Good night."],
+"tedium":["My cousin brought over a bundle of letters.","I was only telling you about it.","I found it rather tedious.","Good night."],
+"interest":["I have been looking through the old maps.","I meant to tell you, not ask you anything.","It struck me as quite interesting.","Good night."],
+"relief":["My afternoon has been taken up with inventory.","I wasn't asking you a question.","It was a great relief.","Good night."],
+"disappointment":["I spent the evening sorting my photographs.","I was only telling you about it.","I found it a disappointment.","Good night."],
+"surprise":["My aunt brought me something from the attic.","I was only telling you about it.","I was surprised by it.","Good night."],
+"no_scope":["I enjoyed it.","It was a great relief."],
+"expired":["I spent the morning arranging my albums.","I wasn't asking a question.","What is your favourite drink?","I enjoyed it."],
+"question":["I spent the morning arranging my albums.","I wasn't asking a question.","Was it pleasant?"],
+"negative":["I spent the morning arranging my albums.","I wasn't asking a question.","I didn't enjoy it."],
+"compound":["I spent the morning arranging my albums.","I wasn't asking a question.","I enjoyed it, but I need your help."],
+"quoted":["I spent the morning arranging my albums.","I wasn't asking a question.","'I enjoyed it.'"],
+"conditional":["I spent the morning arranging my albums.","I wasn't asking a question.","If I enjoyed it, I would go again."],
+"other_owner":["I spent the morning arranging my albums.","I wasn't asking a question.","My brother enjoyed it."],
+"new_referent":["I spent the morning arranging my albums.","I wasn't asking a question.","I found the theatre quite tedious."],
+"repeated":["I spent the morning arranging my albums.","I wasn't asking a question.","I enjoyed it.","I enjoyed it."],
+"advice":["My neighbour invited me to tea, but I feel obliged to go.","I had no wish for advice.","I enjoyed it."],
+"new_matter":["I spent the morning arranging my albums.","I wasn't asking a question.","I found it pleasant. The spring slipped."]
+}

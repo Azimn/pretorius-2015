@@ -1,0 +1,21 @@
+{
+  "matched_turns": 61,
+  "matched_visits": 18,
+  "baseline_repairs": 35,
+  "candidate_repairs": 28,
+  "new_valuation_replies": 7,
+  "changed_replies": 7,
+  "cli_exact": 61,
+  "meta": 0,
+  "calls": 0,
+  "fresh": {
+    "baseline": {
+      "turns": 25,
+      "repairs": 15
+    },
+    "candidate": {
+      "turns": 25,
+      "repairs": 11
+    }
+  }
+}
