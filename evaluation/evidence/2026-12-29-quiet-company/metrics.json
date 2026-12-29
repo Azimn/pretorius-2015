@@ -1,0 +1,606 @@
+{
+  "turns": 110,
+  "equal_rows": 78,
+  "changes": [
+    {
+      "visitor": "quiet00",
+      "turn": 1,
+      "input": "I had an exhausting morning and do not much feel like talking.",
+      "before": "Which part do you want my opinion on?",
+      "after": "Sit a moment. You needn't be entertaining.",
+      "before_route": "repair",
+      "after_route": "quiet_company_opening",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "quiet00",
+      "turn": 2,
+      "input": "I would rather not discuss the details.",
+      "before": "What is it you want to find out?",
+      "after": "Very well. You owe me no explanation.",
+      "before_route": "repair",
+      "after_route": "quiet_company_decline",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "quiet01",
+      "turn": 1,
+      "input": "I had a long day and conversation is a rather mixed blessing tonight.",
+      "before": "Which part do you want my opinion on?",
+      "after": "Sit a moment. You needn't be entertaining.",
+      "before_route": "repair",
+      "after_route": "quiet_company_opening",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "quiet01",
+      "turn": 2,
+      "input": "I am not ill, merely tired.",
+      "before": "What is it you want to find out?",
+      "after": "Very well. You owe me no explanation.",
+      "before_route": "repair",
+      "after_route": "quiet_company_decline",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "quiet02",
+      "turn": 1,
+      "input": "I have had a tiring journey and would prefer a little quiet.",
+      "before": "Which part do you want my opinion on?",
+      "after": "Sit a moment. You needn't be entertaining.",
+      "before_route": "repair",
+      "after_route": "quiet_company_opening",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "quiet02",
+      "turn": 2,
+      "input": "I don't much wish to explain.",
+      "before": "What is it you want to find out?",
+      "after": "Very well. You owe me no explanation.",
+      "before_route": "repair",
+      "after_route": "quiet_company_decline",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "quiet03",
+      "turn": 1,
+      "input": "I had a wearying evening and don't much feel like talking.",
+      "before": "Which part do you want my opinion on?",
+      "after": "Sit a moment. You needn't be entertaining.",
+      "before_route": "repair",
+      "after_route": "quiet_company_opening",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "quiet03",
+      "turn": 2,
+      "input": "No need to ask me about it.",
+      "before": "What is it you want to find out?",
+      "after": "Very well. You owe me no explanation.",
+      "before_route": "repair",
+      "after_route": "quiet_company_decline",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "quiet04",
+      "turn": 1,
+      "input": "I have had a long afternoon and would rather sit quietly.",
+      "before": "Which part do you want my opinion on?",
+      "after": "Sit a moment. You needn't be entertaining.",
+      "before_route": "repair",
+      "after_route": "quiet_company_opening",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "quiet04",
+      "turn": 2,
+      "input": "I would rather not discuss the details.",
+      "before": "What is it you want to find out?",
+      "after": "Very well. You owe me no explanation.",
+      "before_route": "repair",
+      "after_route": "quiet_company_decline",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "quiet05",
+      "turn": 1,
+      "input": "I am rather weary and would prefer a little quiet.",
+      "before": "Which part do you want my opinion on?",
+      "after": "Sit a moment. You needn't be entertaining.",
+      "before_route": "repair",
+      "after_route": "quiet_company_opening",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "quiet05",
+      "turn": 2,
+      "input": "I am not ill, merely tired.",
+      "before": "What is it you want to find out?",
+      "after": "Very well. You owe me no explanation.",
+      "before_route": "repair",
+      "after_route": "quiet_company_decline",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "quiet06",
+      "turn": 1,
+      "input": "I'm tired and would rather sit quietly.",
+      "before": "Which part do you want my opinion on?",
+      "after": "Sit a moment. You needn't be entertaining.",
+      "before_route": "repair",
+      "after_route": "quiet_company_opening",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "quiet06",
+      "turn": 2,
+      "input": "I don't much wish to explain.",
+      "before": "What is it you want to find out?",
+      "after": "Very well. You owe me no explanation.",
+      "before_route": "repair",
+      "after_route": "quiet_company_decline",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "quiet07",
+      "turn": 1,
+      "input": "I feel worn out and do not much feel like talking.",
+      "before": "Which part do you want my opinion on?",
+      "after": "Sit a moment. You needn't be entertaining.",
+      "before_route": "repair",
+      "after_route": "quiet_company_opening",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "quiet07",
+      "turn": 2,
+      "input": "No need to ask me about it.",
+      "before": "What is it you want to find out?",
+      "after": "Very well. You owe me no explanation.",
+      "before_route": "repair",
+      "after_route": "quiet_company_decline",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "quiet08",
+      "turn": 1,
+      "input": "I would appreciate some quiet company.",
+      "before": "Which part do you want my opinion on?",
+      "after": "Sit a moment. You needn't be entertaining.",
+      "before_route": "repair",
+      "after_route": "quiet_company_opening",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "quiet08",
+      "turn": 2,
+      "input": "I would rather not discuss the details.",
+      "before": "What is it you want to find out?",
+      "after": "Very well. You owe me no explanation.",
+      "before_route": "repair",
+      "after_route": "quiet_company_decline",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "quiet09",
+      "turn": 1,
+      "input": "I should like a few minutes of quiet.",
+      "before": "Which part do you want my opinion on?",
+      "after": "Sit a moment. You needn't be entertaining.",
+      "before_route": "repair",
+      "after_route": "quiet_company_opening",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "quiet09",
+      "turn": 2,
+      "input": "I am not ill, merely tired.",
+      "before": "What is it you want to find out?",
+      "after": "Very well. You owe me no explanation.",
+      "before_route": "repair",
+      "after_route": "quiet_company_decline",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "quiet10",
+      "turn": 1,
+      "input": "A little quiet company would be welcome.",
+      "before": "Which part do you want my opinion on?",
+      "after": "Sit a moment. You needn't be entertaining.",
+      "before_route": "repair",
+      "after_route": "quiet_company_opening",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "quiet10",
+      "turn": 2,
+      "input": "I don't much wish to explain.",
+      "before": "What is it you want to find out?",
+      "after": "Very well. You owe me no explanation.",
+      "before_route": "repair",
+      "after_route": "quiet_company_decline",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "quiet11",
+      "turn": 1,
+      "input": "I would be grateful for a little silence.",
+      "before": "Which part do you want my opinion on?",
+      "after": "Sit a moment. You needn't be entertaining.",
+      "before_route": "repair",
+      "after_route": "quiet_company_opening",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "quiet11",
+      "turn": 2,
+      "input": "No need to ask me about it.",
+      "before": "What is it you want to find out?",
+      "after": "Very well. You owe me no explanation.",
+      "before_route": "repair",
+      "after_route": "quiet_company_decline",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "expiry00",
+      "turn": 1,
+      "input": "I had an exhausting morning and do not much feel like talking.",
+      "before": "Which part do you want my opinion on?",
+      "after": "Sit a moment. You needn't be entertaining.",
+      "before_route": "repair",
+      "after_route": "quiet_company_opening",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "expiry00",
+      "turn": 3,
+      "input": "I would rather not discuss the details.",
+      "before": "What is it you want to find out?",
+      "after": "Which part do you want my opinion on?",
+      "before_route": "repair",
+      "after_route": "repair",
+      "trace_difference": []
+    },
+    {
+      "visitor": "expiry01",
+      "turn": 1,
+      "input": "I had a long day and conversation is a rather mixed blessing tonight.",
+      "before": "Which part do you want my opinion on?",
+      "after": "Sit a moment. You needn't be entertaining.",
+      "before_route": "repair",
+      "after_route": "quiet_company_opening",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "expiry01",
+      "turn": 3,
+      "input": "I am not ill, merely tired.",
+      "before": "What is it you want to find out?",
+      "after": "Which part do you want my opinion on?",
+      "before_route": "repair",
+      "after_route": "repair",
+      "trace_difference": []
+    },
+    {
+      "visitor": "expiry02",
+      "turn": 1,
+      "input": "I have had a tiring journey and would prefer a little quiet.",
+      "before": "Which part do you want my opinion on?",
+      "after": "Sit a moment. You needn't be entertaining.",
+      "before_route": "repair",
+      "after_route": "quiet_company_opening",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "expiry02",
+      "turn": 3,
+      "input": "I don't much wish to explain.",
+      "before": "What is it you want to find out?",
+      "after": "Which part do you want my opinion on?",
+      "before_route": "repair",
+      "after_route": "repair",
+      "trace_difference": []
+    },
+    {
+      "visitor": "expiry03",
+      "turn": 1,
+      "input": "I had a wearying evening and don't much feel like talking.",
+      "before": "Which part do you want my opinion on?",
+      "after": "Sit a moment. You needn't be entertaining.",
+      "before_route": "repair",
+      "after_route": "quiet_company_opening",
+      "trace_difference": [
+        "retrieved",
+        "covered",
+        "unhandled",
+        "commitment_created",
+        "superseded_route",
+        "verified_fact",
+        "route",
+        "answer_source",
+        "physical_action"
+      ]
+    },
+    {
+      "visitor": "expiry03",
+      "turn": 3,
+      "input": "No need to ask me about it.",
+      "before": "What is it you want to find out?",
+      "after": "Which part do you want my opinion on?",
+      "before_route": "repair",
+      "after_route": "repair",
+      "trace_difference": []
+    }
+  ]
+}

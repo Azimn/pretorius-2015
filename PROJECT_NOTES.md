@@ -177,3 +177,21 @@ forms reached rejoinders; six less predictable phrasings failed. Broad reused
 See [evidence and MINIMUS donor seam](evaluation/evidence/2026-12-28-objection-transfer/README.md).
 Next focus: ordinary social topic opening and decline/quiet company, not more
 coercion phrase variants. No native or production change, zero model calls.
+
+### 2026-12-29 quiet-company dialogue donor
+
+Opt-in `hybrid-integrated-quiet-company-offline`: ordinary fatigue combined
+with ambivalence about talking, and explicitly requested quiet company, can
+receive a socially appropriate acknowledgement instead of a generic question.
+A directly delivered quiet opening allows one same-actor decline before the
+receipt expires. The parent still controls all substantive responses.
+Matched CLI: 110 turns per arm, 28 repairs superseded, 78 identical complete
+rows; all fourteen adverse controls unchanged. Four expiry-control repairs
+rotated their generic wording, with no stale quiet receipt. Five of eight
+fresh response-contingent opening visits succeed, three outside the grammar
+still fail. Reused broad adaptive cohorts: 117 to 109 repair matches, with
+two courtesy endings lost in the changed paths. This is an incremental
+behavior change, not broad qualification. All 687 unit tests passed.
+See [evidence and reusable donor interface](evaluation/evidence/2026-12-29-quiet-company/README.md).
+All 139,115 compatible historical control rows are unchanged; one structured
+referent probe is explicitly excluded. No production or native MINIMUS change.
