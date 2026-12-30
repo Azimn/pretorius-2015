@@ -1,0 +1,72 @@
+[
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "id": "changed",
+    "third": "She said \"The lens is cracked.\"",
+    "expected": "reported_speech_ack",
+    "line": "And what did you make of it?",
+    "third_actor": null
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "id": "repeated",
+    "third": "He said \"Why?\"",
+    "expected": "reported_speech_ack",
+    "line": "Yes, you mentioned that.",
+    "third_actor": null
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "id": "new-question",
+    "third": "How do you feel about a polished instrument?",
+    "expected": "grounded_opinion_reply",
+    "line": null,
+    "third_actor": null
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "id": "direct-why",
+    "third": "Why?",
+    "expected": "uncertainty_reply",
+    "line": null,
+    "third_actor": null
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "id": "mixed",
+    "third": "He said \"The flask is clear.\" Why?",
+    "expected": "uncertainty_reply",
+    "line": null,
+    "third_actor": null
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "id": "other-actor",
+    "third": "She said \"The lens is cracked.\"",
+    "expected": "question",
+    "line": null,
+    "third_actor": "Rosa Brandl"
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "id": "unquoted",
+    "third": "He said it was clear.",
+    "expected": "question",
+    "line": null,
+    "third_actor": null
+  }
+]

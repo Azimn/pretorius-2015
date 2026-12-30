@@ -1,0 +1,23 @@
+mkdir -p "build-ron"
+cc -I/tmp/pnative-next/headers -Idonor -DMINIMUS_PRETORIUS_OPINIONS500 -DMINIMUS_PRETORIUS_WHY -DMINIMUS_PRETORIUS_CHALLENGE -DMINIMUS_PRETORIUS_DECLARATION -DMINIMUS_PRETORIUS_DEFER_ACK -DMINIMUS_PRETORIUS_DEFER_WHY -DMINIMUS_PRETORIUS_DEFER_CHALLENGE -DMINIMUS_PRETORIUS_REASON_SUPPLEMENT -DMINIMUS_PRETORIUS_ELLIPTIC_QUOTE -DMINIMUS_PRETORIUS_REPORTED_ACK -DMINIMUS_PRETORIUS_REPORTED_CHAIN  -O2 -Wall -Wextra -Werror -pedantic -std=c99 -ffp-contract=off -fno-fast-math -DMINIMUS_RUNTIME_SHA256 lifecycle.c ../m3/mn_reconstruct.c ../m3/mn_reconsolidation.c tower_experience.c ../phantasmagorium/ph_recall_native.c ../phantasmagorium/ph_night_stats.c tower_telos_native.c ../m3/persistent/pf_telos.c tower_regulation.c dialogue_moves.c ../m3/weather_sensus.c ../phantasmagorium/ph_fancy_native.c ../m3/conclave.c ../min001/encoder.c speech_self_hearing.c ../m2/first_person.c -l:libsqlite3.so.0 donor/opinions.c -lpcre2-8 -lm -o "build-ron/minimus-lifecycle"
+In file included from lifecycle.c:170:
+certified_situated.h: In function ‘co_reported_context’:
+certified_situated.h:220:3: error: stray ‘#’ in program
+  220 |  ,#ifdef MINIMUS_PRETORIUS_REPORTED_CHAIN
+      |   ^
+certified_situated.h:220:4: error: ‘ifdef’ undeclared (first use in this function)
+  220 |  ,#ifdef MINIMUS_PRETORIUS_REPORTED_CHAIN
+      |    ^~~~~
+certified_situated.h:220:4: note: each undeclared identifier is reported only once for each function it appears in
+certified_situated.h:220:9: error: expected ‘)’ before numeric constant
+  220 |  ,#ifdef MINIMUS_PRETORIUS_REPORTED_CHAIN
+      |         ^
+      |         )
+certified_situated.h:186:23: note: to match this ‘(’
+  186 |  query=sqlite3_mprintf("%s%s%s%s",
+      |                       ^
+certified_situated.h: At top level:
+certified_situated.h:1014:2: error: #endif without #if
+ 1014 | #endif
+      |  ^~~~~
+make: *** [Makefile:42: build-ron/minimus-lifecycle] Error 1
