@@ -1,0 +1,29 @@
+[
+  {
+    "id": "why-regression-1",
+    "topic": "a polished instrument",
+    "question": "Why?",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_why",
+    "line": null
+  },
+  {
+    "id": "decl-control-4",
+    "topic": "changing two things at once",
+    "question": "I do not disagree.",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "no_declaration",
+    "line": null
+  },
+  {
+    "id": "decl-control-7",
+    "topic": "changing two things at once",
+    "question": "I disagree with Rosa.",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "no_declaration",
+    "line": null
+  }
+]

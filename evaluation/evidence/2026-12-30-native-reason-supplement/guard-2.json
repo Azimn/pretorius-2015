@@ -1,0 +1,30 @@
+[
+  {
+    "id": "decl-control-2",
+    "topic": "changing two things at once",
+    "question": "I am not convinced.",
+    "actor": "Henry Frankenstein",
+    "intervene": true,
+    "expected": "declaration_uncertainty_reply",
+    "line": null
+  },
+  {
+    "id": "decl-control-6",
+    "topic": "changing two things at once",
+    "question": "I disagree. The flask is here.",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "no_declaration",
+    "line": null
+  },
+  {
+    "id": "fresh-rosa-1",
+    "topic": "applause before the end",
+    "question": "Why?",
+    "actor": "Rosa Brandl",
+    "first_actor": "Rosa Brandl",
+    "intervene": false,
+    "expected": "deferred_reply_why",
+    "line": null
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "id": "decl-control-1",
+    "topic": "changing two things at once",
+    "question": "I disagree.",
+    "actor": "Rosa Brandl",
+    "intervene": false,
+    "expected": "declaration_uncertainty_reply",
+    "line": null
+  },
+  {
+    "id": "decl-control-5",
+    "topic": "changing two things at once",
+    "question": "He said \"I disagree.\"",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "no_declaration",
+    "line": null
+  },
+  {
+    "id": "heldout-applause",
+    "topic": "applause before the end",
+    "question": "I am not convinced.",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_challenge",
+    "line": "Certainly, feel pleased. I had only meant to ask for the few minutes in which we could see whether we were pleased with the whole thing."
+  }
+]

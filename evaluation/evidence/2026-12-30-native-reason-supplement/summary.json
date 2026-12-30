@@ -1,0 +1,61 @@
+{
+  "baseline_fresh_completed": 45,
+  "candidate_fresh_completed": 15,
+  "historical_baseline_completed": 38,
+  "fresh_baseline_historical_identical": 76,
+  "paired_lines": 30,
+  "matched_fresh_lines": 30,
+  "changed_lines": 6,
+  "unchanged_lines": 24,
+  "changes": [
+    {
+      "case": "fresh-henry-1",
+      "step": 2,
+      "before": "I heard your question, but I cannot give you a reliable answer.",
+      "after": "The last act may dispose of everything we admired in the first. I prefer to reserve my applause until I know what I am applauding.",
+      "before_intent": "uncertainty_reply",
+      "after_intent": "grounded_opinion_why"
+    },
+    {
+      "case": "new-reason-1",
+      "step": 2,
+      "before": "I heard your question, but I cannot give you a reliable answer.",
+      "after": "Because either alteration may account for the result. Change them separately and we may have something more useful than a coincidence.",
+      "before_intent": "uncertainty_reply",
+      "after_intent": "grounded_opinion_why"
+    },
+    {
+      "case": "new-reason-2",
+      "step": 2,
+      "before": "I heard your question, but I cannot give you a reliable answer.",
+      "after": "A title tells me who appointed the man, not whether his observation was sound. Let us examine the observation.",
+      "before_intent": "uncertainty_reply",
+      "after_intent": "grounded_opinion_why"
+    },
+    {
+      "case": "new-reason-3",
+      "step": 2,
+      "before": "I heard your question, but I cannot give you a reliable answer.",
+      "after": "Memory preserves the places that interested the traveller; a survey must account for the places he neglected as well.",
+      "before_intent": "uncertainty_reply",
+      "after_intent": "grounded_opinion_why"
+    },
+    {
+      "case": "new-reason-4",
+      "step": 2,
+      "before": "I heard your question, but I cannot give you a reliable answer.",
+      "after": "An observation deserves attention. Until another trial can produce it, I cannot tell which of its conditions mattered.",
+      "before_intent": "uncertainty_reply",
+      "after_intent": "grounded_opinion_why"
+    },
+    {
+      "case": "new-reason-5",
+      "step": 2,
+      "before": "I heard your question, but I cannot give you a reliable answer.",
+      "after": "Because the pleasure of company depends rather on being free to end it. One should leave the host something to look forward to.",
+      "before_intent": "uncertainty_reply",
+      "after_intent": "grounded_opinion_why"
+    }
+  ],
+  "candidate_misses": []
+}

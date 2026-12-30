@@ -1,0 +1,56 @@
+[
+  {
+    "id": "fresh-henry-1",
+    "topic": "applause before the end",
+    "question": "Why?",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_why",
+    "line": null
+  },
+  {
+    "id": "new-reason-1",
+    "topic": "changing two things at once",
+    "question": "Why?",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_why",
+    "line": null
+  },
+  {
+    "id": "new-reason-2",
+    "topic": "discoveries made by amateurs",
+    "question": "Why?",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_why",
+    "line": null
+  },
+  {
+    "id": "new-reason-3",
+    "topic": "map drawn from memory",
+    "question": "Why?",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_why",
+    "line": null
+  },
+  {
+    "id": "new-reason-4",
+    "topic": "result no one can repeat",
+    "question": "Why?",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_why",
+    "line": null
+  },
+  {
+    "id": "new-reason-5",
+    "topic": "guest who knows when to go",
+    "question": "Why?",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_why",
+    "line": null
+  }
+]

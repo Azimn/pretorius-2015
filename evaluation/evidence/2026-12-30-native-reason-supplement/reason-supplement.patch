@@ -1,0 +1,38 @@
+--- a/opinions.c
++++ b/opinions.c
+@@ -11,6 +11,22 @@
+  size_t k=strlen(key),m=n<k?n:k;int c=memcmp(s,key,m);
+  return c?c:n<k?-1:n>k?1:0;
+ }
++#ifdef MINIMUS_PRETORIUS_REASON_SUPPLEMENT
++/* Original, authored explanations for six existing cards with no WHY.
++ * Exact internal card identifier only. No change to the established bank. */
++static const char *supplement_why(const char *id){
++ static const struct {const char *id,*line;} reasons[]={
++ {"500:spectacle:applause-before-the-end","The last act may dispose of everything we admired in the first. I prefer to reserve my applause until I know what I am applauding."},
++ {"500:evidence:changing-two-things-at-once","Because either alteration may account for the result. Change them separately and we may have something more useful than a coincidence."},
++ {"500:inquiry:discoveries-made-by-amateurs","A title tells me who appointed the man, not whether his observation was sound. Let us examine the observation."},
++ {"500:wonders:map-drawn-from-memory","Memory preserves the places that interested the traveller; a survey must account for the places he neglected as well."},
++ {"500:evidence:result-no-one-can-repeat","An observation deserves attention. Until another trial can produce it, I cannot tell which of its conditions mattered."},
++ {"500:company:guest-who-knows-when-to-go","Because the pleasure of company depends rather on being free to end it. One should leave the host something to look forward to."}
++ };
++ size_t j;for(j=0;j<sizeof reasons/sizeof reasons[0];j++)if(!strcmp(id,reasons[j].id))return reasons[j].line;
++ return NULL;
++}
++#endif
+ struct p99_result p99_render(const char *id,size_t n,enum p99_act act){
+  size_t lo=0,hi=P99_COUNT,i;int c;
+  if(!id||!n||n>180||memchr(id,0,n)||act<P99_OPINION||act>P99_RELATED)return none();
+@@ -18,7 +34,11 @@
+   if(c<0)hi=mid;else if(c>0)lo=mid+1;else{
+    switch(act){
+    case P99_OPINION:return output(i,p99_cards[i].speech);
+-   case P99_WHY:return output(i,p99_cards[i].why);
++   case P99_WHY:
++#ifdef MINIMUS_PRETORIUS_REASON_SUPPLEMENT
++    if(!p99_cards[i].why)return output(i,supplement_why(p99_cards[i].id));
++#endif
++    return output(i,p99_cards[i].why);
+    case P99_CHALLENGE:return output(i,p99_cards[i].challenge);
+    case P99_RELATED:if(p99_cards[i].related>=0){i=(size_t)p99_cards[i].related;return output(i,p99_cards[i].speech);}return none();
+    default:return none();

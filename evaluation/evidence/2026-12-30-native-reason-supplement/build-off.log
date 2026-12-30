@@ -1,0 +1,10 @@
+mkdir -p "build-defer-challenge"
+cc -I/workspace/scratch/abd188644e69/reason/headers -Idonor -DMINIMUS_PRETORIUS_OPINIONS500 -DMINIMUS_PRETORIUS_WHY -DMINIMUS_PRETORIUS_CHALLENGE -DMINIMUS_PRETORIUS_DECLARATION -DMINIMUS_PRETORIUS_DEFER_ACK -DMINIMUS_PRETORIUS_DEFER_WHY -DMINIMUS_PRETORIUS_DEFER_CHALLENGE  -O2 -Wall -Wextra -Werror -pedantic -std=c99 -ffp-contract=off -fno-fast-math -DMINIMUS_RUNTIME_SHA256 lifecycle.c ../m3/mn_reconstruct.c ../m3/mn_reconsolidation.c tower_experience.c ../phantasmagorium/ph_recall_native.c ../phantasmagorium/ph_night_stats.c tower_telos_native.c ../m3/persistent/pf_telos.c tower_regulation.c dialogue_moves.c ../m3/weather_sensus.c ../phantasmagorium/ph_fancy_native.c ../m3/conclave.c ../min001/encoder.c speech_self_hearing.c ../m2/first_person.c -l:libsqlite3.so.0 donor/opinions.c -lpcre2-8 -lm -o "build-defer-challenge/minimus-lifecycle"
+In file included from ../m2/canonical_core.c:3,
+                 from lifecycle.c:7:
+../m2/ipseity_append.c:2:10: fatal error: sqlite3ext.h: No such file or directory
+    2 | #include <sqlite3ext.h>
+      |          ^~~~~~~~~~~~~~
+compilation terminated.
+make: *** [Makefile:42: build-defer-challenge/minimus-lifecycle] Error 1
+cc -I/workspace/scratch/abd188644e69/reason/headers -Idonor -DMINIMUS_PRETORIUS_OPINIONS500 -DMINIMUS_PRETORIUS_WHY -DMINIMUS_PRETORIUS_CHALLENGE -DMINIMUS_PRETORIUS_DECLARATION -DMINIMUS_PRETORIUS_DEFER_ACK -DMINIMUS_PRETORIUS_DEFER_WHY -DMINIMUS_PRETORIUS_DEFER_CHALLENGE  -O2 -Wall -Wextra -Werror -pedantic -std=c99 -ffp-contract=off -fno-fast-math -DMINIMUS_RUNTIME_SHA256 lifecycle.c ../m3/mn_reconstruct.c ../m3/mn_reconsolidation.c tower_experience.c ../phantasmagorium/ph_recall_native.c ../phantasmagorium/ph_night_stats.c tower_telos_native.c ../m3/persistent/pf_telos.c tower_regulation.c dialogue_moves.c ../m3/weather_sensus.c ../phantasmagorium/ph_fancy_native.c ../m3/conclave.c ../min001/encoder.c speech_self_hearing.c ../m2/first_person.c -l:libsqlite3.so.0 donor/opinions.c -lpcre2-8 -lm -o "build-defer-challenge/minimus-lifecycle"
