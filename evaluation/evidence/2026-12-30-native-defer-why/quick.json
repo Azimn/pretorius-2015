@@ -1,0 +1,41 @@
+[
+  {
+    "id": "why-regression-1",
+    "topic": "a polished instrument",
+    "question": "Why?",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_why",
+    "line": null
+  },
+  {
+    "id": "heldout-wrong-actor",
+    "topic": "appearance of consent",
+    "question": "I disagree.",
+    "actor": "Henry Frankenstein",
+    "first_actor": "Rosa Brandl",
+    "intervene": false,
+    "expected": "declaration_uncertainty_reply",
+    "line": null
+  },
+  {
+    "id": "fresh-rosa-0",
+    "topic": "a polished instrument",
+    "question": "Why?",
+    "actor": "Rosa Brandl",
+    "first_actor": "Rosa Brandl",
+    "intervene": false,
+    "expected": "deferred_reply_why",
+    "line": null
+  },
+  {
+    "id": "fresh-rosa-1",
+    "topic": "applause before the end",
+    "question": "Why?",
+    "actor": "Rosa Brandl",
+    "first_actor": "Rosa Brandl",
+    "intervene": false,
+    "expected": "deferred_reply_why",
+    "line": null
+  }
+]

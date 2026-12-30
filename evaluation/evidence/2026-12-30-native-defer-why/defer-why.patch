@@ -1,0 +1,154 @@
+--- a/research/minimus/runtime/certified_reply.h
++++ b/research/minimus/runtime/certified_reply.h
+@@ -93,7 +93,7 @@
+ /* A bounded rejoinder is possible only from a delivered direct opinion
+  * in the immediately previous owned social exchange. This is source custody,
+  * not general semantic interpretation or authority to create a new event. */
+-static int co_reply_prior_act(sqlite3 *db,const char *policy,const char *expected_prior,enum p99_act act,struct p99_result *out,char prior[40]){
++static int co_reply_prior_act(sqlite3 *db,const char *policy,const char *expected_prior,enum p99_act act,struct p99_result *out,char prior[40],int deferral){
+  sqlite3_stmt *q=NULL;int ok=0,rc;const char *epoch,*actor,*id,*prior_policy,*speech,*hash,*request_hash,*current_question,*current_hash,*old_question,*old_hash;
+  char digest[65],request_digest[65];char *message=NULL,*sql=NULL;struct p99_result opinion={NULL,NULL},reason={NULL,NULL},direct={NULL,NULL};
+  out->id=NULL;out->speech=NULL;prior[0]=0;
+@@ -123,12 +123,12 @@
+  "OR (?5=2 AND json_valid(ci.value) AND json_extract(ci.value,'$.declaration_act')='disagreement' AND json_array_length(ci.value,'$.question_spans')=0) "
+ #endif
+  ") "
+- "AND ((?5=1 AND he.text IN ('I hear '||json_extract(CASE WHEN json_valid(cur.value) THEN cur.value ELSE '{}' END,'$.reply_candidate.actor')||' say: Why?', 'I hear '||json_extract(CASE WHEN json_valid(cur.value) THEN cur.value ELSE '{}' END,'$.reply_candidate.actor')||' say: Why do you say that?')) OR (?5=2 AND he.text='I hear '||json_extract(CASE WHEN json_valid(cur.value) THEN cur.value ELSE '{}' END,'$.reply_candidate.actor')||' say: Surely not?')"
++ "AND ((?5 IN (1,3) AND he.text IN ('I hear '||json_extract(CASE WHEN json_valid(cur.value) THEN cur.value ELSE '{}' END,'$.reply_candidate.actor')||' say: Why?', 'I hear '||json_extract(CASE WHEN json_valid(cur.value) THEN cur.value ELSE '{}' END,'$.reply_candidate.actor')||' say: Why do you say that?')) OR (?5=2 AND he.text='I hear '||json_extract(CASE WHEN json_valid(cur.value) THEN cur.value ELSE '{}' END,'$.reply_candidate.actor')||' say: Surely not?')"
+ #ifdef MINIMUS_PRETORIUS_DECLARATION
+  " OR (?5=2 AND json_extract(ci.value,'$.declaration_act')='disagreement' AND he.text IN ('I hear '||json_extract(ci.value,'$.actor')||' say: I disagree.','I hear '||json_extract(ci.value,'$.actor')||' say: I am not convinced.')) "
+ #endif
+  ") "
+- , "AND json_extract(CASE WHEN json_valid(old.value) THEN old.value ELSE '{}' END,'$.intent')='grounded_opinion_reply' AND json_extract(CASE WHEN json_valid(old.value) THEN old.value ELSE '{}' END,'$.status')='resolved' "
++ , "AND json_extract(CASE WHEN json_valid(old.value) THEN old.value ELSE '{}' END,'$.intent')=CASE WHEN ?5=3 THEN 'deferred_reply_ack' ELSE 'grounded_opinion_reply' END AND json_extract(CASE WHEN json_valid(old.value) THEN old.value ELSE '{}' END,'$.status')='resolved' "
+  "AND json_type(CASE WHEN json_valid(old.value) THEN old.value ELSE '{}' END,'$.lifecycle_version')='integer' AND json_extract(CASE WHEN json_valid(old.value) THEN old.value ELSE '{}' END,'$.lifecycle_version')=2 "
+  "AND json_extract(CASE WHEN json_valid(old.value) THEN old.value ELSE '{}' END,'$.reply_renderer')=?2 AND json_extract(CASE WHEN json_valid(old.value) THEN old.value ELSE '{}' END,'$.reply_candidate.actor')=json_extract(CASE WHEN json_valid(cur.value) THEN cur.value ELSE '{}' END,'$.reply_candidate.actor') "
+  "AND p.state='acknowledged' AND p.sink_id='local-written-transcript' AND p.delivery_key='tower-conversation:'||substr(old.key,length('expression:tower-intent:')+1) "
+@@ -174,20 +174,25 @@
+  "AND json_valid(m.tags_json) AND json_type(m.tags_json)='array' AND NOT EXISTS(SELECT 1 FROM json_each(m.tags_json) WHERE type<>'text' OR lower(trim(value,char(9,10,13,32))) IN ('protected','private_only','do_not_disclose','confidential','content_withheld')) "
+  "AND NOT EXISTS(SELECT 1 FROM main.emissions z WHERE z.delivery_key<>p.delivery_key AND z.state='acknowledged' AND z.before_tick>=p.before_tick AND z.before_tick<he.created_tick) "
+  "");
+- if(!sql||sqlite3_prepare_v2(db,sql,-1,&q,NULL)!=SQLITE_OK||!TEXT(1,policy)||!TEXT(2,P99_VERSION)||!TEXT(3,hearing_prefix)||!TEXT(4,hearing_end)||!INT(5,act))goto done;
++ if(!sql||sqlite3_prepare_v2(db,sql,-1,&q,NULL)!=SQLITE_OK||!TEXT(1,policy)||!TEXT(2,P99_VERSION)||!TEXT(3,hearing_prefix)||!TEXT(4,hearing_end)||!INT(5,deferral?3:act))goto done;
+  rc=sqlite3_step(q);if(rc==SQLITE_DONE){ok=1;goto done;}
+  if(rc!=SQLITE_ROW)goto done;
+  prior_policy=col_text(q,0);id=col_text(q,1);speech=col_text(q,2);hash=col_text(q,3);request_hash=col_text(q,4);epoch=col_text(q,5);actor=col_text(q,6);current_question=col_text(q,7);current_hash=col_text(q,8);old_question=col_text(q,9);old_hash=col_text(q,10);
+  if(expected_prior&&prior_policy&&strcmp(prior_policy,expected_prior)){ok=1;goto done;}
+- if(!prior_policy||strlen(prior_policy)!=39||strncmp(prior_policy,"policy_",7)||strspn(prior_policy+7,"0123456789abcdef")!=32||!id||!speech||!hash||!request_hash||!epoch||!*epoch||!actor||!current_question||!current_hash||!old_question||!old_hash)goto done;
++ if(!prior_policy||strlen(prior_policy)!=39||strncmp(prior_policy,"policy_",7)||strspn(prior_policy+7,"0123456789abcdef")!=32||(!deferral&&!id)||!speech||!hash||!request_hash||!epoch||!*epoch||!actor||!current_question||!current_hash||!old_question||!old_hash)goto done;
+  if(strlen(current_question)!=(size_t)sqlite3_column_bytes(q,7)||strlen(old_question)!=(size_t)sqlite3_column_bytes(q,9)){ok=1;goto done;}
+- if(!*current_question||!co_reply_source_custody(db,policy,current_question[strlen(current_question)-1]=='?')||!co_reply_source_custody(db,prior_policy,1)){ok=1;goto done;}
++ if(!*current_question||!co_reply_source_custody(db,policy,current_question[strlen(current_question)-1]=='?')||!co_reply_source_custody(db,prior_policy,deferral?2:1)){ok=1;goto done;}
+  hex_digest((const unsigned char*)current_question,strlen(current_question),digest);if(strcmp(digest,current_hash)){ok=1;goto done;}
+  hex_digest((const unsigned char*)old_question,strlen(old_question),digest);if(strcmp(digest,old_hash)){ok=1;goto done;}
+  if(strlen(old_question)<13+strlen(actor)){ok=1;goto done;}
++ if(deferral){
++  if(id||strcmp(speech,"Not just now, if you please.")){ok=1;goto done;}
++  reason.speech="I have nothing to add on the subject just now.";
++ }else{
+  direct=p99_direct(old_question+13+strlen(actor),strlen(old_question)-13-strlen(actor));if(!direct.id||strcmp(direct.id,id)){ok=1;goto done;}
+  opinion=p99_render(id,strlen(id),P99_OPINION);reason=p99_render(id,strlen(id),act);
+  if(!opinion.speech||!reason.speech||strcmp(speech,opinion.speech)){ok=1;goto done;}
++ }
+  hex_digest((const unsigned char*)speech,strlen(speech),digest);
+  if(strcmp(digest,hash)){ok=1;goto done;}
+  message=sqlite3_mprintf("MINIMUS:tower-written-sink:v1\n%s\n%s\ntower-conversation:%s\n%s\nlocal-written-transcript",epoch,prior_policy,prior_policy,digest);
+@@ -200,7 +205,7 @@
+  done:sqlite3_free(message);sqlite3_free(sql);sqlite3_finalize(q);return ok;
+ }
+ static int co_reply_realize(sqlite3 *db,const char *policy,const char *key){
+- sqlite3_stmt *q=NULL;char hash[65];int ok=0,grounded=0,renderer=0,declaration=0,deferred=0;const char *text;struct p99_result opinion={NULL,NULL};char prior[40]={0};enum p99_act act=P99_WHY;
++ sqlite3_stmt *q=NULL;char hash[65];int ok=0,grounded=0,renderer=0,declaration=0,deferred=0,defer_why=0;const char *text;struct p99_result opinion={NULL,NULL};char prior[40]={0};enum p99_act act=P99_WHY;
+  if(!co_reply_condition(db,policy,&grounded))goto done;
+  if(!co_reply_renderer(db,policy,&renderer)||!(text=co_reply_text(renderer,grounded)))goto done;
+ #if defined(MINIMUS_PRETORIUS_DEFER_ACK) && defined(MINIMUS_PRETORIUS_OPINIONS500)
+@@ -212,27 +217,35 @@
+ #endif
+  if(!deferred&&renderer==2&&!grounded){if(!co_reply_owned_opinion(db,policy,&opinion))goto done;
+ #ifdef MINIMUS_PRETORIUS_WHY
+- if(!opinion.speech&&!co_reply_prior_act(db,policy,NULL,P99_WHY,&opinion,prior))goto done;
++ if(!opinion.speech&&!co_reply_prior_act(db,policy,NULL,P99_WHY,&opinion,prior,0))goto done;
+ #endif
+ #ifdef MINIMUS_PRETORIUS_CHALLENGE
+- if(!opinion.speech){act=P99_CHALLENGE;if(!co_reply_prior_act(db,policy,NULL,act,&opinion,prior))goto done;}
++ if(!opinion.speech){act=P99_CHALLENGE;if(!co_reply_prior_act(db,policy,NULL,act,&opinion,prior,0))goto done;}
++#endif
++ if(opinion.speech)text=opinion.speech;
++#ifdef MINIMUS_PRETORIUS_DEFER_WHY
++ if(!opinion.speech){
++  struct p99_result refusal={NULL,NULL};
++  if(!co_reply_prior_act(db,policy,NULL,P99_WHY,&refusal,prior,1))goto done;
++  if(refusal.speech){defer_why=1;text=refusal.speech;}
++ }
+ #endif
+- if(opinion.speech)text=opinion.speech;}
++ }
+ #ifdef MINIMUS_PRETORIUS_DECLARATION
+- if(!deferred&&renderer==2&&!opinion.speech&&!grounded){
++ if(!deferred&&!defer_why&&renderer==2&&!opinion.speech&&!grounded){
+   if(sqlite3_prepare_v2(db,"SELECT coalesce(json_extract(i.value,'$.declaration_act')='disagreement',0) FROM main.meta p JOIN main.meta i ON i.key='expression:event-intent:'||json_extract(p.value,'$.reply_candidate.event_id') WHERE p.key='expression:tower-intent:'||?1",-1,&q,NULL)!=SQLITE_OK||!TEXT(1,policy)||sqlite3_step(q)!=SQLITE_ROW)goto done;
+   declaration=sqlite3_column_int(q,0);sqlite3_finalize(q);q=NULL;
+   if(declaration)text="I am not sure what you object to.";
+  }
+ #endif
+  if(prior[0]){
+-  if(sqlite3_prepare_v2(db,"UPDATE main.meta SET value=json_set(value,'$.lifecycle_version',3,'$.reply_act',?3,'$.reply_prior_policy',?2) WHERE key='expression:tower-intent:'||?1 AND json_extract(value,'$.lifecycle_version')=2",-1,&q,NULL)!=SQLITE_OK||!TEXT(1,policy)||!TEXT(2,prior)||!TEXT(3,act==P99_CHALLENGE?"challenge":"why")||sqlite3_step(q)!=SQLITE_DONE||sqlite3_changes(db)!=1)goto done;
++  if(sqlite3_prepare_v2(db,"UPDATE main.meta SET value=json_set(value,'$.lifecycle_version',3,'$.reply_act',?3,'$.reply_prior_policy',?2) WHERE key='expression:tower-intent:'||?1 AND json_extract(value,'$.lifecycle_version')=2",-1,&q,NULL)!=SQLITE_OK||!TEXT(1,policy)||!TEXT(2,prior)||!TEXT(3,defer_why?"defer_why":act==P99_CHALLENGE?"challenge":"why")||sqlite3_step(q)!=SQLITE_DONE||sqlite3_changes(db)!=1)goto done;
+   sqlite3_finalize(q);q=NULL;
+  }
+  hex_digest((const unsigned char*)text,strlen(text),hash);
+  if(sqlite3_prepare_v2(db,"UPDATE main.emissions SET content=?2,content_sha256=?3 WHERE delivery_key=?1 AND state='prepared'",-1,&q,NULL)!=SQLITE_OK||!TEXT(1,key)||!TEXT(2,text)||!TEXT(3,hash)||sqlite3_step(q)!=SQLITE_DONE||sqlite3_changes(db)!=1)goto done;
+  sqlite3_finalize(q);q=NULL;
+- if(sqlite3_prepare_v2(db,opinion.speech?"UPDATE main.meta SET value=json_set(value,'$.intent',?3,'$.reply_condition',?4,'$.content_sha256',?2,'$.activity_memory_id',NULL,'$.operation',NULL,'$.reply_opinion_id',?5) WHERE key='expression:tower-intent:'||?1 AND json_extract(value,'$.status')='prepared' AND json_type(value,'$.reply_candidate')='object'":"UPDATE main.meta SET value=json_set(value,'$.intent',?3,'$.reply_condition',?4,'$.content_sha256',?2,'$.activity_memory_id',NULL,'$.operation',NULL) WHERE key='expression:tower-intent:'||?1 AND json_extract(value,'$.status')='prepared' AND json_type(value,'$.reply_candidate')='object'",-1,&q,NULL)!=SQLITE_OK||!TEXT(1,policy)||!TEXT(2,hash)||!TEXT(3,deferred?"deferred_reply_ack":prior[0]?(act==P99_CHALLENGE?"grounded_opinion_challenge":"grounded_opinion_why"):opinion.speech?"grounded_opinion_reply":grounded?"grounded_condition_reply":declaration?"declaration_uncertainty_reply":"uncertainty_reply")||!INT(4,grounded)||(opinion.speech&&!TEXT(5,opinion.id))||sqlite3_step(q)!=SQLITE_DONE||sqlite3_changes(db)!=1)goto done;
++ if(sqlite3_prepare_v2(db,opinion.speech?"UPDATE main.meta SET value=json_set(value,'$.intent',?3,'$.reply_condition',?4,'$.content_sha256',?2,'$.activity_memory_id',NULL,'$.operation',NULL,'$.reply_opinion_id',?5) WHERE key='expression:tower-intent:'||?1 AND json_extract(value,'$.status')='prepared' AND json_type(value,'$.reply_candidate')='object'":"UPDATE main.meta SET value=json_set(value,'$.intent',?3,'$.reply_condition',?4,'$.content_sha256',?2,'$.activity_memory_id',NULL,'$.operation',NULL) WHERE key='expression:tower-intent:'||?1 AND json_extract(value,'$.status')='prepared' AND json_type(value,'$.reply_candidate')='object'",-1,&q,NULL)!=SQLITE_OK||!TEXT(1,policy)||!TEXT(2,hash)||!TEXT(3,deferred?"deferred_reply_ack":defer_why?"deferred_reply_why":prior[0]?(act==P99_CHALLENGE?"grounded_opinion_challenge":"grounded_opinion_why"):opinion.speech?"grounded_opinion_reply":grounded?"grounded_condition_reply":declaration?"declaration_uncertainty_reply":"uncertainty_reply")||!INT(4,grounded)||(opinion.speech&&!TEXT(5,opinion.id))||sqlite3_step(q)!=SQLITE_DONE||sqlite3_changes(db)!=1)goto done;
+  ok=1;
+  done:sqlite3_finalize(q);return ok;
+ }
+@@ -302,7 +315,7 @@
+ /* The caller owns the existing authenticated ACK transaction. An old
+  * candidate on a non-reply emission is audit context only, never consumed. */
+ static int co_reply_intention(sqlite3 *db,const char *policy,const char *key,const min_receipt *receipt,int state,const char *memory,const char *event){
+- sqlite3_stmt *q=NULL;char hash[65];int rc,ok=0,renderer=0,condition=CO_UNKNOWN,legacy_condition=0,is_opinion=0,is_why=0,is_declaration=0,is_defer=0;enum p99_act act=P99_WHY;char prior[40];char *prior_id=NULL,*card_id=NULL;char *incoming=NULL;const char *v,*text;struct p99_result opinion={NULL,NULL};
++ sqlite3_stmt *q=NULL;char hash[65];int rc,ok=0,renderer=0,condition=CO_UNKNOWN,legacy_condition=0,is_opinion=0,is_why=0,is_declaration=0,is_defer=0,is_defer_why=0;enum p99_act act=P99_WHY;char prior[40];char *prior_id=NULL,*card_id=NULL;char *incoming=NULL;const char *v,*text;struct p99_result opinion={NULL,NULL};
+  if(sqlite3_prepare_v2(db,"SELECT json_extract(value,'$.intent'),json_extract(value,'$.reply_condition'),json_extract(value,'$.reply_opinion_id'),json_extract(value,'$.reply_act'),json_extract(value,'$.reply_prior_policy') FROM main.meta WHERE key='expression:tower-intent:'||?1",-1,&q,NULL)!=SQLITE_OK||!TEXT(1,policy)||sqlite3_step(q)!=SQLITE_ROW)goto done;
+  if(eq(q,0,"grounded_condition_reply")){
+   if(sqlite3_column_type(q,1)==SQLITE_NULL){condition=CO_TIRED;legacy_condition=1;}
+@@ -312,6 +325,10 @@
+  else if(eq(q,0,"uncertainty_reply"))condition=CO_UNKNOWN;
+  else if(eq(q,0,"declaration_uncertainty_reply"))is_declaration=1;
+  else if(eq(q,0,"deferred_reply_ack"))is_defer=1;
++ else if(eq(q,0,"deferred_reply_why")){
++  if(!eq(q,3,"defer_why")||sqlite3_column_type(q,2)!=SQLITE_NULL||sqlite3_column_type(q,4)!=SQLITE_TEXT||!(v=col_text(q,4))||!(prior_id=sqlite3_mprintf("%s",v)))goto done;
++  is_defer_why=1;
++ }
+  else if(eq(q,0,"grounded_opinion_reply")){
+   if(sqlite3_column_type(q,2)!=SQLITE_TEXT||!(v=col_text(q,2)))goto done;
+   opinion=p99_render(v,(size_t)sqlite3_column_bytes(q,2),P99_OPINION);
+@@ -330,7 +347,8 @@
+  if(is_defer){if(renderer!=2||!co_reply_source_custody(db,policy,2))goto done;text="Not just now, if you please.";}
+  if(is_declaration){if(renderer!=2||!co_reply_source_custody(db,policy,0))goto done;text="I am not sure what you object to.";}
+  if(is_opinion){if(renderer!=2||!co_reply_direct_custody(db,policy,&opinion))goto done;text=opinion.speech;}
+- if(is_why){if(renderer!=2||!co_reply_prior_act(db,policy,prior_id,act,&opinion,prior)||!opinion.speech||strcmp(prior,prior_id)||strcmp(opinion.id,card_id))goto done;text=opinion.speech;}
++ if(is_why){if(renderer!=2||!co_reply_prior_act(db,policy,prior_id,act,&opinion,prior,0)||!opinion.speech||strcmp(prior,prior_id)||strcmp(opinion.id,card_id))goto done;text=opinion.speech;}
++ if(is_defer_why){if(renderer!=2||!co_reply_prior_act(db,policy,prior_id,P99_WHY,&opinion,prior,1)||!opinion.speech||strcmp(prior,prior_id))goto done;text=opinion.speech;}
+  hex_digest((const unsigned char*)text,strlen(text),hash);
+  if(strcmp(hash,receipt->digest)||receipt->tick>=LLONG_MAX-1||(state!=1&&state!=3)||((memory==NULL)!=(event==NULL)))goto done;
+  if(sqlite3_prepare_v2(db,"SELECT i.key FROM main.meta p JOIN main.meta i ON i.key='expression:event-intent:'||json_extract(p.value,'$.reply_candidate.event_id') WHERE p.key='expression:tower-intent:'||?1 AND json_extract(i.value,'$.event_id')=json_extract(p.value,'$.reply_candidate.event_id') AND json_extract(i.value,'$.actor')=json_extract(p.value,'$.reply_candidate.actor') AND json_extract(i.value,'$.memory_id')=json_extract(p.value,'$.reply_candidate.memory_id') AND json_extract(i.value,'$.content_sha256')=json_extract(p.value,'$.reply_candidate.content_sha256') AND json_extract(i.value,'$.intent')=CASE WHEN ?5=1 THEN 'defer' ELSE 'consider_reply' END AND ((?2=1 AND json_extract(i.value,'$.status')='unresolved') OR (?2=3 AND json_extract(i.value,'$.status')='responded' AND json_extract(i.value,'$.reply_delivery_key')=?3 AND json_extract(i.value,'$.resolved_tick')=?4 AND json_extract(i.value,'$.reply_memory_id')=json_extract(p.value,'$.self_heard_memory_id') AND json_extract(i.value,'$.reply_event_id')=json_extract(p.value,'$.self_heard_event_id')))",-1,&q,NULL)!=SQLITE_OK||!TEXT(1,policy)||!INT(2,state)||!TEXT(3,key)||!INT(4,receipt->tick+1)||!INT(5,is_defer))goto done;
+--- a/research/minimus/runtime/certified_situated.h
++++ b/research/minimus/runtime/certified_situated.h
+@@ -289,13 +289,13 @@
+  if(rc!=SQLITE_ROW)goto done;
+  legacy=sqlite3_column_type(q,0)==SQLITE_NULL;
+  if(legacy){ok=state==3&&sqlite3_step(q)==SQLITE_DONE;goto done;}
+- if(!eq(q,0,"integer")||!((sqlite3_column_int64(q,1)==1&&!eq(q,10,P99_VERSION))||(sqlite3_column_int64(q,1)==2&&eq(q,10,P99_VERSION)&&(eq(q,11,"grounded_condition_reply")||eq(q,11,"uncertainty_reply")||eq(q,11,"declaration_uncertainty_reply")||eq(q,11,"deferred_reply_ack")||eq(q,11,"grounded_opinion_reply")))||(sqlite3_column_int64(q,1)==3&&eq(q,10,P99_VERSION)&&(eq(q,11,"grounded_opinion_why")||eq(q,11,"grounded_opinion_challenge"))))||!eq(q,2,state==1?"prepared":"resolved")||!eq(q,3,key)||!eq(q,4,receipt->digest)||sqlite3_column_type(q,5)!=SQLITE_INTEGER||sqlite3_column_int64(q,5)!=receipt->tick||sqlite3_column_type(q,6)!=SQLITE_INTEGER||sqlite3_column_int64(q,6)!=receipt->neural_tick)goto done;
++ if(!eq(q,0,"integer")||!((sqlite3_column_int64(q,1)==1&&!eq(q,10,P99_VERSION))||(sqlite3_column_int64(q,1)==2&&eq(q,10,P99_VERSION)&&(eq(q,11,"grounded_condition_reply")||eq(q,11,"uncertainty_reply")||eq(q,11,"declaration_uncertainty_reply")||eq(q,11,"deferred_reply_ack")||eq(q,11,"grounded_opinion_reply")))||(sqlite3_column_int64(q,1)==3&&eq(q,10,P99_VERSION)&&(eq(q,11,"grounded_opinion_why")||eq(q,11,"deferred_reply_why")||eq(q,11,"grounded_opinion_challenge"))))||!eq(q,2,state==1?"prepared":"resolved")||!eq(q,3,key)||!eq(q,4,receipt->digest)||sqlite3_column_type(q,5)!=SQLITE_INTEGER||sqlite3_column_int64(q,5)!=receipt->tick||sqlite3_column_type(q,6)!=SQLITE_INTEGER||sqlite3_column_int64(q,6)!=receipt->neural_tick)goto done;
+  if(state==1){
+   if(sqlite3_column_type(q,7)!=SQLITE_NULL||sqlite3_column_type(q,8)!=SQLITE_NULL||sqlite3_column_type(q,9)!=SQLITE_NULL)goto done;
+  }else{
+   if(sqlite3_column_type(q,7)!=SQLITE_TEXT||sqlite3_column_type(q,8)!=SQLITE_TEXT||sqlite3_column_type(q,9)!=SQLITE_INTEGER||receipt->tick>=LLONG_MAX-1||sqlite3_column_int64(q,9)!=receipt->tick+1||(memory&&!eq(q,7,memory))||(event&&!eq(q,8,event)))goto done;
+  }
+- why=eq(q,11,"grounded_opinion_why")||eq(q,11,"grounded_opinion_challenge")||eq(q,11,"declaration_uncertainty_reply")||eq(q,11,"deferred_reply_ack")||eq(q,11,"grounded_opinion_reply");
++ why=eq(q,11,"grounded_opinion_why")||eq(q,11,"deferred_reply_why")||eq(q,11,"grounded_opinion_challenge")||eq(q,11,"declaration_uncertainty_reply")||eq(q,11,"deferred_reply_ack")||eq(q,11,"grounded_opinion_reply");
+  if(sqlite3_step(q)!=SQLITE_DONE)goto done;
+  sqlite3_finalize(q);q=NULL;
+  /* Preview and ACK reopen a cold connection. Rebuild the actual owned
