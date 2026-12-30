@@ -1,0 +1,93 @@
+--- a/research/minimus/runtime/certified_reply.h
++++ b/research/minimus/runtime/certified_reply.h
+@@ -91,6 +91,7 @@
+ /* A bounded rejoinder is possible only from a delivered direct opinion
+  * in the immediately previous owned social exchange. This is source custody,
+  * not general semantic interpretation or authority to create a new event. */
++static int co_reply_source_custody(sqlite3 *db,const char *policy,int question);
+ static int co_reply_prior_act(sqlite3 *db,const char *policy,const char *expected_prior,enum p99_act act,struct p99_result *out,char prior[40]){
+  sqlite3_stmt *q=NULL;int ok=0,rc;const char *epoch,*actor,*id,*prior_policy,*speech,*hash,*request_hash,*current_question,*current_hash,*old_question,*old_hash;
+  char digest[65],request_digest[65];char *message=NULL,*sql=NULL;struct p99_result opinion={NULL,NULL},reason={NULL,NULL},direct={NULL,NULL};
+@@ -165,11 +166,11 @@
+  "AND x.created_tick=m.created_tick+1 AND x.active=1 AND x.external=0 AND x.evidence_class='lived_runtime_memory' AND x.kind='virtual_world_observation' "
+  "AND xe.tick=x.created_tick AND xe.source=x.source AND xe.kind=x.kind AND xe.external=0 AND xe.evidence_class=x.evidence_class AND json_extract(xe.payload_json,'$.text')=x.text "
+  "AND x.source=substr(he.source,1,instr(he.source,':observation:')-1)||':action:'||json_extract(CASE WHEN json_valid(u.value) THEN u.value ELSE '{}' END,'$.event_id') "
+- "AND NOT EXISTS(SELECT 1 FROM json_each(x.tags_json) WHERE lower(value) IN ('protected','private_only','do_not_disclose','confidential','content_withheld'))))) "
++ "AND json_valid(x.tags_json) AND json_type(x.tags_json)='array' AND NOT EXISTS(SELECT 1 FROM json_each(x.tags_json) WHERE type<>'text' OR lower(trim(value,char(9,10,13,32))) IN ('protected','private_only','do_not_disclose','confidential','content_withheld'))))) "
+  "AND NOT EXISTS(SELECT 1 FROM main.memories z JOIN temp.rt10_memory_owned zo ON zo.id=z.id WHERE z.kind='social' AND z.created_tick>om.created_tick AND z.created_tick<he.created_tick) "
+- "AND NOT EXISTS(SELECT 1 FROM json_each(he.tags_json) WHERE lower(value) IN ('protected','private_only','do_not_disclose','confidential','content_withheld')) "
+- "AND NOT EXISTS(SELECT 1 FROM json_each(om.tags_json) WHERE lower(value) IN ('protected','private_only','do_not_disclose','confidential','content_withheld')) "
+- "AND NOT EXISTS(SELECT 1 FROM json_each(m.tags_json) WHERE lower(value) IN ('protected','private_only','do_not_disclose','confidential','content_withheld')) "
++ "AND json_valid(he.tags_json) AND json_type(he.tags_json)='array' AND NOT EXISTS(SELECT 1 FROM json_each(he.tags_json) WHERE type<>'text' OR lower(trim(value,char(9,10,13,32))) IN ('protected','private_only','do_not_disclose','confidential','content_withheld')) "
++ "AND json_valid(om.tags_json) AND json_type(om.tags_json)='array' AND NOT EXISTS(SELECT 1 FROM json_each(om.tags_json) WHERE type<>'text' OR lower(trim(value,char(9,10,13,32))) IN ('protected','private_only','do_not_disclose','confidential','content_withheld')) "
++ "AND json_valid(m.tags_json) AND json_type(m.tags_json)='array' AND NOT EXISTS(SELECT 1 FROM json_each(m.tags_json) WHERE type<>'text' OR lower(trim(value,char(9,10,13,32))) IN ('protected','private_only','do_not_disclose','confidential','content_withheld')) "
+  "AND NOT EXISTS(SELECT 1 FROM main.emissions z WHERE z.delivery_key<>p.delivery_key AND z.state='acknowledged' AND z.before_tick>=p.before_tick AND z.before_tick<he.created_tick) "
+  "");
+  if(!sql||sqlite3_prepare_v2(db,sql,-1,&q,NULL)!=SQLITE_OK||!TEXT(1,policy)||!TEXT(2,P99_VERSION)||!TEXT(3,hearing_prefix)||!TEXT(4,hearing_end)||!INT(5,act))goto done;
+@@ -179,6 +180,7 @@
+  if(expected_prior&&prior_policy&&strcmp(prior_policy,expected_prior)){ok=1;goto done;}
+  if(!prior_policy||strlen(prior_policy)!=39||strncmp(prior_policy,"policy_",7)||strspn(prior_policy+7,"0123456789abcdef")!=32||!id||!speech||!hash||!request_hash||!epoch||!*epoch||!actor||!current_question||!current_hash||!old_question||!old_hash)goto done;
+  if(strlen(current_question)!=(size_t)sqlite3_column_bytes(q,7)||strlen(old_question)!=(size_t)sqlite3_column_bytes(q,9)){ok=1;goto done;}
++ if(!*current_question||!co_reply_source_custody(db,policy,current_question[strlen(current_question)-1]=='?')||!co_reply_source_custody(db,prior_policy,1)){ok=1;goto done;}
+  hex_digest((const unsigned char*)current_question,strlen(current_question),digest);if(strcmp(digest,current_hash)){ok=1;goto done;}
+  hex_digest((const unsigned char*)old_question,strlen(old_question),digest);if(strcmp(digest,old_hash)){ok=1;goto done;}
+  if(strlen(old_question)<13+strlen(actor)){ok=1;goto done;}
+@@ -226,10 +228,10 @@
+  ok=1;
+  done:sqlite3_finalize(q);return ok;
+ }
+-/* Re-derive a declaration from owned, original social bytes when the
+- * clarification is previewed or acknowledged, not merely its intent label.
++/* Re-derive a whole question or exact declaration from owned original social
++ * bytes and the complete admitted span; never trust an intent label alone.
+  * This is read-only; no new fact, policy, or delivery is created here. */
+-static int co_reply_declaration_custody(sqlite3 *db,const char *policy){
++static int co_reply_source_custody(sqlite3 *db,const char *policy,int question){
+  sqlite3_stmt *q=NULL;const char *body,*expected;char digest[65];int ok=0;
+  if(sqlite3_prepare_v2(db,
+  "SELECT m.text,json_extract(i.value,'$.content_sha256') FROM main.meta p "
+@@ -244,25 +246,29 @@
+  "AND json_extract(i.value,'$.event_id')=e.id AND json_extract(i.value,'$.memory_id')=m.id "
+  "AND json_extract(i.value,'$.source')=m.source AND json_extract(i.value,'$.tick')=m.created_tick "
+  "AND json_extract(i.value,'$.intent')='consider_reply' "
+- "AND json_extract(i.value,'$.declaration_act')='disagreement' "
+- "AND json_type(i.value,'$.question_spans')='array' AND json_array_length(i.value,'$.question_spans')=0 "
++ "AND json_type(i.value,'$.question_spans')='array' "
++ "AND ((?2=0 AND json_extract(i.value,'$.declaration_act')='disagreement' AND json_array_length(i.value,'$.question_spans')=0) "
++ "OR (?2=1 AND json_type(i.value,'$.declaration_act') IS NULL AND json_array_length(i.value,'$.question_spans')=1 "
++ "AND json_type(i.value,'$.question_spans[0].flags')='integer' AND json_extract(i.value,'$.question_spans[0].flags')=1 "
++ "AND json_type(i.value,'$.question_spans[0].offset')='integer' AND json_extract(i.value,'$.question_spans[0].offset')=0 "
++ "AND json_type(i.value,'$.question_spans[0].length')='integer' AND json_extract(i.value,'$.question_spans[0].length')=length(CAST(m.text AS BLOB)))) "
+  "AND e.tick=m.created_tick AND e.source=m.source AND e.kind=m.kind AND e.external=0 "
+  "AND m.active=1 AND m.external=0 AND m.kind='social' "
+  "AND m.evidence_class='lived_runtime_memory' AND e.evidence_class=m.evidence_class "
+  "AND json_extract(e.payload_json,'$.text')=m.text AND json_extract(e.payload_json,'$.actor')=json_extract(i.value,'$.actor') "
+- "AND m.text IN ('I hear '||json_extract(i.value,'$.actor')||' say: I disagree.',"
+- "'I hear '||json_extract(i.value,'$.actor')||' say: I am not convinced.') "
++ "AND (?2=1 OR m.text IN ('I hear '||json_extract(i.value,'$.actor')||' say: I disagree.',"
++ "'I hear '||json_extract(i.value,'$.actor')||' say: I am not convinced.')) "
+  "AND json_extract(h.value,'$.event_id')=e.id AND json_extract(h.value,'$.memory_id')=m.id "
+  "AND json_extract(h.value,'$.actor')=json_extract(i.value,'$.actor') AND json_extract(h.value,'$.source')=m.source "
+  "AND json_extract(h.value,'$.tick')=m.created_tick AND json_extract(h.value,'$.status')='segmented' "
+  "AND json_extract(h.value,'$.authority')='lexical_only' AND json_extract(h.value,'$.content_sha256')=json_extract(i.value,'$.content_sha256') "
+  "AND json_type(h.value,'$.spans')='array' AND json_array_length(h.value,'$.spans')=1 "
+- "AND json_type(h.value,'$.spans[0].flags')='integer' AND json_extract(h.value,'$.spans[0].flags')=0 "
++ "AND json_type(h.value,'$.spans[0].flags')='integer' AND json_extract(h.value,'$.spans[0].flags')=?2 "
+  "AND json_type(h.value,'$.spans[0].offset')='integer' AND json_extract(h.value,'$.spans[0].offset')=0 "
+  "AND json_type(h.value,'$.spans[0].length')='integer' AND json_extract(h.value,'$.spans[0].length')=length(CAST(m.text AS BLOB)) "
+  "AND json_valid(m.tags_json) AND json_type(m.tags_json)='array' "
+  "AND NOT EXISTS(SELECT 1 FROM json_each(m.tags_json) WHERE type<>'text' OR lower(trim(value,char(9,10,13,32))) IN ('protected','private_only','do_not_disclose','confidential','content_withheld'))",
+- -1,&q,NULL)!=SQLITE_OK||!TEXT(1,policy)||sqlite3_step(q)!=SQLITE_ROW)goto done;
++ -1,&q,NULL)!=SQLITE_OK||!TEXT(1,policy)||!INT(2,question)||sqlite3_step(q)!=SQLITE_ROW)goto done;
+  body=col_text(q,0);expected=col_text(q,1);
+  if(!body||!expected||strlen(body)!=(size_t)sqlite3_column_bytes(q,0)||strlen(expected)!=64||sqlite3_column_bytes(q,1)!=64)goto done;
+  hex_digest((const unsigned char*)body,strlen(body),digest);
+@@ -297,7 +303,7 @@
+  if(sqlite3_step(q)!=SQLITE_DONE)goto done;
+  sqlite3_finalize(q);q=NULL;
+  if(!co_reply_renderer(db,policy,&renderer)||(renderer!=0&&legacy_condition)||!(text=co_reply_text(renderer,condition)))goto done;
+- if(is_declaration){if(renderer!=2||!co_reply_declaration_custody(db,policy))goto done;text="I am not sure what you object to.";}
++ if(is_declaration){if(renderer!=2||!co_reply_source_custody(db,policy,0))goto done;text="I am not sure what you object to.";}
+  if(is_opinion){if(renderer!=2)goto done;text=opinion.speech;}
+  if(is_why){if(renderer!=2||!co_reply_prior_act(db,policy,prior_id,act,&opinion,prior)||!opinion.speech||strcmp(prior,prior_id)||strcmp(opinion.id,card_id))goto done;text=opinion.speech;}
+  hex_digest((const unsigned char*)text,strlen(text),hash);
