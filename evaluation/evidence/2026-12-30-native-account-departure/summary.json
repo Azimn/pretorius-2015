@@ -1,0 +1,221 @@
+{
+  "pairs": [
+    {
+      "case": "account-observation",
+      "baseline": {
+        "case_verdict": true,
+        "arm": "baseline",
+        "case": "account-observation",
+        "expected": "departure_ack",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": false
+      },
+      "candidate": {
+        "case_verdict": true,
+        "arm": "candidate",
+        "case": "account-observation",
+        "expected": "departure_ack",
+        "actual": "departure_ack",
+        "line": "Then I shall not detain you.",
+        "pass_": true
+      },
+      "matched_turns": 6,
+      "unchanged_turns": 5,
+      "baseline_turns": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "That is a more useful account.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "Good day. What brings you to the tower today?",
+          "question"
+        ]
+      ],
+      "candidate_turns": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "That is a more useful account.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "Then I shall not detain you.",
+          "departure_ack"
+        ]
+      ]
+    },
+    {
+      "case": "account-view",
+      "baseline": {
+        "case_verdict": true,
+        "arm": "baseline",
+        "case": "account-view",
+        "expected": "departure_ack",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": false
+      },
+      "candidate": {
+        "case_verdict": true,
+        "arm": "candidate",
+        "case": "account-view",
+        "expected": "departure_ack",
+        "actual": "departure_ack",
+        "line": "Then I shall not detain you.",
+        "pass_": true
+      },
+      "matched_turns": 6,
+      "unchanged_turns": 5,
+      "baseline_turns": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "At least that is your own opinion.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "Good day. What brings you to the tower today?",
+          "question"
+        ]
+      ],
+      "candidate_turns": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "At least that is your own opinion.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "Then I shall not detain you.",
+          "departure_ack"
+        ]
+      ]
+    }
+  ],
+  "prior_regression_completed": [
+    {
+      "case_verdict": true,
+      "arm": "candidate",
+      "case": "going",
+      "expected": "departure_ack",
+      "actual": "departure_ack",
+      "line": "Then I shall not detain you.",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "candidate",
+      "case": "leave",
+      "expected": "departure_ack",
+      "actual": "departure_ack",
+      "line": "Then I shall not detain you.",
+      "pass_": true
+    }
+  ],
+  "prefix_completed": [
+    {
+      "case_verdict": true,
+      "arm": "baseline",
+      "case": "account-view",
+      "expected": "personal_account_ack",
+      "actual": "personal_account_ack",
+      "line": "At least that is your own opinion.",
+      "pass_": true
+    }
+  ],
+  "suffix_completed": [
+    {
+      "case_verdict": true,
+      "arm": "baseline",
+      "case": "other-actor",
+      "expected": "question",
+      "actual": "question",
+      "line": "Good day. What brings you to the tower today?",
+      "pass_": true
+    }
+  ],
+  "uncompleted_rows_present": true
+}

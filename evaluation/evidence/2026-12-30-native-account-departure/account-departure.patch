@@ -1,0 +1,67 @@
+--- a/research/minimus/runtime/certified_situated.h
++++ b/research/minimus/runtime/certified_situated.h
+@@ -224,7 +224,11 @@
+  "JOIN main.events e ON e.id=m.source_event_id JOIN main.meta h ON h.key='expression:heard-moves:'||m.id "
+  "JOIN main.meta old ON old.key LIKE 'expression:tower-intent:%' "
+ #ifdef MINIMUS_PRETORIUS_REPORTED_CHAIN
++ #ifdef MINIMUS_PRETORIUS_ACCOUNT_DEPARTURE
++ "LEFT JOIN main.memories pm ON pm.id=json_extract(CASE WHEN json_valid(old.value) THEN old.value ELSE '{}' END,CASE WHEN json_extract(CASE WHEN json_valid(old.value) THEN old.value ELSE '{}' END,'$.intent')='personal_account_ack' THEN '$.personal_account_memory_id' ELSE '$.reported_speech_memory_id' END) "
++#else
+  "LEFT JOIN main.memories pm ON pm.id=json_extract(CASE WHEN json_valid(old.value) THEN old.value ELSE '{}' END,'$.reported_speech_memory_id') "
++#endif
+  "LEFT JOIN temp.rt10_memory_owned po ON po.id=pm.id "
+  "LEFT JOIN main.events pe ON pe.id=pm.source_event_id LEFT JOIN main.meta ph ON ph.key='expression:heard-moves:'||pm.id "
+ #else
+@@ -262,7 +266,11 @@
+  ,
+ #ifdef MINIMUS_PRETORIUS_REPORTED_CHAIN
+  "AND ((pm.id IS NULL AND json_extract(CASE WHEN json_valid(old.value) THEN old.value ELSE '{}' END,'$.reply_candidate.actor')=json_extract(CASE WHEN json_valid(e.payload_json) THEN e.payload_json ELSE '{}' END,'$.actor')) OR "
++#ifdef MINIMUS_PRETORIUS_ACCOUNT_DEPARTURE
++ "(po.id=pm.id AND json_extract(CASE WHEN json_valid(old.value) THEN old.value ELSE '{}' END,'$.intent') IN ('reported_speech_ack','personal_account_ack') "
++#else
+  "(po.id=pm.id AND json_extract(CASE WHEN json_valid(old.value) THEN old.value ELSE '{}' END,'$.intent')='reported_speech_ack' "
++#endif
+  "AND pm.kind='social' AND pm.active=1 AND pm.external=0 AND pm.evidence_class='lived_runtime_memory' AND pm.created_tick=heard.created_tick-2 "
+  "AND pe.kind=pm.kind AND pe.external=0 AND pe.evidence_class=pm.evidence_class AND pe.source=pm.source AND pe.tick=pm.created_tick "
+  "AND json_extract(CASE WHEN json_valid(pe.payload_json) THEN pe.payload_json ELSE '{}' END,'$.text')=pm.text "
+@@ -271,7 +279,11 @@
+  "AND json_extract(CASE WHEN json_valid(ph.value) THEN ph.value ELSE '{}' END,'$.memory_id')=pm.id AND json_extract(CASE WHEN json_valid(ph.value) THEN ph.value ELSE '{}' END,'$.event_id')=pe.id "
+  "AND json_extract(CASE WHEN json_valid(ph.value) THEN ph.value ELSE '{}' END,'$.source')=pm.source AND json_extract(CASE WHEN json_valid(ph.value) THEN ph.value ELSE '{}' END,'$.actor')=json_extract(CASE WHEN json_valid(pe.payload_json) THEN pe.payload_json ELSE '{}' END,'$.actor') "
+  "AND json_extract(CASE WHEN json_valid(ph.value) THEN ph.value ELSE '{}' END,'$.tick')=pm.created_tick AND json_extract(CASE WHEN json_valid(ph.value) THEN ph.value ELSE '{}' END,'$.authority')='lexical_only' "
++#ifdef MINIMUS_PRETORIUS_ACCOUNT_DEPARTURE
++ "AND json_array_length(CASE WHEN json_valid(ph.value) THEN ph.value ELSE '{}' END,'$.spans')=1 AND json_extract(CASE WHEN json_valid(ph.value) THEN ph.value ELSE '{}' END,'$.spans[0].flags')=CASE WHEN json_extract(CASE WHEN json_valid(old.value) THEN old.value ELSE '{}' END,'$.intent')='personal_account_ack' THEN 0 ELSE 2 END "
++#else
+  "AND json_array_length(CASE WHEN json_valid(ph.value) THEN ph.value ELSE '{}' END,'$.spans')=1 AND json_extract(CASE WHEN json_valid(ph.value) THEN ph.value ELSE '{}' END,'$.spans[0].flags')=2 "
++#endif
+  "AND json_valid(pm.tags_json) AND json_type(pm.tags_json)='array' AND NOT EXISTS(SELECT 1 FROM json_each(pm.tags_json) WHERE type<>'text' OR lower(trim(value,char(9,10,13,32))) IN ('protected','private_only','do_not_disclose','confidential','content_withheld')))) "
+ #else
+  ""
+@@ -309,7 +321,17 @@
+   const char *previous=col_text(q,3),*previous_hash=col_text(q,4),*prior_line=col_text(q,5),*prior_hash=col_text(q,6);
+   if(!previous||!previous_hash||!prior_line||!prior_hash){ok=1;goto done;}
+   hex_digest((const unsigned char*)previous,strlen(previous),hash);
+-  if(strcmp(hash,previous_hash)||md_segment(previous,strlen(previous),moves)!=1||moves[0].flags!=MD_QUOTED){ok=1;goto done;}
++  if(strcmp(hash,previous_hash)||md_segment(previous,strlen(previous),moves)!=1){ok=1;goto done;}
++#ifdef MINIMUS_PRETORIUS_ACCOUNT_DEPARTURE
++  if(moves[0].flags==0){
++   const char *prior_account=co_account_line(previous);
++   hex_digest((const unsigned char*)prior_line,strlen(prior_line),hash);
++   if(!departure||!prior_account||strcmp(prior_account,prior_line)||strcmp(hash,prior_hash)){ok=1;goto done;}
++   *line=co_departure_ack;
++   goto bind_report;
++  }
++#endif
++  if(moves[0].flags!=MD_QUOTED){ok=1;goto done;}
+   hex_digest((const unsigned char*)prior_line,strlen(prior_line),hash);
+   if(strcmp(hash,prior_hash)||(strcmp(prior_line,co_reported_ack)&&strcmp(prior_line,co_reported_repeat)&&strcmp(prior_line,co_reported_new)
+ #ifdef MINIMUS_PRETORIUS_REPORTED_VARIATION
+@@ -343,6 +365,9 @@
+  ){ok=1;goto done;}
+ #endif
+ #endif
++#ifdef MINIMUS_PRETORIUS_ACCOUNT_DEPARTURE
++ bind_report:
++#endif
+  if(!(*source_id=sqlite3_mprintf("%s",v)))goto done;
+  if(sqlite3_step(q)!=SQLITE_DONE){sqlite3_free(*source_id);*source_id=NULL;goto done;}
+  ok=1;

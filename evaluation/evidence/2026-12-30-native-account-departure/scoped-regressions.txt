@@ -1,0 +1,18 @@
+{"valid": 1, "wrong_actor": 0, "wrong_digest": 0, "stale": 0, "restored": 1}
+{"quoted": 0, "curly": 0, "single": 0, "third_person": 0, "direct": 2, "negative": 3, "conflict": 0, "not_hungry": 4, "no_food_needed": 4, "hunger_conflict": 0, "hunger_conflict_mild": 0, "hunger_unknown": 0, "hunger_other": 0, "hunger_quoted_denial": 0, "hunger_third_person_denial": 0}
+eligible Rosa: PASS
+Henry selected: PASS
+deferred: PASS
+superseded: PASS
+unowned: PASS
+protected: PASS
+quoted only: PASS
+no reply context: PASS
+selected offer targets wrong actor: PASS
+ambiguous offer: PASS
+non-conversation: PASS
+mismatched actor: PASS
+digest mismatch: PASS
+policy defer: PASS
+14/14 scoped SQLite controls passed
+11/11 actual extracted native classifier controls passed
