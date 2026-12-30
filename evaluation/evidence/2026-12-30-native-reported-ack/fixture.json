@@ -1,0 +1,10 @@
+[
+ {"id":"reported-question","topic":"a polished instrument","question":"He said \"Why?\"","actor":"Henry Frankenstein","intervene":false,"expected":"reported_speech_ack","line":null},
+ {"id":"reported-statement","topic":"a polished instrument","question":"She said “The lens is cracked.”","actor":"Henry Frankenstein","intervene":false,"expected":"reported_speech_ack","line":null},
+ {"id":"reported-single","topic":"a polished instrument","question":"They said 'What happened?'","actor":"Henry Frankenstein","intervene":false,"expected":"reported_speech_ack","line":null},
+ {"id":"direct-why","topic":"a polished instrument","question":"Why?","actor":"Henry Frankenstein","intervene":false,"expected":"grounded_opinion_why","line":null},
+ {"id":"direct-mixed","topic":"a polished instrument","question":"He said \"The flask is clear.\" Why?","actor":"Henry Frankenstein","intervene":false,"expected":"uncertainty_reply","line":null},
+ {"id":"wrong-actor","topic":"a polished instrument","question":"He said \"Why?\"","actor":"Rosa Brandl","intervene":false,"expected":"question","line":null},
+ {"id":"interrupted","topic":"a polished instrument","question":"He said \"Why?\"","actor":"Henry Frankenstein","intervene":true,"expected":"question","line":null},
+ {"id":"unquoted","topic":"a polished instrument","question":"He said it was clear.","actor":"Henry Frankenstein","intervene":false,"expected":"question","line":null}
+]
