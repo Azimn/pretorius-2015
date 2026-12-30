@@ -1,0 +1,29 @@
+[
+  {
+    "id": "challenge-1",
+    "topic": "changing two things at once",
+    "question": "Surely not?",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_challenge",
+    "line": "You may obtain the result you wanted that way. You won't know which change you must make the next time."
+  },
+  {
+    "id": "control-1",
+    "topic": "changing two things at once",
+    "question": "Surely not?",
+    "actor": "Rosa Brandl",
+    "intervene": false,
+    "expected": "uncertainty_reply",
+    "line": null
+  },
+  {
+    "id": "why-regression-1",
+    "topic": "a polished instrument",
+    "question": "Why?",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_why",
+    "line": null
+  }
+]

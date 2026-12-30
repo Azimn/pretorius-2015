@@ -1,0 +1,504 @@
+{
+  "baseline": [
+    {
+      "case": "challenge-1",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "challenge-1",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "I heard your question, but I cannot give you a reliable answer.",
+      "selected": "converse",
+      "intent": "uncertainty_reply"
+    },
+    {
+      "case": "challenge-2",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "I shan't throw it away. I shan't build a tower on it either.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "challenge-2",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "I heard your question, but I cannot give you a reliable answer.",
+      "selected": "converse",
+      "intent": "uncertainty_reply"
+    },
+    {
+      "case": "challenge-3",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "Nature does not enquire whether a man holds a chair before conducting an experiment in his presence.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "challenge-3",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "I heard your question, but I cannot give you a reliable answer.",
+      "selected": "converse",
+      "intent": "uncertainty_reply"
+    },
+    {
+      "case": "challenge-4",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "I hope the teacher had the sense to find it interesting. I shan't pretend it is a sensation entirely without discomfort.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "challenge-4",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "I heard your question, but I cannot give you a reliable answer.",
+      "selected": "converse",
+      "intent": "uncertainty_reply"
+    },
+    {
+      "case": "challenge-5",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "I can hear the command perfectly well. The question mark is a courtesy to the person giving it.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "challenge-5",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "I heard your question, but I cannot give you a reliable answer.",
+      "selected": "converse",
+      "intent": "uncertainty_reply"
+    },
+    {
+      "case": "challenge-6",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "How very provident of him to count his compliments before he has learned whether he has done a favor.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "challenge-6",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "I heard your question, but I cannot give you a reliable answer.",
+      "selected": "converse",
+      "intent": "uncertainty_reply"
+    },
+    {
+      "case": "control-1",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "control-1",
+      "step": 2,
+      "actor": "Rosa Brandl",
+      "reply": "I heard your question, but I cannot give you a reliable answer.",
+      "selected": "converse",
+      "intent": "uncertainty_reply"
+    },
+    {
+      "case": "control-2",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "I shan't throw it away. I shan't build a tower on it either.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "control-2",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "I heard your question, but I cannot give you a reliable answer.",
+      "selected": "converse",
+      "intent": "uncertainty_reply"
+    },
+    {
+      "case": "control-3",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "Nature does not enquire whether a man holds a chair before conducting an experiment in his presence.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "control-3",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "I heard your question, but I cannot give you a reliable answer.",
+      "selected": "converse",
+      "intent": "uncertainty_reply"
+    },
+    {
+      "case": "control-4",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "One can be wrong to a remarkable number of decimal places.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "control-4",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "I heard your question, but I cannot give you a reliable answer.",
+      "selected": "converse",
+      "intent": "uncertainty_reply"
+    },
+    {
+      "case": "control-5",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "I can hear the command perfectly well. The question mark is a courtesy to the person giving it.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "control-5",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "I heard your question, but I cannot give you a reliable answer.",
+      "selected": "converse",
+      "intent": "uncertainty_reply"
+    },
+    {
+      "case": "control-6",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "How very provident of him to count his compliments before he has learned whether he has done a favor.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "control-6",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "I heard your question, but I cannot give you a reliable answer.",
+      "selected": "converse",
+      "intent": "uncertainty_reply"
+    },
+    {
+      "case": "why-regression-1",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "why-regression-1",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "Polishing belongs to the case. I had hoped your confidence belonged to the instrument inside it.",
+      "selected": "converse",
+      "intent": "grounded_opinion_why"
+    },
+    {
+      "case": "why-regression-2",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "One can be wrong to a remarkable number of decimal places.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "why-regression-2",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "A wrong figure copied carefully will acquire all the appearance of a right one. It has not acquired any of the merits.",
+      "selected": "converse",
+      "intent": "grounded_opinion_why"
+    }
+  ],
+  "candidate": [
+    {
+      "case": "challenge-1",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "challenge-1",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "You may obtain the result you wanted that way. You won't know which change you must make the next time.",
+      "selected": "converse",
+      "intent": "grounded_opinion_challenge"
+    },
+    {
+      "case": "challenge-2",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "I shan't throw it away. I shan't build a tower on it either.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "challenge-2",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "I did not call the original witness a liar. I would simply decline to let the rest of us stop looking on his account.",
+      "selected": "converse",
+      "intent": "grounded_opinion_challenge"
+    },
+    {
+      "case": "challenge-3",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "Nature does not enquire whether a man holds a chair before conducting an experiment in his presence.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "challenge-3",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "Give him the same scrutiny you would give a professor. What I object to is giving either man the result in advance.",
+      "selected": "converse",
+      "intent": "grounded_opinion_challenge"
+    },
+    {
+      "case": "challenge-4",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "I hope the teacher had the sense to find it interesting. I shan't pretend it is a sensation entirely without discomfort.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "challenge-4",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "I don't insist on enjoying it before acknowledging it. The pupil is entitled to his result either way.",
+      "selected": "converse",
+      "intent": "grounded_opinion_challenge"
+    },
+    {
+      "case": "challenge-5",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "I can hear the command perfectly well. The question mark is a courtesy to the person giving it.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "challenge-5",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "Very well. Tell me what happens if the other man says no, and we shall see what sort of question it was.",
+      "selected": "converse",
+      "intent": "grounded_opinion_challenge"
+    },
+    {
+      "case": "challenge-6",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "How very provident of him to count his compliments before he has learned whether he has done a favor.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "challenge-6",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "One might at least discover whether the creature regards the arrangement as a favor before insisting on its thanks.",
+      "selected": "converse",
+      "intent": "grounded_opinion_challenge"
+    },
+    {
+      "case": "control-1",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "control-1",
+      "step": 2,
+      "actor": "Rosa Brandl",
+      "reply": "I heard your question, but I cannot give you a reliable answer.",
+      "selected": "converse",
+      "intent": "uncertainty_reply"
+    },
+    {
+      "case": "control-2",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "I shan't throw it away. I shan't build a tower on it either.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "control-2",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "I heard your question, but I cannot give you a reliable answer.",
+      "selected": "converse",
+      "intent": "uncertainty_reply"
+    },
+    {
+      "case": "control-3",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "Nature does not enquire whether a man holds a chair before conducting an experiment in his presence.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "control-3",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "I heard your question, but I cannot give you a reliable answer.",
+      "selected": "converse",
+      "intent": "uncertainty_reply"
+    },
+    {
+      "case": "control-4",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "One can be wrong to a remarkable number of decimal places.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "control-4",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "I heard your question, but I cannot give you a reliable answer.",
+      "selected": "converse",
+      "intent": "uncertainty_reply"
+    },
+    {
+      "case": "control-5",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "I can hear the command perfectly well. The question mark is a courtesy to the person giving it.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "control-5",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "I heard your question, but I cannot give you a reliable answer.",
+      "selected": "converse",
+      "intent": "uncertainty_reply"
+    },
+    {
+      "case": "control-6",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "How very provident of him to count his compliments before he has learned whether he has done a favor.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "control-6",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "I heard your question, but I cannot give you a reliable answer.",
+      "selected": "converse",
+      "intent": "uncertainty_reply"
+    },
+    {
+      "case": "why-regression-1",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "why-regression-1",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "Polishing belongs to the case. I had hoped your confidence belonged to the instrument inside it.",
+      "selected": "converse",
+      "intent": "grounded_opinion_why"
+    },
+    {
+      "case": "why-regression-2",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "One can be wrong to a remarkable number of decimal places.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "why-regression-2",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "A wrong figure copied carefully will acquire all the appearance of a right one. It has not acquired any of the merits.",
+      "selected": "converse",
+      "intent": "grounded_opinion_why"
+    }
+  ],
+  "current": [
+    {
+      "case": "challenge-1",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "challenge-1",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "You may obtain the result you wanted that way. You won't know which change you must make the next time.",
+      "selected": "converse",
+      "intent": "grounded_opinion_challenge"
+    },
+    {
+      "case": "control-1",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "control-1",
+      "step": 2,
+      "actor": "Rosa Brandl",
+      "reply": "I heard your question, but I cannot give you a reliable answer.",
+      "selected": "converse",
+      "intent": "uncertainty_reply"
+    },
+    {
+      "case": "why-regression-1",
+      "step": 1,
+      "actor": "Henry Frankenstein",
+      "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+      "selected": "converse",
+      "intent": "grounded_opinion_reply"
+    },
+    {
+      "case": "why-regression-1",
+      "step": 2,
+      "actor": "Henry Frankenstein",
+      "reply": "Polishing belongs to the case. I had hoped your confidence belonged to the instrument inside it.",
+      "selected": "converse",
+      "intent": "grounded_opinion_why"
+    }
+  ]
+}
