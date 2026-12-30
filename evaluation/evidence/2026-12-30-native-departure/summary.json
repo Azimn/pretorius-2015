@@ -1,0 +1,391 @@
+{
+  "baseline_pass": 8,
+  "candidate_pass": 13,
+  "total": 13,
+  "previous_pass": 11,
+  "previous_total": 11,
+  "matched_written_turns": 130,
+  "previous_written_turns": 55,
+  "changed_turns": [
+    {
+      "case": "going",
+      "step": 5,
+      "before": "Good day. What brings you to the tower today?",
+      "after": "Then I shall not detain you.",
+      "before_intent": "question",
+      "after_intent": "departure_ack"
+    },
+    {
+      "case": "leave",
+      "step": 5,
+      "before": "Good day. What brings you to the tower today?",
+      "after": "Then I shall not detain you.",
+      "before_intent": "question",
+      "after_intent": "departure_ack"
+    },
+    {
+      "case": "farewell",
+      "step": 5,
+      "before": "Good day. What brings you to the tower today?",
+      "after": "Then I shall not detain you.",
+      "before_intent": "question",
+      "after_intent": "departure_ack"
+    },
+    {
+      "case": "later",
+      "step": 5,
+      "before": "Good day. What brings you to the tower today?",
+      "after": "Then I shall not detain you.",
+      "before_intent": "question",
+      "after_intent": "departure_ack"
+    },
+    {
+      "case": "wrong-predecessor",
+      "step": 5,
+      "before": "Good day. What brings you to the tower today?",
+      "after": "Then I shall not detain you.",
+      "before_intent": "question",
+      "after_intent": "departure_ack"
+    }
+  ],
+  "unchanged_matched_turns": 60,
+  "baseline": [
+    {
+      "case_verdict": true,
+      "arm": "coff",
+      "case": "going",
+      "expected": "departure_ack",
+      "actual": "question",
+      "line": "Good day. What brings you to the tower today?",
+      "pass_": false
+    },
+    {
+      "case_verdict": true,
+      "arm": "coff",
+      "case": "leave",
+      "expected": "departure_ack",
+      "actual": "question",
+      "line": "Good day. What brings you to the tower today?",
+      "pass_": false
+    },
+    {
+      "case_verdict": true,
+      "arm": "coff",
+      "case": "farewell",
+      "expected": "departure_ack",
+      "actual": "question",
+      "line": "Good day. What brings you to the tower today?",
+      "pass_": false
+    },
+    {
+      "case_verdict": true,
+      "arm": "coff",
+      "case": "later",
+      "expected": "departure_ack",
+      "actual": "question",
+      "line": "Good day. What brings you to the tower today?",
+      "pass_": false
+    },
+    {
+      "case_verdict": true,
+      "arm": "coff",
+      "case": "quoted",
+      "expected": "reported_speech_ack",
+      "actual": "reported_speech_ack",
+      "line": "And what did you make of it?",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "coff",
+      "case": "negated",
+      "expected": "question",
+      "actual": "question",
+      "line": "Good day. What brings you to the tower today?",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "coff",
+      "case": "mixed",
+      "expected": "uncertainty_reply",
+      "actual": "uncertainty_reply",
+      "line": "I heard your question, but I cannot give you a reliable answer.",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "coff",
+      "case": "location",
+      "expected": "question",
+      "actual": "question",
+      "line": "Good day. What brings you to the tower today?",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "coff",
+      "case": "other",
+      "expected": "question",
+      "actual": "question",
+      "line": "Good day. What brings you to the tower today?",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "coff",
+      "case": "intervening",
+      "expected": "question",
+      "actual": "question",
+      "line": "Good day. What brings you to the tower today?",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "coff",
+      "case": "question",
+      "expected": "uncertainty_reply",
+      "actual": "uncertainty_reply",
+      "line": "I heard your question, but I cannot give you a reliable answer.",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "coff",
+      "case": "existing-account",
+      "expected": "personal_account_ack",
+      "actual": "personal_account_ack",
+      "line": "That is a more useful account.",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "coff",
+      "case": "wrong-predecessor",
+      "expected": "departure_ack",
+      "actual": "question",
+      "line": "Good day. What brings you to the tower today?",
+      "pass_": false
+    }
+  ],
+  "candidate": [
+    {
+      "case_verdict": true,
+      "arm": "con",
+      "case": "going",
+      "expected": "departure_ack",
+      "actual": "departure_ack",
+      "line": "Then I shall not detain you.",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "con",
+      "case": "leave",
+      "expected": "departure_ack",
+      "actual": "departure_ack",
+      "line": "Then I shall not detain you.",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "con",
+      "case": "farewell",
+      "expected": "departure_ack",
+      "actual": "departure_ack",
+      "line": "Then I shall not detain you.",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "con",
+      "case": "later",
+      "expected": "departure_ack",
+      "actual": "departure_ack",
+      "line": "Then I shall not detain you.",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "con",
+      "case": "quoted",
+      "expected": "reported_speech_ack",
+      "actual": "reported_speech_ack",
+      "line": "And what did you make of it?",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "con",
+      "case": "negated",
+      "expected": "question",
+      "actual": "question",
+      "line": "Good day. What brings you to the tower today?",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "con",
+      "case": "mixed",
+      "expected": "uncertainty_reply",
+      "actual": "uncertainty_reply",
+      "line": "I heard your question, but I cannot give you a reliable answer.",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "con",
+      "case": "location",
+      "expected": "question",
+      "actual": "question",
+      "line": "Good day. What brings you to the tower today?",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "con",
+      "case": "other",
+      "expected": "question",
+      "actual": "question",
+      "line": "Good day. What brings you to the tower today?",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "con",
+      "case": "intervening",
+      "expected": "question",
+      "actual": "question",
+      "line": "Good day. What brings you to the tower today?",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "con",
+      "case": "question",
+      "expected": "uncertainty_reply",
+      "actual": "uncertainty_reply",
+      "line": "I heard your question, but I cannot give you a reliable answer.",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "con",
+      "case": "existing-account",
+      "expected": "personal_account_ack",
+      "actual": "personal_account_ack",
+      "line": "That is a more useful account.",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "con",
+      "case": "wrong-predecessor",
+      "expected": "departure_ack",
+      "actual": "departure_ack",
+      "line": "Then I shall not detain you.",
+      "pass_": true
+    }
+  ],
+  "previous": [
+    {
+      "case_verdict": true,
+      "arm": "con",
+      "case": "own-view",
+      "expected": "personal_account_ack",
+      "actual": "personal_account_ack",
+      "line": "At least that is your own opinion.",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "con",
+      "case": "own-observation",
+      "expected": "personal_account_ack",
+      "actual": "personal_account_ack",
+      "line": "That is a more useful account.",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "con",
+      "case": "own-uncertain",
+      "expected": "personal_account_ack",
+      "actual": "personal_account_ack",
+      "line": "At least that is your own opinion.",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "con",
+      "case": "own-negative",
+      "expected": "personal_account_ack",
+      "actual": "personal_account_ack",
+      "line": "That is a more useful account.",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "con",
+      "case": "quote",
+      "expected": "reported_speech_ack",
+      "actual": "reported_speech_ack",
+      "line": "And what did you make of it?",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "con",
+      "case": "question",
+      "expected": "uncertainty_reply",
+      "actual": "uncertainty_reply",
+      "line": "I heard your question, but I cannot give you a reliable answer.",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "con",
+      "case": "mixed",
+      "expected": "uncertainty_reply",
+      "actual": "uncertainty_reply",
+      "line": "I heard your question, but I cannot give you a reliable answer.",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "con",
+      "case": "other",
+      "expected": "question",
+      "actual": "question",
+      "line": "Good day. What brings you to the tower today?",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "con",
+      "case": "intervening",
+      "expected": "question",
+      "actual": "question",
+      "line": "Good day. What brings you to the tower today?",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "con",
+      "case": "closure",
+      "expected": "departure_ack",
+      "actual": "departure_ack",
+      "line": "Then I shall not detain you.",
+      "pass_": true
+    },
+    {
+      "case_verdict": true,
+      "arm": "con",
+      "case": "wrong-predecessor",
+      "expected": "question",
+      "actual": "question",
+      "line": "Good day. What brings you to the tower today?",
+      "pass_": true
+    }
+  ]
+}

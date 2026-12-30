@@ -1,0 +1,107 @@
+--- a/research/minimus/runtime/certified_situated.h
++++ b/research/minimus/runtime/certified_situated.h
+@@ -183,6 +183,18 @@
+ static const char co_reported_account[]="I should prefer your own account of the matter.";
+ static const char co_reported_enough[]="I have nothing further to add.";
+ #ifdef MINIMUS_PRETORIUS_PERSONAL_ACCOUNT
++#ifdef MINIMUS_PRETORIUS_DEPARTURE
++/* Acknowledgment of a declared conversational departure, not an action.
++ * No permission to close Telos, move the visitor, or infer they left. */
++static const char co_departure_ack[]="Then I shall not detain you.";
++static int co_is_departure(const char *body){
++ const char *s=strstr(body," say: ");
++ if(!s)return 0;
++ s+=6;
++ return !strcmp(s,"I must be going.")||!strcmp(s,"I must leave.")||
++        !strcmp(s,"Goodbye.")||!strcmp(s,"I shall take my leave.");
++}
++#endif
+ static const char co_account_view[]="At least that is your own opinion.";
+ static const char co_account_observation[]="That is a more useful account.";
+ static int co_is_account(const char *line){return line==co_account_view||line==co_account_observation;}
+@@ -242,6 +254,9 @@
+  "AND (m.text LIKE 'I hear % say: He said %' OR m.text LIKE 'I hear % say: She said %' OR m.text LIKE 'I hear % say: They said %' "
+ #ifdef MINIMUS_PRETORIUS_PERSONAL_ACCOUNT
+  "OR m.text LIKE 'I hear % say: I thought %' OR m.text LIKE 'I hear % say: I think %' OR m.text LIKE 'I hear % say: I saw %' OR m.text LIKE 'I hear % say: I did not see %' "
++#ifdef MINIMUS_PRETORIUS_DEPARTURE
++ "OR m.text LIKE 'I hear % say: I must be going.' OR m.text LIKE 'I hear % say: I must leave.' OR m.text LIKE 'I hear % say: Goodbye.' OR m.text LIKE 'I hear % say: I shall take my leave.' "
++#endif
+ #endif
+  ") "
+  ,
+@@ -280,7 +295,12 @@
+  if(strcmp(hash,digest)||md_segment(body,strlen(body),moves)!=1){ok=1;goto done;}
+ #ifdef MINIMUS_PRETORIUS_PERSONAL_ACCOUNT
+  const char *account=moves[0].flags==0?co_account_line(body):NULL;
++ #ifdef MINIMUS_PRETORIUS_DEPARTURE
++ int departure=moves[0].flags==0&&co_is_departure(body);
++ if(moves[0].flags!=MD_QUOTED&&!account&&!departure){ok=1;goto done;}
++#else
+  if(moves[0].flags!=MD_QUOTED&&!account){ok=1;goto done;}
++#endif
+ #else
+  if(moves[0].flags!=MD_QUOTED){ok=1;goto done;}
+ #endif
+@@ -309,11 +329,18 @@
+    if(strcmp(prior_line,co_reported_account)){ok=1;goto done;}
+    *line=account;
+   }
++#ifdef MINIMUS_PRETORIUS_DEPARTURE
++  if(departure)*line=co_departure_ack;
++#endif
+ #endif
+ #endif
+  }
+ #ifdef MINIMUS_PRETORIUS_PERSONAL_ACCOUNT
+- else if(account){ok=1;goto done;}
++ else if(account
++#ifdef MINIMUS_PRETORIUS_DEPARTURE
++ ||departure
++#endif
++ ){ok=1;goto done;}
+ #endif
+ #endif
+  if(!(*source_id=sqlite3_mprintf("%s",v)))goto done;
+@@ -366,6 +393,9 @@
+   if(reported_id){intent="reported_speech_ack";text=reported_line;
+ #ifdef MINIMUS_PRETORIUS_PERSONAL_ACCOUNT
+  if(co_is_account(reported_line))intent="personal_account_ack";
++#ifdef MINIMUS_PRETORIUS_DEPARTURE
++ if(reported_line==co_departure_ack)intent="departure_ack";
++#endif
+ #endif
+  }
+  }
+@@ -385,7 +415,7 @@
+ #ifdef MINIMUS_PRETORIUS_REPORTED_ACK
+  if(reported_id){
+   sqlite3_finalize(q);q=NULL;
+-  if(sqlite3_prepare_v2(db,"UPDATE main.meta SET value=json_set(value,CASE WHEN json_extract(value,'$.intent')='personal_account_ack' THEN '$.personal_account_memory_id' ELSE '$.reported_speech_memory_id' END,?2) WHERE key='expression:tower-intent:'||?1 AND json_extract(value,'$.status')='prepared'",-1,&q,NULL)!=SQLITE_OK||!TEXT(1,policy)||!TEXT(2,reported_id)||sqlite3_step(q)!=SQLITE_DONE||sqlite3_changes(db)!=1)goto done;
++  if(sqlite3_prepare_v2(db,"UPDATE main.meta SET value=json_set(value,CASE WHEN json_extract(value,'$.intent')='personal_account_ack' THEN '$.personal_account_memory_id' WHEN json_extract(value,'$.intent')='departure_ack' THEN '$.departure_memory_id' ELSE '$.reported_speech_memory_id' END,?2) WHERE key='expression:tower-intent:'||?1 AND json_extract(value,'$.status')='prepared'",-1,&q,NULL)!=SQLITE_OK||!TEXT(1,policy)||!TEXT(2,reported_id)||sqlite3_step(q)!=SQLITE_DONE||sqlite3_changes(db)!=1)goto done;
+  }
+ #endif
+  /* Bind only the exact owned encounter selected by the situated policy.
+@@ -477,6 +507,9 @@
+  reported=eq(q,11,"reported_speech_ack");
+ #ifdef MINIMUS_PRETORIUS_PERSONAL_ACCOUNT
+  if(eq(q,11,"personal_account_ack"))reported=2;
++#ifdef MINIMUS_PRETORIUS_DEPARTURE
++ if(eq(q,11,"departure_ack"))reported=3;
++#endif
+ #endif
+ #endif
+  why=eq(q,11,"grounded_opinion_why")||eq(q,11,"deferred_reply_why")||eq(q,11,"deferred_reply_challenge")||eq(q,11,"grounded_opinion_challenge")||eq(q,11,"declaration_uncertainty_reply")||eq(q,11,"deferred_reply_ack")||eq(q,11,"grounded_opinion_reply");
+@@ -499,9 +532,12 @@
+   if(!co_reported_context(db,policy,receipt->tick,&reported_id,&reported_line)||!reported_id)goto done;
+ #ifdef MINIMUS_PRETORIUS_PERSONAL_ACCOUNT
+   if((reported==2)!=co_is_account(reported_line))goto done;
++#ifdef MINIMUS_PRETORIUS_DEPARTURE
++  if((reported==3)!=(reported_line==co_departure_ack))goto done;
++#endif
+ #endif
+   hex_digest((const unsigned char*)reported_line,strlen(reported_line),reported_hash);
+-  if(strcmp(reported_hash,receipt->digest)||sqlite3_prepare_v2(db,"SELECT json_extract(value,CASE WHEN json_extract(value,'$.intent')='personal_account_ack' THEN '$.personal_account_memory_id' ELSE '$.reported_speech_memory_id' END) FROM main.meta WHERE key='expression:tower-intent:'||?1",-1,&q,NULL)!=SQLITE_OK||!TEXT(1,policy)||sqlite3_step(q)!=SQLITE_ROW||!eq(q,0,reported_id)||sqlite3_step(q)!=SQLITE_DONE)goto done;
++  if(strcmp(reported_hash,receipt->digest)||sqlite3_prepare_v2(db,"SELECT json_extract(value,CASE WHEN json_extract(value,'$.intent')='personal_account_ack' THEN '$.personal_account_memory_id' WHEN json_extract(value,'$.intent')='departure_ack' THEN '$.departure_memory_id' ELSE '$.reported_speech_memory_id' END) FROM main.meta WHERE key='expression:tower-intent:'||?1",-1,&q,NULL)!=SQLITE_OK||!TEXT(1,policy)||sqlite3_step(q)!=SQLITE_ROW||!eq(q,0,reported_id)||sqlite3_step(q)!=SQLITE_DONE)goto done;
+   sqlite3_finalize(q);q=NULL;
+  }
+ #endif

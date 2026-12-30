@@ -1,0 +1,119 @@
+[
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "own-view",
+    "fifth": "I thought it was careless.",
+    "expected": "personal_account_ack",
+    "line": "At least that is your own opinion."
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "own-observation",
+    "fifth": "I saw a crack in the lens.",
+    "expected": "personal_account_ack",
+    "line": "That is a more useful account."
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "own-uncertain",
+    "fifth": "I think it was repaired.",
+    "expected": "personal_account_ack",
+    "line": "At least that is your own opinion."
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "own-negative",
+    "fifth": "I did not see it.",
+    "expected": "personal_account_ack",
+    "line": "That is a more useful account."
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "quote",
+    "fifth": "He said \"I thought it was careless.\"",
+    "expected": "reported_speech_ack"
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "question",
+    "fifth": "Did you see it?",
+    "expected": "uncertainty_reply"
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "mixed",
+    "fifth": "I thought it was careless. Why?",
+    "expected": "uncertainty_reply"
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "other",
+    "fifth": "I saw a crack in the lens.",
+    "expected": "question",
+    "fifth_actor": "Rosa Brandl"
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "intervening",
+    "fifth": "I saw a crack in the lens.",
+    "expected": "question",
+    "intervening_fifth": true
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "closure",
+    "fifth": "I must be going.",
+    "expected": "departure_ack",
+    "line": "Then I shall not detain you."
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "She said \"The lens is cracked.\"",
+    "id": "wrong-predecessor",
+    "fifth": "I thought it was careless.",
+    "expected": "question"
+  }
+]
