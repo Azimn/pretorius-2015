@@ -1,0 +1,729 @@
+{
+  "records": {
+    "raw/account-negative-observation.jsonl": {
+      "turns": [
+        {
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "intent": "grounded_opinion_reply",
+          "acknowledged": true
+        },
+        {
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "Hm. I wonder what prompted that.",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 3,
+          "actor": "Henry Frankenstein",
+          "reply": "And what did you make of it?",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 4,
+          "actor": "Henry Frankenstein",
+          "reply": "I should prefer your own account of the matter.",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 5,
+          "actor": "Henry Frankenstein",
+          "reply": "That is a more useful account.",
+          "intent": "personal_account_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "reply": "Then I shall not detain you.",
+          "intent": "departure_ack",
+          "acknowledged": true
+        }
+      ],
+      "verdict": {
+        "case_verdict": true,
+        "arm": "candidate",
+        "case": "account-negative-observation",
+        "expected": "departure_ack",
+        "actual": "departure_ack",
+        "line": "Then I shall not detain you.",
+        "pass_": true
+      },
+      "raw_commands": 110
+    },
+    "raw/account-thought.jsonl": {
+      "turns": [
+        {
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "intent": "grounded_opinion_reply",
+          "acknowledged": true
+        },
+        {
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "Hm. I wonder what prompted that.",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 3,
+          "actor": "Henry Frankenstein",
+          "reply": "And what did you make of it?",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 4,
+          "actor": "Henry Frankenstein",
+          "reply": "I should prefer your own account of the matter.",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 5,
+          "actor": "Henry Frankenstein",
+          "reply": "At least that is your own opinion.",
+          "intent": "personal_account_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "reply": "Then I shall not detain you.",
+          "intent": "departure_ack",
+          "acknowledged": true
+        }
+      ],
+      "verdict": {
+        "case_verdict": true,
+        "arm": "candidate",
+        "case": "account-thought",
+        "expected": "departure_ack",
+        "actual": "departure_ack",
+        "line": "Then I shall not detain you.",
+        "pass_": true
+      },
+      "raw_commands": 110
+    },
+    "raw/intervening.jsonl": {
+      "turns": [
+        {
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "intent": "grounded_opinion_reply",
+          "acknowledged": true
+        },
+        {
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "Hm. I wonder what prompted that.",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 3,
+          "actor": "Henry Frankenstein",
+          "reply": "And what did you make of it?",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 4,
+          "actor": "Henry Frankenstein",
+          "reply": "I should prefer your own account of the matter.",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 5,
+          "actor": "Henry Frankenstein",
+          "reply": "That is a more useful account.",
+          "intent": "personal_account_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "reply": "Good day. What brings you to the tower today?",
+          "intent": "question",
+          "acknowledged": true
+        }
+      ],
+      "verdict": {
+        "case_verdict": true,
+        "arm": "candidate",
+        "case": "intervening",
+        "expected": "question",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": true
+      },
+      "raw_commands": 113
+    },
+    "raw/location.jsonl": {
+      "turns": [
+        {
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "intent": "grounded_opinion_reply",
+          "acknowledged": true
+        },
+        {
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "Hm. I wonder what prompted that.",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 3,
+          "actor": "Henry Frankenstein",
+          "reply": "And what did you make of it?",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 4,
+          "actor": "Henry Frankenstein",
+          "reply": "I should prefer your own account of the matter.",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 5,
+          "actor": "Henry Frankenstein",
+          "reply": "That is a more useful account.",
+          "intent": "personal_account_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "reply": "Good day. What brings you to the tower today?",
+          "intent": "question",
+          "acknowledged": true
+        }
+      ],
+      "verdict": {
+        "case_verdict": true,
+        "arm": "candidate",
+        "case": "location",
+        "expected": "question",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": true
+      },
+      "raw_commands": 110
+    },
+    "raw/mixed.jsonl": {
+      "turns": [
+        {
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "intent": "grounded_opinion_reply",
+          "acknowledged": true
+        },
+        {
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "Hm. I wonder what prompted that.",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 3,
+          "actor": "Henry Frankenstein",
+          "reply": "And what did you make of it?",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 4,
+          "actor": "Henry Frankenstein",
+          "reply": "I should prefer your own account of the matter.",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 5,
+          "actor": "Henry Frankenstein",
+          "reply": "That is a more useful account.",
+          "intent": "personal_account_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "reply": "I heard your question, but I cannot give you a reliable answer.",
+          "intent": "uncertainty_reply",
+          "acknowledged": true
+        }
+      ],
+      "verdict": {
+        "case_verdict": true,
+        "arm": "candidate",
+        "case": "mixed",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "line": "I heard your question, but I cannot give you a reliable answer.",
+        "pass_": true
+      },
+      "raw_commands": 110
+    },
+    "raw/negated.jsonl": {
+      "turns": [
+        {
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "intent": "grounded_opinion_reply",
+          "acknowledged": true
+        },
+        {
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "Hm. I wonder what prompted that.",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 3,
+          "actor": "Henry Frankenstein",
+          "reply": "And what did you make of it?",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 4,
+          "actor": "Henry Frankenstein",
+          "reply": "I should prefer your own account of the matter.",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 5,
+          "actor": "Henry Frankenstein",
+          "reply": "That is a more useful account.",
+          "intent": "personal_account_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "reply": "Good day. What brings you to the tower today?",
+          "intent": "question",
+          "acknowledged": true
+        }
+      ],
+      "verdict": {
+        "case_verdict": true,
+        "arm": "candidate",
+        "case": "negated",
+        "expected": "question",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": true
+      },
+      "raw_commands": 110
+    },
+    "raw/other-actor.jsonl": {
+      "turns": [
+        {
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "intent": "grounded_opinion_reply",
+          "acknowledged": true
+        },
+        {
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "Hm. I wonder what prompted that.",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 3,
+          "actor": "Henry Frankenstein",
+          "reply": "And what did you make of it?",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 4,
+          "actor": "Henry Frankenstein",
+          "reply": "I should prefer your own account of the matter.",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 5,
+          "actor": "Henry Frankenstein",
+          "reply": "That is a more useful account.",
+          "intent": "personal_account_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 6,
+          "actor": "Rosa Brandl",
+          "reply": "Good day. What brings you to the tower today?",
+          "intent": "question",
+          "acknowledged": true
+        }
+      ],
+      "verdict": {
+        "case_verdict": true,
+        "arm": "candidate",
+        "case": "other-actor",
+        "expected": "question",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": true
+      },
+      "raw_commands": 110
+    },
+    "raw/quoted.jsonl": {
+      "turns": [
+        {
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "intent": "grounded_opinion_reply",
+          "acknowledged": true
+        },
+        {
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "Hm. I wonder what prompted that.",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 3,
+          "actor": "Henry Frankenstein",
+          "reply": "And what did you make of it?",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 4,
+          "actor": "Henry Frankenstein",
+          "reply": "I should prefer your own account of the matter.",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 5,
+          "actor": "Henry Frankenstein",
+          "reply": "That is a more useful account.",
+          "intent": "personal_account_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "reply": "Good day. What brings you to the tower today?",
+          "intent": "question",
+          "acknowledged": true
+        }
+      ],
+      "verdict": {
+        "case_verdict": true,
+        "arm": "candidate",
+        "case": "quoted",
+        "expected": "question",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": true
+      },
+      "raw_commands": 110
+    },
+    "raw/resumed.jsonl": {
+      "turns": [
+        {
+          "step": 7,
+          "actor": "Henry Frankenstein",
+          "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "intent": "grounded_opinion_reply",
+          "acknowledged": true
+        }
+      ],
+      "verdict": {
+        "case_verdict": true,
+        "arm": "candidate",
+        "case": "reopen-after-departure",
+        "expected": "grounded_opinion_reply",
+        "actual": "grounded_opinion_reply",
+        "line": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "pass_": true
+      },
+      "raw_commands": 18
+    },
+    "baseline-raw/location.jsonl": {
+      "turns": [
+        {
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "intent": "grounded_opinion_reply",
+          "acknowledged": true
+        },
+        {
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "Hm. I wonder what prompted that.",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 3,
+          "actor": "Henry Frankenstein",
+          "reply": "And what did you make of it?",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 4,
+          "actor": "Henry Frankenstein",
+          "reply": "I should prefer your own account of the matter.",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 5,
+          "actor": "Henry Frankenstein",
+          "reply": "That is a more useful account.",
+          "intent": "personal_account_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "reply": "Good day. What brings you to the tower today?",
+          "intent": "question",
+          "acknowledged": true
+        }
+      ],
+      "verdict": {
+        "case_verdict": true,
+        "arm": "baseline",
+        "case": "location",
+        "expected": "question",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": true
+      },
+      "raw_commands": 110
+    },
+    "baseline-raw/mixed.jsonl": {
+      "turns": [
+        {
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "intent": "grounded_opinion_reply",
+          "acknowledged": true
+        },
+        {
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "Hm. I wonder what prompted that.",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 3,
+          "actor": "Henry Frankenstein",
+          "reply": "And what did you make of it?",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 4,
+          "actor": "Henry Frankenstein",
+          "reply": "I should prefer your own account of the matter.",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 5,
+          "actor": "Henry Frankenstein",
+          "reply": "That is a more useful account.",
+          "intent": "personal_account_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "reply": "I heard your question, but I cannot give you a reliable answer.",
+          "intent": "uncertainty_reply",
+          "acknowledged": true
+        }
+      ],
+      "verdict": {
+        "case_verdict": true,
+        "arm": "baseline",
+        "case": "mixed",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "line": "I heard your question, but I cannot give you a reliable answer.",
+        "pass_": true
+      },
+      "raw_commands": 110
+    },
+    "baseline-raw/negated.jsonl": {
+      "turns": [
+        {
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "intent": "grounded_opinion_reply",
+          "acknowledged": true
+        },
+        {
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "Hm. I wonder what prompted that.",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 3,
+          "actor": "Henry Frankenstein",
+          "reply": "And what did you make of it?",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 4,
+          "actor": "Henry Frankenstein",
+          "reply": "I should prefer your own account of the matter.",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 5,
+          "actor": "Henry Frankenstein",
+          "reply": "That is a more useful account.",
+          "intent": "personal_account_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "reply": "Good day. What brings you to the tower today?",
+          "intent": "question",
+          "acknowledged": true
+        }
+      ],
+      "verdict": {
+        "case_verdict": true,
+        "arm": "baseline",
+        "case": "negated",
+        "expected": "question",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": true
+      },
+      "raw_commands": 110
+    },
+    "baseline-raw/quoted.jsonl": {
+      "turns": [
+        {
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "intent": "grounded_opinion_reply",
+          "acknowledged": true
+        },
+        {
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "Hm. I wonder what prompted that.",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 3,
+          "actor": "Henry Frankenstein",
+          "reply": "And what did you make of it?",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 4,
+          "actor": "Henry Frankenstein",
+          "reply": "I should prefer your own account of the matter.",
+          "intent": "reported_speech_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 5,
+          "actor": "Henry Frankenstein",
+          "reply": "That is a more useful account.",
+          "intent": "personal_account_ack",
+          "acknowledged": true
+        },
+        {
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "reply": "Good day. What brings you to the tower today?",
+          "intent": "question",
+          "acknowledged": true
+        }
+      ],
+      "verdict": {
+        "case_verdict": true,
+        "arm": "baseline",
+        "case": "quoted",
+        "expected": "question",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": true
+      },
+      "raw_commands": 110
+    }
+  },
+  "pairs": [
+    {
+      "case": "location",
+      "identical_reply_intents_and_actor": true,
+      "baseline_pass": true,
+      "candidate_pass": true,
+      "turns": 6
+    },
+    {
+      "case": "mixed",
+      "identical_reply_intents_and_actor": true,
+      "baseline_pass": true,
+      "candidate_pass": true,
+      "turns": 6
+    },
+    {
+      "case": "negated",
+      "identical_reply_intents_and_actor": true,
+      "baseline_pass": true,
+      "candidate_pass": true,
+      "turns": 6
+    },
+    {
+      "case": "quoted",
+      "identical_reply_intents_and_actor": true,
+      "baseline_pass": true,
+      "candidate_pass": true,
+      "turns": 6
+    }
+  ],
+  "completed_cases": 13,
+  "full_turns": 73
+}

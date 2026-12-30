@@ -1,0 +1,14 @@
+[
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "reopen-after-departure",
+    "fifth": "I thought it was sound.",
+    "expected": "grounded_opinion_reply",
+    "sixth": "How do you feel about a polished instrument?",
+    "line": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth."
+  }
+]

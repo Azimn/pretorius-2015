@@ -1,0 +1,14 @@
+[
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "account-negative-observation",
+    "fifth": "I did not see a crack.",
+    "expected": "departure_ack",
+    "sixth": "I must leave.",
+    "line": "Then I shall not detain you."
+  }
+]
