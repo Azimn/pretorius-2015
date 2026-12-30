@@ -1,0 +1,98 @@
+[
+  {
+    "id": "positive-1",
+    "actor": "Henry Frankenstein",
+    "question": "Why?",
+    "intervene": false,
+    "topic": "a beautiful inaccurate diagram",
+    "expected": "grounded_opinion_why"
+  },
+  {
+    "id": "positive-2",
+    "actor": "Henry Frankenstein",
+    "question": "Why do you say that?",
+    "intervene": false,
+    "topic": "a beautiful inaccurate diagram",
+    "expected": "grounded_opinion_why"
+  },
+  {
+    "id": "positive-3",
+    "actor": "Henry Frankenstein",
+    "question": "Why?",
+    "intervene": false,
+    "topic": "a colleague who will not yield",
+    "expected": "grounded_opinion_why"
+  },
+  {
+    "id": "positive-4",
+    "actor": "Henry Frankenstein",
+    "question": "Why do you say that?",
+    "intervene": false,
+    "topic": "a colleague who will not yield",
+    "expected": "grounded_opinion_why"
+  },
+  {
+    "id": "positive-5",
+    "actor": "Henry Frankenstein",
+    "question": "Why?",
+    "intervene": false,
+    "topic": "mistaking precision for accuracy",
+    "expected": "grounded_opinion_why"
+  },
+  {
+    "id": "positive-6",
+    "actor": "Henry Frankenstein",
+    "question": "Why do you say that?",
+    "intervene": false,
+    "topic": "mistaking precision for accuracy",
+    "expected": "grounded_opinion_why"
+  },
+  {
+    "id": "control-1",
+    "actor": "Rosa Brandl",
+    "question": "Why?",
+    "intervene": false,
+    "topic": "a beautiful inaccurate diagram",
+    "expected": "uncertainty_reply"
+  },
+  {
+    "id": "control-2",
+    "actor": "Henry Frankenstein",
+    "question": "Why?",
+    "intervene": true,
+    "topic": "a colleague who will not yield",
+    "expected": "uncertainty_reply"
+  },
+  {
+    "id": "control-3",
+    "actor": "Henry Frankenstein",
+    "question": "Why is the flask on the bench?",
+    "intervene": false,
+    "topic": "mistaking precision for accuracy",
+    "expected": "uncertainty_reply"
+  },
+  {
+    "id": "control-4",
+    "actor": "Henry Frankenstein",
+    "question": "Why?",
+    "intervene": false,
+    "topic": "appearance of consent",
+    "expected": "uncertainty_reply"
+  },
+  {
+    "id": "control-5",
+    "actor": "Henry Frankenstein",
+    "question": "I quoted someone asking Why?",
+    "intervene": false,
+    "topic": "a beautiful inaccurate diagram",
+    "expected": "uncertainty_reply"
+  },
+  {
+    "id": "control-6",
+    "actor": "Rosa Brandl",
+    "question": "Why do you say that?",
+    "intervene": false,
+    "topic": "a colleague who will not yield",
+    "expected": "uncertainty_reply"
+  }
+]

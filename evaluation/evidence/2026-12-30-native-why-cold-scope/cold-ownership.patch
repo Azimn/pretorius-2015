@@ -1,0 +1,29 @@
+--- a/research/minimus/runtime/certified_situated.h
++++ b/research/minimus/runtime/certified_situated.h
+@@ -272,7 +272,7 @@
+  * emission and self-perception. Older sealed cartridges remain readable.
+  * The caller owns the transaction; a failed binding must roll it back. */
+ static int co_expression_intention(sqlite3 *db,const char *policy,const char *key,const min_receipt *receipt,int state,const char *memory,const char *event){
+- sqlite3_stmt *q=NULL;int rc,ok=0,legacy;
++ sqlite3_stmt *q=NULL;int rc,ok=0,legacy,why=0;
+  if(sqlite3_prepare_v2(db,"SELECT json_type(value,'$.lifecycle_version'),json_extract(value,'$.lifecycle_version'),json_extract(value,'$.status'),json_extract(value,'$.delivery_key'),json_extract(value,'$.content_sha256'),json_extract(value,'$.prepared_tick'),json_extract(value,'$.prepared_neural_tick'),json_extract(value,'$.self_heard_memory_id'),json_extract(value,'$.self_heard_event_id'),json_extract(value,'$.resolved_tick'),json_extract(value,'$.reply_renderer'),json_extract(value,'$.intent') FROM main.meta WHERE key='expression:tower-intent:'||?1",-1,&q,NULL)!=SQLITE_OK||!TEXT(1,policy))goto done;
+  rc=sqlite3_step(q);
+  if(rc==SQLITE_DONE){ok=state==3;goto done;} /* historical ACK only; no new delivery without intention */
+@@ -285,8 +285,17 @@
+  }else{
+   if(sqlite3_column_type(q,7)!=SQLITE_TEXT||sqlite3_column_type(q,8)!=SQLITE_TEXT||sqlite3_column_type(q,9)!=SQLITE_INTEGER||receipt->tick>=LLONG_MAX-1||sqlite3_column_int64(q,9)!=receipt->tick+1||(memory&&!eq(q,7,memory))||(event&&!eq(q,8,event)))goto done;
+  }
++ why=eq(q,11,"grounded_opinion_why");
+  if(sqlite3_step(q)!=SQLITE_DONE)goto done;
+  sqlite3_finalize(q);q=NULL;
++ /* Preview and ACK reopen a cold connection. Rebuild the actual owned
++  * memory set, not a copy of a prior temporary selection or metadata claim. */
++ if(why){
++  int required=0;void *fp=minimus_fp_new();
++  int scoped=fp&&EXEC("DROP TABLE IF EXISTS temp.rt10_memory_owned")&&rt10_owned_memory_ids(db,fp,&required)&&required;
++  if(fp)minimus_fp_free(fp);
++  if(!scoped)goto done;
++ }
+  if(!co_reply_intention(db,policy,key,receipt,state,memory,event))goto done;
+  if(state==1&&memory&&event){
+   if(receipt->tick>=LLONG_MAX-1||sqlite3_prepare_v2(db,"UPDATE main.meta SET value=json_set(value,'$.status','resolved','$.self_heard_memory_id',?2,'$.self_heard_event_id',?3,'$.resolved_tick',?4) WHERE key='expression:tower-intent:'||?1 AND json_extract(value,'$.status')='prepared'",-1,&q,NULL)!=SQLITE_OK||!TEXT(1,policy)||!TEXT(2,memory)||!TEXT(3,event)||!INT(4,receipt->tick+1)||sqlite3_step(q)!=SQLITE_DONE||sqlite3_changes(db)!=1)goto done;
