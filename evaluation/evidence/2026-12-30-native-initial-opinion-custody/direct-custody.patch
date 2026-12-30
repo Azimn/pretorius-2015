@@ -1,0 +1,70 @@
+diff --git a/research/minimus/runtime/certified_reply.h b/research/minimus/runtime/certified_reply.h
+--- a/research/minimus/runtime/certified_reply.h
++++ b/research/minimus/runtime/certified_reply.h
+@@ -63,6 +63,7 @@
+ }
+ /* Direct opinion candidate from the exact owned, unresolved visitor event.
+  * No corpus observation is needed for an authored value judgment. */
++static int co_reply_source_custody(sqlite3 *db,const char *policy,int question);
+ static int co_reply_owned_opinion(sqlite3 *db,const char *policy,struct p99_result *result){
+  sqlite3_stmt *q=NULL;int ok=0,rc;const char *v;
+  result->id=NULL;result->speech=NULL;
+@@ -84,14 +85,14 @@
+  rc=sqlite3_step(q);
+  if(rc==SQLITE_DONE){ok=1;goto done;}
+  if(rc!=SQLITE_ROW||!(v=col_text(q,0)))goto done;
+- *result=p99_direct(v,(size_t)sqlite3_column_bytes(q,0));ok=sqlite3_step(q)==SQLITE_DONE;
++ if(co_reply_source_custody(db,policy,1))*result=p99_direct(v,(size_t)sqlite3_column_bytes(q,0));
++ ok=sqlite3_step(q)==SQLITE_DONE;
+  done:sqlite3_finalize(q);return ok;
+ }
+ 
+ /* A bounded rejoinder is possible only from a delivered direct opinion
+  * in the immediately previous owned social exchange. This is source custody,
+  * not general semantic interpretation or authority to create a new event. */
+-static int co_reply_source_custody(sqlite3 *db,const char *policy,int question);
+ static int co_reply_prior_act(sqlite3 *db,const char *policy,const char *expected_prior,enum p99_act act,struct p99_result *out,char prior[40]){
+  sqlite3_stmt *q=NULL;int ok=0,rc;const char *epoch,*actor,*id,*prior_policy,*speech,*hash,*request_hash,*current_question,*current_hash,*old_question,*old_hash;
+  char digest[65],request_digest[65];char *message=NULL,*sql=NULL;struct p99_result opinion={NULL,NULL},reason={NULL,NULL},direct={NULL,NULL};
+@@ -276,6 +277,20 @@
+  ok=sqlite3_step(q)==SQLITE_DONE;
+  done:sqlite3_finalize(q);return ok;
+ }
++/* Re-derive the direct opinion from its exact owned original question.
++ * A known card ID and matching rendered digest are not sufficient. */
++static int co_reply_direct_custody(sqlite3 *db,const char *policy,const struct p99_result *card){
++ sqlite3_stmt *q=NULL;const char *body;struct p99_result actual={NULL,NULL};int ok=0;
++ if(!card->id||!card->speech||!co_reply_source_custody(db,policy,1))return 0;
++ if(sqlite3_prepare_v2(db,
++ "SELECT substr(m.text,length('I hear '||json_extract(p.value,'$.reply_candidate.actor')||' say: ')+1) "
++ "FROM main.meta p JOIN main.memories m ON m.id=json_extract(p.value,'$.reply_candidate.memory_id') "
++ "WHERE p.key='expression:tower-intent:'||?1 AND instr(m.text,'I hear '||json_extract(p.value,'$.reply_candidate.actor')||' say: ')=1",
++ -1,&q,NULL)!=SQLITE_OK||!TEXT(1,policy)||sqlite3_step(q)!=SQLITE_ROW||!(body=col_text(q,0)))goto done;
++ actual=p99_direct(body,(size_t)sqlite3_column_bytes(q,0));
++ if(actual.id&&actual.speech&&!strcmp(actual.id,card->id)&&!strcmp(actual.speech,card->speech))ok=sqlite3_step(q)==SQLITE_DONE;
++ done:sqlite3_finalize(q);return ok;
++}
+ /* The caller owns the existing authenticated ACK transaction. An old
+  * candidate on a non-reply emission is audit context only, never consumed. */
+ static int co_reply_intention(sqlite3 *db,const char *policy,const char *key,const min_receipt *receipt,int state,const char *memory,const char *event){
+@@ -304,7 +319,7 @@
+  sqlite3_finalize(q);q=NULL;
+  if(!co_reply_renderer(db,policy,&renderer)||(renderer!=0&&legacy_condition)||!(text=co_reply_text(renderer,condition)))goto done;
+  if(is_declaration){if(renderer!=2||!co_reply_source_custody(db,policy,0))goto done;text="I am not sure what you object to.";}
+- if(is_opinion){if(renderer!=2)goto done;text=opinion.speech;}
++ if(is_opinion){if(renderer!=2||!co_reply_direct_custody(db,policy,&opinion))goto done;text=opinion.speech;}
+  if(is_why){if(renderer!=2||!co_reply_prior_act(db,policy,prior_id,act,&opinion,prior)||!opinion.speech||strcmp(prior,prior_id)||strcmp(opinion.id,card_id))goto done;text=opinion.speech;}
+  hex_digest((const unsigned char*)text,strlen(text),hash);
+  if(strcmp(hash,receipt->digest)||receipt->tick>=LLONG_MAX-1||(state!=1&&state!=3)||((memory==NULL)!=(event==NULL)))goto done;
+diff --git a/research/minimus/runtime/certified_situated.h b/research/minimus/runtime/certified_situated.h
+--- a/research/minimus/runtime/certified_situated.h
++++ b/research/minimus/runtime/certified_situated.h
+@@ -289,7 +289,7 @@
+  }else{
+   if(sqlite3_column_type(q,7)!=SQLITE_TEXT||sqlite3_column_type(q,8)!=SQLITE_TEXT||sqlite3_column_type(q,9)!=SQLITE_INTEGER||receipt->tick>=LLONG_MAX-1||sqlite3_column_int64(q,9)!=receipt->tick+1||(memory&&!eq(q,7,memory))||(event&&!eq(q,8,event)))goto done;
+  }
+- why=eq(q,11,"grounded_opinion_why")||eq(q,11,"grounded_opinion_challenge")||eq(q,11,"declaration_uncertainty_reply");
++ why=eq(q,11,"grounded_opinion_why")||eq(q,11,"grounded_opinion_challenge")||eq(q,11,"declaration_uncertainty_reply")||eq(q,11,"grounded_opinion_reply");
+  if(sqlite3_step(q)!=SQLITE_DONE)goto done;
+  sqlite3_finalize(q);q=NULL;
+  /* Preview and ACK reopen a cold connection. Rebuild the actual owned

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "new-diagram",
+    "topic": "beautiful inaccurate diagram",
+    "question": "Why do you say that?",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_why",
+    "line": null
+  },
+  {
+    "id": "new-consent",
+    "topic": "appearance of consent",
+    "question": "I disagree.",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_challenge",
+    "line": null
+  }
+]

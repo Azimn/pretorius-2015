@@ -1,0 +1,814 @@
+{
+  "matched": {
+    "rejoinder": {
+      "responses": [
+        {
+          "case": "decl-1",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-1",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "You may obtain the result you wanted that way. You won't know which change you must make the next time.",
+          "selected": "converse",
+          "intent": "grounded_opinion_challenge",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-2",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "I shan't throw it away. I shan't build a tower on it either.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-2",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "I did not call the original witness a liar. I would simply decline to let the rest of us stop looking on his account.",
+          "selected": "converse",
+          "intent": "grounded_opinion_challenge",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "why-regression-1",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "why-regression-1",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "Polishing belongs to the case. I had hoped your confidence belonged to the instrument inside it.",
+          "selected": "converse",
+          "intent": "grounded_opinion_why",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "why-regression-2",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "One can be wrong to a remarkable number of decimal places.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "why-regression-2",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "A wrong figure copied carefully will acquire all the appearance of a right one. It has not acquired any of the merits.",
+          "selected": "converse",
+          "intent": "grounded_opinion_why",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-1",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-1",
+          "step": 2,
+          "actor": "Rosa Brandl",
+          "reply": "I am not sure what you object to.",
+          "selected": "converse",
+          "intent": "declaration_uncertainty_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-2",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-2",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "I am not sure what you object to.",
+          "selected": "converse",
+          "intent": "declaration_uncertainty_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-3",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "One can be wrong to a remarkable number of decimal places.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-3",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "I am not sure what you object to.",
+          "selected": "converse",
+          "intent": "declaration_uncertainty_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-4",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-4",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "Good day. What brings you to the tower today?",
+          "selected": "converse",
+          "intent": "question",
+          "admission": null
+        },
+        {
+          "case": "decl-control-5",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-5",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "Good day. What brings you to the tower today?",
+          "selected": "converse",
+          "intent": "question",
+          "admission": null
+        },
+        {
+          "case": "decl-control-6",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-6",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "Good day. What brings you to the tower today?",
+          "selected": "converse",
+          "intent": "question",
+          "admission": null
+        },
+        {
+          "case": "decl-control-7",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-7",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "Good day. What brings you to the tower today?",
+          "selected": "converse",
+          "intent": "question",
+          "admission": null
+        },
+        {
+          "case": "decl-control-8",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-8",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "You may obtain the result you wanted that way. You won't know which change you must make the next time.",
+          "selected": "converse",
+          "intent": "grounded_opinion_challenge",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "heldout-consent",
+          "step": 1,
+          "actor": "Rosa Brandl",
+          "reply": "Good day. What brings you to the tower today?",
+          "selected": "converse",
+          "intent": "question",
+          "admission": "defer"
+        },
+        {
+          "case": "heldout-consent",
+          "step": 2,
+          "actor": "Rosa Brandl",
+          "reply": "I am not sure what you object to.",
+          "selected": "converse",
+          "intent": "declaration_uncertainty_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "heldout-applause",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "The audience has got ahead of itself. I prefer to be allowed to find out whether the piece deserves the compliment.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "heldout-applause",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "Certainly, feel pleased. I had only meant to ask for the few minutes in which we could see whether we were pleased with the whole thing.",
+          "selected": "converse",
+          "intent": "grounded_opinion_challenge",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "heldout-diagram",
+          "step": 1,
+          "actor": "Rosa Brandl",
+          "reply": "Good day. What brings you to the tower today?",
+          "selected": "converse",
+          "intent": "question",
+          "admission": "defer"
+        },
+        {
+          "case": "heldout-diagram",
+          "step": 2,
+          "actor": "Rosa Brandl",
+          "reply": "I heard your question, but I cannot give you a reliable answer.",
+          "selected": "converse",
+          "intent": "uncertainty_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "heldout-wrong-actor",
+          "step": 1,
+          "actor": "Rosa Brandl",
+          "reply": "Good day. What brings you to the tower today?",
+          "selected": "converse",
+          "intent": "question",
+          "admission": "defer"
+        },
+        {
+          "case": "heldout-wrong-actor",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "I am not sure what you object to.",
+          "selected": "converse",
+          "intent": "declaration_uncertainty_reply",
+          "admission": "consider_reply"
+        }
+      ],
+      "passed": 14,
+      "cases": 16,
+      "misses": [
+        {
+          "case_verdict": true,
+          "arm": "rejoinder",
+          "case": "heldout-consent",
+          "expected": "grounded_opinion_challenge",
+          "actual": "declaration_uncertainty_reply",
+          "pass_": false
+        },
+        {
+          "case_verdict": true,
+          "arm": "rejoinder",
+          "case": "heldout-diagram",
+          "expected": "grounded_opinion_why",
+          "actual": "uncertainty_reply",
+          "pass_": false
+        }
+      ],
+      "invalid_ack": 32,
+      "valid_ack": 112,
+      "previews": 80
+    },
+    "direct-initial": {
+      "responses": [
+        {
+          "case": "decl-1",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-1",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "You may obtain the result you wanted that way. You won't know which change you must make the next time.",
+          "selected": "converse",
+          "intent": "grounded_opinion_challenge",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-2",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "I shan't throw it away. I shan't build a tower on it either.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-2",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "I did not call the original witness a liar. I would simply decline to let the rest of us stop looking on his account.",
+          "selected": "converse",
+          "intent": "grounded_opinion_challenge",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "why-regression-1",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "why-regression-1",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "Polishing belongs to the case. I had hoped your confidence belonged to the instrument inside it.",
+          "selected": "converse",
+          "intent": "grounded_opinion_why",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "why-regression-2",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "One can be wrong to a remarkable number of decimal places.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "why-regression-2",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "A wrong figure copied carefully will acquire all the appearance of a right one. It has not acquired any of the merits.",
+          "selected": "converse",
+          "intent": "grounded_opinion_why",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-1",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-1",
+          "step": 2,
+          "actor": "Rosa Brandl",
+          "reply": "I am not sure what you object to.",
+          "selected": "converse",
+          "intent": "declaration_uncertainty_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-2",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-2",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "I am not sure what you object to.",
+          "selected": "converse",
+          "intent": "declaration_uncertainty_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-3",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "One can be wrong to a remarkable number of decimal places.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-3",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "I am not sure what you object to.",
+          "selected": "converse",
+          "intent": "declaration_uncertainty_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-4",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-4",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "Good day. What brings you to the tower today?",
+          "selected": "converse",
+          "intent": "question",
+          "admission": null
+        },
+        {
+          "case": "decl-control-5",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-5",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "Good day. What brings you to the tower today?",
+          "selected": "converse",
+          "intent": "question",
+          "admission": null
+        },
+        {
+          "case": "decl-control-6",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-6",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "Good day. What brings you to the tower today?",
+          "selected": "converse",
+          "intent": "question",
+          "admission": null
+        },
+        {
+          "case": "decl-control-7",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-7",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "Good day. What brings you to the tower today?",
+          "selected": "converse",
+          "intent": "question",
+          "admission": null
+        },
+        {
+          "case": "decl-control-8",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-8",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "You may obtain the result you wanted that way. You won't know which change you must make the next time.",
+          "selected": "converse",
+          "intent": "grounded_opinion_challenge",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "heldout-consent",
+          "step": 1,
+          "actor": "Rosa Brandl",
+          "reply": "Good day. What brings you to the tower today?",
+          "selected": "converse",
+          "intent": "question",
+          "admission": "defer"
+        },
+        {
+          "case": "heldout-consent",
+          "step": 2,
+          "actor": "Rosa Brandl",
+          "reply": "I am not sure what you object to.",
+          "selected": "converse",
+          "intent": "declaration_uncertainty_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "heldout-applause",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "The audience has got ahead of itself. I prefer to be allowed to find out whether the piece deserves the compliment.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "heldout-applause",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "Certainly, feel pleased. I had only meant to ask for the few minutes in which we could see whether we were pleased with the whole thing.",
+          "selected": "converse",
+          "intent": "grounded_opinion_challenge",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "heldout-diagram",
+          "step": 1,
+          "actor": "Rosa Brandl",
+          "reply": "Good day. What brings you to the tower today?",
+          "selected": "converse",
+          "intent": "question",
+          "admission": "defer"
+        },
+        {
+          "case": "heldout-diagram",
+          "step": 2,
+          "actor": "Rosa Brandl",
+          "reply": "I heard your question, but I cannot give you a reliable answer.",
+          "selected": "converse",
+          "intent": "uncertainty_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "heldout-wrong-actor",
+          "step": 1,
+          "actor": "Rosa Brandl",
+          "reply": "Good day. What brings you to the tower today?",
+          "selected": "converse",
+          "intent": "question",
+          "admission": "defer"
+        },
+        {
+          "case": "heldout-wrong-actor",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "I am not sure what you object to.",
+          "selected": "converse",
+          "intent": "declaration_uncertainty_reply",
+          "admission": "consider_reply"
+        }
+      ],
+      "passed": 14,
+      "cases": 16,
+      "misses": [
+        {
+          "case_verdict": true,
+          "arm": "direct-initial",
+          "case": "heldout-consent",
+          "expected": "grounded_opinion_challenge",
+          "actual": "declaration_uncertainty_reply",
+          "pass_": false
+        },
+        {
+          "case_verdict": true,
+          "arm": "direct-initial",
+          "case": "heldout-diagram",
+          "expected": "grounded_opinion_why",
+          "actual": "uncertainty_reply",
+          "pass_": false
+        }
+      ],
+      "invalid_ack": 32,
+      "valid_ack": 112,
+      "previews": 80
+    },
+    "same": true
+  },
+  "main-smoke": {
+    "direct-initial": {
+      "responses": [
+        {
+          "case": "decl-1",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-1",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "You may obtain the result you wanted that way. You won't know which change you must make the next time.",
+          "selected": "converse",
+          "intent": "grounded_opinion_challenge",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "why-regression-1",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "why-regression-1",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "Polishing belongs to the case. I had hoped your confidence belonged to the instrument inside it.",
+          "selected": "converse",
+          "intent": "grounded_opinion_why",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-1",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-1",
+          "step": 2,
+          "actor": "Rosa Brandl",
+          "reply": "I am not sure what you object to.",
+          "selected": "converse",
+          "intent": "declaration_uncertainty_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-8",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "decl-control-8",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "You may obtain the result you wanted that way. You won't know which change you must make the next time.",
+          "selected": "converse",
+          "intent": "grounded_opinion_challenge",
+          "admission": "consider_reply"
+        }
+      ],
+      "passed": 4,
+      "cases": 4,
+      "misses": [],
+      "invalid_ack": 8,
+      "valid_ack": 28,
+      "previews": 20
+    }
+  },
+  "heldout": {
+    "rejoinder": {
+      "responses": [
+        {
+          "case": "new-diagram",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "Very pleasant to hang in a corridor. Keep it away from the man who has to put the instrument together.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "new-diagram",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "The person trying to put the pieces together will discover exactly where the beauty ceases to be a convenience.",
+          "selected": "converse",
+          "intent": "grounded_opinion_why",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "new-consent",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "A nod obtained under pressure is evidence that a man can move his head.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "new-consent",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "I grant he went along with it. You haven't persuaded me that he would have chosen to go.",
+          "selected": "converse",
+          "intent": "grounded_opinion_challenge",
+          "admission": "consider_reply"
+        }
+      ],
+      "passed": 2,
+      "cases": 2,
+      "misses": [],
+      "invalid_ack": 4,
+      "valid_ack": 14,
+      "previews": 10
+    },
+    "direct-initial": {
+      "responses": [
+        {
+          "case": "new-diagram",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "Very pleasant to hang in a corridor. Keep it away from the man who has to put the instrument together.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "new-diagram",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "The person trying to put the pieces together will discover exactly where the beauty ceases to be a convenience.",
+          "selected": "converse",
+          "intent": "grounded_opinion_why",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "new-consent",
+          "step": 1,
+          "actor": "Henry Frankenstein",
+          "reply": "A nod obtained under pressure is evidence that a man can move his head.",
+          "selected": "converse",
+          "intent": "grounded_opinion_reply",
+          "admission": "consider_reply"
+        },
+        {
+          "case": "new-consent",
+          "step": 2,
+          "actor": "Henry Frankenstein",
+          "reply": "I grant he went along with it. You haven't persuaded me that he would have chosen to go.",
+          "selected": "converse",
+          "intent": "grounded_opinion_challenge",
+          "admission": "consider_reply"
+        }
+      ],
+      "passed": 2,
+      "cases": 2,
+      "misses": [],
+      "invalid_ack": 4,
+      "valid_ack": 14,
+      "previews": 10
+    },
+    "same": true
+  }
+}

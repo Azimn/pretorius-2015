@@ -1,0 +1,10 @@
+# 2026-12-30 fourth-cycle calibration
+
+Revisited original material, not imported dialogue:
+
+- Colby, Weber and Hilf (1971), [Artificial Paranoia](https://courses.cs.umbc.edu/671/fall13/resources/colby_71.pdf), pp. 12–14 and interview excerpts: distinguish new topic before resolving a follow-up; compound input is a recognized failure mode. The [CMU archive](https://www.cs.cmu.edu/Groups/AI/areas/classics/parry/0.html) identifies original PDP-10 MLISP implementation and sample exchange; no reuse license was established, so no source or dialogue copied. No clinical behavior imported.
+- Bruce and Sue Wilcox, [Suzette paper](https://github.com/ChatScript/ChatScript/blob/master/WIKI/PAPERS/Suzette-The-Most-Human-Computer.md) and [advanced manual](https://github.com/ChatScript/ChatScript/blob/master/WIKI/ChatScript-Advanced-User-Manual.md): rejoinders are anchored to an actual preceding rule. ChatScript repository identifies MIT license. No imported code or authored lines.
+- [ALICE 2011 authored AIML](https://github.com/drwallace/aiml-en-us-foundation-alice/blob/master/alice.aiml) explicitly carries GPL notice and shows that a single input may be interpreted differently according to preceding output. [AIML specification](https://github.com/AIML-Foundation/AIML-2.0-Spec/blob/master/aiml.md): input, preceding output and topic form a match path. No GPL source incorporated.
+- [McClelland 2014 supplementary Table 2](https://eprints.whiterose.ac.uk/id/eprint/118268/13/Tables.pdf#page=3), scene locators 6 (14:44 entrance), 7 (18:52), 8 (21:05 bottle sequence); 1935 original release reference, exact print not verified. [TCM listing](https://www.tcm.com/watchtcm/titles/69663) remains a seek lead. No audiovisual playback or voice qualification claimed.
+
+Engineering consequence: do not let an unrelated topic produce a valid-looking prior card merely because it is in the bank. Establish first reply from its own question, then permit the previously qualified narrow contextual rejoinder. Preserve authored lines and actor-specific refusal/defer policy. The next quality issue is the Rosa-first deferral, not additional identity machinery. 
