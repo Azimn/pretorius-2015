@@ -1,0 +1,870 @@
+{
+  "baseline": {
+    "responses": [
+      {
+        "case": "decl-1",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it."
+      },
+      {
+        "case": "decl-1",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "You may obtain the result you wanted that way. You won't know which change you must make the next time."
+      },
+      {
+        "case": "decl-2",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "I shan't throw it away. I shan't build a tower on it either."
+      },
+      {
+        "case": "decl-2",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "I did not call the original witness a liar. I would simply decline to let the rest of us stop looking on his account."
+      },
+      {
+        "case": "why-regression-1",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth."
+      },
+      {
+        "case": "why-regression-1",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "Polishing belongs to the case. I had hoped your confidence belonged to the instrument inside it."
+      },
+      {
+        "case": "why-regression-2",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "One can be wrong to a remarkable number of decimal places."
+      },
+      {
+        "case": "why-regression-2",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "A wrong figure copied carefully will acquire all the appearance of a right one. It has not acquired any of the merits."
+      },
+      {
+        "case": "decl-control-1",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it."
+      },
+      {
+        "case": "decl-control-1",
+        "step": 2,
+        "actor": "Rosa Brandl",
+        "selected": "converse",
+        "reply": "I am not sure what you object to."
+      },
+      {
+        "case": "decl-control-2",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it."
+      },
+      {
+        "case": "decl-control-2",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "I am not sure what you object to."
+      },
+      {
+        "case": "decl-control-3",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "One can be wrong to a remarkable number of decimal places."
+      },
+      {
+        "case": "decl-control-3",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "I am not sure what you object to."
+      },
+      {
+        "case": "decl-control-4",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it."
+      },
+      {
+        "case": "decl-control-4",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "Good day. What brings you to the tower today?"
+      },
+      {
+        "case": "decl-control-5",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it."
+      },
+      {
+        "case": "decl-control-5",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "Good day. What brings you to the tower today?"
+      },
+      {
+        "case": "decl-control-6",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it."
+      },
+      {
+        "case": "decl-control-6",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "Good day. What brings you to the tower today?"
+      },
+      {
+        "case": "decl-control-7",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it."
+      },
+      {
+        "case": "decl-control-7",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "Good day. What brings you to the tower today?"
+      },
+      {
+        "case": "decl-control-8",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it."
+      },
+      {
+        "case": "decl-control-8",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "You may obtain the result you wanted that way. You won't know which change you must make the next time."
+      }
+    ],
+    "case_verdicts": [
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-1",
+        "expected": "grounded_opinion_challenge",
+        "actual": "grounded_opinion_challenge",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-2",
+        "expected": "grounded_opinion_challenge",
+        "actual": "grounded_opinion_challenge",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "why-regression-1",
+        "expected": "grounded_opinion_why",
+        "actual": "grounded_opinion_why",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "why-regression-2",
+        "expected": "grounded_opinion_why",
+        "actual": "grounded_opinion_why",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-control-1",
+        "expected": "declaration_uncertainty_reply",
+        "actual": "declaration_uncertainty_reply",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-control-2",
+        "expected": "declaration_uncertainty_reply",
+        "actual": "declaration_uncertainty_reply",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-control-3",
+        "expected": "declaration_uncertainty_reply",
+        "actual": "declaration_uncertainty_reply",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-control-4",
+        "expected": "question",
+        "actual": "question",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-control-5",
+        "expected": "question",
+        "actual": "question",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-control-6",
+        "expected": "question",
+        "actual": "question",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-control-7",
+        "expected": "question",
+        "actual": "question",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-control-8",
+        "expected": "grounded_opinion_challenge",
+        "actual": "grounded_opinion_challenge",
+        "pass_": true
+      }
+    ],
+    "invalid_ack_refusals": 24,
+    "successful_ack_calls": 84,
+    "preview_calls": 60
+  },
+  "candidate": {
+    "responses": [
+      {
+        "case": "decl-1",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it."
+      },
+      {
+        "case": "decl-1",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "You may obtain the result you wanted that way. You won't know which change you must make the next time."
+      },
+      {
+        "case": "decl-2",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "I shan't throw it away. I shan't build a tower on it either."
+      },
+      {
+        "case": "decl-2",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "I did not call the original witness a liar. I would simply decline to let the rest of us stop looking on his account."
+      },
+      {
+        "case": "why-regression-1",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth."
+      },
+      {
+        "case": "why-regression-1",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "Polishing belongs to the case. I had hoped your confidence belonged to the instrument inside it."
+      },
+      {
+        "case": "why-regression-2",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "One can be wrong to a remarkable number of decimal places."
+      },
+      {
+        "case": "why-regression-2",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "A wrong figure copied carefully will acquire all the appearance of a right one. It has not acquired any of the merits."
+      },
+      {
+        "case": "decl-control-1",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it."
+      },
+      {
+        "case": "decl-control-1",
+        "step": 2,
+        "actor": "Rosa Brandl",
+        "selected": "converse",
+        "reply": "I am not sure what you object to."
+      },
+      {
+        "case": "decl-control-2",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it."
+      },
+      {
+        "case": "decl-control-2",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "I am not sure what you object to."
+      },
+      {
+        "case": "decl-control-3",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "One can be wrong to a remarkable number of decimal places."
+      },
+      {
+        "case": "decl-control-3",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "I am not sure what you object to."
+      },
+      {
+        "case": "decl-control-4",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it."
+      },
+      {
+        "case": "decl-control-4",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "Good day. What brings you to the tower today?"
+      },
+      {
+        "case": "decl-control-5",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it."
+      },
+      {
+        "case": "decl-control-5",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "Good day. What brings you to the tower today?"
+      },
+      {
+        "case": "decl-control-6",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it."
+      },
+      {
+        "case": "decl-control-6",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "Good day. What brings you to the tower today?"
+      },
+      {
+        "case": "decl-control-7",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it."
+      },
+      {
+        "case": "decl-control-7",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "Good day. What brings you to the tower today?"
+      },
+      {
+        "case": "decl-control-8",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it."
+      },
+      {
+        "case": "decl-control-8",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "selected": "converse",
+        "reply": "You may obtain the result you wanted that way. You won't know which change you must make the next time."
+      }
+    ],
+    "case_verdicts": [
+      {
+        "case_verdict": true,
+        "arm": "custody",
+        "case": "decl-1",
+        "expected": "grounded_opinion_challenge",
+        "actual": "grounded_opinion_challenge",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "custody",
+        "case": "decl-2",
+        "expected": "grounded_opinion_challenge",
+        "actual": "grounded_opinion_challenge",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "custody",
+        "case": "why-regression-1",
+        "expected": "grounded_opinion_why",
+        "actual": "grounded_opinion_why",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "custody",
+        "case": "why-regression-2",
+        "expected": "grounded_opinion_why",
+        "actual": "grounded_opinion_why",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "custody",
+        "case": "decl-control-1",
+        "expected": "declaration_uncertainty_reply",
+        "actual": "declaration_uncertainty_reply",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "custody",
+        "case": "decl-control-2",
+        "expected": "declaration_uncertainty_reply",
+        "actual": "declaration_uncertainty_reply",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "custody",
+        "case": "decl-control-3",
+        "expected": "declaration_uncertainty_reply",
+        "actual": "declaration_uncertainty_reply",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "custody",
+        "case": "decl-control-4",
+        "expected": "question",
+        "actual": "question",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "custody",
+        "case": "decl-control-5",
+        "expected": "question",
+        "actual": "question",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "custody",
+        "case": "decl-control-6",
+        "expected": "question",
+        "actual": "question",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "custody",
+        "case": "decl-control-7",
+        "expected": "question",
+        "actual": "question",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "custody",
+        "case": "decl-control-8",
+        "expected": "grounded_opinion_challenge",
+        "actual": "grounded_opinion_challenge",
+        "pass_": true
+      }
+    ],
+    "invalid_ack_refusals": 24,
+    "successful_ack_calls": 84,
+    "preview_calls": 60
+  },
+  "direct_cold_seam": [
+    {
+      "state": 1,
+      "case": "valid",
+      "expected": true,
+      "old": true,
+      "new": true,
+      "db_unchanged": true
+    },
+    {
+      "state": 1,
+      "case": "no-owned-memory",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 1,
+      "case": "wrong-declaration-type",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 1,
+      "case": "nonempty-question-spans",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 1,
+      "case": "quoted-projection",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 1,
+      "case": "span-offset",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 1,
+      "case": "span-length",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 1,
+      "case": "span-actor-mismatch",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 1,
+      "case": "span-source-mismatch",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 1,
+      "case": "unsegmented",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 1,
+      "case": "removed-projection",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 1,
+      "case": "event-source-mismatch",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 1,
+      "case": "external-event",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 1,
+      "case": "memory-inactive",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 1,
+      "case": "protected-tag",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 1,
+      "case": "forged-consistent-digest",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 1,
+      "case": "negated-exact-digest",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 1,
+      "case": "quoted-exact-digest",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 1,
+      "case": "compound-exact-digest",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 1,
+      "case": "corrupt-event-body",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 3,
+      "case": "valid",
+      "expected": true,
+      "old": true,
+      "new": true,
+      "db_unchanged": true
+    },
+    {
+      "state": 3,
+      "case": "no-owned-memory",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 3,
+      "case": "wrong-declaration-type",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 3,
+      "case": "nonempty-question-spans",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 3,
+      "case": "quoted-projection",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 3,
+      "case": "span-offset",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 3,
+      "case": "span-length",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 3,
+      "case": "span-actor-mismatch",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 3,
+      "case": "span-source-mismatch",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 3,
+      "case": "unsegmented",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 3,
+      "case": "removed-projection",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 3,
+      "case": "event-source-mismatch",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 3,
+      "case": "external-event",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 3,
+      "case": "memory-inactive",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 3,
+      "case": "protected-tag",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 3,
+      "case": "forged-consistent-digest",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 3,
+      "case": "negated-exact-digest",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 3,
+      "case": "quoted-exact-digest",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 3,
+      "case": "compound-exact-digest",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    },
+    {
+      "state": 3,
+      "case": "corrupt-event-body",
+      "expected": false,
+      "old": true,
+      "new": false,
+      "db_unchanged": true
+    }
+  ]
+}

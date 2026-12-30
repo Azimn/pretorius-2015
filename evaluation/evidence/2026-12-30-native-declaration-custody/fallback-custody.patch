@@ -1,0 +1,73 @@
+--- a/research/minimus/runtime/certified_reply.h
++++ b/research/minimus/runtime/certified_reply.h
+@@ -226,6 +226,50 @@
+  ok=1;
+  done:sqlite3_finalize(q);return ok;
+ }
++/* Re-derive a declaration from owned, original social bytes when the
++ * clarification is previewed or acknowledged, not merely its intent label.
++ * This is read-only; no new fact, policy, or delivery is created here. */
++static int co_reply_declaration_custody(sqlite3 *db,const char *policy){
++ sqlite3_stmt *q=NULL;const char *body,*expected;char digest[65];int ok=0;
++ if(sqlite3_prepare_v2(db,
++ "SELECT m.text,json_extract(i.value,'$.content_sha256') FROM main.meta p "
++ "JOIN main.meta i ON i.key='expression:event-intent:'||json_extract(p.value,'$.reply_candidate.event_id') "
++ "JOIN main.memories m ON m.id=json_extract(p.value,'$.reply_candidate.memory_id') "
++ "JOIN temp.rt10_memory_owned o ON o.id=m.id JOIN main.events e ON e.id=m.source_event_id "
++ "JOIN main.meta h ON h.key='expression:heard-moves:'||m.id "
++ "WHERE p.key='expression:tower-intent:'||?1 "
++ "AND json_extract(p.value,'$.reply_candidate.event_id')=e.id "
++ "AND json_extract(p.value,'$.reply_candidate.actor')=json_extract(i.value,'$.actor') "
++ "AND json_extract(p.value,'$.reply_candidate.content_sha256')=json_extract(i.value,'$.content_sha256') "
++ "AND json_extract(i.value,'$.event_id')=e.id AND json_extract(i.value,'$.memory_id')=m.id "
++ "AND json_extract(i.value,'$.source')=m.source AND json_extract(i.value,'$.tick')=m.created_tick "
++ "AND json_extract(i.value,'$.intent')='consider_reply' "
++ "AND json_extract(i.value,'$.declaration_act')='disagreement' "
++ "AND json_type(i.value,'$.question_spans')='array' AND json_array_length(i.value,'$.question_spans')=0 "
++ "AND e.tick=m.created_tick AND e.source=m.source AND e.kind=m.kind AND e.external=0 "
++ "AND m.active=1 AND m.external=0 AND m.kind='social' "
++ "AND m.evidence_class='lived_runtime_memory' AND e.evidence_class=m.evidence_class "
++ "AND json_extract(e.payload_json,'$.text')=m.text AND json_extract(e.payload_json,'$.actor')=json_extract(i.value,'$.actor') "
++ "AND m.text IN ('I hear '||json_extract(i.value,'$.actor')||' say: I disagree.',"
++ "'I hear '||json_extract(i.value,'$.actor')||' say: I am not convinced.') "
++ "AND json_extract(h.value,'$.event_id')=e.id AND json_extract(h.value,'$.memory_id')=m.id "
++ "AND json_extract(h.value,'$.actor')=json_extract(i.value,'$.actor') AND json_extract(h.value,'$.source')=m.source "
++ "AND json_extract(h.value,'$.tick')=m.created_tick AND json_extract(h.value,'$.status')='segmented' "
++ "AND json_extract(h.value,'$.authority')='lexical_only' AND json_extract(h.value,'$.content_sha256')=json_extract(i.value,'$.content_sha256') "
++ "AND json_type(h.value,'$.spans')='array' AND json_array_length(h.value,'$.spans')=1 "
++ "AND json_type(h.value,'$.spans[0].flags')='integer' AND json_extract(h.value,'$.spans[0].flags')=0 "
++ "AND json_type(h.value,'$.spans[0].offset')='integer' AND json_extract(h.value,'$.spans[0].offset')=0 "
++ "AND json_type(h.value,'$.spans[0].length')='integer' AND json_extract(h.value,'$.spans[0].length')=length(CAST(m.text AS BLOB)) "
++ "AND json_valid(m.tags_json) AND json_type(m.tags_json)='array' "
++ "AND NOT EXISTS(SELECT 1 FROM json_each(m.tags_json) WHERE type<>'text' OR lower(trim(value,char(9,10,13,32))) IN ('protected','private_only','do_not_disclose','confidential','content_withheld'))",
++ -1,&q,NULL)!=SQLITE_OK||!TEXT(1,policy)||sqlite3_step(q)!=SQLITE_ROW)goto done;
++ body=col_text(q,0);expected=col_text(q,1);
++ if(!body||!expected||strlen(body)!=(size_t)sqlite3_column_bytes(q,0)||strlen(expected)!=64||sqlite3_column_bytes(q,1)!=64)goto done;
++ hex_digest((const unsigned char*)body,strlen(body),digest);
++ if(strcmp(digest,expected))goto done;
++ ok=sqlite3_step(q)==SQLITE_DONE;
++ done:sqlite3_finalize(q);return ok;
++}
+ /* The caller owns the existing authenticated ACK transaction. An old
+  * candidate on a non-reply emission is audit context only, never consumed. */
+ static int co_reply_intention(sqlite3 *db,const char *policy,const char *key,const min_receipt *receipt,int state,const char *memory,const char *event){
+@@ -253,7 +297,7 @@
+  if(sqlite3_step(q)!=SQLITE_DONE)goto done;
+  sqlite3_finalize(q);q=NULL;
+  if(!co_reply_renderer(db,policy,&renderer)||(renderer!=0&&legacy_condition)||!(text=co_reply_text(renderer,condition)))goto done;
+- if(is_declaration){if(renderer!=2)goto done;text="I am not sure what you object to.";}
++ if(is_declaration){if(renderer!=2||!co_reply_declaration_custody(db,policy))goto done;text="I am not sure what you object to.";}
+  if(is_opinion){if(renderer!=2)goto done;text=opinion.speech;}
+  if(is_why){if(renderer!=2||!co_reply_prior_act(db,policy,prior_id,act,&opinion,prior)||!opinion.speech||strcmp(prior,prior_id)||strcmp(opinion.id,card_id))goto done;text=opinion.speech;}
+  hex_digest((const unsigned char*)text,strlen(text),hash);
+--- a/research/minimus/runtime/certified_situated.h
++++ b/research/minimus/runtime/certified_situated.h
+@@ -289,7 +289,7 @@
+  }else{
+   if(sqlite3_column_type(q,7)!=SQLITE_TEXT||sqlite3_column_type(q,8)!=SQLITE_TEXT||sqlite3_column_type(q,9)!=SQLITE_INTEGER||receipt->tick>=LLONG_MAX-1||sqlite3_column_int64(q,9)!=receipt->tick+1||(memory&&!eq(q,7,memory))||(event&&!eq(q,8,event)))goto done;
+  }
+- why=eq(q,11,"grounded_opinion_why")||eq(q,11,"grounded_opinion_challenge");
++ why=eq(q,11,"grounded_opinion_why")||eq(q,11,"grounded_opinion_challenge")||eq(q,11,"declaration_uncertainty_reply");
+  if(sqlite3_step(q)!=SQLITE_DONE)goto done;
+  sqlite3_finalize(q);q=NULL;
+  /* Preview and ACK reopen a cold connection. Rebuild the actual owned

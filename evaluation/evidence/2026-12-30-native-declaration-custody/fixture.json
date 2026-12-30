@@ -1,0 +1,110 @@
+[
+  {
+    "id": "decl-1",
+    "topic": "changing two things at once",
+    "question": "I disagree.",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_challenge",
+    "line": "You may obtain the result you wanted that way. You won't know which change you must make the next time."
+  },
+  {
+    "id": "decl-2",
+    "topic": "a result no one can repeat",
+    "question": "I am not convinced.",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_challenge",
+    "line": "I did not call the original witness a liar. I would simply decline to let the rest of us stop looking on his account."
+  },
+  {
+    "id": "why-regression-1",
+    "topic": "a polished instrument",
+    "question": "Why?",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_why",
+    "line": null
+  },
+  {
+    "id": "why-regression-2",
+    "topic": "mistaking precision for accuracy",
+    "question": "Why do you say that?",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_why",
+    "line": null
+  },
+  {
+    "id": "decl-control-1",
+    "topic": "changing two things at once",
+    "question": "I disagree.",
+    "actor": "Rosa Brandl",
+    "intervene": false,
+    "expected": "declaration_uncertainty_reply",
+    "line": null
+  },
+  {
+    "id": "decl-control-2",
+    "topic": "changing two things at once",
+    "question": "I am not convinced.",
+    "actor": "Henry Frankenstein",
+    "intervene": true,
+    "expected": "declaration_uncertainty_reply",
+    "line": null
+  },
+  {
+    "id": "decl-control-3",
+    "topic": "mistaking precision for accuracy",
+    "question": "I disagree.",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "declaration_uncertainty_reply",
+    "line": null
+  },
+  {
+    "id": "decl-control-4",
+    "topic": "changing two things at once",
+    "question": "I do not disagree.",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "no_declaration",
+    "line": null
+  },
+  {
+    "id": "decl-control-5",
+    "topic": "changing two things at once",
+    "question": "He said \"I disagree.\"",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "no_declaration",
+    "line": null
+  },
+  {
+    "id": "decl-control-6",
+    "topic": "changing two things at once",
+    "question": "I disagree. The flask is here.",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "no_declaration",
+    "line": null
+  },
+  {
+    "id": "decl-control-7",
+    "topic": "changing two things at once",
+    "question": "I disagree with Rosa.",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "no_declaration",
+    "line": null
+  },
+  {
+    "id": "decl-control-8",
+    "topic": "changing two things at once",
+    "question": "Surely not?",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_challenge",
+    "line": "You may obtain the result you wanted that way. You won't know which change you must make the next time."
+  }
+]
