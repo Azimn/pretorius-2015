@@ -1,0 +1,311 @@
+{
+  "off": {
+    "passed": 7,
+    "total": 11,
+    "actual_written_turns": 55,
+    "verdicts": [
+      {
+        "case_verdict": true,
+        "arm": "roff",
+        "case": "own-view",
+        "expected": "personal_account_ack",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": false
+      },
+      {
+        "case_verdict": true,
+        "arm": "roff",
+        "case": "own-observation",
+        "expected": "personal_account_ack",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": false
+      },
+      {
+        "case_verdict": true,
+        "arm": "roff",
+        "case": "wrong-predecessor",
+        "expected": "question",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "roff",
+        "case": "own-uncertain",
+        "expected": "personal_account_ack",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": false
+      },
+      {
+        "case_verdict": true,
+        "arm": "roff",
+        "case": "own-negative",
+        "expected": "personal_account_ack",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": false
+      },
+      {
+        "case_verdict": true,
+        "arm": "roff",
+        "case": "quote",
+        "expected": "reported_speech_ack",
+        "actual": "reported_speech_ack",
+        "line": "And what did you make of it?",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "roff",
+        "case": "question",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "line": "I heard your question, but I cannot give you a reliable answer.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "roff",
+        "case": "mixed",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "line": "I heard your question, but I cannot give you a reliable answer.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "roff",
+        "case": "other",
+        "expected": "question",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "roff",
+        "case": "intervening",
+        "expected": "question",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "roff",
+        "case": "closure",
+        "expected": "question",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": true
+      }
+    ]
+  },
+  "on": {
+    "passed": 11,
+    "total": 11,
+    "actual_written_turns": 55,
+    "verdicts": [
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "own-view",
+        "expected": "personal_account_ack",
+        "actual": "personal_account_ack",
+        "line": "At least that is your own opinion.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "own-observation",
+        "expected": "personal_account_ack",
+        "actual": "personal_account_ack",
+        "line": "That is a more useful account.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "wrong-predecessor",
+        "expected": "question",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "own-uncertain",
+        "expected": "personal_account_ack",
+        "actual": "personal_account_ack",
+        "line": "At least that is your own opinion.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "own-negative",
+        "expected": "personal_account_ack",
+        "actual": "personal_account_ack",
+        "line": "That is a more useful account.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "quote",
+        "expected": "reported_speech_ack",
+        "actual": "reported_speech_ack",
+        "line": "And what did you make of it?",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "question",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "line": "I heard your question, but I cannot give you a reliable answer.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "mixed",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "line": "I heard your question, but I cannot give you a reliable answer.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "other",
+        "expected": "question",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "intervening",
+        "expected": "question",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "closure",
+        "expected": "question",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": true
+      }
+    ]
+  },
+  "prev": {
+    "passed": 10,
+    "total": 10,
+    "actual_written_turns": 40,
+    "verdicts": [
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "three-distinct",
+        "expected": "reported_speech_ack",
+        "actual": "reported_speech_ack",
+        "line": "I should prefer your own account of the matter.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "three-identical",
+        "expected": "reported_speech_ack",
+        "actual": "reported_speech_ack",
+        "line": "I have nothing further to add.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "new-then-repeat",
+        "expected": "reported_speech_ack",
+        "actual": "reported_speech_ack",
+        "line": "Yes, you mentioned that.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "repeat-then-new",
+        "expected": "reported_speech_ack",
+        "actual": "reported_speech_ack",
+        "line": "And what did you make of it?",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "paraphrase-not-equivalence",
+        "expected": "reported_speech_ack",
+        "actual": "reported_speech_ack",
+        "line": "I should prefer your own account of the matter.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "grounded-question",
+        "expected": "grounded_opinion_reply",
+        "actual": "grounded_opinion_reply",
+        "line": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "direct-why",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "line": "I heard your question, but I cannot give you a reliable answer.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "other-actor",
+        "expected": "question",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "intervening-social",
+        "expected": "question",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "mixed",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "line": "I heard your question, but I cannot give you a reliable answer.",
+        "pass_": true
+      }
+    ]
+  }
+}
