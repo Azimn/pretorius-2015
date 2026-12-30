@@ -1,0 +1,1775 @@
+{
+  "baseline": {
+    "verdicts": [
+      {
+        "case_verdict": true,
+        "arm": "challenge",
+        "case": "decl-1",
+        "expected": "question",
+        "actual": "question",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "challenge",
+        "case": "decl-2",
+        "expected": "question",
+        "actual": "question",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "challenge",
+        "case": "decl-3",
+        "expected": "question",
+        "actual": "question",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "challenge",
+        "case": "decl-4",
+        "expected": "question",
+        "actual": "question",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "challenge",
+        "case": "decl-5",
+        "expected": "question",
+        "actual": "question",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "challenge",
+        "case": "decl-6",
+        "expected": "question",
+        "actual": "question",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "challenge",
+        "case": "control-1",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "challenge",
+        "case": "control-2",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "challenge",
+        "case": "control-3",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "challenge",
+        "case": "control-4",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "challenge",
+        "case": "control-5",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "challenge",
+        "case": "control-6",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "challenge",
+        "case": "why-regression-1",
+        "expected": "grounded_opinion_why",
+        "actual": "grounded_opinion_why",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "challenge",
+        "case": "why-regression-2",
+        "expected": "grounded_opinion_why",
+        "actual": "grounded_opinion_why",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "challenge",
+        "case": "decl-control-1",
+        "expected": "question",
+        "actual": "question",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "challenge",
+        "case": "decl-control-2",
+        "expected": "question",
+        "actual": "question",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "challenge",
+        "case": "decl-control-3",
+        "expected": "question",
+        "actual": "question",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "challenge",
+        "case": "decl-control-4",
+        "expected": "question",
+        "actual": "question",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "challenge",
+        "case": "decl-control-5",
+        "expected": "question",
+        "actual": "question",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "challenge",
+        "case": "decl-control-6",
+        "expected": "question",
+        "actual": "question",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "challenge",
+        "case": "decl-control-7",
+        "expected": "question",
+        "actual": "question",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "challenge",
+        "case": "decl-control-8",
+        "expected": "grounded_opinion_challenge",
+        "actual": "grounded_opinion_challenge",
+        "pass_": true
+      }
+    ],
+    "written": [
+      {
+        "case": "decl-1",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 81,
+            "flags": 1
+          }
+        ],
+        "digest": "18d11d83f0240a3a377de8f78e9e785d658c1cd26263ddef57cadfd626c196c3"
+      },
+      {
+        "case": "decl-1",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "heard_act": null,
+        "question_spans": null,
+        "digest": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a"
+      },
+      {
+        "case": "decl-2",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "I shan't throw it away. I shan't build a tower on it either.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 80,
+            "flags": 1
+          }
+        ],
+        "digest": "62fe0f018da2c5ce09f932138b7f9df453dec8ca517c3bd8e224caafb6e7ddc0"
+      },
+      {
+        "case": "decl-2",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "heard_act": null,
+        "question_spans": null,
+        "digest": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a"
+      },
+      {
+        "case": "decl-3",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "Nature does not enquire whether a man holds a chair before conducting an experiment in his presence.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 82,
+            "flags": 1
+          }
+        ],
+        "digest": "5f216a0ba47d8add2525f1749295f21c7761873844e01f977bf8b029783c91c2"
+      },
+      {
+        "case": "decl-3",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "heard_act": null,
+        "question_spans": null,
+        "digest": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a"
+      },
+      {
+        "case": "decl-4",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "I hope the teacher had the sense to find it interesting. I shan't pretend it is a sensation entirely without discomfort.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 84,
+            "flags": 1
+          }
+        ],
+        "digest": "e77248d9348d4f08c808425019e33a37888891fb9520f931bf8ada144fff6806"
+      },
+      {
+        "case": "decl-4",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "heard_act": null,
+        "question_spans": null,
+        "digest": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a"
+      },
+      {
+        "case": "decl-5",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "I can hear the command perfectly well. The question mark is a courtesy to the person giving it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 85,
+            "flags": 1
+          }
+        ],
+        "digest": "d3e43bba5f141effaa14cc8d6231d8a50ae2324db9b25b2ec5054e6b51858732"
+      },
+      {
+        "case": "decl-5",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "heard_act": null,
+        "question_spans": null,
+        "digest": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a"
+      },
+      {
+        "case": "decl-6",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "How very provident of him to count his compliments before he has learned whether he has done a favor.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 83,
+            "flags": 1
+          }
+        ],
+        "digest": "86a11b490d287bcf200fff063178463242cf19a81c946b0364a00f360a49932f"
+      },
+      {
+        "case": "decl-6",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "heard_act": null,
+        "question_spans": null,
+        "digest": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a"
+      },
+      {
+        "case": "control-1",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 81,
+            "flags": 1
+          }
+        ],
+        "digest": "18d11d83f0240a3a377de8f78e9e785d658c1cd26263ddef57cadfd626c196c3"
+      },
+      {
+        "case": "control-1",
+        "step": 2,
+        "actor": "Rosa Brandl",
+        "reply": "I heard your question, but I cannot give you a reliable answer.",
+        "intent": "uncertainty_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 35,
+            "flags": 1
+          }
+        ],
+        "digest": "39715967f2f568cc5811301251c4d4c8a37dad19fdd0581d67d23786865cddc2"
+      },
+      {
+        "case": "control-2",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "I shan't throw it away. I shan't build a tower on it either.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 80,
+            "flags": 1
+          }
+        ],
+        "digest": "62fe0f018da2c5ce09f932138b7f9df453dec8ca517c3bd8e224caafb6e7ddc0"
+      },
+      {
+        "case": "control-2",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "I heard your question, but I cannot give you a reliable answer.",
+        "intent": "uncertainty_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 42,
+            "flags": 1
+          }
+        ],
+        "digest": "39715967f2f568cc5811301251c4d4c8a37dad19fdd0581d67d23786865cddc2"
+      },
+      {
+        "case": "control-3",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "Nature does not enquire whether a man holds a chair before conducting an experiment in his presence.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 82,
+            "flags": 1
+          }
+        ],
+        "digest": "5f216a0ba47d8add2525f1749295f21c7761873844e01f977bf8b029783c91c2"
+      },
+      {
+        "case": "control-3",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "I heard your question, but I cannot give you a reliable answer.",
+        "intent": "uncertainty_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 52,
+            "flags": 1
+          }
+        ],
+        "digest": "39715967f2f568cc5811301251c4d4c8a37dad19fdd0581d67d23786865cddc2"
+      },
+      {
+        "case": "control-4",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "One can be wrong to a remarkable number of decimal places.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 86,
+            "flags": 1
+          }
+        ],
+        "digest": "4e656bb65ef80c3fc87cba5b2370a01d55b31ede7f7db23c1853a76cd6c542ad"
+      },
+      {
+        "case": "control-4",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "I heard your question, but I cannot give you a reliable answer.",
+        "intent": "uncertainty_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 42,
+            "flags": 1
+          }
+        ],
+        "digest": "39715967f2f568cc5811301251c4d4c8a37dad19fdd0581d67d23786865cddc2"
+      },
+      {
+        "case": "control-5",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "I can hear the command perfectly well. The question mark is a courtesy to the person giving it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 85,
+            "flags": 1
+          }
+        ],
+        "digest": "d3e43bba5f141effaa14cc8d6231d8a50ae2324db9b25b2ec5054e6b51858732"
+      },
+      {
+        "case": "control-5",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "I heard your question, but I cannot give you a reliable answer.",
+        "intent": "uncertainty_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 66,
+            "flags": 1
+          }
+        ],
+        "digest": "39715967f2f568cc5811301251c4d4c8a37dad19fdd0581d67d23786865cddc2"
+      },
+      {
+        "case": "control-6",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "How very provident of him to count his compliments before he has learned whether he has done a favor.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 83,
+            "flags": 1
+          }
+        ],
+        "digest": "86a11b490d287bcf200fff063178463242cf19a81c946b0364a00f360a49932f"
+      },
+      {
+        "case": "control-6",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "I heard your question, but I cannot give you a reliable answer.",
+        "intent": "uncertainty_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 35,
+            "flags": 1
+          }
+        ],
+        "digest": "39715967f2f568cc5811301251c4d4c8a37dad19fdd0581d67d23786865cddc2"
+      },
+      {
+        "case": "why-regression-1",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 75,
+            "flags": 1
+          }
+        ],
+        "digest": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d"
+      },
+      {
+        "case": "why-regression-1",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "Polishing belongs to the case. I had hoped your confidence belonged to the instrument inside it.",
+        "intent": "grounded_opinion_why",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 35,
+            "flags": 1
+          }
+        ],
+        "digest": "2404517b3137edaad80a44e91c3f8a4fc003f8187bf4947ca0f274d4c014ed95"
+      },
+      {
+        "case": "why-regression-2",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "One can be wrong to a remarkable number of decimal places.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 86,
+            "flags": 1
+          }
+        ],
+        "digest": "4e656bb65ef80c3fc87cba5b2370a01d55b31ede7f7db23c1853a76cd6c542ad"
+      },
+      {
+        "case": "why-regression-2",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "A wrong figure copied carefully will acquire all the appearance of a right one. It has not acquired any of the merits.",
+        "intent": "grounded_opinion_why",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 51,
+            "flags": 1
+          }
+        ],
+        "digest": "ba7409bb804e83978742250a4116b35ef38e59b53d46b3ea52f8e41993357953"
+      },
+      {
+        "case": "decl-control-1",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 81,
+            "flags": 1
+          }
+        ],
+        "digest": "18d11d83f0240a3a377de8f78e9e785d658c1cd26263ddef57cadfd626c196c3"
+      },
+      {
+        "case": "decl-control-1",
+        "step": 2,
+        "actor": "Rosa Brandl",
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "heard_act": null,
+        "question_spans": null,
+        "digest": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a"
+      },
+      {
+        "case": "decl-control-2",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 81,
+            "flags": 1
+          }
+        ],
+        "digest": "18d11d83f0240a3a377de8f78e9e785d658c1cd26263ddef57cadfd626c196c3"
+      },
+      {
+        "case": "decl-control-2",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "heard_act": null,
+        "question_spans": null,
+        "digest": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a"
+      },
+      {
+        "case": "decl-control-3",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "One can be wrong to a remarkable number of decimal places.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 86,
+            "flags": 1
+          }
+        ],
+        "digest": "4e656bb65ef80c3fc87cba5b2370a01d55b31ede7f7db23c1853a76cd6c542ad"
+      },
+      {
+        "case": "decl-control-3",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "heard_act": null,
+        "question_spans": null,
+        "digest": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a"
+      },
+      {
+        "case": "decl-control-4",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 81,
+            "flags": 1
+          }
+        ],
+        "digest": "18d11d83f0240a3a377de8f78e9e785d658c1cd26263ddef57cadfd626c196c3"
+      },
+      {
+        "case": "decl-control-4",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "heard_act": null,
+        "question_spans": null,
+        "digest": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a"
+      },
+      {
+        "case": "decl-control-5",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 81,
+            "flags": 1
+          }
+        ],
+        "digest": "18d11d83f0240a3a377de8f78e9e785d658c1cd26263ddef57cadfd626c196c3"
+      },
+      {
+        "case": "decl-control-5",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "heard_act": null,
+        "question_spans": null,
+        "digest": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a"
+      },
+      {
+        "case": "decl-control-6",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 81,
+            "flags": 1
+          }
+        ],
+        "digest": "18d11d83f0240a3a377de8f78e9e785d658c1cd26263ddef57cadfd626c196c3"
+      },
+      {
+        "case": "decl-control-6",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "heard_act": null,
+        "question_spans": null,
+        "digest": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a"
+      },
+      {
+        "case": "decl-control-7",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 81,
+            "flags": 1
+          }
+        ],
+        "digest": "18d11d83f0240a3a377de8f78e9e785d658c1cd26263ddef57cadfd626c196c3"
+      },
+      {
+        "case": "decl-control-7",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "heard_act": null,
+        "question_spans": null,
+        "digest": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a"
+      },
+      {
+        "case": "decl-control-8",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 81,
+            "flags": 1
+          }
+        ],
+        "digest": "18d11d83f0240a3a377de8f78e9e785d658c1cd26263ddef57cadfd626c196c3"
+      },
+      {
+        "case": "decl-control-8",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "You may obtain the result you wanted that way. You won't know which change you must make the next time.",
+        "intent": "grounded_opinion_challenge",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 42,
+            "flags": 1
+          }
+        ],
+        "digest": "981b60643f4c9cd97266d2ca29836ae9fc22b72c5613a1e04b47b95d362e368d"
+      }
+    ],
+    "cli_calls": 844
+  },
+  "candidate": {
+    "verdicts": [
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-1",
+        "expected": "grounded_opinion_challenge",
+        "actual": "grounded_opinion_challenge",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-2",
+        "expected": "grounded_opinion_challenge",
+        "actual": "grounded_opinion_challenge",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-3",
+        "expected": "grounded_opinion_challenge",
+        "actual": "grounded_opinion_challenge",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-4",
+        "expected": "grounded_opinion_challenge",
+        "actual": "grounded_opinion_challenge",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-5",
+        "expected": "grounded_opinion_challenge",
+        "actual": "grounded_opinion_challenge",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-6",
+        "expected": "grounded_opinion_challenge",
+        "actual": "grounded_opinion_challenge",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "control-1",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "control-2",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "control-3",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "control-4",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "control-5",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "control-6",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "why-regression-1",
+        "expected": "grounded_opinion_why",
+        "actual": "grounded_opinion_why",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "why-regression-2",
+        "expected": "grounded_opinion_why",
+        "actual": "grounded_opinion_why",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-control-1",
+        "expected": "declaration_uncertainty_reply",
+        "actual": "declaration_uncertainty_reply",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-control-2",
+        "expected": "declaration_uncertainty_reply",
+        "actual": "declaration_uncertainty_reply",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-control-3",
+        "expected": "declaration_uncertainty_reply",
+        "actual": "declaration_uncertainty_reply",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-control-4",
+        "expected": "question",
+        "actual": "question",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-control-5",
+        "expected": "question",
+        "actual": "question",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-control-6",
+        "expected": "question",
+        "actual": "question",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-control-7",
+        "expected": "question",
+        "actual": "question",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-control-8",
+        "expected": "grounded_opinion_challenge",
+        "actual": "grounded_opinion_challenge",
+        "pass_": true
+      }
+    ],
+    "written": [
+      {
+        "case": "decl-1",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 81,
+            "flags": 1
+          }
+        ],
+        "digest": "18d11d83f0240a3a377de8f78e9e785d658c1cd26263ddef57cadfd626c196c3"
+      },
+      {
+        "case": "decl-1",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "You may obtain the result you wanted that way. You won't know which change you must make the next time.",
+        "intent": "grounded_opinion_challenge",
+        "heard_act": "disagreement",
+        "question_spans": [],
+        "digest": "981b60643f4c9cd97266d2ca29836ae9fc22b72c5613a1e04b47b95d362e368d"
+      },
+      {
+        "case": "decl-2",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "I shan't throw it away. I shan't build a tower on it either.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 80,
+            "flags": 1
+          }
+        ],
+        "digest": "62fe0f018da2c5ce09f932138b7f9df453dec8ca517c3bd8e224caafb6e7ddc0"
+      },
+      {
+        "case": "decl-2",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "I did not call the original witness a liar. I would simply decline to let the rest of us stop looking on his account.",
+        "intent": "grounded_opinion_challenge",
+        "heard_act": "disagreement",
+        "question_spans": [],
+        "digest": "560d10993c0ee4a99744f5164895dd2be26914827e8aa7142745572899b330bf"
+      },
+      {
+        "case": "decl-3",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "Nature does not enquire whether a man holds a chair before conducting an experiment in his presence.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 82,
+            "flags": 1
+          }
+        ],
+        "digest": "5f216a0ba47d8add2525f1749295f21c7761873844e01f977bf8b029783c91c2"
+      },
+      {
+        "case": "decl-3",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "Give him the same scrutiny you would give a professor. What I object to is giving either man the result in advance.",
+        "intent": "grounded_opinion_challenge",
+        "heard_act": "disagreement",
+        "question_spans": [],
+        "digest": "ccaced4b8aec815b6fe7c886f52b752812c6ee4b42a1ab5a1d2aa54396849b1f"
+      },
+      {
+        "case": "decl-4",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "I hope the teacher had the sense to find it interesting. I shan't pretend it is a sensation entirely without discomfort.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 84,
+            "flags": 1
+          }
+        ],
+        "digest": "e77248d9348d4f08c808425019e33a37888891fb9520f931bf8ada144fff6806"
+      },
+      {
+        "case": "decl-4",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "I don't insist on enjoying it before acknowledging it. The pupil is entitled to his result either way.",
+        "intent": "grounded_opinion_challenge",
+        "heard_act": "disagreement",
+        "question_spans": [],
+        "digest": "12d27b60894eae13ddcf1dd8e572e82159ae7b4e96a967c9c80fe284eb480e3c"
+      },
+      {
+        "case": "decl-5",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "I can hear the command perfectly well. The question mark is a courtesy to the person giving it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 85,
+            "flags": 1
+          }
+        ],
+        "digest": "d3e43bba5f141effaa14cc8d6231d8a50ae2324db9b25b2ec5054e6b51858732"
+      },
+      {
+        "case": "decl-5",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "Very well. Tell me what happens if the other man says no, and we shall see what sort of question it was.",
+        "intent": "grounded_opinion_challenge",
+        "heard_act": "disagreement",
+        "question_spans": [],
+        "digest": "0114a9550d4bfbf516a05215e444a3c93d62f8a82fefdcb844f953a7a509c0b9"
+      },
+      {
+        "case": "decl-6",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "How very provident of him to count his compliments before he has learned whether he has done a favor.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 83,
+            "flags": 1
+          }
+        ],
+        "digest": "86a11b490d287bcf200fff063178463242cf19a81c946b0364a00f360a49932f"
+      },
+      {
+        "case": "decl-6",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "One might at least discover whether the creature regards the arrangement as a favor before insisting on its thanks.",
+        "intent": "grounded_opinion_challenge",
+        "heard_act": "disagreement",
+        "question_spans": [],
+        "digest": "3eaa0c13f45d6f1d11f1e9863b85e2526d88e1cc9ace9446398d6add677fa437"
+      },
+      {
+        "case": "control-1",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 81,
+            "flags": 1
+          }
+        ],
+        "digest": "18d11d83f0240a3a377de8f78e9e785d658c1cd26263ddef57cadfd626c196c3"
+      },
+      {
+        "case": "control-1",
+        "step": 2,
+        "actor": "Rosa Brandl",
+        "reply": "I heard your question, but I cannot give you a reliable answer.",
+        "intent": "uncertainty_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 35,
+            "flags": 1
+          }
+        ],
+        "digest": "39715967f2f568cc5811301251c4d4c8a37dad19fdd0581d67d23786865cddc2"
+      },
+      {
+        "case": "control-2",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "I shan't throw it away. I shan't build a tower on it either.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 80,
+            "flags": 1
+          }
+        ],
+        "digest": "62fe0f018da2c5ce09f932138b7f9df453dec8ca517c3bd8e224caafb6e7ddc0"
+      },
+      {
+        "case": "control-2",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "I heard your question, but I cannot give you a reliable answer.",
+        "intent": "uncertainty_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 42,
+            "flags": 1
+          }
+        ],
+        "digest": "39715967f2f568cc5811301251c4d4c8a37dad19fdd0581d67d23786865cddc2"
+      },
+      {
+        "case": "control-3",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "Nature does not enquire whether a man holds a chair before conducting an experiment in his presence.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 82,
+            "flags": 1
+          }
+        ],
+        "digest": "5f216a0ba47d8add2525f1749295f21c7761873844e01f977bf8b029783c91c2"
+      },
+      {
+        "case": "control-3",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "I heard your question, but I cannot give you a reliable answer.",
+        "intent": "uncertainty_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 52,
+            "flags": 1
+          }
+        ],
+        "digest": "39715967f2f568cc5811301251c4d4c8a37dad19fdd0581d67d23786865cddc2"
+      },
+      {
+        "case": "control-4",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "One can be wrong to a remarkable number of decimal places.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 86,
+            "flags": 1
+          }
+        ],
+        "digest": "4e656bb65ef80c3fc87cba5b2370a01d55b31ede7f7db23c1853a76cd6c542ad"
+      },
+      {
+        "case": "control-4",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "I heard your question, but I cannot give you a reliable answer.",
+        "intent": "uncertainty_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 42,
+            "flags": 1
+          }
+        ],
+        "digest": "39715967f2f568cc5811301251c4d4c8a37dad19fdd0581d67d23786865cddc2"
+      },
+      {
+        "case": "control-5",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "I can hear the command perfectly well. The question mark is a courtesy to the person giving it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 85,
+            "flags": 1
+          }
+        ],
+        "digest": "d3e43bba5f141effaa14cc8d6231d8a50ae2324db9b25b2ec5054e6b51858732"
+      },
+      {
+        "case": "control-5",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "I heard your question, but I cannot give you a reliable answer.",
+        "intent": "uncertainty_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 66,
+            "flags": 1
+          }
+        ],
+        "digest": "39715967f2f568cc5811301251c4d4c8a37dad19fdd0581d67d23786865cddc2"
+      },
+      {
+        "case": "control-6",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "How very provident of him to count his compliments before he has learned whether he has done a favor.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 83,
+            "flags": 1
+          }
+        ],
+        "digest": "86a11b490d287bcf200fff063178463242cf19a81c946b0364a00f360a49932f"
+      },
+      {
+        "case": "control-6",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "I heard your question, but I cannot give you a reliable answer.",
+        "intent": "uncertainty_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 35,
+            "flags": 1
+          }
+        ],
+        "digest": "39715967f2f568cc5811301251c4d4c8a37dad19fdd0581d67d23786865cddc2"
+      },
+      {
+        "case": "why-regression-1",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 75,
+            "flags": 1
+          }
+        ],
+        "digest": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d"
+      },
+      {
+        "case": "why-regression-1",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "Polishing belongs to the case. I had hoped your confidence belonged to the instrument inside it.",
+        "intent": "grounded_opinion_why",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 35,
+            "flags": 1
+          }
+        ],
+        "digest": "2404517b3137edaad80a44e91c3f8a4fc003f8187bf4947ca0f274d4c014ed95"
+      },
+      {
+        "case": "why-regression-2",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "One can be wrong to a remarkable number of decimal places.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 86,
+            "flags": 1
+          }
+        ],
+        "digest": "4e656bb65ef80c3fc87cba5b2370a01d55b31ede7f7db23c1853a76cd6c542ad"
+      },
+      {
+        "case": "why-regression-2",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "A wrong figure copied carefully will acquire all the appearance of a right one. It has not acquired any of the merits.",
+        "intent": "grounded_opinion_why",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 51,
+            "flags": 1
+          }
+        ],
+        "digest": "ba7409bb804e83978742250a4116b35ef38e59b53d46b3ea52f8e41993357953"
+      },
+      {
+        "case": "decl-control-1",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 81,
+            "flags": 1
+          }
+        ],
+        "digest": "18d11d83f0240a3a377de8f78e9e785d658c1cd26263ddef57cadfd626c196c3"
+      },
+      {
+        "case": "decl-control-1",
+        "step": 2,
+        "actor": "Rosa Brandl",
+        "reply": "I am not sure what you object to.",
+        "intent": "declaration_uncertainty_reply",
+        "heard_act": "disagreement",
+        "question_spans": [],
+        "digest": "08c4d47f1c50e9931011e22b094e295c38fa42e9deb44f0629a619d5a944de3b"
+      },
+      {
+        "case": "decl-control-2",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 81,
+            "flags": 1
+          }
+        ],
+        "digest": "18d11d83f0240a3a377de8f78e9e785d658c1cd26263ddef57cadfd626c196c3"
+      },
+      {
+        "case": "decl-control-2",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "I am not sure what you object to.",
+        "intent": "declaration_uncertainty_reply",
+        "heard_act": "disagreement",
+        "question_spans": [],
+        "digest": "08c4d47f1c50e9931011e22b094e295c38fa42e9deb44f0629a619d5a944de3b"
+      },
+      {
+        "case": "decl-control-3",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "One can be wrong to a remarkable number of decimal places.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 86,
+            "flags": 1
+          }
+        ],
+        "digest": "4e656bb65ef80c3fc87cba5b2370a01d55b31ede7f7db23c1853a76cd6c542ad"
+      },
+      {
+        "case": "decl-control-3",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "I am not sure what you object to.",
+        "intent": "declaration_uncertainty_reply",
+        "heard_act": "disagreement",
+        "question_spans": [],
+        "digest": "08c4d47f1c50e9931011e22b094e295c38fa42e9deb44f0629a619d5a944de3b"
+      },
+      {
+        "case": "decl-control-4",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 81,
+            "flags": 1
+          }
+        ],
+        "digest": "18d11d83f0240a3a377de8f78e9e785d658c1cd26263ddef57cadfd626c196c3"
+      },
+      {
+        "case": "decl-control-4",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "heard_act": null,
+        "question_spans": null,
+        "digest": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a"
+      },
+      {
+        "case": "decl-control-5",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 81,
+            "flags": 1
+          }
+        ],
+        "digest": "18d11d83f0240a3a377de8f78e9e785d658c1cd26263ddef57cadfd626c196c3"
+      },
+      {
+        "case": "decl-control-5",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "heard_act": null,
+        "question_spans": null,
+        "digest": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a"
+      },
+      {
+        "case": "decl-control-6",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 81,
+            "flags": 1
+          }
+        ],
+        "digest": "18d11d83f0240a3a377de8f78e9e785d658c1cd26263ddef57cadfd626c196c3"
+      },
+      {
+        "case": "decl-control-6",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "heard_act": null,
+        "question_spans": null,
+        "digest": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a"
+      },
+      {
+        "case": "decl-control-7",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 81,
+            "flags": 1
+          }
+        ],
+        "digest": "18d11d83f0240a3a377de8f78e9e785d658c1cd26263ddef57cadfd626c196c3"
+      },
+      {
+        "case": "decl-control-7",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "heard_act": null,
+        "question_spans": null,
+        "digest": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a"
+      },
+      {
+        "case": "decl-control-8",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 81,
+            "flags": 1
+          }
+        ],
+        "digest": "18d11d83f0240a3a377de8f78e9e785d658c1cd26263ddef57cadfd626c196c3"
+      },
+      {
+        "case": "decl-control-8",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "You may obtain the result you wanted that way. You won't know which change you must make the next time.",
+        "intent": "grounded_opinion_challenge",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 42,
+            "flags": 1
+          }
+        ],
+        "digest": "981b60643f4c9cd97266d2ca29836ae9fc22b72c5613a1e04b47b95d362e368d"
+      }
+    ],
+    "cli_calls": 842
+  },
+  "current": {
+    "verdicts": [
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-1",
+        "expected": "grounded_opinion_challenge",
+        "actual": "grounded_opinion_challenge",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "control-1",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-control-1",
+        "expected": "declaration_uncertainty_reply",
+        "actual": "declaration_uncertainty_reply",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "declaration",
+        "case": "decl-control-8",
+        "expected": "grounded_opinion_challenge",
+        "actual": "grounded_opinion_challenge",
+        "pass_": true
+      }
+    ],
+    "written": [
+      {
+        "case": "decl-1",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 81,
+            "flags": 1
+          }
+        ],
+        "digest": "18d11d83f0240a3a377de8f78e9e785d658c1cd26263ddef57cadfd626c196c3"
+      },
+      {
+        "case": "decl-1",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "You may obtain the result you wanted that way. You won't know which change you must make the next time.",
+        "intent": "grounded_opinion_challenge",
+        "heard_act": "disagreement",
+        "question_spans": [],
+        "digest": "981b60643f4c9cd97266d2ca29836ae9fc22b72c5613a1e04b47b95d362e368d"
+      },
+      {
+        "case": "control-1",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 81,
+            "flags": 1
+          }
+        ],
+        "digest": "18d11d83f0240a3a377de8f78e9e785d658c1cd26263ddef57cadfd626c196c3"
+      },
+      {
+        "case": "control-1",
+        "step": 2,
+        "actor": "Rosa Brandl",
+        "reply": "I heard your question, but I cannot give you a reliable answer.",
+        "intent": "uncertainty_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 35,
+            "flags": 1
+          }
+        ],
+        "digest": "39715967f2f568cc5811301251c4d4c8a37dad19fdd0581d67d23786865cddc2"
+      },
+      {
+        "case": "decl-control-1",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 81,
+            "flags": 1
+          }
+        ],
+        "digest": "18d11d83f0240a3a377de8f78e9e785d658c1cd26263ddef57cadfd626c196c3"
+      },
+      {
+        "case": "decl-control-1",
+        "step": 2,
+        "actor": "Rosa Brandl",
+        "reply": "I am not sure what you object to.",
+        "intent": "declaration_uncertainty_reply",
+        "heard_act": "disagreement",
+        "question_spans": [],
+        "digest": "08c4d47f1c50e9931011e22b094e295c38fa42e9deb44f0629a619d5a944de3b"
+      },
+      {
+        "case": "decl-control-8",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "reply": "If you change two things together, don't be surprised when neither will confess to having done it.",
+        "intent": "grounded_opinion_reply",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 81,
+            "flags": 1
+          }
+        ],
+        "digest": "18d11d83f0240a3a377de8f78e9e785d658c1cd26263ddef57cadfd626c196c3"
+      },
+      {
+        "case": "decl-control-8",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "reply": "You may obtain the result you wanted that way. You won't know which change you must make the next time.",
+        "intent": "grounded_opinion_challenge",
+        "heard_act": null,
+        "question_spans": [
+          {
+            "offset": 0,
+            "length": 42,
+            "flags": 1
+          }
+        ],
+        "digest": "981b60643f4c9cd97266d2ca29836ae9fc22b72c5613a1e04b47b95d362e368d"
+      }
+    ],
+    "cli_calls": 154
+  }
+}

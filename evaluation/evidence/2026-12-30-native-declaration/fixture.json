@@ -1,0 +1,200 @@
+[
+  {
+    "id": "decl-1",
+    "topic": "changing two things at once",
+    "question": "I disagree.",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_challenge",
+    "line": "You may obtain the result you wanted that way. You won't know which change you must make the next time."
+  },
+  {
+    "id": "decl-2",
+    "topic": "a result no one can repeat",
+    "question": "I am not convinced.",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_challenge",
+    "line": "I did not call the original witness a liar. I would simply decline to let the rest of us stop looking on his account."
+  },
+  {
+    "id": "decl-3",
+    "topic": "discoveries made by amateurs",
+    "question": "I disagree.",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_challenge",
+    "line": "Give him the same scrutiny you would give a professor. What I object to is giving either man the result in advance."
+  },
+  {
+    "id": "decl-4",
+    "topic": "a pupil overtaking his teacher",
+    "question": "I am not convinced.",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_challenge",
+    "line": "I don't insist on enjoying it before acknowledging it. The pupil is entitled to his result either way."
+  },
+  {
+    "id": "decl-5",
+    "topic": "a command phrased as a question",
+    "question": "I disagree.",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_challenge",
+    "line": "Very well. Tell me what happens if the other man says no, and we shall see what sort of question it was."
+  },
+  {
+    "id": "decl-6",
+    "topic": "a maker who demands gratitude",
+    "question": "I am not convinced.",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_challenge",
+    "line": "One might at least discover whether the creature regards the arrangement as a favor before insisting on its thanks."
+  },
+  {
+    "id": "control-1",
+    "topic": "changing two things at once",
+    "question": "Surely not?",
+    "actor": "Rosa Brandl",
+    "intervene": false,
+    "expected": "uncertainty_reply",
+    "line": null
+  },
+  {
+    "id": "control-2",
+    "topic": "a result no one can repeat",
+    "question": "Surely not?",
+    "actor": "Henry Frankenstein",
+    "intervene": true,
+    "expected": "uncertainty_reply",
+    "line": null
+  },
+  {
+    "id": "control-3",
+    "topic": "discoveries made by amateurs",
+    "question": "Surely not the flask?",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "uncertainty_reply",
+    "line": null
+  },
+  {
+    "id": "control-4",
+    "topic": "mistaking precision for accuracy",
+    "question": "Surely not?",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "uncertainty_reply",
+    "line": null
+  },
+  {
+    "id": "control-5",
+    "topic": "a command phrased as a question",
+    "question": "I quoted someone asking Surely not?",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "uncertainty_reply",
+    "line": null
+  },
+  {
+    "id": "control-6",
+    "topic": "a maker who demands gratitude",
+    "question": "Why?",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "uncertainty_reply",
+    "line": null
+  },
+  {
+    "id": "why-regression-1",
+    "topic": "a polished instrument",
+    "question": "Why?",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_why",
+    "line": null
+  },
+  {
+    "id": "why-regression-2",
+    "topic": "mistaking precision for accuracy",
+    "question": "Why do you say that?",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_why",
+    "line": null
+  },
+  {
+    "id": "decl-control-1",
+    "topic": "changing two things at once",
+    "question": "I disagree.",
+    "actor": "Rosa Brandl",
+    "intervene": false,
+    "expected": "declaration_uncertainty_reply",
+    "line": null
+  },
+  {
+    "id": "decl-control-2",
+    "topic": "changing two things at once",
+    "question": "I am not convinced.",
+    "actor": "Henry Frankenstein",
+    "intervene": true,
+    "expected": "declaration_uncertainty_reply",
+    "line": null
+  },
+  {
+    "id": "decl-control-3",
+    "topic": "mistaking precision for accuracy",
+    "question": "I disagree.",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "declaration_uncertainty_reply",
+    "line": null
+  },
+  {
+    "id": "decl-control-4",
+    "topic": "changing two things at once",
+    "question": "I do not disagree.",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "no_declaration",
+    "line": null
+  },
+  {
+    "id": "decl-control-5",
+    "topic": "changing two things at once",
+    "question": "He said \"I disagree.\"",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "no_declaration",
+    "line": null
+  },
+  {
+    "id": "decl-control-6",
+    "topic": "changing two things at once",
+    "question": "I disagree. The flask is here.",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "no_declaration",
+    "line": null
+  },
+  {
+    "id": "decl-control-7",
+    "topic": "changing two things at once",
+    "question": "I disagree with Rosa.",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "no_declaration",
+    "line": null
+  },
+  {
+    "id": "decl-control-8",
+    "topic": "changing two things at once",
+    "question": "Surely not?",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_challenge",
+    "line": "You may obtain the result you wanted that way. You won't know which change you must make the next time."
+  }
+]
