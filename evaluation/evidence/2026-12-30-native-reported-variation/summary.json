@@ -1,0 +1,4777 @@
+{
+  "off": {
+    "pass": 7,
+    "total": 10,
+    "replies": 40,
+    "consecutive_equal": 3,
+    "verdicts": [
+      {
+        "case_verdict": true,
+        "arm": "roff",
+        "case": "three-distinct",
+        "expected": "reported_speech_ack",
+        "actual": "reported_speech_ack",
+        "line": "And what did you make of it?",
+        "pass_": false
+      },
+      {
+        "case_verdict": true,
+        "arm": "roff",
+        "case": "three-identical",
+        "expected": "reported_speech_ack",
+        "actual": "reported_speech_ack",
+        "line": "Yes, you mentioned that.",
+        "pass_": false
+      },
+      {
+        "case_verdict": true,
+        "arm": "roff",
+        "case": "new-then-repeat",
+        "expected": "reported_speech_ack",
+        "actual": "reported_speech_ack",
+        "line": "Yes, you mentioned that.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "roff",
+        "case": "repeat-then-new",
+        "expected": "reported_speech_ack",
+        "actual": "reported_speech_ack",
+        "line": "And what did you make of it?",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "roff",
+        "case": "paraphrase-not-equivalence",
+        "expected": "reported_speech_ack",
+        "actual": "reported_speech_ack",
+        "line": "And what did you make of it?",
+        "pass_": false
+      },
+      {
+        "case_verdict": true,
+        "arm": "roff",
+        "case": "grounded-question",
+        "expected": "grounded_opinion_reply",
+        "actual": "grounded_opinion_reply",
+        "line": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "roff",
+        "case": "direct-why",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "line": "I heard your question, but I cannot give you a reliable answer.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "roff",
+        "case": "other-actor",
+        "expected": "question",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "roff",
+        "case": "intervening-social",
+        "expected": "question",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "roff",
+        "case": "mixed",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "line": "I heard your question, but I cannot give you a reliable answer.",
+        "pass_": true
+      }
+    ],
+    "transcripts": [
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "three-distinct",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_22728c7efc2de99ce9354d004f0c222b",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_22728c7efc2de99ce9354d004f0c222b",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_3cd2285bb3bfaa045e244c6f4b2dcd98",
+          "policy_id": "policy_3cd2285bb3bfaa045e244c6f4b2dcd98",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_221686cf5ce91881cea7c417677603c0",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_efd158bf05b47a975afb875cf9f491f6",
+          "reply_event_id": "evt_a745c9aebff24749714c782ba497e5ca"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_8730623fd5c62c0a47000ec73f4bdba0",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_22728c7efc2de99ce9354d004f0c222b",
+            "memory_id": "mem_221686cf5ce91881cea7c417677603c0",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_efd158bf05b47a975afb875cf9f491f6",
+          "self_heard_event_id": "evt_a745c9aebff24749714c782ba497e5ca",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_efd158bf05b47a975afb875cf9f491f6"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "three-distinct",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_d1ed3463811d50b54f26469745ba735b",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_6ad0acf62691549441f68dc10e6f408f",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_54de3338d636976cb0e45f3f2285d5bf",
+          "self_heard_memory_id": "mem_1c0bd8d1c1e51f617047e91fdc99d119",
+          "self_heard_event_id": "evt_1580614455daa6fa68d0579a897cf8ae",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_1c0bd8d1c1e51f617047e91fdc99d119"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "three-distinct",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_5ee8e97bca06890533fdf70f72d8f21e",
+        "selected": "converse",
+        "reply": "And what did you make of it?",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_cf29b00a4cc3bb6857c50101964f9340",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "a4855df7f5381c577667b6be3b67c5904cb276f63caa3e0f7513614b581bdfd4",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "reported_speech_memory_id": "mem_a241d133c33c81e9c2b258c776ddff34",
+          "self_heard_memory_id": "mem_c40441aa2a43a6ebf99d7e1c13d8d22f",
+          "self_heard_event_id": "evt_4813bd24af4a8acc3cd7bc989fdc32cb",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_c40441aa2a43a6ebf99d7e1c13d8d22f"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "three-distinct",
+        "step": 4,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_553e6308dc2822b1b1a839d9d14f24cf",
+        "selected": "converse",
+        "reply": "And what did you make of it?",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_855e223cd01dfa40695a416d6f98cd7e",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 11,
+          "content_sha256": "a4855df7f5381c577667b6be3b67c5904cb276f63caa3e0f7513614b581bdfd4",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e556cf6af01fb3b04a6cd01647ba3aea",
+          "prepared_tick": 14,
+          "prepared_neural_tick": 14,
+          "reported_speech_memory_id": "mem_2c2b9c6b3984b32fb5a858ba5533055b",
+          "self_heard_memory_id": "mem_511da7d629d43ada723b93dc8e663305",
+          "self_heard_event_id": "evt_be3ca821dda93e5ae1a13b861323cf49",
+          "resolved_tick": 15
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_511da7d629d43ada723b93dc8e663305"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "three-identical",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_dc1bc3f61443aba0c8ae29f6214958fa",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_dc1bc3f61443aba0c8ae29f6214958fa",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_447e86d1c55f0b0ccad8160ef5fa1799",
+          "policy_id": "policy_447e86d1c55f0b0ccad8160ef5fa1799",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_4b8ae82572f16961320bb4b9c1ab26d2",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_5ab279eb2b4a9fb9f4115983eba61e20",
+          "reply_event_id": "evt_d42f08fbab1aaf106d5c28d96db1836a"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_8ee2a82618e633ccd69041db9b288f5d",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_dc1bc3f61443aba0c8ae29f6214958fa",
+            "memory_id": "mem_4b8ae82572f16961320bb4b9c1ab26d2",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_5ab279eb2b4a9fb9f4115983eba61e20",
+          "self_heard_event_id": "evt_d42f08fbab1aaf106d5c28d96db1836a",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_5ab279eb2b4a9fb9f4115983eba61e20"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "three-identical",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_967f49745282cfd8cdc6dcdb8f6b8478",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_b754fd56e4da7c2f78ac2aa4bb6fb505",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_4584870f3dbedce05638fe8413a7dc55",
+          "self_heard_memory_id": "mem_a9045717bb5cbef5444ce8c011b9a956",
+          "self_heard_event_id": "evt_383b2b226171a2464fe0511bd04447d0",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_a9045717bb5cbef5444ce8c011b9a956"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "three-identical",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_f2e6c33e7c9925db52428eb7268ea48e",
+        "selected": "converse",
+        "reply": "Yes, you mentioned that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_e325f3736f03c30a617fcbb782deea83",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "6e2c5694e6f7a641a6c366f6874e368f64ab527f3ae1e9879c4ba0aa9ef9d9d0",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "reported_speech_memory_id": "mem_20649cdd8091737b26e1b39a82ca141b",
+          "self_heard_memory_id": "mem_20e8fb635c7abdf3f0298de4ef15bf85",
+          "self_heard_event_id": "evt_c63e8262b00747aa1975fb7300b24620",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_20e8fb635c7abdf3f0298de4ef15bf85"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "three-identical",
+        "step": 4,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_3a51e27fccb65c5aa5cd1dbfd98544e2",
+        "selected": "converse",
+        "reply": "Yes, you mentioned that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_e1a4019a1d3c8b9edf029e15b250784b",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 11,
+          "content_sha256": "6e2c5694e6f7a641a6c366f6874e368f64ab527f3ae1e9879c4ba0aa9ef9d9d0",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e556cf6af01fb3b04a6cd01647ba3aea",
+          "prepared_tick": 14,
+          "prepared_neural_tick": 14,
+          "reported_speech_memory_id": "mem_703e756cc094c966e2aa24c5b2dabeb3",
+          "self_heard_memory_id": "mem_3ae9b68f2fc4f0a1c702563ca19c0511",
+          "self_heard_event_id": "evt_7938c3a2121dacc6d9a0aa245c4344c1",
+          "resolved_tick": 15
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_3ae9b68f2fc4f0a1c702563ca19c0511"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "new-then-repeat",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_1e5337e8a02824941cbfd7263b9bd7df",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_1e5337e8a02824941cbfd7263b9bd7df",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_76f1cfd5a103411d06e36e79f8d2b04c",
+          "policy_id": "policy_76f1cfd5a103411d06e36e79f8d2b04c",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_d0da84741b2990fe037d667cf8884717",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_e23bbe35114b13d59c81d26dc0abb9dd",
+          "reply_event_id": "evt_0278115cc899a3967cf9b9da278dbf06"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_30e69dcd24bfef535fb232525c276008",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_1e5337e8a02824941cbfd7263b9bd7df",
+            "memory_id": "mem_d0da84741b2990fe037d667cf8884717",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_e23bbe35114b13d59c81d26dc0abb9dd",
+          "self_heard_event_id": "evt_0278115cc899a3967cf9b9da278dbf06",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_e23bbe35114b13d59c81d26dc0abb9dd"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "new-then-repeat",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_30f730a082e1bd75fc492f0c771fb815",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_f9fecee569ff4273e5782afcb1caa253",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_0f5f26e4812335f279493391d8ef89f0",
+          "self_heard_memory_id": "mem_7d76ce50da9c604effb30ca2417f69e6",
+          "self_heard_event_id": "evt_2d3d2c7661952379b7e26b758b49095c",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_7d76ce50da9c604effb30ca2417f69e6"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "new-then-repeat",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_5f02b2e6728ad791862591a5d7459da6",
+        "selected": "converse",
+        "reply": "And what did you make of it?",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_491ed88ba22e9bcbd497922e3c2d73cf",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "a4855df7f5381c577667b6be3b67c5904cb276f63caa3e0f7513614b581bdfd4",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "reported_speech_memory_id": "mem_bb1ae49eee9ba9cce672bf5f38ea97ec",
+          "self_heard_memory_id": "mem_3555265d8d0fcd50e81178ddb31b6ee4",
+          "self_heard_event_id": "evt_c53a6e0d430593df497530b4a7ce1b52",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_3555265d8d0fcd50e81178ddb31b6ee4"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "new-then-repeat",
+        "step": 4,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_738e08185402b44bfb196a34db8743d4",
+        "selected": "converse",
+        "reply": "Yes, you mentioned that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_c20b174caf2cf4e6133b7b2dd48f6bda",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 11,
+          "content_sha256": "6e2c5694e6f7a641a6c366f6874e368f64ab527f3ae1e9879c4ba0aa9ef9d9d0",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e556cf6af01fb3b04a6cd01647ba3aea",
+          "prepared_tick": 14,
+          "prepared_neural_tick": 14,
+          "reported_speech_memory_id": "mem_d2917ec61d9fb19a57a5b49135cbdf8c",
+          "self_heard_memory_id": "mem_6b0badf5b67531ffcdd65981be269a40",
+          "self_heard_event_id": "evt_106e4049164d4b24f5a7f6bf37d5101f",
+          "resolved_tick": 15
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_6b0badf5b67531ffcdd65981be269a40"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "repeat-then-new",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_37f011f6f453581c92e59395d4f9ea3f",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_37f011f6f453581c92e59395d4f9ea3f",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_af263a05d09d654aa6176ec239420a55",
+          "policy_id": "policy_af263a05d09d654aa6176ec239420a55",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_f18d277280d036f41d84b719f342a0d2",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_9ff07dcbdd943a21f4218224ca37a972",
+          "reply_event_id": "evt_2110465ccc207064f4025214e39022b0"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_1e989836a090d6582d24dda6886b849a",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_37f011f6f453581c92e59395d4f9ea3f",
+            "memory_id": "mem_f18d277280d036f41d84b719f342a0d2",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_9ff07dcbdd943a21f4218224ca37a972",
+          "self_heard_event_id": "evt_2110465ccc207064f4025214e39022b0",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_9ff07dcbdd943a21f4218224ca37a972"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "repeat-then-new",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_c26cdd8deed2ac7759262edabf2392ad",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_668faf0725b2e5318174aa880114ab73",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_04745ddb9cd160af5291e852ab528767",
+          "self_heard_memory_id": "mem_3bed5ccd503afc24e79d1b119cd927f2",
+          "self_heard_event_id": "evt_abe70cdd8e4c482283ccbc86c137d641",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_3bed5ccd503afc24e79d1b119cd927f2"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "repeat-then-new",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_1ffe63afc86a583d581bb7b6082324df",
+        "selected": "converse",
+        "reply": "Yes, you mentioned that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_e44ae3201ecc10617daf37bbc15f8b14",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "6e2c5694e6f7a641a6c366f6874e368f64ab527f3ae1e9879c4ba0aa9ef9d9d0",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "reported_speech_memory_id": "mem_e936555d8770f012a6c74127f414f93c",
+          "self_heard_memory_id": "mem_e424733375f2886aaad17df78e8ccdc4",
+          "self_heard_event_id": "evt_6eb97c598bd078060cb5485d3ae50f45",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_e424733375f2886aaad17df78e8ccdc4"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "repeat-then-new",
+        "step": 4,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_33b27eaa52edc6ac40d9d772dc0f84b7",
+        "selected": "converse",
+        "reply": "And what did you make of it?",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_8c4252e9aafb7b16101608800389f95b",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 11,
+          "content_sha256": "a4855df7f5381c577667b6be3b67c5904cb276f63caa3e0f7513614b581bdfd4",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e556cf6af01fb3b04a6cd01647ba3aea",
+          "prepared_tick": 14,
+          "prepared_neural_tick": 14,
+          "reported_speech_memory_id": "mem_edb47edb6b5b552d8f2d8b23a8a99876",
+          "self_heard_memory_id": "mem_21e7280dc3d4cd1a321b54b44dc7145f",
+          "self_heard_event_id": "evt_217e0d6c144b74ebde5cea48e248b8b7",
+          "resolved_tick": 15
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_21e7280dc3d4cd1a321b54b44dc7145f"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "paraphrase-not-equivalence",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_f5d8983315cb4a1d1b23155dd1f8195d",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_f5d8983315cb4a1d1b23155dd1f8195d",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_c9cebe5a7e45581733e44982ea52cb63",
+          "policy_id": "policy_c9cebe5a7e45581733e44982ea52cb63",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_c1e743f7143eb964013a3f3a5ccff538",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_e25b533513b22101fef3e17f6593f930",
+          "reply_event_id": "evt_7fe8f3c262d42c4bb90f96a234df1e1d"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_f5926610f081a2eaf77ad7bea4dd3ffc",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_f5d8983315cb4a1d1b23155dd1f8195d",
+            "memory_id": "mem_c1e743f7143eb964013a3f3a5ccff538",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_e25b533513b22101fef3e17f6593f930",
+          "self_heard_event_id": "evt_7fe8f3c262d42c4bb90f96a234df1e1d",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_e25b533513b22101fef3e17f6593f930"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "paraphrase-not-equivalence",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_61648adcc20758c849510f3c11ddfca2",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_38b96b68833b7adec5bb4946e4d2ef08",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_a0be18f17a932630e68256310abe207c",
+          "self_heard_memory_id": "mem_37faa8a89bec6fa89216beebaf94ccf9",
+          "self_heard_event_id": "evt_d3123e199c9d4ae7d8cdbfea40618504",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_37faa8a89bec6fa89216beebaf94ccf9"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "paraphrase-not-equivalence",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_456dc989406cf110890fd25fa3da9ab8",
+        "selected": "converse",
+        "reply": "And what did you make of it?",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_a39e041634cd09083f53cfaa08294c0e",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "a4855df7f5381c577667b6be3b67c5904cb276f63caa3e0f7513614b581bdfd4",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "reported_speech_memory_id": "mem_e5f318ee34f270460f4d4767214a8f80",
+          "self_heard_memory_id": "mem_ed27111f3ac69e23a75747122dc02e54",
+          "self_heard_event_id": "evt_1eefbce6b69af96e03717fd568a956a4",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_ed27111f3ac69e23a75747122dc02e54"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "paraphrase-not-equivalence",
+        "step": 4,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_2a43e467d0e60462e2677e7227862a3e",
+        "selected": "converse",
+        "reply": "And what did you make of it?",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_f82bdcb97d0b2aad9db9ef86d7516443",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 11,
+          "content_sha256": "a4855df7f5381c577667b6be3b67c5904cb276f63caa3e0f7513614b581bdfd4",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e556cf6af01fb3b04a6cd01647ba3aea",
+          "prepared_tick": 14,
+          "prepared_neural_tick": 14,
+          "reported_speech_memory_id": "mem_de53777a7fff24349002cdca6ccd2bf0",
+          "self_heard_memory_id": "mem_ff4761b21cbac69774269f35096bd637",
+          "self_heard_event_id": "evt_8e08bd8c89ecaf5fd64a7c627db56fc4",
+          "resolved_tick": 15
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_ff4761b21cbac69774269f35096bd637"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "grounded-question",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_588580bf6c5b3ec7a85855f854b9252c",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_588580bf6c5b3ec7a85855f854b9252c",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_fb0207230f935db270b18034e4add8f2",
+          "policy_id": "policy_fb0207230f935db270b18034e4add8f2",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_4aff96cf267f1dd6824430ebe78d1b1b",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_201d17d3c70a8ede42e70e8e86f4feb7",
+          "reply_event_id": "evt_309e94ed2d60e23c833c62e01e30fc6b"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_84b4f44c180a7cbf39b6378860a923f4",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_588580bf6c5b3ec7a85855f854b9252c",
+            "memory_id": "mem_4aff96cf267f1dd6824430ebe78d1b1b",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_201d17d3c70a8ede42e70e8e86f4feb7",
+          "self_heard_event_id": "evt_309e94ed2d60e23c833c62e01e30fc6b",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_201d17d3c70a8ede42e70e8e86f4feb7"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "grounded-question",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_0974e64bafcbb2d01625017b24077392",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_a497d350505b117dd35ee23b538c82d8",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_a1d67be701f3981c9740dcf0353c2d89",
+          "self_heard_memory_id": "mem_a429876f6da52838ec6ac49058d95c1d",
+          "self_heard_event_id": "evt_0f57aa83df60c8cc6324b8fba6aa037d",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_a429876f6da52838ec6ac49058d95c1d"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "grounded-question",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_2e395a51442f5ee03496d3fc9235ee52",
+        "selected": "converse",
+        "reply": "And what did you make of it?",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_97aac2ca50097a60a4c224dee50ad851",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "a4855df7f5381c577667b6be3b67c5904cb276f63caa3e0f7513614b581bdfd4",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "reported_speech_memory_id": "mem_4eb3503cea7c3d3adad7839e4058496d",
+          "self_heard_memory_id": "mem_c742dbf8ad5af8dd033dedb4ab91b265",
+          "self_heard_event_id": "evt_e54ba6ed71a8eff66e032e98be21f319",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_c742dbf8ad5af8dd033dedb4ab91b265"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "grounded-question",
+        "step": 4,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_2151af028c1969031fde8743e9eaac99",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_2151af028c1969031fde8743e9eaac99",
+          "actor": "Henry Frankenstein",
+          "tick": 13,
+          "thought_id": "thought_2e3aece9767bdad15e96f11f1a358e6f",
+          "policy_id": "policy_2e3aece9767bdad15e96f11f1a358e6f",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_665472a89f7e39fcc539080fbc543de4",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L4-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_e556cf6af01fb3b04a6cd01647ba3aea",
+          "resolved_tick": 15,
+          "reply_memory_id": "mem_0781b4062cf6e05bd686ef1a4ad0b291",
+          "reply_event_id": "evt_16a86f166479880c72b355d9be57f4d3"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_940e9bfd146fabe3fa1c6837b84f8192",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 11,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e556cf6af01fb3b04a6cd01647ba3aea",
+          "prepared_tick": 14,
+          "prepared_neural_tick": 14,
+          "reply_candidate": {
+            "event_id": "evt_2151af028c1969031fde8743e9eaac99",
+            "memory_id": "mem_665472a89f7e39fcc539080fbc543de4",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_0781b4062cf6e05bd686ef1a4ad0b291",
+          "self_heard_event_id": "evt_16a86f166479880c72b355d9be57f4d3",
+          "resolved_tick": 15
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_0781b4062cf6e05bd686ef1a4ad0b291"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "direct-why",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_75c4ab1fc7e04bf9ba62ae7b7b30eb26",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_75c4ab1fc7e04bf9ba62ae7b7b30eb26",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_8cc9e6d144880b89220fcb68af7aac16",
+          "policy_id": "policy_8cc9e6d144880b89220fcb68af7aac16",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_caf41b50a6ff6d8f78c925caffe8dcce",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_11a18e596b48e0ebe81afbd3e22572c1",
+          "reply_event_id": "evt_6b819b801d7305647576f1f753124090"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_4a783d157b8aeabc347a19c2d3c13477",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_75c4ab1fc7e04bf9ba62ae7b7b30eb26",
+            "memory_id": "mem_caf41b50a6ff6d8f78c925caffe8dcce",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_11a18e596b48e0ebe81afbd3e22572c1",
+          "self_heard_event_id": "evt_6b819b801d7305647576f1f753124090",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_11a18e596b48e0ebe81afbd3e22572c1"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "direct-why",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_b618caadf86f5171add3f3edd39ba7a0",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_1c5aa75f89ccfdda86eb17119498f939",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_a61923769237baad906ec0387f16501a",
+          "self_heard_memory_id": "mem_2b360e818ed938f6d09c7a4f5d1d6cae",
+          "self_heard_event_id": "evt_fe77b9d5e6c0ce851bdae1bbb515fdb4",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_2b360e818ed938f6d09c7a4f5d1d6cae"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "direct-why",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_145cc20858c84d17cab22db1854a05a8",
+        "selected": "converse",
+        "reply": "And what did you make of it?",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_ce5a81711e4e9f3605a291f188c1866a",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "a4855df7f5381c577667b6be3b67c5904cb276f63caa3e0f7513614b581bdfd4",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "reported_speech_memory_id": "mem_0ea176201046813cecae4e9683b48953",
+          "self_heard_memory_id": "mem_3393f414c47238afee674185c939b507",
+          "self_heard_event_id": "evt_b9ad55971f570caf743d53d08d4e7f8e",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_3393f414c47238afee674185c939b507"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "direct-why",
+        "step": 4,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_6b3800b82650836211ad977b2518000d",
+        "selected": "converse",
+        "reply": "I heard your question, but I cannot give you a reliable answer.",
+        "intent": {
+          "event_id": "evt_6b3800b82650836211ad977b2518000d",
+          "actor": "Henry Frankenstein",
+          "tick": 13,
+          "thought_id": "thought_04d4671b3a6762ac476125a931c3ce74",
+          "policy_id": "policy_04d4671b3a6762ac476125a931c3ce74",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_e17c6a13f0e27d036c07c5c6ad280888",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L4-5d8a995a6fa7cf7c577cc9d49ca9e00d",
+          "content_sha256": "15cbdfbcfe842979fb19c5d89009d4bc0dd3a7609f479356ffb39d7804f6cc68",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 35,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_e556cf6af01fb3b04a6cd01647ba3aea",
+          "resolved_tick": 15,
+          "reply_memory_id": "mem_db014a6298813c53259e4ef445538d57",
+          "reply_event_id": "evt_4889eddde22d60c149187ceba9d80aaf"
+        },
+        "audit": {
+          "intent": "uncertainty_reply",
+          "public": true,
+          "observation_memory_id": "mem_3905f28cf82429f907461c2ade0b5a18",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 11,
+          "content_sha256": "39715967f2f568cc5811301251c4d4c8a37dad19fdd0581d67d23786865cddc2",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e556cf6af01fb3b04a6cd01647ba3aea",
+          "prepared_tick": 14,
+          "prepared_neural_tick": 14,
+          "reply_candidate": {
+            "event_id": "evt_6b3800b82650836211ad977b2518000d",
+            "memory_id": "mem_e17c6a13f0e27d036c07c5c6ad280888",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "15cbdfbcfe842979fb19c5d89009d4bc0dd3a7609f479356ffb39d7804f6cc68"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "self_heard_memory_id": "mem_db014a6298813c53259e4ef445538d57",
+          "self_heard_event_id": "evt_4889eddde22d60c149187ceba9d80aaf",
+          "resolved_tick": 15
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_db014a6298813c53259e4ef445538d57"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "other-actor",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_8a406bfcd8d0a0f276c6f0aa8dd75438",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_8a406bfcd8d0a0f276c6f0aa8dd75438",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_85063ff61baca39ef2582ca7008c4434",
+          "policy_id": "policy_85063ff61baca39ef2582ca7008c4434",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_41b3489e56fa0d104592cbdfca4562df",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_f9c34a3a953d470a7cb03ddeb8be51fe",
+          "reply_event_id": "evt_96f240b9068ab837bfdae2845d9f394c"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_fb56f557de03558e125b37c12db7b9ba",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_8a406bfcd8d0a0f276c6f0aa8dd75438",
+            "memory_id": "mem_41b3489e56fa0d104592cbdfca4562df",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_f9c34a3a953d470a7cb03ddeb8be51fe",
+          "self_heard_event_id": "evt_96f240b9068ab837bfdae2845d9f394c",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_f9c34a3a953d470a7cb03ddeb8be51fe"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "other-actor",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_ba29ea2850b41f687748b5606fd5f984",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_dbbc356c2f7908a9367570a3e351b712",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_bf0a493d773794b8a0fd6b639208e7df",
+          "self_heard_memory_id": "mem_6ffac8d22b29afaaff676a75255be294",
+          "self_heard_event_id": "evt_d74230cd5f4b30c287aaedc79135c3c8",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_6ffac8d22b29afaaff676a75255be294"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "other-actor",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_86174162da84a2a5457926214bd6b0a3",
+        "selected": "converse",
+        "reply": "And what did you make of it?",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_c146870610b46457c6c549c02b85ec49",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "a4855df7f5381c577667b6be3b67c5904cb276f63caa3e0f7513614b581bdfd4",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "reported_speech_memory_id": "mem_c74a0ffaea455d637d10b4e855171f05",
+          "self_heard_memory_id": "mem_123579b3293d1d04cc36ce6cfe9eb4a6",
+          "self_heard_event_id": "evt_0328607117ffdde9dbd290840121be07",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_123579b3293d1d04cc36ce6cfe9eb4a6"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "other-actor",
+        "step": 4,
+        "actor": "Rosa Brandl",
+        "question_event": "evt_5970a3b707f2387666f3b93b06bc929c",
+        "selected": "converse",
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": null,
+        "audit": {
+          "intent": "question",
+          "public": true,
+          "observation_memory_id": "mem_46027183b4031b717142eabfffe2eb7d",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 11,
+          "content_sha256": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_a117daa3ff904557365d1e002517c0b5",
+          "prepared_tick": 14,
+          "prepared_neural_tick": 14,
+          "self_heard_memory_id": "mem_3936578370041957e7d02c5506ede2e7",
+          "self_heard_event_id": "evt_ee5ee620c209f144dc2a95bf206d8834",
+          "resolved_tick": 15
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_3936578370041957e7d02c5506ede2e7"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "intervening-social",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_07da3d3bcc522e848205a75afae0a4f1",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_07da3d3bcc522e848205a75afae0a4f1",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_706da7a06707ca2dbcd4acc8030e4074",
+          "policy_id": "policy_706da7a06707ca2dbcd4acc8030e4074",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_6b6683ed66e5a1d5c3af0140d93f9e1f",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_74aab57d0b85beee3f750e017f0a13ab",
+          "reply_event_id": "evt_27eed55c572a445baa7fce5319400db9"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_8a6b1f608a9ed50a115675d8a68e5a4d",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_07da3d3bcc522e848205a75afae0a4f1",
+            "memory_id": "mem_6b6683ed66e5a1d5c3af0140d93f9e1f",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_74aab57d0b85beee3f750e017f0a13ab",
+          "self_heard_event_id": "evt_27eed55c572a445baa7fce5319400db9",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_74aab57d0b85beee3f750e017f0a13ab"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "intervening-social",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_e6e78dae515562b1b9e1c4c73b6eeeea",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_61948345d3d95ec1662cf94450ffbf9b",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_c381a8e248db9024729f75fd53892101",
+          "self_heard_memory_id": "mem_7020f6d4eb4e44ccd05de2ec8374e5cc",
+          "self_heard_event_id": "evt_594dffc06038850069d14edbbfeacb95",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_7020f6d4eb4e44ccd05de2ec8374e5cc"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "intervening-social",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_aae3ca840e5d760176aafe4fe842ee18",
+        "selected": "converse",
+        "reply": "And what did you make of it?",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_f07fc6f2186c2e75d0c0a434c6797311",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "a4855df7f5381c577667b6be3b67c5904cb276f63caa3e0f7513614b581bdfd4",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "reported_speech_memory_id": "mem_97f5e153074b724ac0e868845702e6e3",
+          "self_heard_memory_id": "mem_6f70cce211c0b4b8ad357055c1291178",
+          "self_heard_event_id": "evt_c526633fa9ce7120afbfd52a278035d5",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_6f70cce211c0b4b8ad357055c1291178"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "intervening-social",
+        "step": 4,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_377013f429b8518a33f5cdeaf3bf0b2b",
+        "selected": "converse",
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": null,
+        "audit": {
+          "intent": "question",
+          "public": true,
+          "observation_memory_id": "mem_264935b38f739f7c4ff12fef43df00e2",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 11,
+          "content_sha256": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e556cf6af01fb3b04a6cd01647ba3aea",
+          "prepared_tick": 15,
+          "prepared_neural_tick": 15,
+          "self_heard_memory_id": "mem_8db8c6cfc5a51ab0d6dc434257f68acb",
+          "self_heard_event_id": "evt_6f2cf0f631d240396df35ab4ab0d1889",
+          "resolved_tick": 16
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_8db8c6cfc5a51ab0d6dc434257f68acb"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "mixed",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_7e6a056c741c3ebbc0552adf82c0e38c",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_7e6a056c741c3ebbc0552adf82c0e38c",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_a11d6f00db71cbdf3194cdc971a80a27",
+          "policy_id": "policy_a11d6f00db71cbdf3194cdc971a80a27",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_f64dff77dced1e904d9cd43c89aeb907",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_492ff7b7125b401c946c654c358595f8",
+          "reply_event_id": "evt_31959bee7b9a9f2291d5359970342219"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_b62f8a70b4bde3be57b14efd16851670",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_7e6a056c741c3ebbc0552adf82c0e38c",
+            "memory_id": "mem_f64dff77dced1e904d9cd43c89aeb907",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_492ff7b7125b401c946c654c358595f8",
+          "self_heard_event_id": "evt_31959bee7b9a9f2291d5359970342219",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_492ff7b7125b401c946c654c358595f8"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "mixed",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_e5267acc694afbd159143f0d180f3c0d",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_3b1c9cfc6c3631dfcf20992eec2905c1",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_c938ab925509c6f4eec92a2f050d2114",
+          "self_heard_memory_id": "mem_8b6ec069df56e1792ef3fa07f9705dec",
+          "self_heard_event_id": "evt_0744f7a6696cde5ab7f5de743cb88e16",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_8b6ec069df56e1792ef3fa07f9705dec"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "mixed",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_76c44af7ead97538ab870233560cd08a",
+        "selected": "converse",
+        "reply": "And what did you make of it?",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_08ce02c802bedc3062e7fe6736811893",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "a4855df7f5381c577667b6be3b67c5904cb276f63caa3e0f7513614b581bdfd4",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "reported_speech_memory_id": "mem_926ecf7d8db03245dba03edc57730adf",
+          "self_heard_memory_id": "mem_ca6cde34a6214dd2c9b98ff99a91c994",
+          "self_heard_event_id": "evt_ddec221554da9ff2dc9f277a55c05b3f",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_ca6cde34a6214dd2c9b98ff99a91c994"
+        }
+      },
+      {
+        "result": true,
+        "arm": "roff",
+        "case": "mixed",
+        "step": 4,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_fb5ad9bd2d18ea92a60f8ac4aa0c2bfb",
+        "selected": "converse",
+        "reply": "I heard your question, but I cannot give you a reliable answer.",
+        "intent": {
+          "event_id": "evt_fb5ad9bd2d18ea92a60f8ac4aa0c2bfb",
+          "actor": "Henry Frankenstein",
+          "tick": 13,
+          "thought_id": "thought_e54b07845e7c1a595834438e6089a454",
+          "policy_id": "policy_e54b07845e7c1a595834438e6089a454",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_703cbc981a34279630307f7c58f43c37",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L4-092007e98fdd7e1d7bcdd1d87d2fdd65",
+          "content_sha256": "4e0d843b460ad901e154e42397438a4fb90b91497d405e503f9598b9d7d1cc20",
+          "question_spans": [
+            {
+              "offset": 59,
+              "length": 4,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_e556cf6af01fb3b04a6cd01647ba3aea",
+          "resolved_tick": 15,
+          "reply_memory_id": "mem_94ae93b75929143f00bfecd393da0019",
+          "reply_event_id": "evt_3c2fd1739b4991723dcf5fbef444f31c"
+        },
+        "audit": {
+          "intent": "uncertainty_reply",
+          "public": true,
+          "observation_memory_id": "mem_09084c0dfe0f4a05ab4536592a11ae52",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 11,
+          "content_sha256": "39715967f2f568cc5811301251c4d4c8a37dad19fdd0581d67d23786865cddc2",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e556cf6af01fb3b04a6cd01647ba3aea",
+          "prepared_tick": 14,
+          "prepared_neural_tick": 14,
+          "reply_candidate": {
+            "event_id": "evt_fb5ad9bd2d18ea92a60f8ac4aa0c2bfb",
+            "memory_id": "mem_703cbc981a34279630307f7c58f43c37",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "4e0d843b460ad901e154e42397438a4fb90b91497d405e503f9598b9d7d1cc20"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "self_heard_memory_id": "mem_94ae93b75929143f00bfecd393da0019",
+          "self_heard_event_id": "evt_3c2fd1739b4991723dcf5fbef444f31c",
+          "resolved_tick": 15
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_94ae93b75929143f00bfecd393da0019"
+        }
+      }
+    ]
+  },
+  "on": {
+    "pass": 10,
+    "total": 10,
+    "replies": 40,
+    "consecutive_equal": 0,
+    "verdicts": [
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "three-distinct",
+        "expected": "reported_speech_ack",
+        "actual": "reported_speech_ack",
+        "line": "I should prefer your own account of the matter.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "three-identical",
+        "expected": "reported_speech_ack",
+        "actual": "reported_speech_ack",
+        "line": "I have nothing further to add.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "new-then-repeat",
+        "expected": "reported_speech_ack",
+        "actual": "reported_speech_ack",
+        "line": "Yes, you mentioned that.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "repeat-then-new",
+        "expected": "reported_speech_ack",
+        "actual": "reported_speech_ack",
+        "line": "And what did you make of it?",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "paraphrase-not-equivalence",
+        "expected": "reported_speech_ack",
+        "actual": "reported_speech_ack",
+        "line": "I should prefer your own account of the matter.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "grounded-question",
+        "expected": "grounded_opinion_reply",
+        "actual": "grounded_opinion_reply",
+        "line": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "direct-why",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "line": "I heard your question, but I cannot give you a reliable answer.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "other-actor",
+        "expected": "question",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "intervening-social",
+        "expected": "question",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "mixed",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "line": "I heard your question, but I cannot give you a reliable answer.",
+        "pass_": true
+      }
+    ],
+    "transcripts": [
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "three-distinct",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_78dc5aa6593c5feb2b9499f41b018142",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_78dc5aa6593c5feb2b9499f41b018142",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_41fd569d20d26b6db388f718432e28ac",
+          "policy_id": "policy_41fd569d20d26b6db388f718432e28ac",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_e9d0209ff88d20555a3f6ac4222628ce",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_ff70dae71a03329697c7015a731352cd",
+          "reply_event_id": "evt_7986262c65d77ffb97173cfe8fd4eb26"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_c5ca866a5e6c859955b77321f02c8015",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_78dc5aa6593c5feb2b9499f41b018142",
+            "memory_id": "mem_e9d0209ff88d20555a3f6ac4222628ce",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_ff70dae71a03329697c7015a731352cd",
+          "self_heard_event_id": "evt_7986262c65d77ffb97173cfe8fd4eb26",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_ff70dae71a03329697c7015a731352cd"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "three-distinct",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_5906095b306c7087c29750f58886f207",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_85b86f099eaf5081acd5dcef2e274890",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_58c58c15807ddcb1b96b619234a0ce62",
+          "self_heard_memory_id": "mem_f1de2a6c668a5db700d624a7fbae441e",
+          "self_heard_event_id": "evt_d89df78a098496b7f6e7fe89761661d2",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_f1de2a6c668a5db700d624a7fbae441e"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "three-distinct",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_c8c52ec38967cfe4fc4e86b74f164487",
+        "selected": "converse",
+        "reply": "And what did you make of it?",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_4f4e39ca7f1ed76d74d20b1cc61f9bf4",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "a4855df7f5381c577667b6be3b67c5904cb276f63caa3e0f7513614b581bdfd4",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "reported_speech_memory_id": "mem_bd28b46786317d990fac77703ddcb1ea",
+          "self_heard_memory_id": "mem_1c29c4cb1e22d2908d4451e8695136ac",
+          "self_heard_event_id": "evt_6bc30b32ccc8ed3d497d3e03cd360e05",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_1c29c4cb1e22d2908d4451e8695136ac"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "three-distinct",
+        "step": 4,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_6b6b9753fe99c89fa828f9e107ec6d3b",
+        "selected": "converse",
+        "reply": "I should prefer your own account of the matter.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_bd989855ed961507d9b3837af7ad0ef8",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 11,
+          "content_sha256": "01356fd9d1f575a0c5e5791cd507f3bdb80e66375c5e2c603111fbee5083c6bf",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e556cf6af01fb3b04a6cd01647ba3aea",
+          "prepared_tick": 14,
+          "prepared_neural_tick": 14,
+          "reported_speech_memory_id": "mem_c9ebe22348f51f79aad23b568eb5bb66",
+          "self_heard_memory_id": "mem_1096d88c8a473b6996e2dbd9d7ee526f",
+          "self_heard_event_id": "evt_db1e81af9aacefbbfb8f5562097d4c90",
+          "resolved_tick": 15
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_1096d88c8a473b6996e2dbd9d7ee526f"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "three-identical",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_e77641cf9943d74e7743568e0527c372",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_e77641cf9943d74e7743568e0527c372",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_55e67e6445df3f81ccb6c7cd90a5f6e2",
+          "policy_id": "policy_55e67e6445df3f81ccb6c7cd90a5f6e2",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_601b82b92cce32cc0e9f2d3b5849f0c3",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_cc4dfba10336b7010b0383fe6f38bc0d",
+          "reply_event_id": "evt_9ca0bb849f34b0d3f7f7cfb4e6e7bfe6"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_2bfde6a7e2a7ddd6baa1476e7fefbbd7",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_e77641cf9943d74e7743568e0527c372",
+            "memory_id": "mem_601b82b92cce32cc0e9f2d3b5849f0c3",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_cc4dfba10336b7010b0383fe6f38bc0d",
+          "self_heard_event_id": "evt_9ca0bb849f34b0d3f7f7cfb4e6e7bfe6",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_cc4dfba10336b7010b0383fe6f38bc0d"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "three-identical",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_3f873a5fee0a434c0cb9abc257adb567",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_63677826f5a4e3ed0e4d8bd45b2b1919",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_50af3888b3f270f29b3969643691e28f",
+          "self_heard_memory_id": "mem_76d825c3932f4f917f146eb67f3cd72a",
+          "self_heard_event_id": "evt_a5308d58cf705e20b04fdb68e537024a",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_76d825c3932f4f917f146eb67f3cd72a"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "three-identical",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_962471aacd4acc81d8a6e697682c3970",
+        "selected": "converse",
+        "reply": "Yes, you mentioned that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_b66430adbf90e06bc03eda497a7d8729",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "6e2c5694e6f7a641a6c366f6874e368f64ab527f3ae1e9879c4ba0aa9ef9d9d0",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "reported_speech_memory_id": "mem_53348270fef33172532a18e089870a0a",
+          "self_heard_memory_id": "mem_7e5fd21b48feff7e53b9dc48d04f971f",
+          "self_heard_event_id": "evt_ffa8dbc70b70c111aab55c9ef2b12976",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_7e5fd21b48feff7e53b9dc48d04f971f"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "three-identical",
+        "step": 4,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_0424ee726b06920d1203066f4b1ba672",
+        "selected": "converse",
+        "reply": "I have nothing further to add.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_8dba1343a1ac5470506e24986a113e17",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 11,
+          "content_sha256": "68298855b3da0b2baa14d8af986d457b757a0eb536fec16a9af75396e3ebae8b",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e556cf6af01fb3b04a6cd01647ba3aea",
+          "prepared_tick": 14,
+          "prepared_neural_tick": 14,
+          "reported_speech_memory_id": "mem_2159dda2b1ef6df270e025a1e121cbcc",
+          "self_heard_memory_id": "mem_4972f680a4014fbd868558e3ef0f7431",
+          "self_heard_event_id": "evt_7ee7e7aa73eba5c965abc4050f72b323",
+          "resolved_tick": 15
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_4972f680a4014fbd868558e3ef0f7431"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "new-then-repeat",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_422858de7a44e5ecae792d0491cb52cf",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_422858de7a44e5ecae792d0491cb52cf",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_9c075e40a2e9d530f8dcf95046e54c30",
+          "policy_id": "policy_9c075e40a2e9d530f8dcf95046e54c30",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_82d158346fe0ce8c035ddb3e7f626ab9",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_e29686fd15f41ee4728fff64e160b220",
+          "reply_event_id": "evt_b9cfe3f16ecd178df8d2a1b7975d3786"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_fede406de88ef3f444aa2d971409a747",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_422858de7a44e5ecae792d0491cb52cf",
+            "memory_id": "mem_82d158346fe0ce8c035ddb3e7f626ab9",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_e29686fd15f41ee4728fff64e160b220",
+          "self_heard_event_id": "evt_b9cfe3f16ecd178df8d2a1b7975d3786",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_e29686fd15f41ee4728fff64e160b220"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "new-then-repeat",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_d538a636bf1ad691b43619ec419d270c",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_806c719ee994a3ce81ff2c83b7e7a43d",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_6b2f203d4052853e059a14634c4b89a6",
+          "self_heard_memory_id": "mem_1e4ccfa74fe1b52965390337de3ad45a",
+          "self_heard_event_id": "evt_e4d4defcd82de5098ff7066221869fc0",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_1e4ccfa74fe1b52965390337de3ad45a"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "new-then-repeat",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_f48aecfc7071ff19f9c682f3d17bae7b",
+        "selected": "converse",
+        "reply": "And what did you make of it?",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_64472b7f1e4816156106e5a86eba3541",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "a4855df7f5381c577667b6be3b67c5904cb276f63caa3e0f7513614b581bdfd4",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "reported_speech_memory_id": "mem_17113db71a71fb76cc3b9c39bf69671d",
+          "self_heard_memory_id": "mem_044ce3f35d93f93f6e6d53ffac41c21a",
+          "self_heard_event_id": "evt_c909771302c94a2ccfcbd7c692696802",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_044ce3f35d93f93f6e6d53ffac41c21a"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "new-then-repeat",
+        "step": 4,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_9382922deb996b81e164a50207264348",
+        "selected": "converse",
+        "reply": "Yes, you mentioned that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_712072bb17471eb9cc1933c739399760",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 11,
+          "content_sha256": "6e2c5694e6f7a641a6c366f6874e368f64ab527f3ae1e9879c4ba0aa9ef9d9d0",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e556cf6af01fb3b04a6cd01647ba3aea",
+          "prepared_tick": 14,
+          "prepared_neural_tick": 14,
+          "reported_speech_memory_id": "mem_9d7bc4199bef89985bcc83cb2798a16e",
+          "self_heard_memory_id": "mem_71bb98ba8dff735fd1831661e352b1c8",
+          "self_heard_event_id": "evt_d5a6a61da9590ddf3c9e0ca74beddecd",
+          "resolved_tick": 15
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_71bb98ba8dff735fd1831661e352b1c8"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "repeat-then-new",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_21a94508f8089ad8e8bd8c5d9cf945a4",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_21a94508f8089ad8e8bd8c5d9cf945a4",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_8a79bc7a8243d1b302ee5f1db11e68da",
+          "policy_id": "policy_8a79bc7a8243d1b302ee5f1db11e68da",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_cfa9c0563a345a0ffff165493d40e7a6",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_ee91f707056f82cb29187cd285b03e5e",
+          "reply_event_id": "evt_b96ea7bcb8f8da3e55df233ec8f91ae1"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_62a4925b74fa2a01e2088c2ea3eb9d53",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_21a94508f8089ad8e8bd8c5d9cf945a4",
+            "memory_id": "mem_cfa9c0563a345a0ffff165493d40e7a6",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_ee91f707056f82cb29187cd285b03e5e",
+          "self_heard_event_id": "evt_b96ea7bcb8f8da3e55df233ec8f91ae1",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_ee91f707056f82cb29187cd285b03e5e"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "repeat-then-new",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_14874e0b75e2fc0ed423d6d5aace88a5",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_1dd84c8f40a7a0acba9dcb0d57363161",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_508c5cec720365590c6e7a6a08748f36",
+          "self_heard_memory_id": "mem_070039decac15e2d4deb2ecaf8748cfc",
+          "self_heard_event_id": "evt_0a9349c1e4dedbd7a9b45f2de96d0aa6",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_070039decac15e2d4deb2ecaf8748cfc"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "repeat-then-new",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_2cc948a9485ec7993e1063d2b766f7eb",
+        "selected": "converse",
+        "reply": "Yes, you mentioned that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_20bc5bae94b5e43ceb95b938ee621a43",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "6e2c5694e6f7a641a6c366f6874e368f64ab527f3ae1e9879c4ba0aa9ef9d9d0",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "reported_speech_memory_id": "mem_c1d7d1e311f57f0e93e9af6cc2e82251",
+          "self_heard_memory_id": "mem_1f0acda50f0a10ab58bbe4f9765245fb",
+          "self_heard_event_id": "evt_194ed5b738bd13bef3998c9efdcba57d",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_1f0acda50f0a10ab58bbe4f9765245fb"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "repeat-then-new",
+        "step": 4,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_85ef445bff848e0f8ce84a15dbcb203b",
+        "selected": "converse",
+        "reply": "And what did you make of it?",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_1c3a5fabb6e5ea917ae7b952a038dbf4",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 11,
+          "content_sha256": "a4855df7f5381c577667b6be3b67c5904cb276f63caa3e0f7513614b581bdfd4",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e556cf6af01fb3b04a6cd01647ba3aea",
+          "prepared_tick": 14,
+          "prepared_neural_tick": 14,
+          "reported_speech_memory_id": "mem_64bb46c186122512abedfb792b1a6fdc",
+          "self_heard_memory_id": "mem_6e54b307684fe63fcbcaebe354614ab1",
+          "self_heard_event_id": "evt_04972d53db246bd1889db8d7be49fb1f",
+          "resolved_tick": 15
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_6e54b307684fe63fcbcaebe354614ab1"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "paraphrase-not-equivalence",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_1e04af3f5d3dbedcf15cbb2817450863",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_1e04af3f5d3dbedcf15cbb2817450863",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_4f59c0ad350b9dfd5d02bf8bf55389e6",
+          "policy_id": "policy_4f59c0ad350b9dfd5d02bf8bf55389e6",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_e7b757c27c8bad1aba1f0436d3896cd3",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_46647f7a2083c7277f4d888ddab2316a",
+          "reply_event_id": "evt_2505aeedfa8b9f7a49c1d622065ac3ee"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_de83b54227a2c9a1a39995b7f4f19de2",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_1e04af3f5d3dbedcf15cbb2817450863",
+            "memory_id": "mem_e7b757c27c8bad1aba1f0436d3896cd3",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_46647f7a2083c7277f4d888ddab2316a",
+          "self_heard_event_id": "evt_2505aeedfa8b9f7a49c1d622065ac3ee",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_46647f7a2083c7277f4d888ddab2316a"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "paraphrase-not-equivalence",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_88776be614b40c65a6870922fe4d83d9",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_50046da7e62c19cf9b733fb30c1692c2",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_57582a9c4ae36d3e3daee1f56b02b7d0",
+          "self_heard_memory_id": "mem_cdbf4121b9485ecf7171c50ee1c7566f",
+          "self_heard_event_id": "evt_fe3e01f1c9259b22bd00107b981764c2",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_cdbf4121b9485ecf7171c50ee1c7566f"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "paraphrase-not-equivalence",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_45f608badce5c0b5f164239089339b80",
+        "selected": "converse",
+        "reply": "And what did you make of it?",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_dcb862faf838a3c69ff5ffa934c13de1",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "a4855df7f5381c577667b6be3b67c5904cb276f63caa3e0f7513614b581bdfd4",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "reported_speech_memory_id": "mem_8175976538fc4013f30e07188ef7c310",
+          "self_heard_memory_id": "mem_ee50c31475161127ea1e21b03501d8c7",
+          "self_heard_event_id": "evt_cd80eac145408691eebeae705413c661",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_ee50c31475161127ea1e21b03501d8c7"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "paraphrase-not-equivalence",
+        "step": 4,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_dec79d5db4fef50b0eac7b4457f0f5df",
+        "selected": "converse",
+        "reply": "I should prefer your own account of the matter.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_bcba222fd04d95e13c7a44bafa283658",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 11,
+          "content_sha256": "01356fd9d1f575a0c5e5791cd507f3bdb80e66375c5e2c603111fbee5083c6bf",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e556cf6af01fb3b04a6cd01647ba3aea",
+          "prepared_tick": 14,
+          "prepared_neural_tick": 14,
+          "reported_speech_memory_id": "mem_ba88cf7fcaaaacc5b08e37d36af443df",
+          "self_heard_memory_id": "mem_60add103eac67e887456ac72245e6525",
+          "self_heard_event_id": "evt_e111a4884aeff7d0099479395c3a32be",
+          "resolved_tick": 15
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_60add103eac67e887456ac72245e6525"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "grounded-question",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_ddb9d5eb2900ad065fd42bd987299658",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_ddb9d5eb2900ad065fd42bd987299658",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_b13e106ade4377304b92c018a8254295",
+          "policy_id": "policy_b13e106ade4377304b92c018a8254295",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_2ddf3dc4e591a8f880d791d3236aa11f",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_bd2265066b293d76aeccfb11931440a8",
+          "reply_event_id": "evt_623cddc141db2399c441d92c773cf513"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_dcc98fc9ba4056e0f9cecfd15cd2abe3",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_ddb9d5eb2900ad065fd42bd987299658",
+            "memory_id": "mem_2ddf3dc4e591a8f880d791d3236aa11f",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_bd2265066b293d76aeccfb11931440a8",
+          "self_heard_event_id": "evt_623cddc141db2399c441d92c773cf513",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_bd2265066b293d76aeccfb11931440a8"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "grounded-question",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_4adf2855250531b2d8d7740abfefd303",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_1a97baeb20d70b953d1ba02b1560fc5a",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_230580398f51ce76a3b5436462513cc2",
+          "self_heard_memory_id": "mem_c37fc07c8ecef18a3c2959011e581129",
+          "self_heard_event_id": "evt_324f402c015705e15848c4ad77978285",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_c37fc07c8ecef18a3c2959011e581129"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "grounded-question",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_682b02bf1c8b4b080d6f4f5a0970a071",
+        "selected": "converse",
+        "reply": "And what did you make of it?",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_eff2fa8a2311c67749dc3a2bc71de0a1",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "a4855df7f5381c577667b6be3b67c5904cb276f63caa3e0f7513614b581bdfd4",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "reported_speech_memory_id": "mem_ce5ebea09698ea9bb2aca0d016d065f1",
+          "self_heard_memory_id": "mem_878e3a87ae0d2ddde2134335cb58e59e",
+          "self_heard_event_id": "evt_0ba21a4715d17fb84d5c67f6fc6510ee",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_878e3a87ae0d2ddde2134335cb58e59e"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "grounded-question",
+        "step": 4,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_fe7df08061314f030763bee66071d709",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_fe7df08061314f030763bee66071d709",
+          "actor": "Henry Frankenstein",
+          "tick": 13,
+          "thought_id": "thought_acc96340d531cb4ccd3125c106b2e69e",
+          "policy_id": "policy_acc96340d531cb4ccd3125c106b2e69e",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_88c02363b8bef9df85e4e351d3ddf0d0",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L4-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_e556cf6af01fb3b04a6cd01647ba3aea",
+          "resolved_tick": 15,
+          "reply_memory_id": "mem_522c16b83b0e680343ca82a9e8acb0dc",
+          "reply_event_id": "evt_bf06f0e92c0d94b7ae274af5d30b177f"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_a0e3a69b3165cf26da55f5c9bc13fb73",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 11,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e556cf6af01fb3b04a6cd01647ba3aea",
+          "prepared_tick": 14,
+          "prepared_neural_tick": 14,
+          "reply_candidate": {
+            "event_id": "evt_fe7df08061314f030763bee66071d709",
+            "memory_id": "mem_88c02363b8bef9df85e4e351d3ddf0d0",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_522c16b83b0e680343ca82a9e8acb0dc",
+          "self_heard_event_id": "evt_bf06f0e92c0d94b7ae274af5d30b177f",
+          "resolved_tick": 15
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_522c16b83b0e680343ca82a9e8acb0dc"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "direct-why",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_1ead5764e03bbb1b5bff509e22846d27",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_1ead5764e03bbb1b5bff509e22846d27",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_c1d9d42dec25f44ed43dea0b8956aa9d",
+          "policy_id": "policy_c1d9d42dec25f44ed43dea0b8956aa9d",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_0e9825fb2dd56b80d3c6cdc50fa185c5",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_0190f66ccc2516a8b7460c7fe14a54c7",
+          "reply_event_id": "evt_9517b5f12847c6b9dc59341f7171bf55"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_07c8746d9717b0fd34d86a1644c2c585",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_1ead5764e03bbb1b5bff509e22846d27",
+            "memory_id": "mem_0e9825fb2dd56b80d3c6cdc50fa185c5",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_0190f66ccc2516a8b7460c7fe14a54c7",
+          "self_heard_event_id": "evt_9517b5f12847c6b9dc59341f7171bf55",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_0190f66ccc2516a8b7460c7fe14a54c7"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "direct-why",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_c5540bf0a9c39539b3095120684c068a",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_6bea37d9e23e0ba80d197273714f207c",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_aec0e93d44f5c776170b9dac27f86079",
+          "self_heard_memory_id": "mem_c9b734b65ed792482b808339156a1574",
+          "self_heard_event_id": "evt_ef6bc5fb0cca67d12881201b628a8e3b",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_c9b734b65ed792482b808339156a1574"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "direct-why",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_99f575b2609d39fb04fb9ba04d8e9dd0",
+        "selected": "converse",
+        "reply": "And what did you make of it?",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_f12df7d0e20a789d393b0950ffb80798",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "a4855df7f5381c577667b6be3b67c5904cb276f63caa3e0f7513614b581bdfd4",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "reported_speech_memory_id": "mem_df4e344fa3feff216a08c203799ed840",
+          "self_heard_memory_id": "mem_d27e8089660c400e0a36204fa94f057f",
+          "self_heard_event_id": "evt_200e17fe140a3cf17137f0d014d6a605",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_d27e8089660c400e0a36204fa94f057f"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "direct-why",
+        "step": 4,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_7854b349497634de449a8ead18305acf",
+        "selected": "converse",
+        "reply": "I heard your question, but I cannot give you a reliable answer.",
+        "intent": {
+          "event_id": "evt_7854b349497634de449a8ead18305acf",
+          "actor": "Henry Frankenstein",
+          "tick": 13,
+          "thought_id": "thought_b1809d0da63c3d27f660bce53f29b52c",
+          "policy_id": "policy_b1809d0da63c3d27f660bce53f29b52c",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_4b5e7183e4432261b31bea23380e1636",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L4-5d8a995a6fa7cf7c577cc9d49ca9e00d",
+          "content_sha256": "15cbdfbcfe842979fb19c5d89009d4bc0dd3a7609f479356ffb39d7804f6cc68",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 35,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_e556cf6af01fb3b04a6cd01647ba3aea",
+          "resolved_tick": 15,
+          "reply_memory_id": "mem_14753a2a5bcc6cd3ab83b8ed8373aa36",
+          "reply_event_id": "evt_458b7fbb96dd70fed4ec6734787bb3c2"
+        },
+        "audit": {
+          "intent": "uncertainty_reply",
+          "public": true,
+          "observation_memory_id": "mem_e98f723d183753252e6f2e8ea194f7c8",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 11,
+          "content_sha256": "39715967f2f568cc5811301251c4d4c8a37dad19fdd0581d67d23786865cddc2",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e556cf6af01fb3b04a6cd01647ba3aea",
+          "prepared_tick": 14,
+          "prepared_neural_tick": 14,
+          "reply_candidate": {
+            "event_id": "evt_7854b349497634de449a8ead18305acf",
+            "memory_id": "mem_4b5e7183e4432261b31bea23380e1636",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "15cbdfbcfe842979fb19c5d89009d4bc0dd3a7609f479356ffb39d7804f6cc68"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "self_heard_memory_id": "mem_14753a2a5bcc6cd3ab83b8ed8373aa36",
+          "self_heard_event_id": "evt_458b7fbb96dd70fed4ec6734787bb3c2",
+          "resolved_tick": 15
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_14753a2a5bcc6cd3ab83b8ed8373aa36"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "other-actor",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_fb8d8755454fbd764ccdf7aa6d32fb3e",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_fb8d8755454fbd764ccdf7aa6d32fb3e",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_bc8ef78c2f38d3ebbeffb899bbccffc2",
+          "policy_id": "policy_bc8ef78c2f38d3ebbeffb899bbccffc2",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_98e91c2bf139b2800780fc5161691fd7",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_e0d04c403ca47e88f845d51440e4496f",
+          "reply_event_id": "evt_160e877a3ee4f169e57d5230610e1dfb"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_3a0ec67207b73d10aaca8b9ca9a6bd9a",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_fb8d8755454fbd764ccdf7aa6d32fb3e",
+            "memory_id": "mem_98e91c2bf139b2800780fc5161691fd7",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_e0d04c403ca47e88f845d51440e4496f",
+          "self_heard_event_id": "evt_160e877a3ee4f169e57d5230610e1dfb",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_e0d04c403ca47e88f845d51440e4496f"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "other-actor",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_25a3997d95761d7c3bf22bd28da20486",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_77c34e28da85f386e0ee1fcb47c0a176",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_597beecc0e722c66ec75ece5a00154f1",
+          "self_heard_memory_id": "mem_2dfdd2bce0ce0f1e162a98d88431bf9a",
+          "self_heard_event_id": "evt_7d9bea7aaadeb8d2377eb66b50136836",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_2dfdd2bce0ce0f1e162a98d88431bf9a"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "other-actor",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_acd264f1837f39baf486bdd70b3f4f4d",
+        "selected": "converse",
+        "reply": "And what did you make of it?",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_fe0451eeeaee072ced44c6b124ba3be3",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "a4855df7f5381c577667b6be3b67c5904cb276f63caa3e0f7513614b581bdfd4",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "reported_speech_memory_id": "mem_6f6d1df0bc7eaa1083610fdde79cd0aa",
+          "self_heard_memory_id": "mem_30dc47a7112b712e289f3b5bcd7c0760",
+          "self_heard_event_id": "evt_ac259116863142a1d20f6747bac033bd",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_30dc47a7112b712e289f3b5bcd7c0760"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "other-actor",
+        "step": 4,
+        "actor": "Rosa Brandl",
+        "question_event": "evt_e1654e0fb37cdefe41d373311ac30b25",
+        "selected": "converse",
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": null,
+        "audit": {
+          "intent": "question",
+          "public": true,
+          "observation_memory_id": "mem_25031b5060d0f45b515b05284304e225",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 11,
+          "content_sha256": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_a117daa3ff904557365d1e002517c0b5",
+          "prepared_tick": 14,
+          "prepared_neural_tick": 14,
+          "self_heard_memory_id": "mem_f2ca03a5bc1dd497e48a0c786de6236b",
+          "self_heard_event_id": "evt_cab83dd2245927717c58f2145ff27f76",
+          "resolved_tick": 15
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_f2ca03a5bc1dd497e48a0c786de6236b"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "intervening-social",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_7a2c403d9a221394d01c6fe2012b30a2",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_7a2c403d9a221394d01c6fe2012b30a2",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_1724072a8bf3fa0b47323e8200f87e9e",
+          "policy_id": "policy_1724072a8bf3fa0b47323e8200f87e9e",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_ea807f4641adb76a40c3270ab695a3ab",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_4d3b0f5927f602132a4b01961703189c",
+          "reply_event_id": "evt_136a470802484bc058523781e4794aa0"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_f5fc74dbb8d1bcb1d621f749077322fc",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_7a2c403d9a221394d01c6fe2012b30a2",
+            "memory_id": "mem_ea807f4641adb76a40c3270ab695a3ab",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_4d3b0f5927f602132a4b01961703189c",
+          "self_heard_event_id": "evt_136a470802484bc058523781e4794aa0",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_4d3b0f5927f602132a4b01961703189c"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "intervening-social",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_5a987807cbb2b5d076f337453d4f150b",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_4bb258a2f8db29f831e20c0943651bc3",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_dcca57156604374ad7fa58a13e44356d",
+          "self_heard_memory_id": "mem_b47fb017478647b571425cf706b5dc70",
+          "self_heard_event_id": "evt_73670bcdbb3293b0d1a4b1cf78fddfda",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_b47fb017478647b571425cf706b5dc70"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "intervening-social",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_655952d61d5d9dca92495f023e66fdb7",
+        "selected": "converse",
+        "reply": "And what did you make of it?",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_f2ea0ab1849736b5b0b696cd049d3796",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "a4855df7f5381c577667b6be3b67c5904cb276f63caa3e0f7513614b581bdfd4",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "reported_speech_memory_id": "mem_975690a0664774052ffa834f0e013186",
+          "self_heard_memory_id": "mem_d30e8442a01314eb85614e9d737011f8",
+          "self_heard_event_id": "evt_8471363fd2c6bc66f8de56dd51bfb5c8",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_d30e8442a01314eb85614e9d737011f8"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "intervening-social",
+        "step": 4,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_4ecf89727eed1e26596d9086deacebb8",
+        "selected": "converse",
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": null,
+        "audit": {
+          "intent": "question",
+          "public": true,
+          "observation_memory_id": "mem_be05b5c2340efaf84f3662e7888a7a20",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 11,
+          "content_sha256": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e556cf6af01fb3b04a6cd01647ba3aea",
+          "prepared_tick": 15,
+          "prepared_neural_tick": 15,
+          "self_heard_memory_id": "mem_f41527a48c2f3312150dc7e95cd54e8f",
+          "self_heard_event_id": "evt_13b7956eab17b9846784359a62ab263a",
+          "resolved_tick": 16
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_f41527a48c2f3312150dc7e95cd54e8f"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "mixed",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_34565d99c5d567146c23fc45e8bde733",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_34565d99c5d567146c23fc45e8bde733",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_a800db314a67c63aada35a6ff89e4036",
+          "policy_id": "policy_a800db314a67c63aada35a6ff89e4036",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_f16fd606d6d687d40f0750cb0998327d",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_e474007dab3f9e299997fe80ced39a1e",
+          "reply_event_id": "evt_69564fea30bd98aad813ef4d300100be"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_4a132c7a3e7f5dae7c8160cb92dbc87d",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_34565d99c5d567146c23fc45e8bde733",
+            "memory_id": "mem_f16fd606d6d687d40f0750cb0998327d",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_e474007dab3f9e299997fe80ced39a1e",
+          "self_heard_event_id": "evt_69564fea30bd98aad813ef4d300100be",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_e474007dab3f9e299997fe80ced39a1e"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "mixed",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_cd8cbd6c4060988c8f1c6c5affe015e9",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_8dc44b63c5157b4452d64b45f010225b",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_ac0ef5f2a45213516a0732dc65f6770e",
+          "self_heard_memory_id": "mem_643efd28419afab12d823f19b031ef74",
+          "self_heard_event_id": "evt_1119e7e70e3cd027d02838d7a7b1d94e",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_643efd28419afab12d823f19b031ef74"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "mixed",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_629464fd35ddd6d6ea629f459f71ae53",
+        "selected": "converse",
+        "reply": "And what did you make of it?",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_3c40ba05c513530e4c3d39f96bc14bc0",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "a4855df7f5381c577667b6be3b67c5904cb276f63caa3e0f7513614b581bdfd4",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "reported_speech_memory_id": "mem_17e28ee614d8c2b8d1c6644ab25d883b",
+          "self_heard_memory_id": "mem_a0c548b5d5e3512dd2649b83d205b124",
+          "self_heard_event_id": "evt_521c8ea4ea3790cadb2c6071572921ae",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_a0c548b5d5e3512dd2649b83d205b124"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "mixed",
+        "step": 4,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_5b992ea5328553628eaf6c01cf3a52eb",
+        "selected": "converse",
+        "reply": "I heard your question, but I cannot give you a reliable answer.",
+        "intent": {
+          "event_id": "evt_5b992ea5328553628eaf6c01cf3a52eb",
+          "actor": "Henry Frankenstein",
+          "tick": 13,
+          "thought_id": "thought_9d8ba8a8ff002babcfdf824e39935e5c",
+          "policy_id": "policy_9d8ba8a8ff002babcfdf824e39935e5c",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_d1924a391066e0354be07ba2bcc00793",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L4-092007e98fdd7e1d7bcdd1d87d2fdd65",
+          "content_sha256": "4e0d843b460ad901e154e42397438a4fb90b91497d405e503f9598b9d7d1cc20",
+          "question_spans": [
+            {
+              "offset": 59,
+              "length": 4,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_e556cf6af01fb3b04a6cd01647ba3aea",
+          "resolved_tick": 15,
+          "reply_memory_id": "mem_c7e7c14137c0855e60342a3467dcdb89",
+          "reply_event_id": "evt_7fc0340f81094e09ee24e9c1c85cadc8"
+        },
+        "audit": {
+          "intent": "uncertainty_reply",
+          "public": true,
+          "observation_memory_id": "mem_acb39d51c3912355cb0514711bf033b7",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 11,
+          "content_sha256": "39715967f2f568cc5811301251c4d4c8a37dad19fdd0581d67d23786865cddc2",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e556cf6af01fb3b04a6cd01647ba3aea",
+          "prepared_tick": 14,
+          "prepared_neural_tick": 14,
+          "reply_candidate": {
+            "event_id": "evt_5b992ea5328553628eaf6c01cf3a52eb",
+            "memory_id": "mem_d1924a391066e0354be07ba2bcc00793",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "4e0d843b460ad901e154e42397438a4fb90b91497d405e503f9598b9d7d1cc20"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "self_heard_memory_id": "mem_c7e7c14137c0855e60342a3467dcdb89",
+          "self_heard_event_id": "evt_7fc0340f81094e09ee24e9c1c85cadc8",
+          "resolved_tick": 15
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_c7e7c14137c0855e60342a3467dcdb89"
+        }
+      }
+    ]
+  },
+  "prev": {
+    "pass": 7,
+    "total": 7,
+    "replies": 21,
+    "consecutive_equal": 0,
+    "verdicts": [
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "changed",
+        "expected": "reported_speech_ack",
+        "actual": "reported_speech_ack",
+        "line": "And what did you make of it?",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "repeated",
+        "expected": "reported_speech_ack",
+        "actual": "reported_speech_ack",
+        "line": "Yes, you mentioned that.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "new-question",
+        "expected": "grounded_opinion_reply",
+        "actual": "grounded_opinion_reply",
+        "line": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "direct-why",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "line": "I heard your question, but I cannot give you a reliable answer.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "mixed",
+        "expected": "uncertainty_reply",
+        "actual": "uncertainty_reply",
+        "line": "I heard your question, but I cannot give you a reliable answer.",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "other-actor",
+        "expected": "question",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": true
+      },
+      {
+        "case_verdict": true,
+        "arm": "ron",
+        "case": "unquoted",
+        "expected": "question",
+        "actual": "question",
+        "line": "Good day. What brings you to the tower today?",
+        "pass_": true
+      }
+    ],
+    "transcripts": [
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "changed",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_d5987288d4a5ed1875f02627970ceb11",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_d5987288d4a5ed1875f02627970ceb11",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_850f9050102d40bc7421695fb54db955",
+          "policy_id": "policy_850f9050102d40bc7421695fb54db955",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_d07b3aa3ca9c700193f277ac28222970",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_6f390805f7c02770f20081ce2cd53542",
+          "reply_event_id": "evt_82fb10e8454232bb868c4e66f5c451e9"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_60af4b74d5032249c6356a961c3b9455",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_d5987288d4a5ed1875f02627970ceb11",
+            "memory_id": "mem_d07b3aa3ca9c700193f277ac28222970",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_6f390805f7c02770f20081ce2cd53542",
+          "self_heard_event_id": "evt_82fb10e8454232bb868c4e66f5c451e9",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_6f390805f7c02770f20081ce2cd53542"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "changed",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_66a3960bf842ab1c2113f7d695fc8032",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_766fe3f0c0b6e1961f7af92d7954523e",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_ba788e25c74114abf6abca377afe59ab",
+          "self_heard_memory_id": "mem_b3cebea4c5be48f5a1e94d2f5f7f13ee",
+          "self_heard_event_id": "evt_437ebc0abaa97284a55e559d4620c9b6",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_b3cebea4c5be48f5a1e94d2f5f7f13ee"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "changed",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_5cfeeef90c27f662197f40c856fc5325",
+        "selected": "converse",
+        "reply": "And what did you make of it?",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_9b2a48cb597f5d3d4468ba30140b4d7f",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "a4855df7f5381c577667b6be3b67c5904cb276f63caa3e0f7513614b581bdfd4",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "reported_speech_memory_id": "mem_87656518da77bc2fc9d01afe0af3fafc",
+          "self_heard_memory_id": "mem_2818470012e79c69282bce98fb0db6cd",
+          "self_heard_event_id": "evt_34273c71907d337a00afe08c4d0b138d",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_2818470012e79c69282bce98fb0db6cd"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "repeated",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_28ae174ad6d74af16614ca8e267ac858",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_28ae174ad6d74af16614ca8e267ac858",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_379be40b621d1548c365c5324dfdffb5",
+          "policy_id": "policy_379be40b621d1548c365c5324dfdffb5",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_e3550bb49c3d8aaf1b98715a6fe31a81",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_500291672c6677758c6c57529fae2140",
+          "reply_event_id": "evt_a64d084c42fdda878c9566bdc70c5f95"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_d8a1f0bb28e95d31850b0e020931411c",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_28ae174ad6d74af16614ca8e267ac858",
+            "memory_id": "mem_e3550bb49c3d8aaf1b98715a6fe31a81",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_500291672c6677758c6c57529fae2140",
+          "self_heard_event_id": "evt_a64d084c42fdda878c9566bdc70c5f95",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_500291672c6677758c6c57529fae2140"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "repeated",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_6c5a3641ca59fb073558aabf88176937",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_87efbce9c0a32093006e7a4aa6755d36",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_15e6eb2c44c1d9537b347c6c4c220ae1",
+          "self_heard_memory_id": "mem_603cc48cce0a5eb930ffd2c8a0225c03",
+          "self_heard_event_id": "evt_01e02075ebe84f9d9d3f9aeb7a288707",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_603cc48cce0a5eb930ffd2c8a0225c03"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "repeated",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_7f397f158b6ceb27db5f51d4d3365b75",
+        "selected": "converse",
+        "reply": "Yes, you mentioned that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_8a8741214fa44f0d3f9c5a2df382d590",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "6e2c5694e6f7a641a6c366f6874e368f64ab527f3ae1e9879c4ba0aa9ef9d9d0",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "reported_speech_memory_id": "mem_0dfa805014c550c124f43cffe22c2e70",
+          "self_heard_memory_id": "mem_614807aeefdfb9879215139e450acc18",
+          "self_heard_event_id": "evt_72bbcf9d28fbedd95ca5071847de10d3",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_614807aeefdfb9879215139e450acc18"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "new-question",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_626a93bd8bc86d078a57370832172cf4",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_626a93bd8bc86d078a57370832172cf4",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_b7507532f4208882967471c05c4f6d2d",
+          "policy_id": "policy_b7507532f4208882967471c05c4f6d2d",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_45d9e2dd5da1cfbabbb48982d9c5398d",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_34fb26e9e6fb34968086b5dbf55c962b",
+          "reply_event_id": "evt_a5648f070b1cd0397914c5660887bd61"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_91895e9edbd333875723f32dbc76ecbb",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_626a93bd8bc86d078a57370832172cf4",
+            "memory_id": "mem_45d9e2dd5da1cfbabbb48982d9c5398d",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_34fb26e9e6fb34968086b5dbf55c962b",
+          "self_heard_event_id": "evt_a5648f070b1cd0397914c5660887bd61",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_34fb26e9e6fb34968086b5dbf55c962b"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "new-question",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_37f397bcc6d166d5b7efbe9d98f6488a",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_eac8740b18ad8e94f6a918b9236bf5fd",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_8c0172fa537cc61189c02965e2561766",
+          "self_heard_memory_id": "mem_e39501500d30dea0a7d02a2e0976fc83",
+          "self_heard_event_id": "evt_a2e2f2579543b5633107b10d1769b30a",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_e39501500d30dea0a7d02a2e0976fc83"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "new-question",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_b946dc55783956444334cb532535154d",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_b946dc55783956444334cb532535154d",
+          "actor": "Henry Frankenstein",
+          "tick": 9,
+          "thought_id": "thought_2591a92333d2aaed97c4b276bbae9e67",
+          "policy_id": "policy_2591a92333d2aaed97c4b276bbae9e67",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_29811c17ad61e9aa4d84bd7d09979c6e",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L3-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "resolved_tick": 11,
+          "reply_memory_id": "mem_8365b1d1210bd765e0f189890fef0c9c",
+          "reply_event_id": "evt_77da07f8f1f73fd279db6dd7a3677f3b"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_2a8978a33063301b8f61ad114e0821fa",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "reply_candidate": {
+            "event_id": "evt_b946dc55783956444334cb532535154d",
+            "memory_id": "mem_29811c17ad61e9aa4d84bd7d09979c6e",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_8365b1d1210bd765e0f189890fef0c9c",
+          "self_heard_event_id": "evt_77da07f8f1f73fd279db6dd7a3677f3b",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_8365b1d1210bd765e0f189890fef0c9c"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "direct-why",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_94121795bc322c632fba5e91a8ef104a",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_94121795bc322c632fba5e91a8ef104a",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_98dc063133e57a824c0e272a48ea43a8",
+          "policy_id": "policy_98dc063133e57a824c0e272a48ea43a8",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_3a6f599fd7906577fecf87a5fe78d8ae",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_d35be5fc0d369c7b6ab869128f0521b8",
+          "reply_event_id": "evt_7d1a092c77a4b3f6ec05449bd42f9710"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_e447bf57a9d9ad266625996592ce60ad",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_94121795bc322c632fba5e91a8ef104a",
+            "memory_id": "mem_3a6f599fd7906577fecf87a5fe78d8ae",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_d35be5fc0d369c7b6ab869128f0521b8",
+          "self_heard_event_id": "evt_7d1a092c77a4b3f6ec05449bd42f9710",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_d35be5fc0d369c7b6ab869128f0521b8"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "direct-why",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_cb2d00c116cd4c0579e897f8c190d3e8",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_3f1703e83e99335efef2f5935d1e797b",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_db96121efbdb7a6f16ee94ab6b8bada8",
+          "self_heard_memory_id": "mem_6f8d52abc1b89819131c2f80c17c1e63",
+          "self_heard_event_id": "evt_2e03d8d99b8cd3b406fefba951724232",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_6f8d52abc1b89819131c2f80c17c1e63"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "direct-why",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_3cb3961a9da33d9dc88b310b996d7314",
+        "selected": "converse",
+        "reply": "I heard your question, but I cannot give you a reliable answer.",
+        "intent": {
+          "event_id": "evt_3cb3961a9da33d9dc88b310b996d7314",
+          "actor": "Henry Frankenstein",
+          "tick": 9,
+          "thought_id": "thought_9c399f55de50b4b5be8a5b542b31c1cf",
+          "policy_id": "policy_9c399f55de50b4b5be8a5b542b31c1cf",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_d6ea94c8cf2c50008ba1d6c8777112a5",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L3-5d8a995a6fa7cf7c577cc9d49ca9e00d",
+          "content_sha256": "15cbdfbcfe842979fb19c5d89009d4bc0dd3a7609f479356ffb39d7804f6cc68",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 35,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "resolved_tick": 11,
+          "reply_memory_id": "mem_d4438b9461e93d65a618707bb06d4317",
+          "reply_event_id": "evt_01247ab3fee3db3d468142c1610d8fc8"
+        },
+        "audit": {
+          "intent": "uncertainty_reply",
+          "public": true,
+          "observation_memory_id": "mem_b17b38039ead535e35834105b1e93dc2",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "39715967f2f568cc5811301251c4d4c8a37dad19fdd0581d67d23786865cddc2",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "reply_candidate": {
+            "event_id": "evt_3cb3961a9da33d9dc88b310b996d7314",
+            "memory_id": "mem_d6ea94c8cf2c50008ba1d6c8777112a5",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "15cbdfbcfe842979fb19c5d89009d4bc0dd3a7609f479356ffb39d7804f6cc68"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "self_heard_memory_id": "mem_d4438b9461e93d65a618707bb06d4317",
+          "self_heard_event_id": "evt_01247ab3fee3db3d468142c1610d8fc8",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_d4438b9461e93d65a618707bb06d4317"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "mixed",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_936745dc10ea4c689f88f8ca6a6014cc",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_936745dc10ea4c689f88f8ca6a6014cc",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_a67b037eef0aa4bea80e10bf81b2bd23",
+          "policy_id": "policy_a67b037eef0aa4bea80e10bf81b2bd23",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_e13b9d48f69b61f1335b45d5f8a7e58e",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_9c45753e6b0dea14d6c2f58bd1b64e70",
+          "reply_event_id": "evt_315183f1217a3349a1e9738b3988f663"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_1caf4567c28bb6bf15eeeab7759df2d5",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_936745dc10ea4c689f88f8ca6a6014cc",
+            "memory_id": "mem_e13b9d48f69b61f1335b45d5f8a7e58e",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_9c45753e6b0dea14d6c2f58bd1b64e70",
+          "self_heard_event_id": "evt_315183f1217a3349a1e9738b3988f663",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_9c45753e6b0dea14d6c2f58bd1b64e70"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "mixed",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_36a7aef3520180d26d516d0db35d6283",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_e421f91077ee922cc152715c13207cc5",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_574f741a530f458d7fd7b27157881a25",
+          "self_heard_memory_id": "mem_196b10e11aa6edada170afcd4ab560b6",
+          "self_heard_event_id": "evt_eb36cb46a0b06f3201c2e08f47fa833f",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_196b10e11aa6edada170afcd4ab560b6"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "mixed",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_4bd8bf06913cde5a9f6547c5cb83cb23",
+        "selected": "converse",
+        "reply": "I heard your question, but I cannot give you a reliable answer.",
+        "intent": {
+          "event_id": "evt_4bd8bf06913cde5a9f6547c5cb83cb23",
+          "actor": "Henry Frankenstein",
+          "tick": 9,
+          "thought_id": "thought_f9ba9720bc4a5604321b6ec20e98be1c",
+          "policy_id": "policy_f9ba9720bc4a5604321b6ec20e98be1c",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_61c4f48f0c5ba5c68e4ceeb6bb74299e",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L3-3b631e8e2417c8a9a6446c0f975deb32",
+          "content_sha256": "1ce527629cf5cd9459fe02adae1948ed6474bda175e1d37f9651cc612badee0f",
+          "question_spans": [
+            {
+              "offset": 61,
+              "length": 4,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "resolved_tick": 11,
+          "reply_memory_id": "mem_628400a5eed0dfab218046db070d16af",
+          "reply_event_id": "evt_b8be6083b1a85fb2fa1732a27d24c21e"
+        },
+        "audit": {
+          "intent": "uncertainty_reply",
+          "public": true,
+          "observation_memory_id": "mem_9636f51a80d4c652379b2bdd1905dec1",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "39715967f2f568cc5811301251c4d4c8a37dad19fdd0581d67d23786865cddc2",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "reply_candidate": {
+            "event_id": "evt_4bd8bf06913cde5a9f6547c5cb83cb23",
+            "memory_id": "mem_61c4f48f0c5ba5c68e4ceeb6bb74299e",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "1ce527629cf5cd9459fe02adae1948ed6474bda175e1d37f9651cc612badee0f"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "self_heard_memory_id": "mem_628400a5eed0dfab218046db070d16af",
+          "self_heard_event_id": "evt_b8be6083b1a85fb2fa1732a27d24c21e",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_628400a5eed0dfab218046db070d16af"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "other-actor",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_ba378ee37cf08473f0854ea24c37f84f",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_ba378ee37cf08473f0854ea24c37f84f",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_1afe9623a9b09909f4752afbe8e13a7a",
+          "policy_id": "policy_1afe9623a9b09909f4752afbe8e13a7a",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_81f34336a881129ce39ab1a5671621b3",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_a7d8652092450764368d8275301ee1c3",
+          "reply_event_id": "evt_3451d08449b80b2fdf1e61586c7b59c6"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_c9184302018a0c339d16f0710812a3c9",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_ba378ee37cf08473f0854ea24c37f84f",
+            "memory_id": "mem_81f34336a881129ce39ab1a5671621b3",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_a7d8652092450764368d8275301ee1c3",
+          "self_heard_event_id": "evt_3451d08449b80b2fdf1e61586c7b59c6",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_a7d8652092450764368d8275301ee1c3"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "other-actor",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_078e6cd1bc556de80bd538a7d24f2262",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_b7d79d541fe39278d9698a1cb7040e76",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_550decfdf9b16adf340141a249a7546f",
+          "self_heard_memory_id": "mem_3f35e9bdd064845956ad31a724ffa33b",
+          "self_heard_event_id": "evt_3a18ddacfe2041a1bf2c3abba578c523",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_3f35e9bdd064845956ad31a724ffa33b"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "other-actor",
+        "step": 3,
+        "actor": "Rosa Brandl",
+        "question_event": "evt_0066d1eff2bd3dd400ab4addef8d5a34",
+        "selected": "converse",
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": null,
+        "audit": {
+          "intent": "question",
+          "public": true,
+          "observation_memory_id": "mem_ae6bfb2b465297e9606bcd71d111f3fc",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_89f89c93ca6fc7fba047a1621adcea79",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "self_heard_memory_id": "mem_db80f9bf42d0b4827784ad9a663f4909",
+          "self_heard_event_id": "evt_b77e3bdd53318c595fe40469a207f2ad",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_db80f9bf42d0b4827784ad9a663f4909"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "unquoted",
+        "step": 1,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_c9659dddea0b548242d7161c261e4ce5",
+        "selected": "converse",
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": {
+          "event_id": "evt_c9659dddea0b548242d7161c261e4ce5",
+          "actor": "Henry Frankenstein",
+          "tick": 1,
+          "thought_id": "thought_9c7f0ee5dfc1f4aa5d95d5d2319d6854",
+          "policy_id": "policy_9c7f0ee5dfc1f4aa5d95d5d2319d6854",
+          "intent": "consider_reply",
+          "status": "responded",
+          "memory_id": "mem_351e3c04150c99ede31eb52ee8f4a7a8",
+          "source": "virtual-world:small-tower:minimus-tower-native:observation:L1-cc83290ce30447636c4981643cdf4b2a",
+          "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d",
+          "question_spans": [
+            {
+              "offset": 0,
+              "length": 75,
+              "flags": 1
+            }
+          ],
+          "reply_delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "resolved_tick": 3,
+          "reply_memory_id": "mem_c515a649b0fdb478bc5e813da7397b6e",
+          "reply_event_id": "evt_2141802f34eaf01ac51fd4f407025986"
+        },
+        "audit": {
+          "intent": "grounded_opinion_reply",
+          "public": true,
+          "observation_memory_id": "mem_d07f49676354c979114861e66f359c87",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 0,
+          "content_sha256": "eae74fb6153c8f4763584ff158d5e8cbf61c29c0179e6814c0be8513686edb9d",
+          "lifecycle_version": 2,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_d479282395bd8a4960702418357ccdbb",
+          "prepared_tick": 2,
+          "prepared_neural_tick": 2,
+          "reply_candidate": {
+            "event_id": "evt_c9659dddea0b548242d7161c261e4ce5",
+            "memory_id": "mem_351e3c04150c99ede31eb52ee8f4a7a8",
+            "actor": "Henry Frankenstein",
+            "content_sha256": "9b63fc41007d74736d00a914034a80cb32a344604a1757e1d51242354ea1f98d"
+          },
+          "reply_renderer": "pretorius-opinions500-c99-v1",
+          "reply_condition": 0,
+          "reply_opinion_id": "500:workshop:polished-instrument",
+          "self_heard_memory_id": "mem_c515a649b0fdb478bc5e813da7397b6e",
+          "self_heard_event_id": "evt_2141802f34eaf01ac51fd4f407025986",
+          "resolved_tick": 3
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_c515a649b0fdb478bc5e813da7397b6e"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "unquoted",
+        "step": 2,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_f5387c8d197e8d1733fceb4e9b81f66d",
+        "selected": "converse",
+        "reply": "Hm. I wonder what prompted that.",
+        "intent": null,
+        "audit": {
+          "intent": "reported_speech_ack",
+          "public": true,
+          "observation_memory_id": "mem_c2c9a7ff7b82e160cb243a62bed2e976",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 3,
+          "content_sha256": "ef6056ede7ca4bffb11b7a2bf8c691fc833c4180a261fe3ea4e6fc76dbc6281d",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_e03b8f50fbf4799c06f73c40cee64ed0",
+          "prepared_tick": 6,
+          "prepared_neural_tick": 6,
+          "reported_speech_memory_id": "mem_7170fe2b9132828aca0937f7cd1bc3bc",
+          "self_heard_memory_id": "mem_9413b90849d73b1e6f5837b7ed796833",
+          "self_heard_event_id": "evt_a94d9b29c23d702735db1b81d541915f",
+          "resolved_tick": 7
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_9413b90849d73b1e6f5837b7ed796833"
+        }
+      },
+      {
+        "result": true,
+        "arm": "ron",
+        "case": "unquoted",
+        "step": 3,
+        "actor": "Henry Frankenstein",
+        "question_event": "evt_79ae3905549315c5da65df205bebdc4c",
+        "selected": "converse",
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": null,
+        "audit": {
+          "intent": "question",
+          "public": true,
+          "observation_memory_id": "mem_91bd0c595e67cefe75b50e354fb65c19",
+          "activity_memory_id": null,
+          "operation": null,
+          "prior_public_tick": 7,
+          "content_sha256": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a",
+          "lifecycle_version": 1,
+          "status": "resolved",
+          "delivery_key": "tower-conversation:policy_eae43a4f7cdcf2f027af372eba65c01a",
+          "prepared_tick": 10,
+          "prepared_neural_tick": 10,
+          "self_heard_memory_id": "mem_6b9579e9da4e1e12a54cfd67f03f810a",
+          "self_heard_event_id": "evt_5bba316c6772ce57282a829f597c3742",
+          "resolved_tick": 11
+        },
+        "ack": {
+          "acknowledged": true,
+          "replayed": false,
+          "memory_id": "mem_6b9579e9da4e1e12a54cfd67f03f810a"
+        }
+      }
+    ]
+  }
+}

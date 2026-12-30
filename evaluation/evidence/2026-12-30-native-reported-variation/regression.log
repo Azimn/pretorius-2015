@@ -1,0 +1,65 @@
+{"valid": 1, "wrong_actor": 0, "wrong_digest": 0, "stale": 0, "restored": 1}
+{"quoted": 0, "curly": 0, "single": 0, "third_person": 0, "direct": 2, "negative": 3, "conflict": 0, "not_hungry": 4, "no_food_needed": 4, "hunger_conflict": 0, "hunger_conflict_mild": 0, "hunger_unknown": 0, "hunger_other": 0, "hunger_quoted_denial": 0, "hunger_third_person_denial": 0}
+eligible Rosa: PASS
+Henry selected: PASS
+deferred: PASS
+superseded: PASS
+unowned: PASS
+protected: PASS
+quoted only: PASS
+no reply context: PASS
+selected offer targets wrong actor: PASS
+ambiguous offer: PASS
+non-conversation: PASS
+mismatched actor: PASS
+digest mismatch: PASS
+policy defer: PASS
+14/14 scoped SQLite controls passed
+{"arm": "off", "structural_cases": 35, "refusal_controls": 9}
+{"arm": "off", "text": "He said \"The glass is clear.\" Why?", "expected": [2, 1], "actual": [3], "passed": false}
+{"arm": "off", "text": "He said \u201cThe glass is clear.\u201d How?", "expected": [2, 1], "actual": [3], "passed": false}
+{"arm": "off", "text": "He said \"The glass is clear.\" Who?", "expected": [2, 1], "actual": [3], "passed": false}
+{"arm": "off", "text": "He said \"The glass is clear.\" What?", "expected": [2, 1], "actual": [3], "passed": false}
+{"arm": "off", "text": "He said \"The glass is clear.\" When?", "expected": [2, 1], "actual": [3], "passed": false}
+{"arm": "off", "text": "He said \"The glass is clear.\" Where?", "expected": [2, 1], "actual": [3], "passed": false}
+{"arm": "off", "text": "He said \"The glass is clear.\" Which?", "expected": [2, 1], "actual": [3], "passed": false}
+{"arm": "off", "text": "He said \"The glass is clear.\" wHY?  ", "expected": [2, 1], "actual": [3], "passed": false}
+{"arm": "off", "text": "He said \u201cWho?\u201d Why?", "expected": [2, 1], "actual": [3], "passed": false}
+{"arm": "off", "text": "He said \"I cannot say!\" Why?", "expected": [2, 1], "actual": [3], "passed": false}
+{"arm": "off", "text": "He said \"I do not know.\"\tWhy?", "expected": [2, 1], "actual": [3], "passed": false}
+{"arm": "off", "text": "He said \"Why?\"", "expected": [2], "actual": [2], "passed": true}
+{"arm": "off", "text": "He said \"Why?\" she asked.", "expected": [2], "actual": [2], "passed": true}
+{"arm": "off", "text": "He said \"I do not know.\" Why.", "expected": [2], "actual": [2], "passed": true}
+{"arm": "off", "text": "He said \"I do not know.\" Why now?", "expected": [2, 1], "actual": [2, 1], "passed": true}
+{"arm": "off", "text": "He said \"I do not know.\" Why bother.", "expected": [2], "actual": [2], "passed": true}
+{"arm": "off", "text": "He said \"I do not know.\" Why? she asked.", "expected": [3, 0], "actual": [3, 0], "passed": true}
+{"arm": "off", "text": "He said \"Why?\" \"Why?\"", "expected": [2], "actual": [2], "passed": true}
+{"arm": "off", "text": "He said \"Why?\"Why?", "expected": [3], "actual": [3], "passed": true}
+{"arm": "off", "text": "He said \"Why?\" I wonder why.", "expected": [2], "actual": [2], "passed": true}
+{"arm": "off", "text": "He said \"Why?\" I asked why?", "expected": [3], "actual": [3], "passed": true}
+{"arm": "off", "text": "He said \"Why\" Why?", "expected": [3], "actual": [3], "passed": true}
+{"arm": "off", "passed": 11, "total": 22}
+{"arm": "on", "structural_cases": 35, "refusal_controls": 9}
+{"arm": "on", "text": "He said \"The glass is clear.\" Why?", "expected": [2, 1], "actual": [2, 1], "passed": true}
+{"arm": "on", "text": "He said \u201cThe glass is clear.\u201d How?", "expected": [2, 1], "actual": [2, 1], "passed": true}
+{"arm": "on", "text": "He said \"The glass is clear.\" Who?", "expected": [2, 1], "actual": [2, 1], "passed": true}
+{"arm": "on", "text": "He said \"The glass is clear.\" What?", "expected": [2, 1], "actual": [2, 1], "passed": true}
+{"arm": "on", "text": "He said \"The glass is clear.\" When?", "expected": [2, 1], "actual": [2, 1], "passed": true}
+{"arm": "on", "text": "He said \"The glass is clear.\" Where?", "expected": [2, 1], "actual": [2, 1], "passed": true}
+{"arm": "on", "text": "He said \"The glass is clear.\" Which?", "expected": [2, 1], "actual": [2, 1], "passed": true}
+{"arm": "on", "text": "He said \"The glass is clear.\" wHY?  ", "expected": [2, 1], "actual": [2, 1], "passed": true}
+{"arm": "on", "text": "He said \u201cWho?\u201d Why?", "expected": [2, 1], "actual": [2, 1], "passed": true}
+{"arm": "on", "text": "He said \"I cannot say!\" Why?", "expected": [2, 1], "actual": [2, 1], "passed": true}
+{"arm": "on", "text": "He said \"I do not know.\"\tWhy?", "expected": [2, 1], "actual": [2, 1], "passed": true}
+{"arm": "on", "text": "He said \"Why?\"", "expected": [2], "actual": [2], "passed": true}
+{"arm": "on", "text": "He said \"Why?\" she asked.", "expected": [2], "actual": [2], "passed": true}
+{"arm": "on", "text": "He said \"I do not know.\" Why.", "expected": [2], "actual": [2], "passed": true}
+{"arm": "on", "text": "He said \"I do not know.\" Why now?", "expected": [2, 1], "actual": [2, 1], "passed": true}
+{"arm": "on", "text": "He said \"I do not know.\" Why bother.", "expected": [2], "actual": [2], "passed": true}
+{"arm": "on", "text": "He said \"I do not know.\" Why? she asked.", "expected": [3, 0], "actual": [3, 0], "passed": true}
+{"arm": "on", "text": "He said \"Why?\" \"Why?\"", "expected": [2], "actual": [2], "passed": true}
+{"arm": "on", "text": "He said \"Why?\"Why?", "expected": [3], "actual": [3], "passed": true}
+{"arm": "on", "text": "He said \"Why?\" I wonder why.", "expected": [2], "actual": [2], "passed": true}
+{"arm": "on", "text": "He said \"Why?\" I asked why?", "expected": [3], "actual": [3], "passed": true}
+{"arm": "on", "text": "He said \"Why\" Why?", "expected": [3], "actual": [3], "passed": true}
+{"arm": "on", "passed": 22, "total": 22}

@@ -1,0 +1,35 @@
+--- a/research/minimus/runtime/certified_situated.h
++++ b/research/minimus/runtime/certified_situated.h
+@@ -179,6 +179,10 @@
+ #ifdef MINIMUS_PRETORIUS_REPORTED_CHAIN
+ static const char co_reported_repeat[]="Yes, you mentioned that.";
+ static const char co_reported_new[]="And what did you make of it?";
++#ifdef MINIMUS_PRETORIUS_REPORTED_VARIATION
++static const char co_reported_account[]="I should prefer your own account of the matter.";
++static const char co_reported_enough[]="I have nothing further to add.";
++#endif
+ #endif
+ static int co_reported_context(sqlite3 *db,const char *policy,sqlite3_int64 wake,char **source_id,const char **line){
+  sqlite3_stmt *q=NULL;int rc,ok=0;const char *v,*body,*digest;char hash[65];MdMove moves[MD_MAX_MOVES];char *query=NULL;
+@@ -258,8 +262,20 @@
+   hex_digest((const unsigned char*)previous,strlen(previous),hash);
+   if(strcmp(hash,previous_hash)||md_segment(previous,strlen(previous),moves)!=1||moves[0].flags!=MD_QUOTED){ok=1;goto done;}
+   hex_digest((const unsigned char*)prior_line,strlen(prior_line),hash);
+-  if(strcmp(hash,prior_hash)||(strcmp(prior_line,co_reported_ack)&&strcmp(prior_line,co_reported_repeat)&&strcmp(prior_line,co_reported_new))){ok=1;goto done;}
++  if(strcmp(hash,prior_hash)||(strcmp(prior_line,co_reported_ack)&&strcmp(prior_line,co_reported_repeat)&&strcmp(prior_line,co_reported_new)
++#ifdef MINIMUS_PRETORIUS_REPORTED_VARIATION
++      &&strcmp(prior_line,co_reported_account)&&strcmp(prior_line,co_reported_enough)
++#endif
++      )){ok=1;goto done;}
+   *line=!strcmp(previous,body)?co_reported_repeat:co_reported_new;
++#ifdef MINIMUS_PRETORIUS_REPORTED_VARIATION
++  /* A rejoinder to the exact delivered predecessor, not a random variant.
++   * A repeat after the acknowledgment closes our contribution rather than
++   * interrogating the reported speaker; a new report after our question
++   * invites the present visitor's own view. Do not claim paraphrase equality. */
++  if(!strcmp(previous,body)&&!strcmp(prior_line,co_reported_repeat))*line=co_reported_enough;
++  else if(strcmp(previous,body)&&!strcmp(prior_line,co_reported_new))*line=co_reported_account;
++#endif
+  }
+ #endif
+  if(!(*source_id=sqlite3_mprintf("%s",v)))goto done;

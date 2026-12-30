@@ -1,0 +1,99 @@
+[
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "id": "three-distinct",
+    "fourth": "They said \"It was repaired.\"",
+    "expected": "reported_speech_ack",
+    "line": "I should prefer your own account of the matter."
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "He said \"Why?\"",
+    "id": "three-identical",
+    "fourth": "He said \"Why?\"",
+    "expected": "reported_speech_ack",
+    "line": "I have nothing further to add."
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "id": "new-then-repeat",
+    "fourth": "She said \"The lens is cracked.\"",
+    "expected": "reported_speech_ack",
+    "line": "Yes, you mentioned that."
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "He said \"Why?\"",
+    "id": "repeat-then-new",
+    "fourth": "She said \"The lens is cracked.\"",
+    "expected": "reported_speech_ack",
+    "line": "And what did you make of it?"
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "id": "paraphrase-not-equivalence",
+    "fourth": "She said \"There is a crack in the lens.\"",
+    "expected": "reported_speech_ack",
+    "line": "I should prefer your own account of the matter."
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "id": "grounded-question",
+    "fourth": "How do you feel about a polished instrument?",
+    "expected": "grounded_opinion_reply"
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "id": "direct-why",
+    "fourth": "Why?",
+    "expected": "uncertainty_reply"
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "id": "other-actor",
+    "fourth_actor": "Rosa Brandl",
+    "fourth": "She said \"It was repaired.\"",
+    "expected": "question"
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "id": "intervening-social",
+    "intervening_fourth": true,
+    "fourth": "They said \"It was repaired.\"",
+    "expected": "question"
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "id": "mixed",
+    "fourth": "She said \"It was repaired.\" Why?",
+    "expected": "uncertainty_reply"
+  }
+]
