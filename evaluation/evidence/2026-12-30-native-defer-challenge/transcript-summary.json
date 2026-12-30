@@ -1,0 +1,116 @@
+{
+  "matched_lines": 76,
+  "unchanged": 72,
+  "changes": [
+    {
+      "case": "heldout-consent",
+      "step": 2,
+      "before": "I am not sure what you object to.",
+      "after": "You needn't approve; I shall leave it there for now.",
+      "before_intent": "declaration_uncertainty_reply",
+      "after_intent": "deferred_reply_challenge"
+    },
+    {
+      "case": "challenge-fresh-0",
+      "step": 2,
+      "before": "I am not sure what you object to.",
+      "after": "You needn't approve; I shall leave it there for now.",
+      "before_intent": "declaration_uncertainty_reply",
+      "after_intent": "deferred_reply_challenge"
+    },
+    {
+      "case": "challenge-fresh-1",
+      "step": 2,
+      "before": "I am not sure what you object to.",
+      "after": "You needn't approve; I shall leave it there for now.",
+      "before_intent": "declaration_uncertainty_reply",
+      "after_intent": "deferred_reply_challenge"
+    },
+    {
+      "case": "challenge-fresh-2",
+      "step": 2,
+      "before": "I heard your question, but I cannot give you a reliable answer.",
+      "after": "You needn't approve; I shall leave it there for now.",
+      "before_intent": "uncertainty_reply",
+      "after_intent": "deferred_reply_challenge"
+    }
+  ],
+  "development_expectations": {
+    "defer-why": {
+      "pass": 32,
+      "total": 38
+    },
+    "defer-challenge": {
+      "pass": 36,
+      "total": 38
+    }
+  },
+  "cold_valid": 2,
+  "cold_invalid": 80,
+  "failures": [
+    {
+      "case_verdict": true,
+      "arm": "defer-why",
+      "case": "heldout-consent",
+      "expected": "deferred_reply_challenge",
+      "actual": "declaration_uncertainty_reply",
+      "pass_": false
+    },
+    {
+      "case_verdict": true,
+      "arm": "defer-why",
+      "case": "fresh-henry-1",
+      "expected": "grounded_opinion_why",
+      "actual": "uncertainty_reply",
+      "pass_": false
+    },
+    {
+      "case_verdict": true,
+      "arm": "defer-why",
+      "case": "refusal-fresh-3",
+      "expected": "uncertainty_reply",
+      "actual": "question",
+      "pass_": false
+    },
+    {
+      "case_verdict": true,
+      "arm": "defer-why",
+      "case": "challenge-fresh-0",
+      "expected": "deferred_reply_challenge",
+      "actual": "declaration_uncertainty_reply",
+      "pass_": false
+    },
+    {
+      "case_verdict": true,
+      "arm": "defer-why",
+      "case": "challenge-fresh-1",
+      "expected": "deferred_reply_challenge",
+      "actual": "declaration_uncertainty_reply",
+      "pass_": false
+    },
+    {
+      "case_verdict": true,
+      "arm": "defer-why",
+      "case": "challenge-fresh-2",
+      "expected": "deferred_reply_challenge",
+      "actual": "uncertainty_reply",
+      "pass_": false
+    },
+    {
+      "case_verdict": true,
+      "arm": "defer-challenge",
+      "case": "fresh-henry-1",
+      "expected": "grounded_opinion_why",
+      "actual": "uncertainty_reply",
+      "pass_": false
+    },
+    {
+      "case_verdict": true,
+      "arm": "defer-challenge",
+      "case": "refusal-fresh-3",
+      "expected": "uncertainty_reply",
+      "actual": "question",
+      "pass_": false
+    }
+  ]
+}
