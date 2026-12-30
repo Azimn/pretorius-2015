@@ -1,0 +1,29 @@
+[
+  {
+    "id": "elliptic-ask",
+    "topic": "a polished instrument",
+    "question": "He said \"The flask is clear.\" Why?",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "uncertainty_reply",
+    "line": null
+  },
+  {
+    "id": "quoted-only",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "uncertainty_reply",
+    "line": null
+  },
+  {
+    "id": "direct-why",
+    "topic": "a polished instrument",
+    "question": "Why?",
+    "actor": "Henry Frankenstein",
+    "intervene": false,
+    "expected": "grounded_opinion_why",
+    "line": null
+  }
+]

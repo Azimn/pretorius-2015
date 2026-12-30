@@ -1,0 +1,39 @@
+diff --git a/research/minimus/runtime/dialogue_moves.c b/research/minimus/runtime/dialogue_moves.c
+index 45f821e..f4eab6d 100644
+--- a/research/minimus/runtime/dialogue_moves.c
++++ b/research/minimus/runtime/dialogue_moves.c
+@@ -25,6 +25,21 @@ static int question_head(const char *s,size_t n,size_t p){
+  for(j=0;j<sizeof heads/sizeof *heads;j++)if(match(s,n,p,heads[j]))return 1;
+  return 0;
+ }
++#ifdef MINIMUS_PRETORIUS_ELLIPTIC_QUOTE
++/* A standalone elliptical interrogative after a completed quotation.
++ * Do not turn quote-internal punctuation into the speaker's question. */
++static int terminal_wh_question(const char *s,size_t n,size_t p){
++ static const char *const heads[]={"why?","how?","who?","what?","where?","when?","which?"};
++ size_t j,k;
++ for(j=0;j<sizeof heads/sizeof *heads;j++){
++  if(!match(s,n,p,heads[j]))continue;
++  k=p+strlen(heads[j]);
++  while(k<n&&space((unsigned char)s[k]))k++;
++  if(k==n)return 1;
++ }
++ return 0;
++}
++#endif
+ static int request_after(const char *s,size_t n,size_t p){
+  return (match(s,n,p,"but ")||match(s,n,p,"and "))&&question_head(s,n,p+4);
+ }
+@@ -58,7 +73,11 @@ int md_segment(const char *s,size_t n,MdMove out[MD_MAX_MOVES]){
+     * a possible attribution remains attached to its quotation. */
+    if(!depth&&p&&(s[p-1]=='.'||s[p-1]=='?'||s[p-1]=='!')){
+     j=i;while(j<n&&space((unsigned char)s[j]))j++;
+-    if(j>i&&j<n&&question_head(s,n,j)){
++    if(j>i&&j<n&&(question_head(s,n,j)
++#ifdef MINIMUS_PRETORIUS_ELLIPTIC_QUOTE
++      ||terminal_wh_question(s,n,j)
++#endif
++     )){
+      if(interrogative_tail(s,n,j)){if(!emit(tmp,&count,start,j,flags))return -1;start=j;i=j;flags=0;}
+     }
+    }
