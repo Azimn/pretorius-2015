@@ -1,0 +1,37 @@
+--- a/research/minimus/runtime/tower_provider/tower_lifecycle.js
++++ b/research/minimus/runtime/tower_provider/tower_lifecycle.js
+@@ -105,7 +105,7 @@
+  // An already-published exact sink can still be reconciled; it is evidence
+  // of earlier transport, not authority for a new physical dispatch.
+  const guardFreshExpression=(pending,r)=>{
+-  if(r.state!=='prepared'||p.snapshot().revision===pending.revision)return;
++  if(r.state==='prepared'&&p.snapshot().revision===pending.revision)return;
+   const file=path.join(db+'.written-transcript',pending.policy+'.txt');
+   let fd;
+   try{
+@@ -113,7 +113,9 @@
+    if(!fs.fstatSync(fd).isFile()||!fs.readFileSync(fd).equals(Buffer.from(r.content,'utf8')))
+     throw Error('Written sink conflict');
+   }catch(e){
+-   if(e.code==='ENOENT')throw Error('Stale conversation reservation: first written delivery deferred');
++   if(e.code==='ENOENT')throw Error(r.state==='acknowledged'?
++    'Acknowledged written sink missing: explicit custody recovery required':
++    'Stale conversation reservation: first written delivery deferred');
+    throw e;
+   }finally{if(fd!==undefined)fs.closeSync(fd);}
+  };
+@@ -123,11 +125,14 @@
+   const dir=db+'.written-transcript',file=path.join(dir,policy+'.txt');
+   fs.mkdirSync(dir,{recursive:true,mode:0o700});
+   const data=Buffer.from(r.content,'utf8');
++  // Never recreate an acknowledged delivery. Recovery verifies its existing sink.
+   // Write a complete durable temporary file and publish atomically without replacing.
++  if(r.state==='prepared'){
+   const tmp=path.join(dir,'.'+policy+'.'+crypto.randomBytes(12).toString('hex'));
+   const fd=fs.openSync(tmp,'wx',0o600);
+   try{fs.writeFileSync(fd,data);fs.fsyncSync(fd);}finally{fs.closeSync(fd);}
+   try{fs.linkSync(tmp,file);}catch(e){if(e.code!=='EEXIST')throw e;}finally{fs.unlinkSync(tmp);}
++  }
+   const existing=fs.openSync(file,fs.constants.O_RDONLY|fs.constants.O_NOFOLLOW);
+   try{if(!fs.fstatSync(existing).isFile()||!fs.readFileSync(existing).equals(data))throw Error('Written sink conflict');fs.fsyncSync(existing);}finally{fs.closeSync(existing);}
+   for(const folder of [dir,path.dirname(dir)]){const dfd=fs.openSync(folder,'r');try{fs.fsyncSync(dfd);}finally{fs.closeSync(dfd);}}

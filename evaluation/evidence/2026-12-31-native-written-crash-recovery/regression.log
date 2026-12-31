@@ -1,0 +1,45 @@
+{"valid": 1, "wrong_actor": 0, "wrong_digest": 0, "stale": 0, "restored": 1}
+{"quoted": 0, "curly": 0, "single": 0, "third_person": 0, "direct": 2, "negative": 3, "conflict": 0, "not_hungry": 4, "no_food_needed": 4, "hunger_conflict": 0, "hunger_conflict_mild": 0, "hunger_unknown": 0, "hunger_other": 0, "hunger_quoted_denial": 0, "hunger_third_person_denial": 0}
+eligible Rosa: PASS
+Henry selected: PASS
+deferred: PASS
+superseded: PASS
+unowned: PASS
+protected: PASS
+quoted only: PASS
+no reply context: PASS
+selected offer targets wrong actor: PASS
+ambiguous offer: PASS
+non-conversation: PASS
+mismatched actor: PASS
+digest mismatch: PASS
+policy defer: PASS
+14/14 scoped SQLite controls passed
+✔ exclusive brain/world pair and idempotent release (584.544946ms)
+✔ overlapping physical world cannot be driven by a second cartridge (756.512978ms)
+✔ PID-less foreign legacy locks are not removed or adopted (98.26274ms)
+✔ symlink and hardlink substitutions are refused without changing their targets (125.202116ms)
+✔ unsafe writable and nonempty permanent lock files fail closed (98.375562ms)
+✔ genuine host SIGKILL is recoverable without deleting the permanent guard (366.2308ms)
+✔ inheriting an active native child prevents premature crash recovery (1545.981377ms)
+✔ child stdio inherits guard descriptors without replacing standard streams (4.404799ms)
+✔ interrupted atomic marker publication recovers only its own stage link (605.784049ms)
+✔ real pinned provider: observations, feasible offers, changes, event verification and refusal (6573.146025ms)
+✔ canonical counters are safe, nonnegative integers without alternate decimal encodings (2.017425ms)
+✔ event tag parsing separates revision observations from ordered physical events (1.502378ms)
+✔ only exact native progress status can establish a transport checkpoint (0.792914ms)
+✔ raw source gaps do not become invented lived memories (2.213016ms)
+✔ anchor independently rejects changed, absent and rewound original history (0.682036ms)
+✔ out-of-order and duplicate source receipts cannot be checkpointed (0.361142ms)
+✔ long receipt history passes the former 4096 boundary through ordered batches (441.995084ms)
+✔ restart at every batch boundary retains the exact anchor and next receipt (102.552951ms)
+✔ progress HMAC binds the prior anchor, raw cursor, native state and exact manifest bytes (1.539139ms)
+✔ signer re-fetches original suffix and refuses altered observations and manifests (1.358293ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 7061.882727

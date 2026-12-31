@@ -1,0 +1,10 @@
+{"case": "before-ack", "arm": "baseline", "passed": true, "kill": -9, "before_ack": 0, "after_ack": 1, "recover_rc": 0, "sink_preserved": true, "request": true}
+{"case": "before-ack", "arm": "candidate", "passed": true, "kill": -9, "before_ack": 0, "after_ack": 1, "recover_rc": 0, "sink_preserved": true, "request": true}
+{"case": "after-ack", "arm": "baseline", "passed": true, "kill": -9, "before_ack": 1, "after_ack": 1, "recover_rc": 0, "sink_preserved": true, "request": true}
+{"case": "after-ack", "arm": "candidate", "passed": true, "kill": -9, "before_ack": 1, "after_ack": 1, "recover_rc": 0, "sink_preserved": true, "request": true}
+{"case": "after-pulse", "arm": "baseline", "passed": true, "kill": -9, "before_ack": 1, "after_ack": 1, "recover_rc": 0, "sink_preserved": true, "request": true}
+{"case": "after-pulse", "arm": "candidate", "passed": true, "kill": -9, "before_ack": 1, "after_ack": 1, "recover_rc": 0, "sink_preserved": true, "request": true}
+{"case": "missing", "arm": "baseline", "passed": false, "kill": -9, "before_ack": 1, "after_ack": 1, "recover_rc": 0, "sink_preserved": false, "request": true}
+{"case": "missing", "arm": "candidate", "passed": true, "kill": -9, "before_ack": 1, "after_ack": 1, "recover_rc": 1, "sink_preserved": true, "request": false}
+{"case": "conflict", "arm": "baseline", "passed": true, "kill": -9, "before_ack": 1, "after_ack": 1, "recover_rc": 1, "sink_preserved": true, "request": false}
+{"case": "conflict", "arm": "candidate", "passed": true, "kill": -9, "before_ack": 1, "after_ack": 1, "recover_rc": 1, "sink_preserved": true, "request": false}
