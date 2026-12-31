@@ -1,0 +1,111 @@
+{
+  "matched": [
+    {
+      "arm": "candidate",
+      "ingress": "social",
+      "advance_admitted": true,
+      "prepared_recoverable": false,
+      "heard": 0
+    },
+    {
+      "arm": "candidate",
+      "ingress": "sense",
+      "advance_admitted": true,
+      "prepared_recoverable": false,
+      "heard": 0
+    },
+    {
+      "arm": "guard",
+      "ingress": "social",
+      "advance_admitted": false,
+      "prepared_recoverable": true,
+      "heard": 1,
+      "resubmitted_event": "evt_88a868eb64e27374911863d6610b36a1"
+    },
+    {
+      "arm": "guard",
+      "ingress": "sense",
+      "advance_admitted": false,
+      "prepared_recoverable": true,
+      "heard": 1,
+      "resubmitted_event": "evt_7c5d158344097ef27028f43c218c4116"
+    }
+  ],
+  "healthy": {
+    "candidate": [
+      [
+        1,
+        "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "grounded_opinion_reply"
+      ],
+      [
+        2,
+        "Hm. I wonder what prompted that.",
+        "reported_speech_ack"
+      ],
+      [
+        3,
+        "And what did you make of it?",
+        "reported_speech_ack"
+      ],
+      [
+        4,
+        "I should prefer your own account of the matter.",
+        "reported_speech_ack"
+      ]
+    ],
+    "guard": [
+      [
+        1,
+        "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "grounded_opinion_reply"
+      ],
+      [
+        2,
+        "Hm. I wonder what prompted that.",
+        "reported_speech_ack"
+      ],
+      [
+        3,
+        "And what did you make of it?",
+        "reported_speech_ack"
+      ],
+      [
+        4,
+        "I should prefer your own account of the matter.",
+        "reported_speech_ack"
+      ]
+    ]
+  },
+  "recovered_social": [
+    {
+      "case_verdict": true,
+      "arm": "guard",
+      "case": "missing-period",
+      "expected": "personal_account_ack",
+      "actual": "personal_account_ack",
+      "line": "Then let us leave it undecided.",
+      "pass_": true
+    }
+  ],
+  "extra_sense_continuation": [
+    {
+      "case_verdict": true,
+      "arm": "guard",
+      "case": "missing-period",
+      "expected": "personal_account_ack",
+      "actual": "question",
+      "line": "Good day. What brings you to the tower today?",
+      "pass_": false
+    },
+    {
+      "case_verdict": true,
+      "arm": "guard",
+      "case": "literal",
+      "expected": "personal_account_ack",
+      "actual": "question",
+      "line": "Good day. What brings you to the tower today?",
+      "pass_": false
+    }
+  ]
+}
