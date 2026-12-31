@@ -1,0 +1,18 @@
+--- a/research/minimus/runtime/certified_situated.h
++++ b/research/minimus/runtime/certified_situated.h
+@@ -453,6 +453,15 @@
+   if(moves[0].flags==0){
+    const char *prior_account=co_account_line(previous);
+    hex_digest((const unsigned char*)prior_line,strlen(prior_line),hash);
++#ifdef MINIMUS_PRETORIUS_ACCOUNT_TRANSITION
++   /* A different type of solicited account can elaborate the same exchange.
++    * Require the exact prior delivered acknowledgment, not merely its text
++    * in a memory. Same-kind repetition remains outside this bounded route. */
++   if(account&&prior_account&&account!=prior_account&&
++      !strcmp(prior_account,prior_line)&&!strcmp(hash,prior_hash)){
++    *line=account;goto bind_report;
++   }
++#endif
+    #ifdef MINIMUS_PRETORIUS_STAY_DESTINATION
+    if((!departure&&!contrast)||!prior_account||strcmp(prior_account,prior_line)||strcmp(hash,prior_hash)){ok=1;goto done;}
+    *line=contrast?contrast:co_departure_ack;
