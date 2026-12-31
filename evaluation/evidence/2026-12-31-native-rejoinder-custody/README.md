@@ -1,0 +1,19 @@
+# Native account rejoinder custody, 2026-12-31
+
+MINIMUS Expression donor, opt-in native C99 patch. Parent Pretorius branch a7910e30c42eb8855f99f9366344ab381befd2e1; native pin 027d9f49582f3512c3b77f73ce8d25523a077a3d plus twelve cumulative patches. Main remains 853b84dee286e708c7080e04e2ff82b157ed8685. No native production promotion. The preceding source review is in [account elaboration](../2026-12-31-native-account-elaboration/README.md): Wilcox's prior-output rejoinder, ALICE that-element, PARRY context, no imported text or code. No new film audiovisual review.
+
+The six-turn donor could ask an appropriate elaborating question, but then lost the exchange when the visitor offered a different type of personal account or departed. Revalidate the exact acknowledged alternate line and its digest, with the type of its bound previous actor/source memory; allow a cross-type account or explicit departure/contrast. Keep the signed source, owned-memory, protected tag, no intervening social, timing, and segmentation checks. The same-kind limit remains. No new schema, provider call or LLM.
+
+Fixture frozen before implementation: 11 matched seven-turn visits, SHA256 755772910b98d7f5ed729acdfb3a0bd08cd70f7094dff051a1815d9c93315b89. Six positive alternate-line continuations, four exclusions, one canonical departure control. Actual native binary execution with cold commands, independent enrolled SQLite copies, written receipts fsynced, wrong token refused, valid ACK, historical replay checked. Synthetic provider closure still says Rosa even for Henry; this is a controlled provider fixture, not physical or live-human evidence.
+
+## Results
+- **5/11 to 11/11** on frozen exact fixture criteria: 154 actual native written replies, 71/77 paired reply+intent unchanged, all six earlier turns identical and five control visits unchanged. Six seventh-turn greetings replaced.
+- Three departures reply "Then I shall not detain you." After alternate view, new observation receives "That is a more useful account." After alternate observation, a view receives "At least that is your own opinion." An uncertain account receives "Then let us leave it undecided."
+- Other actor, intervening actor, quotation and same-kind limit do not receive a new account/departure intent. Canonical departure preserved.
+
+14 scoped SQLite controls and reply-binding/segmentation passed; see regressions.txt. The negative-case greeting is still a conversation failure, not a general quality pass. The patch adds 320 bytes executable text (760994 to 761314), data 29712 and BSS 2176512 unchanged, host x86-64. No vintage hardware runtime claim or independent character/120-turn acceptance.
+
+## Reproduce
+Use the native commit above, official SQLite 3460100 headers (sqlite3.h SHA256 89b62c671c5964e137409ce034941b7b05a3af2c9875aba41f47f9483d0c2515; sqlite3ext.h b184dd1586d935133d37ad76fa353faf0a1021ff2fdedeedcc3498fff74bbb94), and the enrolled seed SHA256 35cb3f2492220fec683a0e733ee74d6ce0785665e935c0615a21e236adc9c7d2. Run reproduce.sh NATIVE HEADERS SEED NEW_OUTPUT. Build, probes, scoring and controls executed separately; wrapper syntax checked only. Base binary SHA256 39f05a27d250ea61ff094532e8e600fb275c64c913ed5740d195b13993b2b711; candidate 28f3544d480bcb79ac6d270f51cb9a4da08819f1fc367c6bc383fd02bb9b980d. Complete command receipts preserved in raw-receipts.tar.xz (d7aa1658a6b7eb3a0506cd3590056cf97cb0515fcdd4c2a0b035a2268bb3dbe0). score.py checks actual text and intent; raw not_account sentinel is not a literal runtime label.
+
+Recommended next: answer a genuinely new observation after "What else did you observe?" without repeating the question or creating an indefinite loop. Distinguish grounded new information from exact repeats and unrecognized causal propositions. Then evaluate broader role-agnostic baseline, not a larger phrase list. This work is still only a bounded donor seam, not general natural dialogue.

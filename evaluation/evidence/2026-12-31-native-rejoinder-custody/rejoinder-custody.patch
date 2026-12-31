@@ -1,0 +1,26 @@
+--- a/research/minimus/runtime/certified_situated.h
++++ b/research/minimus/runtime/certified_situated.h
+@@ -471,6 +471,23 @@
+     goto bind_report;
+    }
+ #endif
++#ifdef MINIMUS_PRETORIUS_ACCOUNT_REJOINDER_CUSTODY
++   /* An exact delivered alternate can carry a different kind of account or
++    * closure, without permitting an unlimited same-kind elaboration loop. */
++   int prior_alternate=prior_account&&
++    (prior_account==co_account_view||prior_account==co_account_observation)&&
++    (!strcmp(prior_line,co_account_repeat)||
++     (prior_account==co_account_view&&!strcmp(prior_line,co_account_more_view))||
++     (prior_account==co_account_observation&&!strcmp(prior_line,co_account_more_observation)));
++   if(prior_alternate&&!strcmp(hash,prior_hash)){
++    if(account&&account!=prior_account){*line=account;goto bind_report;}
++#ifdef MINIMUS_PRETORIUS_STAY_DESTINATION
++    if(departure||contrast){*line=contrast?contrast:co_departure_ack;goto bind_report;}
++#else
++    if(departure){*line=co_departure_ack;goto bind_report;}
++#endif
++   }
++#endif
+ #ifdef MINIMUS_PRETORIUS_ACCOUNT_TRANSITION
+    /* A different type of solicited account can elaborate the same exchange.
+     * Require the exact prior delivered acknowledgment, not merely its text
