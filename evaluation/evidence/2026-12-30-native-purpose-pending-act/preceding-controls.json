@@ -1,0 +1,119 @@
+[
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "bare-departure",
+    "fifth": "I saw a crack in the lens.",
+    "expected": "departure_ack",
+    "sixth": "I must leave.",
+    "line": "Then I shall not detain you."
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "destination-paraphrase",
+    "fifth": "I saw a crack in the lens.",
+    "expected": "destination_ack",
+    "sixth": "I must go to the library.",
+    "line": "Is there something you mean to attend to there?"
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "destination",
+    "fifth": "I saw a crack in the lens.",
+    "expected": "destination_ack",
+    "sixth": "I must be going to the laboratory.",
+    "line": "Is there something you mean to attend to there?"
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "different-actor",
+    "fifth": "I saw a crack in the lens.",
+    "expected": "question",
+    "sixth": "I must not leave.",
+    "sixth_actor": "Rosa Brandl"
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "intervening",
+    "fifth": "I saw a crack in the lens.",
+    "expected": "question",
+    "sixth": "I must not leave.",
+    "intervening_sixth": true
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "mixed",
+    "fifth": "I saw a crack in the lens.",
+    "expected": "question",
+    "sixth": "I must go to the library. What do you think?"
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "negated-destination",
+    "fifth": "I saw a crack in the lens.",
+    "expected": "question",
+    "sixth": "I must not go to the library."
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "quoted-stay",
+    "fifth": "I saw a crack in the lens.",
+    "expected": "question",
+    "sixth": "She said \"I must not leave.\""
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "stay-paraphrase",
+    "fifth": "I saw a crack in the lens.",
+    "expected": "stay_ack",
+    "sixth": "I shall not be leaving.",
+    "line": "By all means, remain."
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "stay",
+    "fifth": "I saw a crack in the lens.",
+    "expected": "stay_ack",
+    "sixth": "I must not leave.",
+    "line": "By all means, remain."
+  }
+]

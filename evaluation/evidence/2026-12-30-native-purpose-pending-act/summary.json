@@ -1,0 +1,714 @@
+{
+  "destination": {
+    "direct": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_429e70abbfba63aae71f5973a2ad4c08",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Ah, that explains your errand.",
+        "intent": "purpose_ack",
+        "actor": "Henry Frankenstein",
+        "event": "evt_f13f3d39cde39444eee753ef397a97ac",
+        "source": "mem_86ede9bbc9483bcc420a7e4d8b6c453c",
+        "acknowledged": true
+      },
+      "target": true,
+      "baseline_pass": false,
+      "candidate_pass": true
+    },
+    "elliptical": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_5f6810dad5ef929ffd8b041e476c4028",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Ah, that explains your errand.",
+        "intent": "purpose_ack",
+        "actor": "Henry Frankenstein",
+        "event": "evt_cb3f09244025f46b0e792be00f54202a",
+        "source": "mem_d4e9979c5f0252693229f7db2c35f38f",
+        "acknowledged": true
+      },
+      "target": true,
+      "baseline_pass": false,
+      "candidate_pass": true
+    },
+    "negation": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_985ffdf2f8c3fcf9dac34a7f2e0f4253",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Then I have mistaken your intention.",
+        "intent": "purpose_ack",
+        "actor": "Henry Frankenstein",
+        "event": "evt_5fe12b47f8000bbc4e2071677b573b01",
+        "source": "mem_d2e6fbd3776d7c90b699f34b8b9336f7",
+        "acknowledged": true
+      },
+      "target": true,
+      "baseline_pass": false,
+      "candidate_pass": true
+    },
+    "quoted": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_b20c9c754c923e01aea23e200d7e4545",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_9a3c889f7582f21b650346efaf055e82",
+        "source": null,
+        "acknowledged": true
+      },
+      "target": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    "other-actor": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Rosa Brandl",
+        "event": "evt_6297b99003269b801c1769c7fd80e2be",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Rosa Brandl",
+        "event": "evt_122712f56b523228fbafa2b66b2f5779",
+        "source": null,
+        "acknowledged": true
+      },
+      "target": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    "pivot": {
+      "baseline": {
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": "grounded_opinion_reply",
+        "actor": "Henry Frankenstein",
+        "event": "evt_d4f17578e1098c9f44c25d1194c7485c",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": "grounded_opinion_reply",
+        "actor": "Henry Frankenstein",
+        "event": "evt_18640d8dbfaf79d7cbf967dcebee9d87",
+        "source": null,
+        "acknowledged": true
+      },
+      "target": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    "direct-heldout": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_47b1340dcb484e445fddc70a8151d9b4",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Ah, that explains your errand.",
+        "intent": "purpose_ack",
+        "actor": "Henry Frankenstein",
+        "event": "evt_486f8f6405e41e03324061a4dd6a14ec",
+        "source": "mem_38e72f3ba65ef80e6d89a2dcff88bbfd",
+        "acknowledged": true
+      },
+      "target": true,
+      "baseline_pass": false,
+      "candidate_pass": true
+    },
+    "elliptical-heldout": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_feb401144fef37b7f8a33cbb08f0cb9f",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Ah, that explains your errand.",
+        "intent": "purpose_ack",
+        "actor": "Henry Frankenstein",
+        "event": "evt_87405a108b3a058dcfb982f513a40801",
+        "source": "mem_4fa03a034f165a6c36c809a8fb277ffd",
+        "acknowledged": true
+      },
+      "target": true,
+      "baseline_pass": false,
+      "candidate_pass": true
+    },
+    "compound": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_fcef42eaa977b65156b4d415813efadb",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_54fe74b38401e526f2e9e37eb0ea56af",
+        "source": null,
+        "acknowledged": true
+      },
+      "target": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    "hypothetical": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_3ff32c2057e872a8ae73cf8e4d7db15f",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_79aae93e772f37fc06ff041c7585ff65",
+        "source": null,
+        "acknowledged": true
+      },
+      "target": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    "explicit-unrelated": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_2db68d9a935fe89822a1d3e73129f7f9",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_cc8319d3d6f43f10668f3265246fd3d6",
+        "source": null,
+        "acknowledged": true
+      },
+      "target": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    "intervened": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_60b993b2925b4c88e58cf5e3700c0c5a",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_798c4be34a728d692d49106bf887b112",
+        "source": null,
+        "acknowledged": true
+      },
+      "target": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    }
+  },
+  "stay": {
+    "direct": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_eb2630cf08e9f5454df73cfbeada9d9a",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_df08b5a1099e7bb4e2c0ccf61bea3ce2",
+        "source": null,
+        "acknowledged": true
+      },
+      "target": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    "elliptical": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_d1a6b72fc78306d8231689721839b6f6",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_bb4d27d20880ffc909443f0e919d19fb",
+        "source": null,
+        "acknowledged": true
+      },
+      "target": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    "negation": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_41156d9f132dc5731f0d20026ab4445b",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_c7c3bc38def89c9ddbbc27f370c2770e",
+        "source": null,
+        "acknowledged": true
+      },
+      "target": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    "quoted": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_da774df021e7162947a7e1eb8c073211",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_ee9482260568d8fcfcf040a0a32d1742",
+        "source": null,
+        "acknowledged": true
+      },
+      "target": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    "other-actor": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Rosa Brandl",
+        "event": "evt_35a84c68df648cd98cedfbfd241b1c4e",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Rosa Brandl",
+        "event": "evt_31734edeac2af0ea09b21d1bfe6154c7",
+        "source": null,
+        "acknowledged": true
+      },
+      "target": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    "pivot": {
+      "baseline": {
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": "grounded_opinion_reply",
+        "actor": "Henry Frankenstein",
+        "event": "evt_65f5a600c0aa4a812f91a0be521d664b",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": "grounded_opinion_reply",
+        "actor": "Henry Frankenstein",
+        "event": "evt_6da1301ddd95864c4eb392737f4bec8d",
+        "source": null,
+        "acknowledged": true
+      },
+      "target": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    "direct-heldout": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_3987664efe4b0aff3cd2d77ab463f080",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_827739b7b930b241d9f82135558f46c7",
+        "source": null,
+        "acknowledged": true
+      },
+      "target": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    "elliptical-heldout": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_f4c7109cf91070cb7280d770084078ff",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_9c0c801f5e6e84319072408923863a52",
+        "source": null,
+        "acknowledged": true
+      },
+      "target": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    "compound": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_045fec395655b0adbdb56dff64bd6aa4",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_c57b6bf88b6c070f32826ee7ba1bc877",
+        "source": null,
+        "acknowledged": true
+      },
+      "target": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    "hypothetical": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_8bd0bcae20b3d597682335dc6df283a1",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_8d1361c91bf1ed93c020fe1fb51670c8",
+        "source": null,
+        "acknowledged": true
+      },
+      "target": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    "explicit-unrelated": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_9fad53ad96de65c53a43b5c091638e1e",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_fd1c3aef6793877d292511dd507d9155",
+        "source": null,
+        "acknowledged": true
+      },
+      "target": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    "intervened": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_ed5588aa51074a6a5c97b96d8f916885",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_df0417957c152dbc5c4ea49d95683852",
+        "source": null,
+        "acknowledged": true
+      },
+      "target": false,
+      "baseline_pass": true,
+      "candidate_pass": true
+    }
+  },
+  "preceding-controls": {
+    "bare-departure": {
+      "baseline": {
+        "reply": "Then I shall not detain you.",
+        "intent": "departure_ack",
+        "actor": "Henry Frankenstein",
+        "event": "evt_72880b486d68adb2836e0b6f05786cb6",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Then I shall not detain you.",
+        "intent": "departure_ack",
+        "actor": "Henry Frankenstein",
+        "event": "evt_274b3bfd1abffbc93ef797cfae4bec57",
+        "source": null,
+        "acknowledged": true
+      }
+    },
+    "destination-paraphrase": {
+      "baseline": {
+        "reply": "Is there something you mean to attend to there?",
+        "intent": "destination_ack",
+        "actor": "Henry Frankenstein",
+        "event": "evt_00693f4fc3c4a0b000270bb4ecd4ad95",
+        "source": "mem_ac1ce607e9f8c7d11e8f827397d63e5e",
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Is there something you mean to attend to there?",
+        "intent": "destination_ack",
+        "actor": "Henry Frankenstein",
+        "event": "evt_690239c40f53b7c130a3b9bd66c9005d",
+        "source": "mem_c39cd42a414f27bb6ddf01733675123d",
+        "acknowledged": true
+      }
+    },
+    "destination": {
+      "baseline": {
+        "reply": "Is there something you mean to attend to there?",
+        "intent": "destination_ack",
+        "actor": "Henry Frankenstein",
+        "event": "evt_d546a7fa76f07e6cb5fd06083380a38f",
+        "source": "mem_a1af4536785b0358484d4f847746230e",
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Is there something you mean to attend to there?",
+        "intent": "destination_ack",
+        "actor": "Henry Frankenstein",
+        "event": "evt_44fe294960f4c0a97e88481e6a8a3a07",
+        "source": "mem_1365f408bf378befd3ee109687725116",
+        "acknowledged": true
+      }
+    },
+    "different-actor": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Rosa Brandl",
+        "event": "evt_d88430691896cff2a53d45109eeb4c29",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Rosa Brandl",
+        "event": "evt_43a5fcbe9e524ead9284925fdef07a31",
+        "source": null,
+        "acknowledged": true
+      }
+    },
+    "intervening": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_9d8fbc93eb554652b332093aeacd9407",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_d1ca5907ecff6265c49ec3027d74874a",
+        "source": null,
+        "acknowledged": true
+      }
+    },
+    "mixed": {
+      "baseline": {
+        "reply": "I heard your question, but I cannot give you a reliable answer.",
+        "intent": "uncertainty_reply",
+        "actor": "Henry Frankenstein",
+        "event": "evt_91d459e7ee6a1307fcdd6442969ff293",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "I heard your question, but I cannot give you a reliable answer.",
+        "intent": "uncertainty_reply",
+        "actor": "Henry Frankenstein",
+        "event": "evt_b7c72669b2a19c3dfacd59c1fc78afe4",
+        "source": null,
+        "acknowledged": true
+      }
+    },
+    "negated-destination": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_b1853737455247b9ecfb7b59fd5f3038",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_5907a4e603094368cb9d96432c1d7905",
+        "source": null,
+        "acknowledged": true
+      }
+    },
+    "quoted-stay": {
+      "baseline": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_d3f3484a088f6488a6780ed70e39bc75",
+        "source": null,
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_f5d682bee609eae3f6a6c5aaf7ac1b50",
+        "source": null,
+        "acknowledged": true
+      }
+    },
+    "stay-paraphrase": {
+      "baseline": {
+        "reply": "By all means, remain.",
+        "intent": "stay_ack",
+        "actor": "Henry Frankenstein",
+        "event": "evt_e799948b3b48a32da84c192dfe684b80",
+        "source": "mem_8c8e91c6ca0ed7e704235d5ce8c2ee74",
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "By all means, remain.",
+        "intent": "stay_ack",
+        "actor": "Henry Frankenstein",
+        "event": "evt_5c4e5c8902792a03ef893ee1c91ad091",
+        "source": "mem_ae2629b3ee5629a0587471d07c4ddcc8",
+        "acknowledged": true
+      }
+    },
+    "stay": {
+      "baseline": {
+        "reply": "By all means, remain.",
+        "intent": "stay_ack",
+        "actor": "Henry Frankenstein",
+        "event": "evt_b3face09c0cb1ea412ac4c08b50bee13",
+        "source": "mem_dd6e387eadb169c9df2a60d1d21ae0b8",
+        "acknowledged": true
+      },
+      "candidate": {
+        "reply": "By all means, remain.",
+        "intent": "stay_ack",
+        "actor": "Henry Frankenstein",
+        "event": "evt_e7428a2145b9887e275505d5932fc5b5",
+        "source": "mem_2ae8e3761e61c82ce68f94dfe4e69433",
+        "acknowledged": true
+      }
+    }
+  },
+  "after-answer": {
+    "after-answer-repeat": {
+      "candidate": {
+        "reply": "Good day. What brings you to the tower today?",
+        "intent": "question",
+        "actor": "Henry Frankenstein",
+        "event": "evt_3b985e3be027d70f4d76ee2dc44c9b54",
+        "source": null,
+        "acknowledged": true
+      }
+    },
+    "after-answer-pivot": {
+      "candidate": {
+        "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+        "intent": "grounded_opinion_reply",
+        "actor": "Henry Frankenstein",
+        "event": "evt_84f270d118115742c7d7c7b7cd173ce0",
+        "source": null,
+        "acknowledged": true
+      }
+    }
+  }
+}

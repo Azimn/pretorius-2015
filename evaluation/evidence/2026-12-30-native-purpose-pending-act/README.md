@@ -1,0 +1,24 @@
+# Native destination-question continuity, no additional persistent state
+
+Dec 30, 2026 20:11 CT. Isolated Pretorius donor branch. Native MINIMUS base 027d9f49582f3512c3b77f73ce8d25523a077a3d, donor parent 2b9dfdb744703c00fb1e16736fc74ae6b7143970; current main separately checked, not modified.
+
+The previous experiment established that an actually delivered question about a destination did not affect the next turn. The relevant conversation mechanism is an adjacency pair: a question makes an answer relevant (Schegloff and Sacks, Opening up Closings, 1973, pp. 295–297, https://web.stanford.edu/~eckert/PDF/schegloffOpeningUpClosings.pdf). Do not add a whole organ or duplicate TIC-TAC-TALK to solve a missing local binding.
+
+## Mechanism and use in MINIMUS
+Apply the three pinned donor patches described in reproduce.sh, then purpose.patch, and enable MINIMUS_PRETORIUS_PURPOSE_CONTINUATION in addition to the earlier flags. This adds no schema, field, timers or persistent state allocation. It reuses the existing authenticated, ACKed written utterance and source-linked social memory in co_reported_context, certified_situated.h. The pending question is recognized by the validated prior destination_ack, delivered text digest and same-actor owned event, with immediate turn and intervening social/emission checks. A bounded explicit infinitive purpose or book noun-phrase answer permits a neutral acknowledgment; the exact explicit no-purpose correction permits a distinct correction. The received reply remains an ordinary delivery candidate, revalidated at ACK; no claim of travel, physical outcome or consent. Other questions retain their established reply path. No new LLM, organ, or external dependencies.
+
+## Actual tests
+Frozen input probes.json extended the preceding six probes with two novel eligible lexical forms, compound, hypothetical, unrelated and intervened negatives. Both builds used GCC 14.2, C99, PCRE2 10.46, system libsqlite3.so.0; official 3.46.1 amalgamation headers obtained directly from https://www.sqlite.org/2024/sqlite-amalgamation-3460100.zip (header checksums in reproduce.sh). These header bytes differ from the preceding run, but both arms use identical headers and reproduce the preceding target responses. Initial DB SHA256 35cb3f2492220fec683a0e733ee74d6ce0785665e935c0615a21e236adc9c7d2 recovered from the synthetic reason-supplement archive. Binary size 819384 -> 819544 bytes (+160) on modern host, not a Pentium III qualification. No new persistent field/record format; existing delivered records are required. No claim of measured latency or RAM improvement.
+
+78 actual signed native turns (5 common prefix, 2 contexts, 48 matched context probes, 20 preceding matched controls, 2 follow-on probes, 1 extra smoke replicate). Every probe used cold SQLite file copies; preview validated, invalid ACK rejected without mutation, valid ACK and idempotent repeat, synthetic outcome closure, as in the prior harness. 19/24 -> 24/24 matched purpose/negative-control criteria: five target answers 0/5 -> 5/5; all 19 non-target cases retained their exact reply/intent; 10/10 preceding control pairs unchanged. An explicit topic pivot reached its authored opinion, not a repeated demand for an answer. After purpose acknowledgment, repeated identical purpose did not trigger a second purpose acknowledgment (generic greeting remains a miss) and the direct opinion question worked. Both arms had an existing mixed-case uncertainty reply rather than the stale fixture's expected question; matched unchanged. Raw script case_verdict for record-only and stay controls is diagnostic, not acceptance; summarize.py explicitly judges matched text and intent and source/ACK custody for target cases. All 14/14 scoped SQLite controls plus the existing binding test passed. Not human naturalness or full ten-organ acceptance.
+
+Actual sequence:
+Visitor: I must go to the library.
+Pretorius: Is there something you mean to attend to there?
+Visitor: To consult a book on optics.
+Baseline: Good day. What brings you to the tower today?
+Candidate: Ah, that explains your errand.
+
+This is a limited lexical second-part binding, not unrestricted semantic interpretation. The repeated purpose still receives a generic greeting; negative controls often retain undesirable greetings; no broad naturalness, voice, independent human or promotion claim. Next use the same pending-act abstraction for a distinct actually delivered question and varied appropriateness of follow-ups; test composition with the minimum conversational-state researchers rather than adding more phrase-specific memory. Preserve all controls. No merge, no canonical memory or production edits.
+
+Raw command archive SHA256 79c9e8758d3913def1afc9a5441e1bbe1e64051d621623875225e4e3e5935ef3. Summary SHA256 ea365da3827cbcf3b8df6112f7a8a0c2f50e9c5a9b0e9d5d62735b906f34cd1e.

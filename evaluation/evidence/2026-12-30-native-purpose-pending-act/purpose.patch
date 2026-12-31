@@ -1,0 +1,129 @@
+--- a/research/minimus/runtime/certified_situated.h
++++ b/research/minimus/runtime/certified_situated.h
+@@ -192,6 +192,25 @@
+  * small destination vocabulary avoids matching arbitrary compound assertions. */
+ static const char co_stay_ack[]="By all means, remain.";
+ static const char co_destination_ack[]="Is there something you mean to attend to there?";
++#ifdef MINIMUS_PRETORIUS_PURPOSE_CONTINUATION
++/* One bounded second-part obligation, inferred from an ACKed owned question.
++ * This recognizes a limited lexical answer form, never motion or intent execution. */
++static const char co_purpose_ack[]="Ah, that explains your errand.";
++static const char co_purpose_correction[]="Then I have mistaken your intention.";
++static const char *co_purpose_line(const char *body){
++ const char *s=strstr(body," say: "),*tail;size_t n,i;
++ static const char *const verbs[]={"To consult ","To fetch ","To return ","To look for ","To read ","To inspect ","To retrieve ","To collect "};
++ if(!s)return NULL;
++ s+=6;n=strlen(s);
++ if(!strcmp(s,"Actually, I have nothing to attend to there."))return co_purpose_correction;
++ if(n<8||n>120||s[n-1]!='.'||strpbrk(s,",;:?!\"")||strstr(s," not ")||strstr(s," and ")||strstr(s," but ")||strstr(s," if "))return NULL;
++ for(i=0;i<sizeof verbs/sizeof *verbs;i++)if(!strncmp(s,verbs[i],strlen(verbs[i]))&&n>strlen(verbs[i])+1)return co_purpose_ack;
++ tail=n>6?s+n-6:NULL;
++ if((!strncmp(s,"The ",4)||!strncmp(s,"A ",2))&&tail&&!strcmp(tail," book."))return co_purpose_ack;
++ return NULL;
++}
++static int co_is_purpose(const char *line){return line==co_purpose_ack||line==co_purpose_correction;}
++#endif
+ static const char *co_stay_destination(const char *body){
+  const char *s=strstr(body," say: "),*d=NULL;
+  if(!s)return NULL;
+@@ -281,6 +300,9 @@
+ #ifdef MINIMUS_PRETORIUS_STAY_DESTINATION
+  "OR m.text LIKE 'I hear % say: I must not leave.' OR m.text LIKE 'I hear % say: I shall not be leaving.' OR m.text LIKE 'I hear % say: I intend to stay.' "
+  "OR m.text LIKE 'I hear % say: I must be going to %' OR m.text LIKE 'I hear % say: I must go to %' "
++#ifdef MINIMUS_PRETORIUS_PURPOSE_CONTINUATION
++ "OR m.text LIKE 'I hear % say: To %' OR m.text LIKE 'I hear % say: The % book.' OR m.text LIKE 'I hear % say: A % book.' OR m.text LIKE 'I hear % say: Actually, I have nothing to attend to there.' "
++#endif
+ #endif
+ #endif
+ #endif
+@@ -289,7 +311,11 @@
+ #ifdef MINIMUS_PRETORIUS_REPORTED_CHAIN
+  "AND ((pm.id IS NULL AND json_extract(CASE WHEN json_valid(old.value) THEN old.value ELSE '{}' END,'$.reply_candidate.actor')=json_extract(CASE WHEN json_valid(e.payload_json) THEN e.payload_json ELSE '{}' END,'$.actor')) OR "
+ #ifdef MINIMUS_PRETORIUS_ACCOUNT_DEPARTURE
++#ifdef MINIMUS_PRETORIUS_PURPOSE_CONTINUATION
++ "(po.id=pm.id AND json_extract(CASE WHEN json_valid(old.value) THEN old.value ELSE '{}' END,'$.intent') IN ('reported_speech_ack','personal_account_ack','destination_ack') "
++#else
+  "(po.id=pm.id AND json_extract(CASE WHEN json_valid(old.value) THEN old.value ELSE '{}' END,'$.intent') IN ('reported_speech_ack','personal_account_ack') "
++#endif
+ #else
+  "(po.id=pm.id AND json_extract(CASE WHEN json_valid(old.value) THEN old.value ELSE '{}' END,'$.intent')='reported_speech_ack' "
+ #endif
+@@ -302,7 +328,11 @@
+  "AND json_extract(CASE WHEN json_valid(ph.value) THEN ph.value ELSE '{}' END,'$.source')=pm.source AND json_extract(CASE WHEN json_valid(ph.value) THEN ph.value ELSE '{}' END,'$.actor')=json_extract(CASE WHEN json_valid(pe.payload_json) THEN pe.payload_json ELSE '{}' END,'$.actor') "
+  "AND json_extract(CASE WHEN json_valid(ph.value) THEN ph.value ELSE '{}' END,'$.tick')=pm.created_tick AND json_extract(CASE WHEN json_valid(ph.value) THEN ph.value ELSE '{}' END,'$.authority')='lexical_only' "
+ #ifdef MINIMUS_PRETORIUS_ACCOUNT_DEPARTURE
++#ifdef MINIMUS_PRETORIUS_PURPOSE_CONTINUATION
++ "AND json_array_length(CASE WHEN json_valid(ph.value) THEN ph.value ELSE '{}' END,'$.spans')=1 AND json_extract(CASE WHEN json_valid(ph.value) THEN ph.value ELSE '{}' END,'$.spans[0].flags')=CASE WHEN json_extract(CASE WHEN json_valid(old.value) THEN old.value ELSE '{}' END,'$.intent') IN ('personal_account_ack','destination_ack') THEN 0 ELSE 2 END "
++#else
+  "AND json_array_length(CASE WHEN json_valid(ph.value) THEN ph.value ELSE '{}' END,'$.spans')=1 AND json_extract(CASE WHEN json_valid(ph.value) THEN ph.value ELSE '{}' END,'$.spans[0].flags')=CASE WHEN json_extract(CASE WHEN json_valid(old.value) THEN old.value ELSE '{}' END,'$.intent')='personal_account_ack' THEN 0 ELSE 2 END "
++#endif
+ #else
+  "AND json_array_length(CASE WHEN json_valid(ph.value) THEN ph.value ELSE '{}' END,'$.spans')=1 AND json_extract(CASE WHEN json_valid(ph.value) THEN ph.value ELSE '{}' END,'$.spans[0].flags')=2 "
+ #endif
+@@ -333,7 +363,12 @@
+  int departure=moves[0].flags==0&&co_is_departure(body);
+  #ifdef MINIMUS_PRETORIUS_STAY_DESTINATION
+  const char *contrast=moves[0].flags==0?co_stay_destination(body):NULL;
++#ifdef MINIMUS_PRETORIUS_PURPOSE_CONTINUATION
++ const char *purpose=moves[0].flags==0?co_purpose_line(body):NULL;
++ if(moves[0].flags!=MD_QUOTED&&!account&&!departure&&!contrast&&!purpose){ok=1;goto done;}
++#else
+  if(moves[0].flags!=MD_QUOTED&&!account&&!departure&&!contrast){ok=1;goto done;}
++#endif
+ #else
+  if(moves[0].flags!=MD_QUOTED&&!account&&!departure){ok=1;goto done;}
+ #endif
+@@ -350,6 +385,13 @@
+   hex_digest((const unsigned char*)previous,strlen(previous),hash);
+   if(strcmp(hash,previous_hash)||md_segment(previous,strlen(previous),moves)!=1){ok=1;goto done;}
+ #ifdef MINIMUS_PRETORIUS_ACCOUNT_DEPARTURE
++#ifdef MINIMUS_PRETORIUS_PURPOSE_CONTINUATION
++  if(purpose){
++   hex_digest((const unsigned char*)prior_line,strlen(prior_line),hash);
++   if(co_stay_destination(previous)!=co_destination_ack||strcmp(prior_line,co_destination_ack)||strcmp(hash,prior_hash)){ok=1;goto done;}
++   *line=purpose;goto bind_report;
++  }
++#endif
+   if(moves[0].flags==0){
+    const char *prior_account=co_account_line(previous);
+    hex_digest((const unsigned char*)prior_line,strlen(prior_line),hash);
+@@ -398,6 +440,9 @@
+  ||departure
+ #ifdef MINIMUS_PRETORIUS_STAY_DESTINATION
+  ||contrast
++#ifdef MINIMUS_PRETORIUS_PURPOSE_CONTINUATION
++ ||purpose
++#endif
+ #endif
+ #endif
+  ){ok=1;goto done;}
+@@ -461,6 +506,9 @@
+ #ifdef MINIMUS_PRETORIUS_STAY_DESTINATION
+  if(reported_line==co_stay_ack)intent="stay_ack";
+  if(reported_line==co_destination_ack)intent="destination_ack";
++#ifdef MINIMUS_PRETORIUS_PURPOSE_CONTINUATION
++ if(co_is_purpose(reported_line))intent="purpose_ack";
++#endif
+ #endif
+ #endif
+ #endif
+@@ -579,6 +627,9 @@
+ #ifdef MINIMUS_PRETORIUS_STAY_DESTINATION
+  if(eq(q,11,"stay_ack"))reported=4;
+  if(eq(q,11,"destination_ack"))reported=5;
++#ifdef MINIMUS_PRETORIUS_PURPOSE_CONTINUATION
++ if(eq(q,11,"purpose_ack"))reported=6;
++#endif
+ #endif
+ #endif
+ #endif
+@@ -607,6 +658,9 @@
+   if((reported==3)!=(reported_line==co_departure_ack))goto done;
+ #ifdef MINIMUS_PRETORIUS_STAY_DESTINATION
+  if((reported==4)!=(reported_line==co_stay_ack)||(reported==5)!=(reported_line==co_destination_ack))goto done;
++#ifdef MINIMUS_PRETORIUS_PURPOSE_CONTINUATION
++ if((reported==6)!=co_is_purpose(reported_line))goto done;
++#endif
+ #endif
+ #endif
+ #endif

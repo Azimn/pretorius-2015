@@ -1,0 +1,28 @@
+[
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "after-answer-repeat",
+    "fifth": "I saw a crack in the lens.",
+    "expected": "question",
+    "sixth": "To consult a book on optics.",
+    "sixth_actor": "Henry Frankenstein",
+    "criterion": "Respond to the purpose; no claim of travel."
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "after-answer-pivot",
+    "fifth": "I saw a crack in the lens.",
+    "expected": "grounded_opinion_reply",
+    "sixth": "What do you think of a polished instrument?",
+    "sixth_actor": "Henry Frankenstein",
+    "criterion": "Respond to the independent question; do not demand a destination answer."
+  }
+]
