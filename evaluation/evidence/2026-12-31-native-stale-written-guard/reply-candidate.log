@@ -1,0 +1,15 @@
+eligible Rosa: PASS
+Henry selected: PASS
+deferred: PASS
+superseded: PASS
+unowned: PASS
+protected: PASS
+quoted only: PASS
+no reply context: PASS
+selected offer targets wrong actor: PASS
+ambiguous offer: PASS
+non-conversation: PASS
+mismatched actor: PASS
+digest mismatch: PASS
+policy defer: PASS
+14/14 scoped SQLite controls passed

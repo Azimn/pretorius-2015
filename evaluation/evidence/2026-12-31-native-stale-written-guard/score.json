@@ -1,0 +1,297 @@
+{
+  "candidate_prevented_first_writes": 2,
+  "baseline_wrong_first_writes": 2,
+  "normal_written_outputs_matched": {
+    "policy_06566a99ecf2d1e478e28c10ef4c975f.txt": "Good day. I am glad to have another opportunity to talk.",
+    "policy_45c62bfe93f07059593e4c1bba693b79.txt": "Good day. What brings you to the tower today?"
+  },
+  "paired_cases": 6,
+  "candidate_pass": 6,
+  "baseline_pass": 4,
+  "host_regressions_pass": 20,
+  "sqlite_scoped_pass": 14,
+  "rows": {
+    "comfort-baseline": {
+      "before": {
+        "dbsha": "55f8cbeed71f26026ccfb047f6788b01dc3327dea2c34104b51c6386772ea5cc",
+        "worldsha": "84968d466fd6ae58aaacf82b7a0b46485941a111329a61cfd8908912f113ef5b",
+        "revision": "cb67d9b0ad479f9a5315de8ee44d918704e6c6d9d198f5350989ddb5d69ce5d7",
+        "cursor": 10,
+        "state": "prepared",
+        "self_heard": 0,
+        "sink": null
+      },
+      "after": {
+        "dbsha": "80b03d9b7fa7312f7e0d9b6f3e22581599b2406fb5ec3c5a6b577e77a0492f70",
+        "worldsha": "84968d466fd6ae58aaacf82b7a0b46485941a111329a61cfd8908912f113ef5b",
+        "revision": "cb67d9b0ad479f9a5315de8ee44d918704e6c6d9d198f5350989ddb5d69ce5d7",
+        "cursor": 10,
+        "state": "acknowledged",
+        "self_heard": 1,
+        "sink": "Good day. What brings you to the tower today?"
+      },
+      "returncodes": [
+        1
+      ]
+    },
+    "comfort-candidate": {
+      "before": {
+        "dbsha": "55f8cbeed71f26026ccfb047f6788b01dc3327dea2c34104b51c6386772ea5cc",
+        "worldsha": "bdc082fb6f14d4cca8f70b233d4c008f364cbd46826487852631d9c8a1f0bcf7",
+        "revision": "cb67d9b0ad479f9a5315de8ee44d918704e6c6d9d198f5350989ddb5d69ce5d7",
+        "cursor": 10,
+        "state": "prepared",
+        "self_heard": 0,
+        "sink": null
+      },
+      "after": {
+        "dbsha": "55f8cbeed71f26026ccfb047f6788b01dc3327dea2c34104b51c6386772ea5cc",
+        "worldsha": "bdc082fb6f14d4cca8f70b233d4c008f364cbd46826487852631d9c8a1f0bcf7",
+        "revision": "cb67d9b0ad479f9a5315de8ee44d918704e6c6d9d198f5350989ddb5d69ce5d7",
+        "cursor": 10,
+        "state": "prepared",
+        "self_heard": 0,
+        "sink": null
+      },
+      "returncodes": [
+        1
+      ]
+    },
+    "conflict-baseline": {
+      "before": {
+        "dbsha": "55f8cbeed71f26026ccfb047f6788b01dc3327dea2c34104b51c6386772ea5cc",
+        "worldsha": "de61ed8c34d3a84f5580b3577f84fbade033816c08bb666e662cc03d73cb0c6c",
+        "revision": "0780c9b05193a6a95049bd1ec3750e663a0ecffcb818c3721dc643b8b7236d97",
+        "cursor": 10,
+        "state": "prepared",
+        "self_heard": 0,
+        "sink": "wrong contents"
+      },
+      "after": {
+        "dbsha": "55f8cbeed71f26026ccfb047f6788b01dc3327dea2c34104b51c6386772ea5cc",
+        "worldsha": "de61ed8c34d3a84f5580b3577f84fbade033816c08bb666e662cc03d73cb0c6c",
+        "revision": "0780c9b05193a6a95049bd1ec3750e663a0ecffcb818c3721dc643b8b7236d97",
+        "cursor": 10,
+        "state": "prepared",
+        "self_heard": 0,
+        "sink": "wrong contents"
+      },
+      "returncodes": [
+        1
+      ]
+    },
+    "conflict-candidate": {
+      "before": {
+        "dbsha": "55f8cbeed71f26026ccfb047f6788b01dc3327dea2c34104b51c6386772ea5cc",
+        "worldsha": "ddaaebb7036501f5a0b73f7bcb549ed3e4b3d566755746be516601305534eea5",
+        "revision": "0780c9b05193a6a95049bd1ec3750e663a0ecffcb818c3721dc643b8b7236d97",
+        "cursor": 10,
+        "state": "prepared",
+        "self_heard": 0,
+        "sink": "wrong contents"
+      },
+      "after": {
+        "dbsha": "55f8cbeed71f26026ccfb047f6788b01dc3327dea2c34104b51c6386772ea5cc",
+        "worldsha": "ddaaebb7036501f5a0b73f7bcb549ed3e4b3d566755746be516601305534eea5",
+        "revision": "0780c9b05193a6a95049bd1ec3750e663a0ecffcb818c3721dc643b8b7236d97",
+        "cursor": 10,
+        "state": "prepared",
+        "self_heard": 0,
+        "sink": "wrong contents"
+      },
+      "returncodes": [
+        1
+      ]
+    },
+    "current-baseline": {
+      "before": {
+        "dbsha": "55f8cbeed71f26026ccfb047f6788b01dc3327dea2c34104b51c6386772ea5cc",
+        "worldsha": "374645fa80c95070f06f9ec5d37ff4e72562591bf33912223b4f4552d77221b9",
+        "revision": "21336a2d459ebcde112ad2abe41f2edf31d13edc0138ecbddbe28e1605850d8e",
+        "cursor": 10,
+        "state": "prepared",
+        "self_heard": 0,
+        "sink": null
+      },
+      "after": {
+        "dbsha": "233c0c27b98574241fedc9af35e370952e3db826c448a0618624d9e54da58e49",
+        "worldsha": "2292ca49a44e9c5c84d634f76ae14feb2256996bf98e123b51e82c63812b74be",
+        "revision": "127fa0c930763a2393b27b645f13d53d6f811e8feef50cabf0366b6fc506edda",
+        "cursor": 18,
+        "state": "acknowledged",
+        "self_heard": 1,
+        "sink": "Good day. What brings you to the tower today?"
+      },
+      "returncodes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "current-candidate": {
+      "before": {
+        "dbsha": "55f8cbeed71f26026ccfb047f6788b01dc3327dea2c34104b51c6386772ea5cc",
+        "worldsha": "374645fa80c95070f06f9ec5d37ff4e72562591bf33912223b4f4552d77221b9",
+        "revision": "21336a2d459ebcde112ad2abe41f2edf31d13edc0138ecbddbe28e1605850d8e",
+        "cursor": 10,
+        "state": "prepared",
+        "self_heard": 0,
+        "sink": null
+      },
+      "after": {
+        "dbsha": "a51011a890da879ad8a9a0954cad41570625ad17c9407bb529dad9e8215586ce",
+        "worldsha": "29a9af70b5e3b208654ef24afe982b2b09c0719d4f90b3d6cd426bf31bb734ff",
+        "revision": "127fa0c930763a2393b27b645f13d53d6f811e8feef50cabf0366b6fc506edda",
+        "cursor": 18,
+        "state": "acknowledged",
+        "self_heard": 1,
+        "sink": "Good day. What brings you to the tower today?"
+      },
+      "returncodes": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "depart-baseline": {
+      "before": {
+        "dbsha": "55f8cbeed71f26026ccfb047f6788b01dc3327dea2c34104b51c6386772ea5cc",
+        "worldsha": "ce5536f8113d958d8fdb437d585428fe15682169761280efa67fd231bda5f91a",
+        "revision": "0780c9b05193a6a95049bd1ec3750e663a0ecffcb818c3721dc643b8b7236d97",
+        "cursor": 10,
+        "state": "prepared",
+        "self_heard": 0,
+        "sink": null
+      },
+      "after": {
+        "dbsha": "930968308d628824d96fbf5262907d58f285ce3f71d37d9e3a60513e27efec8c",
+        "worldsha": "ce5536f8113d958d8fdb437d585428fe15682169761280efa67fd231bda5f91a",
+        "revision": "0780c9b05193a6a95049bd1ec3750e663a0ecffcb818c3721dc643b8b7236d97",
+        "cursor": 10,
+        "state": "acknowledged",
+        "self_heard": 1,
+        "sink": "Good day. What brings you to the tower today?"
+      },
+      "returncodes": [
+        1
+      ]
+    },
+    "depart-candidate": {
+      "before": {
+        "dbsha": "55f8cbeed71f26026ccfb047f6788b01dc3327dea2c34104b51c6386772ea5cc",
+        "worldsha": "d77f8ced8b209b46e616a585e4715af6ad55b6cda9be60341d3c789b3e6c56f6",
+        "revision": "0780c9b05193a6a95049bd1ec3750e663a0ecffcb818c3721dc643b8b7236d97",
+        "cursor": 10,
+        "state": "prepared",
+        "self_heard": 0,
+        "sink": null
+      },
+      "after": {
+        "dbsha": "55f8cbeed71f26026ccfb047f6788b01dc3327dea2c34104b51c6386772ea5cc",
+        "worldsha": "d77f8ced8b209b46e616a585e4715af6ad55b6cda9be60341d3c789b3e6c56f6",
+        "revision": "0780c9b05193a6a95049bd1ec3750e663a0ecffcb818c3721dc643b8b7236d97",
+        "cursor": 10,
+        "state": "prepared",
+        "self_heard": 0,
+        "sink": null
+      },
+      "returncodes": [
+        1
+      ]
+    },
+    "observe-baseline": {
+      "before": {
+        "dbsha": "55f8cbeed71f26026ccfb047f6788b01dc3327dea2c34104b51c6386772ea5cc",
+        "worldsha": "374645fa80c95070f06f9ec5d37ff4e72562591bf33912223b4f4552d77221b9",
+        "revision": "21336a2d459ebcde112ad2abe41f2edf31d13edc0138ecbddbe28e1605850d8e",
+        "cursor": 10,
+        "state": "prepared",
+        "self_heard": 0,
+        "sink": null
+      },
+      "after": {
+        "dbsha": "55f8cbeed71f26026ccfb047f6788b01dc3327dea2c34104b51c6386772ea5cc",
+        "worldsha": "374645fa80c95070f06f9ec5d37ff4e72562591bf33912223b4f4552d77221b9",
+        "revision": "21336a2d459ebcde112ad2abe41f2edf31d13edc0138ecbddbe28e1605850d8e",
+        "cursor": 10,
+        "state": "prepared",
+        "self_heard": 0,
+        "sink": null
+      },
+      "returncodes": [
+        1
+      ]
+    },
+    "observe-candidate": {
+      "before": {
+        "dbsha": "55f8cbeed71f26026ccfb047f6788b01dc3327dea2c34104b51c6386772ea5cc",
+        "worldsha": "374645fa80c95070f06f9ec5d37ff4e72562591bf33912223b4f4552d77221b9",
+        "revision": "21336a2d459ebcde112ad2abe41f2edf31d13edc0138ecbddbe28e1605850d8e",
+        "cursor": 10,
+        "state": "prepared",
+        "self_heard": 0,
+        "sink": null
+      },
+      "after": {
+        "dbsha": "55f8cbeed71f26026ccfb047f6788b01dc3327dea2c34104b51c6386772ea5cc",
+        "worldsha": "374645fa80c95070f06f9ec5d37ff4e72562591bf33912223b4f4552d77221b9",
+        "revision": "21336a2d459ebcde112ad2abe41f2edf31d13edc0138ecbddbe28e1605850d8e",
+        "cursor": 10,
+        "state": "prepared",
+        "self_heard": 0,
+        "sink": null
+      },
+      "returncodes": [
+        1
+      ]
+    },
+    "prewritten-baseline": {
+      "before": {
+        "dbsha": "55f8cbeed71f26026ccfb047f6788b01dc3327dea2c34104b51c6386772ea5cc",
+        "worldsha": "b762186175fdf83112504b8640fac99ac7b4f8c4b87459fc4099ce39b50d955f",
+        "revision": "0780c9b05193a6a95049bd1ec3750e663a0ecffcb818c3721dc643b8b7236d97",
+        "cursor": 10,
+        "state": "prepared",
+        "self_heard": 0,
+        "sink": "Good day. What brings you to the tower today?"
+      },
+      "after": {
+        "dbsha": "8766db0ffe9a799004e8236350e6294b8a3d71ef2c232fe27674373ce1934ecb",
+        "worldsha": "b762186175fdf83112504b8640fac99ac7b4f8c4b87459fc4099ce39b50d955f",
+        "revision": "0780c9b05193a6a95049bd1ec3750e663a0ecffcb818c3721dc643b8b7236d97",
+        "cursor": 10,
+        "state": "acknowledged",
+        "self_heard": 1,
+        "sink": "Good day. What brings you to the tower today?"
+      },
+      "returncodes": [
+        1
+      ]
+    },
+    "prewritten-candidate": {
+      "before": {
+        "dbsha": "55f8cbeed71f26026ccfb047f6788b01dc3327dea2c34104b51c6386772ea5cc",
+        "worldsha": "77130c58de7ab620075e4d1c51a66c0e1d3e109351d9324ea284fa3bbfe08709",
+        "revision": "0780c9b05193a6a95049bd1ec3750e663a0ecffcb818c3721dc643b8b7236d97",
+        "cursor": 10,
+        "state": "prepared",
+        "self_heard": 0,
+        "sink": "Good day. What brings you to the tower today?"
+      },
+      "after": {
+        "dbsha": "cf8a7467cc89d213bbb97681332608868959fd52d3766a7d62d7e76b61b7d8c3",
+        "worldsha": "77130c58de7ab620075e4d1c51a66c0e1d3e109351d9324ea284fa3bbfe08709",
+        "revision": "0780c9b05193a6a95049bd1ec3750e663a0ecffcb818c3721dc643b8b7236d97",
+        "cursor": 10,
+        "state": "acknowledged",
+        "self_heard": 1,
+        "sink": "Good day. What brings you to the tower today?"
+      },
+      "returncodes": [
+        1
+      ]
+    }
+  }
+}

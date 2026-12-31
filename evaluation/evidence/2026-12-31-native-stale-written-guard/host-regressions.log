@@ -1,0 +1,28 @@
+✔ exclusive brain/world pair and idempotent release (232.945824ms)
+✔ overlapping physical world cannot be driven by a second cartridge (522.864464ms)
+✔ PID-less foreign legacy locks are not removed or adopted (110.778834ms)
+✔ symlink and hardlink substitutions are refused without changing their targets (93.684701ms)
+✔ unsafe writable and nonempty permanent lock files fail closed (106.086116ms)
+✔ genuine host SIGKILL is recoverable without deleting the permanent guard (368.690201ms)
+✔ inheriting an active native child prevents premature crash recovery (378.554125ms)
+✔ child stdio inherits guard descriptors without replacing standard streams (3.238799ms)
+✔ interrupted atomic marker publication recovers only its own stage link (347.437927ms)
+✔ real pinned provider: observations, feasible offers, changes, event verification and refusal (3811.994373ms)
+✔ canonical counters are safe, nonnegative integers without alternate decimal encodings (1.790794ms)
+✔ event tag parsing separates revision observations from ordered physical events (1.213041ms)
+✔ only exact native progress status can establish a transport checkpoint (0.955552ms)
+✔ raw source gaps do not become invented lived memories (3.215781ms)
+✔ anchor independently rejects changed, absent and rewound original history (0.508005ms)
+✔ out-of-order and duplicate source receipts cannot be checkpointed (0.617122ms)
+✔ long receipt history passes the former 4096 boundary through ordered batches (314.824977ms)
+✔ restart at every batch boundary retains the exact anchor and next receipt (52.911889ms)
+✔ progress HMAC binds the prior anchor, raw cursor, native state and exact manifest bytes (1.185687ms)
+✔ signer re-fetches original suffix and refuses altered observations and manifests (1.034362ms)
+ℹ tests 20
+ℹ suites 0
+ℹ pass 20
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4121.660628

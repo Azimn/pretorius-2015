@@ -1,0 +1,60 @@
+diff --git a/research/minimus/runtime/tower_provider/tower_lifecycle.js b/research/minimus/runtime/tower_provider/tower_lifecycle.js
+index b652340..74de069 100644
+--- a/research/minimus/runtime/tower_provider/tower_lifecycle.js
++++ b/research/minimus/runtime/tower_provider/tower_lifecycle.js
+@@ -93,11 +93,33 @@ function cycle({root,world,epoch,db,exe,key},options={}){
+  };
+  // Real durable written delivery, not simulated speech or a listener reply.
+  // A delivery key maps to one immutable file, allowing exact crash replay.
+- const deliverExpression=policy=>{
++ const expressionPreview=policy=>{
+   const r=native('certified-tower-expression-preview',epoch,policy);
+   if(r.key!=='tower-conversation:'+policy||!['prepared','acknowledged'].includes(r.state)||
+      typeof r.content!=='string'||crypto.createHash('sha256').update(r.content,'utf8').digest('hex')!==r.digest)
+    throw Error('Invalid native public expression');
++  return r;
++ };
++ // A reservation describes a specific original world revision. Refuse a
++ // first written delivery if that physical opportunity has disappeared.
++ // An already-published exact sink can still be reconciled; it is evidence
++ // of earlier transport, not authority for a new physical dispatch.
++ const guardFreshExpression=(pending,r)=>{
++  if(r.state!=='prepared'||p.snapshot().revision===pending.revision)return;
++  const file=path.join(db+'.written-transcript',pending.policy+'.txt');
++  let fd;
++  try{
++   fd=fs.openSync(file,fs.constants.O_RDONLY|fs.constants.O_NOFOLLOW);
++   if(!fs.fstatSync(fd).isFile()||!fs.readFileSync(fd).equals(Buffer.from(r.content,'utf8')))
++    throw Error('Written sink conflict');
++  }catch(e){
++   if(e.code==='ENOENT')throw Error('Stale conversation reservation: first written delivery deferred');
++   throw e;
++  }finally{if(fd!==undefined)fs.closeSync(fd);}
++ };
++ const deliverExpression=pending=>{
++  const policy=pending.policy,r=expressionPreview(policy);
++  guardFreshExpression(pending,r);
+   const dir=db+'.written-transcript',file=path.join(dir,policy+'.txt');
+   fs.mkdirSync(dir,{recursive:true,mode:0o700});
+   const data=Buffer.from(r.content,'utf8');
+@@ -148,8 +170,10 @@ function cycle({root,world,epoch,db,exe,key},options={}){
+   }
+  }
+  const outcome=()=>{const a=admitted.find(x=>x.intention_closed);if(!a||!['kept','broken'].includes(a.intention_status))throw Error('Missing terminal outcome');return {completed:a.intention_status==='kept',failed:a.intention_status==='broken',terminal:true};};
+- reconcileCadence(); // Recover physical pulses committed before a host crash.
+  const recovered=status().pending;
++ if(!options.observeOnly&&!options.reserveOnly&&recovered?.choice==='converse')
++  guardFreshExpression(recovered,expressionPreview(recovered.policy));
++ reconcileCadence(); // Recover physical pulses committed before a host crash.
+  if(options.observeOnly&&recovered)throw Error('Observation-only boundary requires no pending intention');
+  let snap=reconcile(),pending=status().pending;
+  if(recovered&&!pending)return {policy:recovered.policy,selected:recovered.choice,admitted,...outcome(),recovered:true,revision:snap.revision};
+@@ -166,7 +190,7 @@ function cycle({root,world,epoch,db,exe,key},options={}){
+   if(!pending)throw Error('Native choice did not reserve its intention');
+  }
+  if(options.reserveOnly)return {pending,admitted,reserved_only:true};
+- if(pending.choice==='converse')deliverExpression(pending.policy);
++ if(pending.choice==='converse')deliverExpression(pending);
+  // Replay identical original dispatch after any clean process restart.
+  // Request ID, revision and action are derived solely from the committed brain.
+  if(![100,1000].includes(pending.dispatch_steps))throw Error('Invalid persisted dispatch budget');
