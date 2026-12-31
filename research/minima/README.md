@@ -1,0 +1,35 @@
+# MINIMA | M0 experimental record
+The smallest qualifying conversation system remains unknown. No promotion. The useful result is a dissociation between keeping an assertion and understanding the next utterance. PLAN.md was committed before implementation at bc63b0462a3fcf3ce9eaf7b5cae5900de07e57a4. The reduced-store and routing tests are exploratory. No hidden participants or blinded ratings.
+
+## What reproduced
+At pretorius-2015 853b84dee286e708c7080e04e2ff82b157ed8685, evaluation/evidence/2026-12-27-visitor-review/replay.py reproduced after.jsonl byte for byte. Substituting fresh.jsonl as the input path in a copy reproduced fresh.jsonl exactly. The original before.jsonl from 6de4c607866873a626fd2efc99e58421b0a08f40 was counted, not rerun. Fully relevant AI judgments were 7/44 before, 28/44 matched, 4/18 fresh. Repairs were 32, 7 and 13 respectively. Different scenes preclude a paired causal estimate of the fresh decline. The current source contains exact reviewed triggers in pach_reviewed_packets.py and delivered_edges.py checks actual spoken cues, visitor and last turn. Neither proves paraphrase coverage. Cardinal record 5371680e72c14953b6086b62078e01eb72c10189 documents a lost indirect report and an unrelated invitation. No complete audit of divergent later branches.
+
+visits.jsonl fields are system, section, scene, turn, input, output, route. P is default RecollectionVisit, E is unchanged Wade Brainerd ELIZA Python port, M is bare MINIMA. The exposed 18 turns elicited 10, 14 and 1 distinct replies respectively. M repaired all 62 December inputs. On 60 continuous turns with question-mark-conditioned follow-ups, P returned 60 repairs and 7 unique strings, M 56 repairs and 5 strings, E 21 strings with no comparable route label. These follow-ups disproportionately repeat a few questions. They expose loops, not typical rates. For example the stargazing disclosure led P to ask which part called for an opinion, then apologize twice. M could recall the corrected sailing claim after clay but failed the surrounding conversation. Never pool route labels or rank by diversity.
+
+## State experiment
+A fact is (participant, normalized noun, attitude). Parse lowercases ASCII words and strips selected punctuation. Like and enjoy share a predicate, dislike flips polarity. Operations here are bind, overwrite, retrieve and verbalize. The first two can collapse into keyed assignment. A correction is replacement, a yes/no response compares signs, and a self-report writes to a separate speaker key. No time, quotation, multiword arguments, past tense, reasons or conflict history. The own claim is a constant emitted at every update. Storing it is wasteful relative to reading the role directly. A changing self commitment is necessary for the next test. Mira differs only in interest. Name and question fields are unused. No personality transfer claim.
+
+Each of 6 caps x 5 policies x 2 roles has 60 turns, with identical noun order across roles. sessions.tsv.gz.b64 contains all 3,600 turns. results.txt gives policy then correct self, delayed, paraphrase (each /20), then summed within-session distinct strings (/120). All 128-byte runs use the same allocated store. Policy 0 disables writing (0/60), 1 continually replaces one slot (20/60, self wins because written last), 2 stops admitting new keys when full (32/60), 3 cycles (60/60), 4 removes self writing (40/60). The latest control confounds recency and double writes. Switching 2 to 3 at equal space rescues 28 probes. At 512 bytes both pass. The same keys and adjacent paraphrases are correlated. A generic repair cannot pass. No free conversation score follows.
+
+At k slots the state costs 18k+2 bytes. In a fresh session the target occupies slot zero and the self claim slot one. Each distinct distractor uses one slot, so k>=d+2 suffices and is necessary for this insertion order and policy. stress.tsv confirms k=1..8 and d=0..8 including abstention. Thus 56 bytes works for one interruption. This is no universal lower bound. Even for a fixed dictionary of N independent three-valued attitudes, exact arbitrary lookup requires at least ceil(N log2 3) bits by distinguishable histories, excluding dictionary, speaker and execution. Our strings are expensive.
+
+## Resource model
+Linux GCC 14.2.0 builds from run.py. The x86-64 bare executable is 9,200 bytes on disk including code, grammar, vocabulary, role strings, ELF metadata and padding. GNU size reports 1,464 text/rodata and 128 BSS. No heap, transcript, disk state, shared libraries or runtime weights. Linux kernel, process setup and pipe buffers excluded. Stack-usage estimates 528 bytes for entry plus up to 8 for a helper, separate from state. Thus 128 bytes is not total working memory. Bare I/O uses a syscall per byte and a write per line, assumes blocking short ASCII lines and successful writes. Median batch time about 4.70 microseconds per reply including process and pipes over nine 6,000-turn batches. Fair comparisons require the same I/O. Slots scanned at most twice per assertion with bounded string comparisons. No measured energy, peak RSS or instruction counts.
+
+Pentium III target ELF is 8,992 bytes, 1,512 text/rodata, 128 BSS, no libc. Host rejected i386 execution. Both binaries fit 16, 64, 256 and 1024 KiB, neither fits 1 or 4 KiB on disk. Portable hosted test build uses libc (1,995,216-byte file) and loader (225,672 bytes), separate from host file sizes in results.txt. Python is evaluation infrastructure. At 128 the bare output matched the hosted Pretorius-role cyclic session. Larger caps were hosted only. No claim of whole-system historical compatibility.
+
+## Selector control
+router.py tests inquiry versus assertion, not reply selection. A signed saturating perceptron uses CRC32 buckets for words and marked initial word, ten shuffled passes over 24 examples. Charge one signed byte per dense weight if packed, plus tokenizer, hash and decision code. Actual Python lists are larger. At 10/25/50/100/250/1000/10000 weights, shifted syntax scores were 21/30/35/35/35/35/25 out of 40. A do-only rule got 20. An auxiliary and question-word rule added AFTER seeing scores got 40. It has vocabulary cost and test exposure. Each set has only eight frames across five nouns. Hash collisions can change predictions. No learned runtime justified. Demand indirect questions before selecting a winner.
+
+## Reproduce
+Check out this research commit. Put https://github.com/wadetb/eliza at 6055a7ded7b9ff08beff75c2d9ec56fb7b0ee639 in /tmp/eliza (MIT, 7792 source bytes and 11931 script bytes plus Python). Original CLI smoke run responded to tea with reflection then a request to elaborate. This is a port, not the original MAD implementation. From research/minima on Linux x86-64 with GCC, GNU size and Python 3.12 run
+
+~~~sh
+python run.py > new-results.txt
+base64 -d sessions.tsv.gz.b64 | gzip -dc | cmp - sessions.tsv
+python stress.py | cmp - stress.tsv
+python router.py | cmp - routing.tsv
+python visitors.py ../.. /tmp/eliza | cmp - visitor.txt
+~~~
+
+Generated binaries and sessions.tsv stay local. Timing varies. See CATALOG.md and NEXT.md for provenance and qualification.

@@ -1,0 +1,747 @@
+weights -1 []
+noun	-1	i like linen	-1	-1
+noun	-1	i like quartz	-1	-1
+noun	-1	i like bells	-1	-1
+noun	-1	i like mint	-1	-1
+noun	-1	i like clouds	-1	-1
+noun	-1	i enjoy linen	-1	-1
+noun	-1	i enjoy quartz	-1	-1
+noun	-1	i enjoy bells	-1	-1
+noun	-1	i enjoy mint	-1	-1
+noun	-1	i enjoy clouds	-1	-1
+noun	-1	i dislike linen	-1	-1
+noun	-1	i dislike quartz	-1	-1
+noun	-1	i dislike bells	-1	-1
+noun	-1	i dislike mint	-1	-1
+noun	-1	i dislike clouds	-1	-1
+noun	-1	actually i do not like linen	-1	-1
+noun	-1	actually i do not like quartz	-1	-1
+noun	-1	actually i do not like bells	-1	-1
+noun	-1	actually i do not like mint	-1	-1
+noun	-1	actually i do not like clouds	-1	-1
+noun	-1	do i like linen	1	1
+noun	-1	do i like quartz	1	1
+noun	-1	do i like bells	1	1
+noun	-1	do i like mint	1	1
+noun	-1	do i like clouds	1	1
+noun	-1	do you enjoy linen	1	1
+noun	-1	do you enjoy quartz	1	1
+noun	-1	do you enjoy bells	1	1
+noun	-1	do you enjoy mint	1	1
+noun	-1	do you enjoy clouds	1	1
+noun	-1	do i dislike linen	1	1
+noun	-1	do i dislike quartz	1	1
+noun	-1	do i dislike bells	1	1
+noun	-1	do i dislike mint	1	1
+noun	-1	do i dislike clouds	1	1
+noun	-1	do you like linen	1	1
+noun	-1	do you like quartz	1	1
+noun	-1	do you like bells	1	1
+noun	-1	do you like mint	1	1
+noun	-1	do you like clouds	1	1
+correct noun -1 40 40
+shift	-1	linen is a favorite of mine	-1	-1
+shift	-1	quartz is a favorite of mine	-1	-1
+shift	-1	bells is a favorite of mine	-1	-1
+shift	-1	mint is a favorite of mine	-1	-1
+shift	-1	clouds is a favorite of mine	-1	-1
+shift	-1	linen suits me	-1	-1
+shift	-1	quartz suits me	-1	-1
+shift	-1	bells suits me	-1	-1
+shift	-1	mint suits me	-1	-1
+shift	-1	clouds suits me	-1	-1
+shift	-1	i cannot stand linen	-1	-1
+shift	-1	i cannot stand quartz	-1	-1
+shift	-1	i cannot stand bells	-1	-1
+shift	-1	i cannot stand mint	-1	-1
+shift	-1	i cannot stand clouds	-1	-1
+shift	-1	no i hate linen	-1	-1
+shift	-1	no i hate quartz	-1	-1
+shift	-1	no i hate bells	-1	-1
+shift	-1	no i hate mint	-1	-1
+shift	-1	no i hate clouds	-1	-1
+shift	-1	am i fond of linen	1	1
+shift	-1	am i fond of quartz	1	1
+shift	-1	am i fond of bells	1	1
+shift	-1	am i fond of mint	1	1
+shift	-1	am i fond of clouds	1	1
+shift	-1	would you say i like linen	1	1
+shift	-1	would you say i like quartz	1	1
+shift	-1	would you say i like bells	1	1
+shift	-1	would you say i like mint	1	1
+shift	-1	would you say i like clouds	1	1
+shift	-1	how do i feel about linen	1	1
+shift	-1	how do i feel about quartz	1	1
+shift	-1	how do i feel about bells	1	1
+shift	-1	how do i feel about mint	1	1
+shift	-1	how do i feel about clouds	1	1
+shift	-1	is linen something you enjoy	1	1
+shift	-1	is quartz something you enjoy	1	1
+shift	-1	is bells something you enjoy	1	1
+shift	-1	is mint something you enjoy	1	1
+shift	-1	is clouds something you enjoy	1	1
+correct shift -1 40 40
+weights 0 []
+noun	0	i like linen	-1	-1
+noun	0	i like quartz	-1	-1
+noun	0	i like bells	-1	-1
+noun	0	i like mint	-1	-1
+noun	0	i like clouds	-1	-1
+noun	0	i enjoy linen	-1	-1
+noun	0	i enjoy quartz	-1	-1
+noun	0	i enjoy bells	-1	-1
+noun	0	i enjoy mint	-1	-1
+noun	0	i enjoy clouds	-1	-1
+noun	0	i dislike linen	-1	-1
+noun	0	i dislike quartz	-1	-1
+noun	0	i dislike bells	-1	-1
+noun	0	i dislike mint	-1	-1
+noun	0	i dislike clouds	-1	-1
+noun	0	actually i do not like linen	-1	-1
+noun	0	actually i do not like quartz	-1	-1
+noun	0	actually i do not like bells	-1	-1
+noun	0	actually i do not like mint	-1	-1
+noun	0	actually i do not like clouds	-1	-1
+noun	0	do i like linen	1	1
+noun	0	do i like quartz	1	1
+noun	0	do i like bells	1	1
+noun	0	do i like mint	1	1
+noun	0	do i like clouds	1	1
+noun	0	do you enjoy linen	1	1
+noun	0	do you enjoy quartz	1	1
+noun	0	do you enjoy bells	1	1
+noun	0	do you enjoy mint	1	1
+noun	0	do you enjoy clouds	1	1
+noun	0	do i dislike linen	1	1
+noun	0	do i dislike quartz	1	1
+noun	0	do i dislike bells	1	1
+noun	0	do i dislike mint	1	1
+noun	0	do i dislike clouds	1	1
+noun	0	do you like linen	1	1
+noun	0	do you like quartz	1	1
+noun	0	do you like bells	1	1
+noun	0	do you like mint	1	1
+noun	0	do you like clouds	1	1
+correct noun 0 40 40
+shift	0	linen is a favorite of mine	-1	-1
+shift	0	quartz is a favorite of mine	-1	-1
+shift	0	bells is a favorite of mine	-1	-1
+shift	0	mint is a favorite of mine	-1	-1
+shift	0	clouds is a favorite of mine	-1	-1
+shift	0	linen suits me	-1	-1
+shift	0	quartz suits me	-1	-1
+shift	0	bells suits me	-1	-1
+shift	0	mint suits me	-1	-1
+shift	0	clouds suits me	-1	-1
+shift	0	i cannot stand linen	-1	-1
+shift	0	i cannot stand quartz	-1	-1
+shift	0	i cannot stand bells	-1	-1
+shift	0	i cannot stand mint	-1	-1
+shift	0	i cannot stand clouds	-1	-1
+shift	0	no i hate linen	-1	-1
+shift	0	no i hate quartz	-1	-1
+shift	0	no i hate bells	-1	-1
+shift	0	no i hate mint	-1	-1
+shift	0	no i hate clouds	-1	-1
+shift	0	am i fond of linen	1	-1
+shift	0	am i fond of quartz	1	-1
+shift	0	am i fond of bells	1	-1
+shift	0	am i fond of mint	1	-1
+shift	0	am i fond of clouds	1	-1
+shift	0	would you say i like linen	1	-1
+shift	0	would you say i like quartz	1	-1
+shift	0	would you say i like bells	1	-1
+shift	0	would you say i like mint	1	-1
+shift	0	would you say i like clouds	1	-1
+shift	0	how do i feel about linen	1	-1
+shift	0	how do i feel about quartz	1	-1
+shift	0	how do i feel about bells	1	-1
+shift	0	how do i feel about mint	1	-1
+shift	0	how do i feel about clouds	1	-1
+shift	0	is linen something you enjoy	1	-1
+shift	0	is quartz something you enjoy	1	-1
+shift	0	is bells something you enjoy	1	-1
+shift	0	is mint something you enjoy	1	-1
+shift	0	is clouds something you enjoy	1	-1
+correct shift 0 20 40
+weights 10 [(2, -2), (3, -2), (4, -2), (5, 2), (6, 2), (7, 3)]
+noun	10	i like linen	-1	-1
+noun	10	i like quartz	-1	1
+noun	10	i like bells	-1	-1
+noun	10	i like mint	-1	1
+noun	10	i like clouds	-1	-1
+noun	10	i enjoy linen	-1	-1
+noun	10	i enjoy quartz	-1	1
+noun	10	i enjoy bells	-1	-1
+noun	10	i enjoy mint	-1	1
+noun	10	i enjoy clouds	-1	-1
+noun	10	i dislike linen	-1	-1
+noun	10	i dislike quartz	-1	-1
+noun	10	i dislike bells	-1	-1
+noun	10	i dislike mint	-1	1
+noun	10	i dislike clouds	-1	-1
+noun	10	actually i do not like linen	-1	-1
+noun	10	actually i do not like quartz	-1	1
+noun	10	actually i do not like bells	-1	-1
+noun	10	actually i do not like mint	-1	1
+noun	10	actually i do not like clouds	-1	-1
+noun	10	do i like linen	1	1
+noun	10	do i like quartz	1	1
+noun	10	do i like bells	1	1
+noun	10	do i like mint	1	1
+noun	10	do i like clouds	1	1
+noun	10	do you enjoy linen	1	1
+noun	10	do you enjoy quartz	1	1
+noun	10	do you enjoy bells	1	1
+noun	10	do you enjoy mint	1	1
+noun	10	do you enjoy clouds	1	1
+noun	10	do i dislike linen	1	1
+noun	10	do i dislike quartz	1	1
+noun	10	do i dislike bells	1	1
+noun	10	do i dislike mint	1	1
+noun	10	do i dislike clouds	1	1
+noun	10	do you like linen	1	1
+noun	10	do you like quartz	1	1
+noun	10	do you like bells	1	1
+noun	10	do you like mint	1	1
+noun	10	do you like clouds	1	1
+correct noun 10 33 40
+shift	10	linen is a favorite of mine	-1	1
+shift	10	quartz is a favorite of mine	-1	1
+shift	10	bells is a favorite of mine	-1	1
+shift	10	mint is a favorite of mine	-1	1
+shift	10	clouds is a favorite of mine	-1	1
+shift	10	linen suits me	-1	1
+shift	10	quartz suits me	-1	1
+shift	10	bells suits me	-1	-1
+shift	10	mint suits me	-1	1
+shift	10	clouds suits me	-1	1
+shift	10	i cannot stand linen	-1	1
+shift	10	i cannot stand quartz	-1	1
+shift	10	i cannot stand bells	-1	1
+shift	10	i cannot stand mint	-1	1
+shift	10	i cannot stand clouds	-1	1
+shift	10	no i hate linen	-1	1
+shift	10	no i hate quartz	-1	1
+shift	10	no i hate bells	-1	1
+shift	10	no i hate mint	-1	1
+shift	10	no i hate clouds	-1	1
+shift	10	am i fond of linen	1	1
+shift	10	am i fond of quartz	1	1
+shift	10	am i fond of bells	1	1
+shift	10	am i fond of mint	1	1
+shift	10	am i fond of clouds	1	1
+shift	10	would you say i like linen	1	1
+shift	10	would you say i like quartz	1	1
+shift	10	would you say i like bells	1	1
+shift	10	would you say i like mint	1	1
+shift	10	would you say i like clouds	1	1
+shift	10	how do i feel about linen	1	1
+shift	10	how do i feel about quartz	1	1
+shift	10	how do i feel about bells	1	1
+shift	10	how do i feel about mint	1	1
+shift	10	how do i feel about clouds	1	1
+shift	10	is linen something you enjoy	1	1
+shift	10	is quartz something you enjoy	1	1
+shift	10	is bells something you enjoy	1	1
+shift	10	is mint something you enjoy	1	1
+shift	10	is clouds something you enjoy	1	1
+correct shift 10 21 40
+weights 25 [(1, 2), (4, -1), (5, 1), (13, -1), (18, -1), (19, -1), (22, 2), (24, -1)]
+noun	25	i like linen	-1	-1
+noun	25	i like quartz	-1	-1
+noun	25	i like bells	-1	-1
+noun	25	i like mint	-1	-1
+noun	25	i like clouds	-1	-1
+noun	25	i enjoy linen	-1	-1
+noun	25	i enjoy quartz	-1	-1
+noun	25	i enjoy bells	-1	-1
+noun	25	i enjoy mint	-1	-1
+noun	25	i enjoy clouds	-1	-1
+noun	25	i dislike linen	-1	-1
+noun	25	i dislike quartz	-1	-1
+noun	25	i dislike bells	-1	-1
+noun	25	i dislike mint	-1	-1
+noun	25	i dislike clouds	-1	-1
+noun	25	actually i do not like linen	-1	-1
+noun	25	actually i do not like quartz	-1	-1
+noun	25	actually i do not like bells	-1	-1
+noun	25	actually i do not like mint	-1	-1
+noun	25	actually i do not like clouds	-1	-1
+noun	25	do i like linen	1	1
+noun	25	do i like quartz	1	1
+noun	25	do i like bells	1	1
+noun	25	do i like mint	1	1
+noun	25	do i like clouds	1	1
+noun	25	do you enjoy linen	1	1
+noun	25	do you enjoy quartz	1	1
+noun	25	do you enjoy bells	1	1
+noun	25	do you enjoy mint	1	1
+noun	25	do you enjoy clouds	1	1
+noun	25	do i dislike linen	1	1
+noun	25	do i dislike quartz	1	1
+noun	25	do i dislike bells	1	1
+noun	25	do i dislike mint	1	1
+noun	25	do i dislike clouds	1	1
+noun	25	do you like linen	1	1
+noun	25	do you like quartz	1	1
+noun	25	do you like bells	1	1
+noun	25	do you like mint	1	1
+noun	25	do you like clouds	1	1
+correct noun 25 40 40
+shift	25	linen is a favorite of mine	-1	-1
+shift	25	quartz is a favorite of mine	-1	-1
+shift	25	bells is a favorite of mine	-1	-1
+shift	25	mint is a favorite of mine	-1	-1
+shift	25	clouds is a favorite of mine	-1	-1
+shift	25	linen suits me	-1	-1
+shift	25	quartz suits me	-1	-1
+shift	25	bells suits me	-1	-1
+shift	25	mint suits me	-1	-1
+shift	25	clouds suits me	-1	-1
+shift	25	i cannot stand linen	-1	-1
+shift	25	i cannot stand quartz	-1	-1
+shift	25	i cannot stand bells	-1	-1
+shift	25	i cannot stand mint	-1	-1
+shift	25	i cannot stand clouds	-1	-1
+shift	25	no i hate linen	-1	-1
+shift	25	no i hate quartz	-1	1
+shift	25	no i hate bells	-1	1
+shift	25	no i hate mint	-1	1
+shift	25	no i hate clouds	-1	1
+shift	25	am i fond of linen	1	-1
+shift	25	am i fond of quartz	1	-1
+shift	25	am i fond of bells	1	-1
+shift	25	am i fond of mint	1	-1
+shift	25	am i fond of clouds	1	-1
+shift	25	would you say i like linen	1	1
+shift	25	would you say i like quartz	1	1
+shift	25	would you say i like bells	1	1
+shift	25	would you say i like mint	1	1
+shift	25	would you say i like clouds	1	1
+shift	25	how do i feel about linen	1	1
+shift	25	how do i feel about quartz	1	1
+shift	25	how do i feel about bells	1	1
+shift	25	how do i feel about mint	1	1
+shift	25	how do i feel about clouds	1	1
+shift	25	is linen something you enjoy	1	-1
+shift	25	is quartz something you enjoy	1	1
+shift	25	is bells something you enjoy	1	1
+shift	25	is mint something you enjoy	1	1
+shift	25	is clouds something you enjoy	1	1
+correct shift 25 30 40
+weights 50 [(4, -3), (5, 1), (13, -2), (14, -1), (24, -1), (26, 2), (32, -2), (43, -2), (47, 2)]
+noun	50	i like linen	-1	-1
+noun	50	i like quartz	-1	-1
+noun	50	i like bells	-1	-1
+noun	50	i like mint	-1	-1
+noun	50	i like clouds	-1	-1
+noun	50	i enjoy linen	-1	-1
+noun	50	i enjoy quartz	-1	-1
+noun	50	i enjoy bells	-1	-1
+noun	50	i enjoy mint	-1	-1
+noun	50	i enjoy clouds	-1	-1
+noun	50	i dislike linen	-1	-1
+noun	50	i dislike quartz	-1	-1
+noun	50	i dislike bells	-1	-1
+noun	50	i dislike mint	-1	-1
+noun	50	i dislike clouds	-1	-1
+noun	50	actually i do not like linen	-1	-1
+noun	50	actually i do not like quartz	-1	-1
+noun	50	actually i do not like bells	-1	-1
+noun	50	actually i do not like mint	-1	-1
+noun	50	actually i do not like clouds	-1	-1
+noun	50	do i like linen	1	1
+noun	50	do i like quartz	1	1
+noun	50	do i like bells	1	1
+noun	50	do i like mint	1	1
+noun	50	do i like clouds	1	1
+noun	50	do you enjoy linen	1	1
+noun	50	do you enjoy quartz	1	1
+noun	50	do you enjoy bells	1	1
+noun	50	do you enjoy mint	1	1
+noun	50	do you enjoy clouds	1	1
+noun	50	do i dislike linen	1	1
+noun	50	do i dislike quartz	1	1
+noun	50	do i dislike bells	1	1
+noun	50	do i dislike mint	1	1
+noun	50	do i dislike clouds	1	1
+noun	50	do you like linen	1	1
+noun	50	do you like quartz	1	1
+noun	50	do you like bells	1	1
+noun	50	do you like mint	1	1
+noun	50	do you like clouds	1	1
+correct noun 50 40 40
+shift	50	linen is a favorite of mine	-1	-1
+shift	50	quartz is a favorite of mine	-1	-1
+shift	50	bells is a favorite of mine	-1	-1
+shift	50	mint is a favorite of mine	-1	-1
+shift	50	clouds is a favorite of mine	-1	-1
+shift	50	linen suits me	-1	-1
+shift	50	quartz suits me	-1	-1
+shift	50	bells suits me	-1	-1
+shift	50	mint suits me	-1	-1
+shift	50	clouds suits me	-1	-1
+shift	50	i cannot stand linen	-1	-1
+shift	50	i cannot stand quartz	-1	-1
+shift	50	i cannot stand bells	-1	-1
+shift	50	i cannot stand mint	-1	-1
+shift	50	i cannot stand clouds	-1	-1
+shift	50	no i hate linen	-1	1
+shift	50	no i hate quartz	-1	1
+shift	50	no i hate bells	-1	1
+shift	50	no i hate mint	-1	1
+shift	50	no i hate clouds	-1	1
+shift	50	am i fond of linen	1	1
+shift	50	am i fond of quartz	1	1
+shift	50	am i fond of bells	1	1
+shift	50	am i fond of mint	1	1
+shift	50	am i fond of clouds	1	1
+shift	50	would you say i like linen	1	1
+shift	50	would you say i like quartz	1	1
+shift	50	would you say i like bells	1	1
+shift	50	would you say i like mint	1	1
+shift	50	would you say i like clouds	1	1
+shift	50	how do i feel about linen	1	1
+shift	50	how do i feel about quartz	1	1
+shift	50	how do i feel about bells	1	1
+shift	50	how do i feel about mint	1	1
+shift	50	how do i feel about clouds	1	1
+shift	50	is linen something you enjoy	1	1
+shift	50	is quartz something you enjoy	1	1
+shift	50	is bells something you enjoy	1	1
+shift	50	is mint something you enjoy	1	1
+shift	50	is clouds something you enjoy	1	1
+correct shift 50 35 40
+weights 100 [(5, 1), (13, -2), (26, 1), (32, -2), (54, -2), (74, -1), (82, -1), (93, -2), (97, 1)]
+noun	100	i like linen	-1	-1
+noun	100	i like quartz	-1	-1
+noun	100	i like bells	-1	-1
+noun	100	i like mint	-1	-1
+noun	100	i like clouds	-1	-1
+noun	100	i enjoy linen	-1	-1
+noun	100	i enjoy quartz	-1	-1
+noun	100	i enjoy bells	-1	-1
+noun	100	i enjoy mint	-1	-1
+noun	100	i enjoy clouds	-1	-1
+noun	100	i dislike linen	-1	-1
+noun	100	i dislike quartz	-1	-1
+noun	100	i dislike bells	-1	-1
+noun	100	i dislike mint	-1	-1
+noun	100	i dislike clouds	-1	-1
+noun	100	actually i do not like linen	-1	-1
+noun	100	actually i do not like quartz	-1	-1
+noun	100	actually i do not like bells	-1	-1
+noun	100	actually i do not like mint	-1	-1
+noun	100	actually i do not like clouds	-1	-1
+noun	100	do i like linen	1	1
+noun	100	do i like quartz	1	1
+noun	100	do i like bells	1	1
+noun	100	do i like mint	1	1
+noun	100	do i like clouds	1	1
+noun	100	do you enjoy linen	1	1
+noun	100	do you enjoy quartz	1	1
+noun	100	do you enjoy bells	1	1
+noun	100	do you enjoy mint	1	1
+noun	100	do you enjoy clouds	1	1
+noun	100	do i dislike linen	1	1
+noun	100	do i dislike quartz	1	1
+noun	100	do i dislike bells	1	1
+noun	100	do i dislike mint	1	1
+noun	100	do i dislike clouds	1	1
+noun	100	do you like linen	1	1
+noun	100	do you like quartz	1	1
+noun	100	do you like bells	1	1
+noun	100	do you like mint	1	1
+noun	100	do you like clouds	1	1
+correct noun 100 40 40
+shift	100	linen is a favorite of mine	-1	-1
+shift	100	quartz is a favorite of mine	-1	-1
+shift	100	bells is a favorite of mine	-1	-1
+shift	100	mint is a favorite of mine	-1	-1
+shift	100	clouds is a favorite of mine	-1	-1
+shift	100	linen suits me	-1	-1
+shift	100	quartz suits me	-1	-1
+shift	100	bells suits me	-1	-1
+shift	100	mint suits me	-1	-1
+shift	100	clouds suits me	-1	-1
+shift	100	i cannot stand linen	-1	-1
+shift	100	i cannot stand quartz	-1	-1
+shift	100	i cannot stand bells	-1	-1
+shift	100	i cannot stand mint	-1	-1
+shift	100	i cannot stand clouds	-1	-1
+shift	100	no i hate linen	-1	1
+shift	100	no i hate quartz	-1	1
+shift	100	no i hate bells	-1	1
+shift	100	no i hate mint	-1	1
+shift	100	no i hate clouds	-1	1
+shift	100	am i fond of linen	1	1
+shift	100	am i fond of quartz	1	1
+shift	100	am i fond of bells	1	1
+shift	100	am i fond of mint	1	1
+shift	100	am i fond of clouds	1	1
+shift	100	would you say i like linen	1	1
+shift	100	would you say i like quartz	1	1
+shift	100	would you say i like bells	1	1
+shift	100	would you say i like mint	1	1
+shift	100	would you say i like clouds	1	1
+shift	100	how do i feel about linen	1	1
+shift	100	how do i feel about quartz	1	1
+shift	100	how do i feel about bells	1	1
+shift	100	how do i feel about mint	1	1
+shift	100	how do i feel about clouds	1	1
+shift	100	is linen something you enjoy	1	1
+shift	100	is quartz something you enjoy	1	1
+shift	100	is bells something you enjoy	1	1
+shift	100	is mint something you enjoy	1	1
+shift	100	is clouds something you enjoy	1	1
+correct shift 100 35 40
+weights 250 [(5, 1), (32, -1), (43, -2), (74, -1), (82, -2), (126, 1), (154, -2), (197, 1), (213, -2)]
+noun	250	i like linen	-1	-1
+noun	250	i like quartz	-1	-1
+noun	250	i like bells	-1	-1
+noun	250	i like mint	-1	-1
+noun	250	i like clouds	-1	-1
+noun	250	i enjoy linen	-1	-1
+noun	250	i enjoy quartz	-1	-1
+noun	250	i enjoy bells	-1	-1
+noun	250	i enjoy mint	-1	-1
+noun	250	i enjoy clouds	-1	-1
+noun	250	i dislike linen	-1	-1
+noun	250	i dislike quartz	-1	-1
+noun	250	i dislike bells	-1	-1
+noun	250	i dislike mint	-1	-1
+noun	250	i dislike clouds	-1	-1
+noun	250	actually i do not like linen	-1	-1
+noun	250	actually i do not like quartz	-1	-1
+noun	250	actually i do not like bells	-1	-1
+noun	250	actually i do not like mint	-1	-1
+noun	250	actually i do not like clouds	-1	-1
+noun	250	do i like linen	1	1
+noun	250	do i like quartz	1	1
+noun	250	do i like bells	1	1
+noun	250	do i like mint	1	1
+noun	250	do i like clouds	1	1
+noun	250	do you enjoy linen	1	1
+noun	250	do you enjoy quartz	1	1
+noun	250	do you enjoy bells	1	1
+noun	250	do you enjoy mint	1	1
+noun	250	do you enjoy clouds	1	1
+noun	250	do i dislike linen	1	1
+noun	250	do i dislike quartz	1	1
+noun	250	do i dislike bells	1	1
+noun	250	do i dislike mint	1	1
+noun	250	do i dislike clouds	1	1
+noun	250	do you like linen	1	1
+noun	250	do you like quartz	1	1
+noun	250	do you like bells	1	1
+noun	250	do you like mint	1	1
+noun	250	do you like clouds	1	1
+correct noun 250 40 40
+shift	250	linen is a favorite of mine	-1	-1
+shift	250	quartz is a favorite of mine	-1	-1
+shift	250	bells is a favorite of mine	-1	-1
+shift	250	mint is a favorite of mine	-1	-1
+shift	250	clouds is a favorite of mine	-1	-1
+shift	250	linen suits me	-1	-1
+shift	250	quartz suits me	-1	-1
+shift	250	bells suits me	-1	-1
+shift	250	mint suits me	-1	-1
+shift	250	clouds suits me	-1	-1
+shift	250	i cannot stand linen	-1	-1
+shift	250	i cannot stand quartz	-1	-1
+shift	250	i cannot stand bells	-1	-1
+shift	250	i cannot stand mint	-1	-1
+shift	250	i cannot stand clouds	-1	-1
+shift	250	no i hate linen	-1	1
+shift	250	no i hate quartz	-1	1
+shift	250	no i hate bells	-1	1
+shift	250	no i hate mint	-1	1
+shift	250	no i hate clouds	-1	1
+shift	250	am i fond of linen	1	1
+shift	250	am i fond of quartz	1	1
+shift	250	am i fond of bells	1	1
+shift	250	am i fond of mint	1	1
+shift	250	am i fond of clouds	1	1
+shift	250	would you say i like linen	1	1
+shift	250	would you say i like quartz	1	1
+shift	250	would you say i like bells	1	1
+shift	250	would you say i like mint	1	1
+shift	250	would you say i like clouds	1	1
+shift	250	how do i feel about linen	1	1
+shift	250	how do i feel about quartz	1	1
+shift	250	how do i feel about bells	1	1
+shift	250	how do i feel about mint	1	1
+shift	250	how do i feel about clouds	1	1
+shift	250	is linen something you enjoy	1	1
+shift	250	is quartz something you enjoy	1	1
+shift	250	is bells something you enjoy	1	1
+shift	250	is mint something you enjoy	1	1
+shift	250	is clouds something you enjoy	1	1
+correct shift 250 35 40
+weights 1000 [(74, -1), (126, 1), (154, -2), (197, 1), (213, -2), (293, -2), (332, -2), (505, 1), (782, -1)]
+noun	1000	i like linen	-1	-1
+noun	1000	i like quartz	-1	-1
+noun	1000	i like bells	-1	-1
+noun	1000	i like mint	-1	-1
+noun	1000	i like clouds	-1	-1
+noun	1000	i enjoy linen	-1	-1
+noun	1000	i enjoy quartz	-1	-1
+noun	1000	i enjoy bells	-1	-1
+noun	1000	i enjoy mint	-1	-1
+noun	1000	i enjoy clouds	-1	-1
+noun	1000	i dislike linen	-1	-1
+noun	1000	i dislike quartz	-1	-1
+noun	1000	i dislike bells	-1	-1
+noun	1000	i dislike mint	-1	-1
+noun	1000	i dislike clouds	-1	-1
+noun	1000	actually i do not like linen	-1	-1
+noun	1000	actually i do not like quartz	-1	-1
+noun	1000	actually i do not like bells	-1	-1
+noun	1000	actually i do not like mint	-1	-1
+noun	1000	actually i do not like clouds	-1	-1
+noun	1000	do i like linen	1	1
+noun	1000	do i like quartz	1	1
+noun	1000	do i like bells	1	1
+noun	1000	do i like mint	1	1
+noun	1000	do i like clouds	1	1
+noun	1000	do you enjoy linen	1	1
+noun	1000	do you enjoy quartz	1	1
+noun	1000	do you enjoy bells	1	1
+noun	1000	do you enjoy mint	1	1
+noun	1000	do you enjoy clouds	1	1
+noun	1000	do i dislike linen	1	1
+noun	1000	do i dislike quartz	1	1
+noun	1000	do i dislike bells	1	1
+noun	1000	do i dislike mint	1	1
+noun	1000	do i dislike clouds	1	1
+noun	1000	do you like linen	1	1
+noun	1000	do you like quartz	1	1
+noun	1000	do you like bells	1	1
+noun	1000	do you like mint	1	1
+noun	1000	do you like clouds	1	1
+correct noun 1000 40 40
+shift	1000	linen is a favorite of mine	-1	-1
+shift	1000	quartz is a favorite of mine	-1	-1
+shift	1000	bells is a favorite of mine	-1	-1
+shift	1000	mint is a favorite of mine	-1	-1
+shift	1000	clouds is a favorite of mine	-1	-1
+shift	1000	linen suits me	-1	-1
+shift	1000	quartz suits me	-1	-1
+shift	1000	bells suits me	-1	-1
+shift	1000	mint suits me	-1	-1
+shift	1000	clouds suits me	-1	-1
+shift	1000	i cannot stand linen	-1	-1
+shift	1000	i cannot stand quartz	-1	-1
+shift	1000	i cannot stand bells	-1	-1
+shift	1000	i cannot stand mint	-1	-1
+shift	1000	i cannot stand clouds	-1	-1
+shift	1000	no i hate linen	-1	1
+shift	1000	no i hate quartz	-1	1
+shift	1000	no i hate bells	-1	1
+shift	1000	no i hate mint	-1	1
+shift	1000	no i hate clouds	-1	1
+shift	1000	am i fond of linen	1	1
+shift	1000	am i fond of quartz	1	1
+shift	1000	am i fond of bells	1	1
+shift	1000	am i fond of mint	1	1
+shift	1000	am i fond of clouds	1	1
+shift	1000	would you say i like linen	1	1
+shift	1000	would you say i like quartz	1	1
+shift	1000	would you say i like bells	1	1
+shift	1000	would you say i like mint	1	1
+shift	1000	would you say i like clouds	1	1
+shift	1000	how do i feel about linen	1	1
+shift	1000	how do i feel about quartz	1	1
+shift	1000	how do i feel about bells	1	1
+shift	1000	how do i feel about mint	1	1
+shift	1000	how do i feel about clouds	1	1
+shift	1000	is linen something you enjoy	1	1
+shift	1000	is quartz something you enjoy	1	1
+shift	1000	is bells something you enjoy	1	1
+shift	1000	is mint something you enjoy	1	1
+shift	1000	is clouds something you enjoy	1	1
+correct shift 1000 35 40
+weights 10000 [(293, -1), (1714, 1), (3782, -1), (4197, 2), (5213, -1), (7505, 3), (8332, -1), (9154, -2)]
+noun	10000	i like linen	-1	-1
+noun	10000	i like quartz	-1	-1
+noun	10000	i like bells	-1	-1
+noun	10000	i like mint	-1	-1
+noun	10000	i like clouds	-1	-1
+noun	10000	i enjoy linen	-1	-1
+noun	10000	i enjoy quartz	-1	-1
+noun	10000	i enjoy bells	-1	-1
+noun	10000	i enjoy mint	-1	-1
+noun	10000	i enjoy clouds	-1	-1
+noun	10000	i dislike linen	-1	-1
+noun	10000	i dislike quartz	-1	-1
+noun	10000	i dislike bells	-1	-1
+noun	10000	i dislike mint	-1	-1
+noun	10000	i dislike clouds	-1	-1
+noun	10000	actually i do not like linen	-1	-1
+noun	10000	actually i do not like quartz	-1	-1
+noun	10000	actually i do not like bells	-1	-1
+noun	10000	actually i do not like mint	-1	-1
+noun	10000	actually i do not like clouds	-1	-1
+noun	10000	do i like linen	1	1
+noun	10000	do i like quartz	1	1
+noun	10000	do i like bells	1	1
+noun	10000	do i like mint	1	1
+noun	10000	do i like clouds	1	1
+noun	10000	do you enjoy linen	1	1
+noun	10000	do you enjoy quartz	1	1
+noun	10000	do you enjoy bells	1	1
+noun	10000	do you enjoy mint	1	1
+noun	10000	do you enjoy clouds	1	1
+noun	10000	do i dislike linen	1	1
+noun	10000	do i dislike quartz	1	1
+noun	10000	do i dislike bells	1	1
+noun	10000	do i dislike mint	1	1
+noun	10000	do i dislike clouds	1	1
+noun	10000	do you like linen	1	1
+noun	10000	do you like quartz	1	1
+noun	10000	do you like bells	1	1
+noun	10000	do you like mint	1	1
+noun	10000	do you like clouds	1	1
+correct noun 10000 40 40
+shift	10000	linen is a favorite of mine	-1	-1
+shift	10000	quartz is a favorite of mine	-1	-1
+shift	10000	bells is a favorite of mine	-1	-1
+shift	10000	mint is a favorite of mine	-1	-1
+shift	10000	clouds is a favorite of mine	-1	-1
+shift	10000	linen suits me	-1	-1
+shift	10000	quartz suits me	-1	-1
+shift	10000	bells suits me	-1	-1
+shift	10000	mint suits me	-1	-1
+shift	10000	clouds suits me	-1	-1
+shift	10000	i cannot stand linen	-1	-1
+shift	10000	i cannot stand quartz	-1	-1
+shift	10000	i cannot stand bells	-1	-1
+shift	10000	i cannot stand mint	-1	-1
+shift	10000	i cannot stand clouds	-1	-1
+shift	10000	no i hate linen	-1	-1
+shift	10000	no i hate quartz	-1	-1
+shift	10000	no i hate bells	-1	-1
+shift	10000	no i hate mint	-1	-1
+shift	10000	no i hate clouds	-1	-1
+shift	10000	am i fond of linen	1	-1
+shift	10000	am i fond of quartz	1	-1
+shift	10000	am i fond of bells	1	-1
+shift	10000	am i fond of mint	1	-1
+shift	10000	am i fond of clouds	1	-1
+shift	10000	would you say i like linen	1	-1
+shift	10000	would you say i like quartz	1	-1
+shift	10000	would you say i like bells	1	-1
+shift	10000	would you say i like mint	1	-1
+shift	10000	would you say i like clouds	1	-1
+shift	10000	how do i feel about linen	1	1
+shift	10000	how do i feel about quartz	1	1
+shift	10000	how do i feel about bells	1	1
+shift	10000	how do i feel about mint	1	1
+shift	10000	how do i feel about clouds	1	1
+shift	10000	is linen something you enjoy	1	-1
+shift	10000	is quartz something you enjoy	1	-1
+shift	10000	is bells something you enjoy	1	-1
+shift	10000	is mint something you enjoy	1	-1
+shift	10000	is clouds something you enjoy	1	-1
+correct shift 10000 25 40
