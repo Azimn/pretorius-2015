@@ -1,0 +1,35 @@
+[
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "departure",
+    "expected": "departure_ack",
+    "sixth": "I must leave.",
+    "target": false
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "repeat",
+    "expected": "record-only",
+    "sixth": "I cannot say.",
+    "target": false
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "new-opinion",
+    "expected": "grounded_opinion_reply",
+    "sixth": "What do you think of a polished instrument?",
+    "target": false
+  }
+]

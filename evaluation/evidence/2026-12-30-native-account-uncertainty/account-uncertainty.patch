@@ -1,0 +1,52 @@
+--- a/research/minimus/runtime/certified_situated.h
++++ b/research/minimus/runtime/certified_situated.h
+@@ -234,12 +234,38 @@
+ #endif
+ static const char co_account_view[]="At least that is your own opinion.";
+ static const char co_account_observation[]="That is a more useful account.";
+-static int co_is_account(const char *line){return line==co_account_view||line==co_account_observation;}
++#ifdef MINIMUS_PRETORIUS_ACCOUNT_UNCERTAINTY
++static const char co_account_uncertain[]="Then let us leave it undecided.";
++/* A bounded admission of uncertainty, not permission to invent an answer.
++ * The caller still has to prove our actually delivered request for an account. */
++static int co_uncertain_account(const char *s){
++ const char *tail=NULL;
++ if(!strncmp(s,"I cannot ",9))tail=s+9;
++ else if(!strncmp(s,"I could not ",12))tail=s+12;
++ if(tail&&(!strcmp(tail,"say.")||!strcmp(tail,"tell.")))return 1;
++ if(!strncmp(s,"I do not ",9))tail=s+9;
++ else if(!strncmp(s,"I don't ",8))tail=s+8;
++ else tail=NULL;
++ if(tail&&!strcmp(tail,"know."))return 1;
++ if(!strncmp(s,"I am not ",9))tail=s+9;
++ else if(!strncmp(s,"I'm not ",8))tail=s+8;
++ else tail=NULL;
++ return tail&&(!strcmp(tail,"sure.")||!strcmp(tail,"certain."));
++}
++#endif
++static int co_is_account(const char *line){return line==co_account_view||line==co_account_observation
++#ifdef MINIMUS_PRETORIUS_ACCOUNT_UNCERTAINTY
++ ||line==co_account_uncertain
++#endif
++ ;}
+ /* Lexical acceptance only: an utterance is not evidence that its claim is true. */
+ static const char *co_account_line(const char *body){
+  const char *s=strstr(body," say: ");
+  if(!s)return NULL;
+  s+=6;
++ #ifdef MINIMUS_PRETORIUS_ACCOUNT_UNCERTAINTY
++ if(co_uncertain_account(s))return co_account_uncertain;
++#endif
+  if(!strncmp(s,"I thought ",10)||!strncmp(s,"I think ",8))return co_account_view;
+  if(!strncmp(s,"I saw ",6)||!strncmp(s,"I did not see ",14))return co_account_observation;
+  return NULL;
+@@ -295,6 +321,9 @@
+  "AND (m.text LIKE 'I hear % say: He said %' OR m.text LIKE 'I hear % say: She said %' OR m.text LIKE 'I hear % say: They said %' "
+ #ifdef MINIMUS_PRETORIUS_PERSONAL_ACCOUNT
+  "OR m.text LIKE 'I hear % say: I thought %' OR m.text LIKE 'I hear % say: I think %' OR m.text LIKE 'I hear % say: I saw %' OR m.text LIKE 'I hear % say: I did not see %' "
++#ifdef MINIMUS_PRETORIUS_ACCOUNT_UNCERTAINTY
++ "OR m.text LIKE 'I hear % say: I cannot %' OR m.text LIKE 'I hear % say: I could not %' OR m.text LIKE 'I hear % say: I do not %' OR m.text LIKE 'I hear % say: I don''t %' OR m.text LIKE 'I hear % say: I am not %' OR m.text LIKE 'I hear % say: I''m not %' "
++#endif
+ #ifdef MINIMUS_PRETORIUS_DEPARTURE
+  "OR m.text LIKE 'I hear % say: I must be going.' OR m.text LIKE 'I hear % say: I must leave.' OR m.text LIKE 'I hear % say: Goodbye.' OR m.text LIKE 'I hear % say: I shall take my leave.' "
+ #ifdef MINIMUS_PRETORIUS_STAY_DESTINATION

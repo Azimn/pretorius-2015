@@ -1,0 +1,427 @@
+{
+  "tested_pairs": 25,
+  "targets": 6,
+  "baseline_pass": 19,
+  "candidate_pass": 25,
+  "non_target_unchanged": 19,
+  "signed_turns": 62,
+  "matches": [
+    {
+      "context": "invitation-probes",
+      "case": "cannot",
+      "input": "I cannot say.",
+      "target": true,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Then let us leave it undecided.",
+        "personal_account_ack"
+      ],
+      "baseline_pass": false,
+      "candidate_pass": true
+    },
+    {
+      "context": "invitation-probes",
+      "case": "unknown",
+      "input": "I do not know.",
+      "target": true,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Then let us leave it undecided.",
+        "personal_account_ack"
+      ],
+      "baseline_pass": false,
+      "candidate_pass": true
+    },
+    {
+      "context": "invitation-probes",
+      "case": "contracted",
+      "input": "I don't know.",
+      "target": true,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Then let us leave it undecided.",
+        "personal_account_ack"
+      ],
+      "baseline_pass": false,
+      "candidate_pass": true
+    },
+    {
+      "context": "invitation-probes",
+      "case": "unsure",
+      "input": "I am not sure.",
+      "target": true,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Then let us leave it undecided.",
+        "personal_account_ack"
+      ],
+      "baseline_pass": false,
+      "candidate_pass": true
+    },
+    {
+      "context": "invitation-probes",
+      "case": "couldnot",
+      "input": "I could not say.",
+      "target": true,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Then let us leave it undecided.",
+        "personal_account_ack"
+      ],
+      "baseline_pass": false,
+      "candidate_pass": true
+    },
+    {
+      "context": "invitation-probes",
+      "case": "uncertain-about",
+      "input": "I am not certain.",
+      "target": true,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Then let us leave it undecided.",
+        "personal_account_ack"
+      ],
+      "baseline_pass": false,
+      "candidate_pass": true
+    },
+    {
+      "context": "invitation-probes",
+      "case": "view",
+      "input": "I thought it was careless.",
+      "target": false,
+      "baseline": [
+        "At least that is your own opinion.",
+        "personal_account_ack"
+      ],
+      "candidate": [
+        "At least that is your own opinion.",
+        "personal_account_ack"
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "context": "invitation-probes",
+      "case": "saw",
+      "input": "I saw a crack in the lens.",
+      "target": false,
+      "baseline": [
+        "That is a more useful account.",
+        "personal_account_ack"
+      ],
+      "candidate": [
+        "That is a more useful account.",
+        "personal_account_ack"
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "context": "invitation-probes",
+      "case": "quoted",
+      "input": "He said \"I cannot say.\"",
+      "target": false,
+      "baseline": [
+        "And what did you make of it?",
+        "reported_speech_ack"
+      ],
+      "candidate": [
+        "And what did you make of it?",
+        "reported_speech_ack"
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "context": "invitation-probes",
+      "case": "mixed",
+      "input": "I do not know. Why?",
+      "target": false,
+      "baseline": [
+        "I heard your question, but I cannot give you a reliable answer.",
+        "uncertainty_reply"
+      ],
+      "candidate": [
+        "I heard your question, but I cannot give you a reliable answer.",
+        "uncertainty_reply"
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "context": "invitation-probes",
+      "case": "hypothetical",
+      "input": "If I do not know, I shall ask.",
+      "target": false,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "context": "invitation-probes",
+      "case": "question",
+      "input": "Do you know?",
+      "target": false,
+      "baseline": [
+        "I heard your question, but I cannot give you a reliable answer.",
+        "uncertainty_reply"
+      ],
+      "candidate": [
+        "I heard your question, but I cannot give you a reliable answer.",
+        "uncertainty_reply"
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "context": "invitation-probes",
+      "case": "other",
+      "input": "I cannot say.",
+      "target": false,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "context": "invitation-probes",
+      "case": "intervened",
+      "input": "I do not know.",
+      "target": false,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "context": "invitation-probes",
+      "case": "cannot-attend",
+      "input": "I cannot attend.",
+      "target": false,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "context": "invitation-probes",
+      "case": "disagree",
+      "input": "I do not agree.",
+      "target": false,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "context": "invitation-probes",
+      "case": "not-hungry",
+      "input": "I am not hungry.",
+      "target": false,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "context": "repeat-probes",
+      "case": "cannot",
+      "input": "I cannot say.",
+      "target": false,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "context": "repeat-probes",
+      "case": "unknown",
+      "input": "I do not know.",
+      "target": false,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "context": "repeat-probes",
+      "case": "contracted",
+      "input": "I don't know.",
+      "target": false,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "context": "repeat-probes",
+      "case": "unsure",
+      "input": "I am not sure.",
+      "target": false,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "context": "repeat-probes",
+      "case": "couldnot",
+      "input": "I could not say.",
+      "target": false,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "context": "repeat-probes",
+      "case": "uncertain-about",
+      "input": "I am not certain.",
+      "target": false,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "context": "repeat-probes",
+      "case": "view",
+      "input": "I thought it was careless.",
+      "target": false,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "context": "repeat-probes",
+      "case": "saw",
+      "input": "I saw a crack in the lens.",
+      "target": false,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    }
+  ],
+  "follow_on": [
+    {
+      "case": "departure",
+      "reply": "Then I shall not detain you.",
+      "intent": "departure_ack"
+    },
+    {
+      "case": "repeat",
+      "reply": "Good day. What brings you to the tower today?",
+      "intent": "question"
+    },
+    {
+      "case": "new-opinion",
+      "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+      "intent": "grounded_opinion_reply"
+    }
+  ]
+}

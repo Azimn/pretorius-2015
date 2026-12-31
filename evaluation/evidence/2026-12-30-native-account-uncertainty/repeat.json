@@ -1,0 +1,11 @@
+[
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "She said \"The lens is cracked.\"",
+    "id": "repeat",
+    "expected": "reported_speech_ack"
+  }
+]
