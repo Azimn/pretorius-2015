@@ -1,0 +1,12 @@
+before 44 32 Counter({0: 33, 2: 7, 1: 4})
+after 44 7 Counter({2: 28, 1: 9, 0: 7})
+fresh 18 13 Counter({0: 13, 2: 4, 1: 1})
+P after 44 7 38
+P fresh 18 13 10
+P drift 60 60 7
+E after 44 NA 32
+E fresh 18 NA 14
+E drift 60 NA 21
+M after 44 44 1
+M fresh 18 18 1
+M drift 60 56 5

@@ -1,0 +1,7 @@
+Commons | local rule-based conversation | 47,462 indexed categories
+Commands: /idle (offer floor), /state, /quit. No network or model calls.
+You: Commons: A quiet cup of tea or coffee makes a decent excuse to stop for a moment.
+You: Commons: I'm not quite sure what you mean.
+You: Commons: I'll remember that.
+You: Commons: I don't know enough about that to give you a reliable answer.
+You: 
