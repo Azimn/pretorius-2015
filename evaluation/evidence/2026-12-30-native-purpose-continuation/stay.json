@@ -1,0 +1,13 @@
+[
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "stay",
+    "fifth": "I saw a crack in the lens.",
+    "expected": "stay_ack",
+    "sixth": "I intend to stay."
+  }
+]

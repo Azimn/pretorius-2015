@@ -1,0 +1,64 @@
+{
+  "actual_signed_turns": 19,
+  "matched_pairs": [
+    {
+      "case": "direct",
+      "actor": "Henry Frankenstein",
+      "destination_reply": "Good day. What brings you to the tower today?",
+      "destination_intent": "question",
+      "stay_reply": "Good day. What brings you to the tower today?",
+      "stay_intent": "question",
+      "identical": true
+    },
+    {
+      "case": "elliptical",
+      "actor": "Henry Frankenstein",
+      "destination_reply": "Good day. What brings you to the tower today?",
+      "destination_intent": "question",
+      "stay_reply": "Good day. What brings you to the tower today?",
+      "stay_intent": "question",
+      "identical": true
+    },
+    {
+      "case": "negation",
+      "actor": "Henry Frankenstein",
+      "destination_reply": "Good day. What brings you to the tower today?",
+      "destination_intent": "question",
+      "stay_reply": "Good day. What brings you to the tower today?",
+      "stay_intent": "question",
+      "identical": true
+    },
+    {
+      "case": "quoted",
+      "actor": "Henry Frankenstein",
+      "destination_reply": "Good day. What brings you to the tower today?",
+      "destination_intent": "question",
+      "stay_reply": "Good day. What brings you to the tower today?",
+      "stay_intent": "question",
+      "identical": true
+    },
+    {
+      "case": "other-actor",
+      "actor": "Rosa Brandl",
+      "destination_reply": "Good day. What brings you to the tower today?",
+      "destination_intent": "question",
+      "stay_reply": "Good day. What brings you to the tower today?",
+      "stay_intent": "question",
+      "identical": true
+    },
+    {
+      "case": "pivot",
+      "actor": "Henry Frankenstein",
+      "destination_reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+      "destination_intent": "grounded_opinion_reply",
+      "stay_reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+      "stay_intent": "grounded_opinion_reply",
+      "identical": true
+    }
+  ],
+  "identical": 6,
+  "destination_generic_greeting": 5,
+  "stay_generic_greeting": 5,
+  "question_answer_continuation_count": 0,
+  "note": "Exact output and routing observations, not human quality scores."
+}
