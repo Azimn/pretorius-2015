@@ -1,0 +1,244 @@
+{
+  "eligible_baseline": 2,
+  "eligible_candidate": 3,
+  "eligible_total": 3,
+  "unchanged_control_conversations": 5,
+  "unchanged_turns": 23,
+  "total_matched_turns": 24,
+  "cases": [
+    {
+      "mode": "ordinary",
+      "baseline": [
+        [
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ]
+      ],
+      "candidate": [
+        [
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ]
+      ]
+    },
+    {
+      "mode": "before",
+      "baseline": [
+        [
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ]
+      ],
+      "candidate": [
+        [
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ]
+      ]
+    },
+    {
+      "mode": "after",
+      "baseline": [
+        [
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          "Good day. What brings you to the tower today?",
+          "question"
+        ]
+      ],
+      "candidate": [
+        [
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ]
+      ]
+    },
+    {
+      "mode": "after-changed",
+      "baseline": [
+        [
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          "Good day. What brings you to the tower today?",
+          "question"
+        ],
+        [
+          "Good day. I am glad to have another opportunity to talk.",
+          "greeting"
+        ]
+      ],
+      "candidate": [
+        [
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          "Good day. What brings you to the tower today?",
+          "question"
+        ],
+        [
+          "Good day. I am glad to have another opportunity to talk.",
+          "greeting"
+        ]
+      ]
+    },
+    {
+      "mode": "both",
+      "baseline": [
+        [
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          "Good day. What brings you to the tower today?",
+          "question"
+        ],
+        [
+          "Good day. I am glad to have another opportunity to talk.",
+          "greeting"
+        ]
+      ],
+      "candidate": [
+        [
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          "Good day. What brings you to the tower today?",
+          "question"
+        ],
+        [
+          "Good day. I am glad to have another opportunity to talk.",
+          "greeting"
+        ]
+      ]
+    },
+    {
+      "mode": "other-social",
+      "baseline": [
+        [
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          "Good day. What brings you to the tower today?",
+          "question"
+        ],
+        [
+          "Good day. I am glad to have another opportunity to talk.",
+          "greeting"
+        ]
+      ],
+      "candidate": [
+        [
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          "Good day. What brings you to the tower today?",
+          "question"
+        ],
+        [
+          "Good day. I am glad to have another opportunity to talk.",
+          "greeting"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+--- a/research/minimus/runtime/certified_situated.h
++++ b/research/minimus/runtime/certified_situated.h
+@@ -289,7 +289,7 @@
+ static int co_reported_context(sqlite3 *db,const char *policy,sqlite3_int64 wake,char **source_id,const char **line){
+  sqlite3_stmt *q=NULL;int rc,ok=0;const char *v,*body,*digest;char hash[65];MdMove moves[MD_MAX_MOVES];char *query=NULL;
+  *source_id=NULL;*line=co_reported_ack;
+- query=sqlite3_mprintf("%s%s%s%s",
++ query=sqlite3_mprintf("%s%s%s%s%s",
+  "SELECT m.id,m.text,json_extract(CASE WHEN json_valid(h.value) THEN h.value ELSE '{}' END,'$.content_sha256') "
+ #ifdef MINIMUS_PRETORIUS_REPORTED_CHAIN
+  ",pm.text,json_extract(CASE WHEN json_valid(ph.value) THEN ph.value ELSE '{}' END,'$.content_sha256'),a.content,a.content_sha256 "
+@@ -367,7 +367,13 @@
+ #else
+  "(po.id=pm.id AND json_extract(CASE WHEN json_valid(old.value) THEN old.value ELSE '{}' END,'$.intent')='reported_speech_ack' "
+ #endif
++#ifdef MINIMUS_PRETORIUS_PRIOR_OBSERVATION_CONTEXT
++ /* Revalidate the exact predecessor's owned observation and its duplicate. */
++ "AND pm.kind='social' AND pm.active=1 AND pm.external=0 AND pm.evidence_class='lived_runtime_memory' AND (pm.created_tick=heard.created_tick-2 OR (pm.created_tick=heard.created_tick-3 AND EXISTS(SELECT 1 FROM main.policy_decisions pp JOIN main.memories pob ON pob.id=json_extract(CASE WHEN json_valid(pp.state_pressure_json) THEN pp.state_pressure_json ELSE '{}' END,'$.observation_memory_id') JOIN temp.rt10_memory_owned pbo ON pbo.id=pob.id JOIN main.events pbe ON pbe.id=pob.source_event_id JOIN main.memories z ON z.created_tick=pm.created_tick+1 JOIN temp.rt10_memory_owned zo ON zo.id=z.id JOIN main.events ze ON ze.id=z.source_event_id WHERE pp.id=substr(old.key,length('expression:tower-intent:')+1) AND pp.tick=a.before_tick AND pp.trigger='native_situated_source_choice' AND pp.selected_action='converse' AND pob.created_tick=heard.created_tick-1 AND pob.kind='virtual_world_observation' AND pob.active=1 AND pob.external=0 AND pob.evidence_class='lived_runtime_memory' AND pbe.kind=pob.kind AND pbe.external=0 AND pbe.evidence_class=pob.evidence_class AND pbe.source=pob.source AND pbe.tick=pob.created_tick AND json_extract(CASE WHEN json_valid(pbe.payload_json) THEN pbe.payload_json ELSE '{}' END,'$.text')=pob.text AND z.kind=pob.kind AND z.active=1 AND z.external=0 AND z.evidence_class=pob.evidence_class AND z.text=pob.text AND instr(z.source,':observation:')>0 AND substr(z.source,1,instr(z.source,':observation:')-1)=substr(pob.source,1,instr(pob.source,':observation:')-1) AND substr(pob.source,1,instr(pob.source,':observation:')-1)=substr(pm.source,1,instr(pm.source,':observation:')-1) AND ze.kind=z.kind AND ze.external=0 AND ze.evidence_class=z.evidence_class AND ze.tick=z.created_tick AND ze.source=z.source AND json_extract(CASE WHEN json_valid(ze.payload_json) THEN ze.payload_json ELSE '{}' END,'$.text')=z.text) AND NOT EXISTS(SELECT 1 FROM main.events zz WHERE zz.tick>pm.created_tick AND zz.tick<heard.created_tick AND zz.kind='social'))) "
++#else
+  "AND pm.kind='social' AND pm.active=1 AND pm.external=0 AND pm.evidence_class='lived_runtime_memory' AND pm.created_tick=heard.created_tick-2 "
++#endif
++ ,
+  "AND pe.kind=pm.kind AND pe.external=0 AND pe.evidence_class=pm.evidence_class AND pe.source=pm.source AND pe.tick=pm.created_tick "
+  "AND json_extract(CASE WHEN json_valid(pe.payload_json) THEN pe.payload_json ELSE '{}' END,'$.text')=pm.text "
+  "AND json_extract(CASE WHEN json_valid(pe.payload_json) THEN pe.payload_json ELSE '{}' END,'$.actor')=json_extract(CASE WHEN json_valid(e.payload_json) THEN e.payload_json ELSE '{}' END,'$.actor') "
+@@ -386,7 +392,7 @@
+ #endif
+  "AND json_valid(pm.tags_json) AND json_type(pm.tags_json)='array' AND NOT EXISTS(SELECT 1 FROM json_each(pm.tags_json) WHERE type<>'text' OR lower(trim(value,char(9,10,13,32))) IN ('protected','private_only','do_not_disclose','confidential','content_withheld')))) "
+ #else
+- ""
++ "", ""
+ #endif
+  ,
+  "AND a.state='acknowledged' AND a.sink_id='local-written-transcript' AND json_extract(CASE WHEN json_valid(old.value) THEN old.value ELSE '{}' END,'$.status')='resolved' "
