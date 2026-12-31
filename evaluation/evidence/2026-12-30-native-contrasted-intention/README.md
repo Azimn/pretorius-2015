@@ -1,0 +1,19 @@
+# Native C99 dialogue: contrasted visitor intentions after a personal account
+
+2026-12-30 18:10 Central scheduled wake. Parent Pretorius donor 45d5c6500b89561ec23d43b6b7be67198aff53e4; exact isolated MINIMUS base 027d9f49582f3512c3b77f73ce8d25523a077a3d. New opt-in patch MINIMUS_PRETORIUS_STAY_DESTINATION; apply after full-native-departure.patch and account-departure.patch, never to main in this experiment.
+
+The prior routing guard retained generic greetings for both an explicit intention to stay and a declared destination. These are neither farewells nor requests to move the visitor. The candidate distinguishes bounded stay and destination expressions only after the same authenticated actor's acknowledged personal account, using the existing native ownership/segmentation/hash/policy and cold-receipt checks. Two original lines: “By all means, remain.” and “Is there something you mean to attend to there?” No movement, actual permission, or closure asserted. Two separately typed intent values; the existing source custody field reported_speech_memory_id is reused for these lexically established source-bound responses (not a claim of quotation); a later generalized schema should give it a neutral name.
+
+## Matched actual execution
+
+Ten frozen sixth-turn fixtures, replayed from one genuine five-turn signed baseline prefix and cold copies of its durable SQLite state. Baseline 5/10, revised 9/10 on the literal frozen assertions: all four target repairs, all six controls identical to the baseline. The mixed question was preregistered as question, but both returned uncertainty_reply (“I heard your question, but I cannot give you a reliable answer.”). This is an explicit fixture expectation miss, not a pass or a regression. Four other guard cases still greet generically and remain conversation-quality defects. Not a broad language or independent human test.
+
+The initial candidate failed to reach the new expressions because the existing SQL text admission preceding the actual classifier still listed only the old departure vocabulary. First attempt patch/build and complete observed command logs preserved; revised patch admits these two bounded forms to that gate while the exact lexical classifier rejects all non-whitelisted destinations and mixed/quoted forms. No tuning of frozen fixtures.
+
+Actual signed provider admission, written preview, invalid ACK rejection without mutation, valid ACK, idempotent repeat and synthetic outcome completion; five actual prefix turns and 20 suffix turns. No LLM. Full first-attempt matched replays are supplementary diagnostic evidence, not counted as revised success. All scoped binding assertions and 14 SQLite candidate controls pass. No full regression or independent film/human acceptance claim. GCC 14.2.0, system PCRE2 and SQLite shared library 3.46.1 with official SQLite 3.50.4 headers, same hash as immediately preceding cycle. Synthetic initial DB hash as in reproduce.sh. No private user data or actual external communication.
+
+## Reproduction
+
+Use reproduce.sh to prepare the pinned clean native checkout, verify source/header and enrollment hashes, build baseline and revised modes, then run full fixtures. suffix_compare.sh reproduces the matched shared-prefix experiment on those compiled hosts. Actual raw logs include every command, stdout, stderr and signed written receipt audit; summary.json records the exact sixth-turn reply and intent for each arm. First-attempt evidence is separately labelled by the build-candidate binary. No production change, no merge; portable donor only.
+
+Next: test immediate reopening after a destination question with a real answer and a new unrelated question, distinguishing observed location, stated travel intention, and quoted intention; retain the same actual admission and cold receipt guards. The next independent adaptive-human quality gate remains open.

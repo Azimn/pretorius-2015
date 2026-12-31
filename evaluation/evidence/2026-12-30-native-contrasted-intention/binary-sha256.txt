@@ -1,0 +1,3 @@
+90f127e3a1a38c09b5cf53c8d8a58cb25904888d346c307008de55ee9dced63e  native/research/minimus/runtime/build-baseline/minimus-lifecycle
+9b2863e5dc566d78580df00301ffb4aaa890fe610372dc68e45aa211cba168cf  native/research/minimus/runtime/build-candidate/minimus-lifecycle
+76505ec2168926eb476998f109b57ee23f8de46760b031b20390cd13372da3bd  native/research/minimus/runtime/build-revised/minimus-lifecycle

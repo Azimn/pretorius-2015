@@ -1,0 +1,113 @@
+--- a/research/minimus/runtime/certified_situated.h
++++ b/research/minimus/runtime/certified_situated.h
+@@ -187,6 +187,24 @@
+ /* Acknowledgment of a declared conversational departure, not an action.
+  * No permission to close Telos, move the visitor, or infer they left. */
+ static const char co_departure_ack[]="Then I shall not detain you.";
++#ifdef MINIMUS_PRETORIUS_STAY_DESTINATION
++/* Explicit contrasted intentions, not movement or permission.  A deliberately
++ * small destination vocabulary avoids matching arbitrary compound assertions. */
++static const char co_stay_ack[]="By all means, remain.";
++static const char co_destination_ack[]="Is there something you mean to attend to there?";
++static const char *co_stay_destination(const char *body){
++ const char *s=strstr(body," say: "),*d=NULL;
++ if(!s)return NULL;
++ s+=6;
++ if(!strcmp(s,"I must not leave.")||!strcmp(s,"I shall not be leaving.")||
++    !strcmp(s,"I intend to stay."))return co_stay_ack;
++ if(!strncmp(s,"I must be going to ",19))d=s+19;
++ else if(!strncmp(s,"I must go to ",13))d=s+13;
++ if(d&&(!strcmp(d,"the laboratory.")||!strcmp(d,"the library.")||
++        !strcmp(d,"the garden.")||!strcmp(d,"my room.")))return co_destination_ack;
++ return NULL;
++}
++#endif
+ static int co_is_departure(const char *body){
+  const char *s=strstr(body," say: ");
+  if(!s)return 0;
+@@ -260,6 +278,10 @@
+  "OR m.text LIKE 'I hear % say: I thought %' OR m.text LIKE 'I hear % say: I think %' OR m.text LIKE 'I hear % say: I saw %' OR m.text LIKE 'I hear % say: I did not see %' "
+ #ifdef MINIMUS_PRETORIUS_DEPARTURE
+  "OR m.text LIKE 'I hear % say: I must be going.' OR m.text LIKE 'I hear % say: I must leave.' OR m.text LIKE 'I hear % say: Goodbye.' OR m.text LIKE 'I hear % say: I shall take my leave.' "
++#ifdef MINIMUS_PRETORIUS_STAY_DESTINATION
++ "OR m.text LIKE 'I hear % say: I must not leave.' OR m.text LIKE 'I hear % say: I shall not be leaving.' OR m.text LIKE 'I hear % say: I intend to stay.' "
++ "OR m.text LIKE 'I hear % say: I must be going to %' OR m.text LIKE 'I hear % say: I must go to %' "
++#endif
+ #endif
+ #endif
+  ") "
+@@ -309,7 +331,12 @@
+  const char *account=moves[0].flags==0?co_account_line(body):NULL;
+  #ifdef MINIMUS_PRETORIUS_DEPARTURE
+  int departure=moves[0].flags==0&&co_is_departure(body);
++ #ifdef MINIMUS_PRETORIUS_STAY_DESTINATION
++ const char *contrast=moves[0].flags==0?co_stay_destination(body):NULL;
++ if(moves[0].flags!=MD_QUOTED&&!account&&!departure&&!contrast){ok=1;goto done;}
++#else
+  if(moves[0].flags!=MD_QUOTED&&!account&&!departure){ok=1;goto done;}
++#endif
+ #else
+  if(moves[0].flags!=MD_QUOTED&&!account){ok=1;goto done;}
+ #endif
+@@ -326,11 +353,19 @@
+   if(moves[0].flags==0){
+    const char *prior_account=co_account_line(previous);
+    hex_digest((const unsigned char*)prior_line,strlen(prior_line),hash);
++   #ifdef MINIMUS_PRETORIUS_STAY_DESTINATION
++   if((!departure&&!contrast)||!prior_account||strcmp(prior_account,prior_line)||strcmp(hash,prior_hash)){ok=1;goto done;}
++   *line=contrast?contrast:co_departure_ack;
++#else
+    if(!departure||!prior_account||strcmp(prior_account,prior_line)||strcmp(hash,prior_hash)){ok=1;goto done;}
+    *line=co_departure_ack;
++#endif
+    goto bind_report;
+   }
+ #endif
++  #ifdef MINIMUS_PRETORIUS_STAY_DESTINATION
++  if(contrast){ok=1;goto done;}
++#endif
+   if(moves[0].flags!=MD_QUOTED){ok=1;goto done;}
+   hex_digest((const unsigned char*)prior_line,strlen(prior_line),hash);
+   if(strcmp(hash,prior_hash)||(strcmp(prior_line,co_reported_ack)&&strcmp(prior_line,co_reported_repeat)&&strcmp(prior_line,co_reported_new)
+@@ -361,6 +396,9 @@
+  else if(account
+ #ifdef MINIMUS_PRETORIUS_DEPARTURE
+  ||departure
++#ifdef MINIMUS_PRETORIUS_STAY_DESTINATION
++ ||contrast
++#endif
+ #endif
+  ){ok=1;goto done;}
+ #endif
+@@ -420,6 +458,10 @@
+  if(co_is_account(reported_line))intent="personal_account_ack";
+ #ifdef MINIMUS_PRETORIUS_DEPARTURE
+  if(reported_line==co_departure_ack)intent="departure_ack";
++#ifdef MINIMUS_PRETORIUS_STAY_DESTINATION
++ if(reported_line==co_stay_ack)intent="stay_ack";
++ if(reported_line==co_destination_ack)intent="destination_ack";
++#endif
+ #endif
+ #endif
+  }
+@@ -534,6 +576,10 @@
+  if(eq(q,11,"personal_account_ack"))reported=2;
+ #ifdef MINIMUS_PRETORIUS_DEPARTURE
+  if(eq(q,11,"departure_ack"))reported=3;
++#ifdef MINIMUS_PRETORIUS_STAY_DESTINATION
++ if(eq(q,11,"stay_ack"))reported=4;
++ if(eq(q,11,"destination_ack"))reported=5;
++#endif
+ #endif
+ #endif
+ #endif
+@@ -559,6 +605,9 @@
+   if((reported==2)!=co_is_account(reported_line))goto done;
+ #ifdef MINIMUS_PRETORIUS_DEPARTURE
+   if((reported==3)!=(reported_line==co_departure_ack))goto done;
++#ifdef MINIMUS_PRETORIUS_STAY_DESTINATION
++ if((reported==4)!=(reported_line==co_stay_ack)||(reported==5)!=(reported_line==co_destination_ack))goto done;
++#endif
+ #endif
+ #endif
+   hex_digest((const unsigned char*)reported_line,strlen(reported_line),reported_hash);

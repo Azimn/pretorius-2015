@@ -1,0 +1,14 @@
+[
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "destination-paraphrase",
+    "fifth": "I saw a crack in the lens.",
+    "expected": "destination_ack",
+    "sixth": "I must go to the library.",
+    "line": "Is there something you mean to attend to there?"
+  }
+]

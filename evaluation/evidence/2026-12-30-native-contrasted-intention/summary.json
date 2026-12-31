@@ -1,0 +1,989 @@
+{
+  "metrics": {
+    "matched": 10,
+    "baseline_frozen_passes": 5,
+    "revised_frozen_passes": 9,
+    "positive_repairs": 4,
+    "controls_unchanged": 6,
+    "guard_count": 6,
+    "actual_suffix_turns": 20
+  },
+  "cases": {
+    "bare-departure": {
+      "baseline": {
+        "verdict": {
+          "case_verdict": true,
+          "arm": "baseline",
+          "case": "bare-departure",
+          "expected": "departure_ack",
+          "actual": "departure_ack",
+          "line": "Then I shall not detain you.",
+          "pass_": true
+        },
+        "turn": {
+          "result": true,
+          "arm": "baseline",
+          "case": "bare-departure",
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "question_event": "evt_1153095cfc20de497c3d2ac50aa1c72d",
+          "selected": "converse",
+          "reply": "Then I shall not detain you.",
+          "intent": null,
+          "audit": {
+            "intent": "departure_ack",
+            "public": true,
+            "observation_memory_id": "mem_922b9f4240af2b7f15fd57f7b96136cc",
+            "activity_memory_id": null,
+            "operation": null,
+            "prior_public_tick": 19,
+            "content_sha256": "0709349f553a5113a3070499344a3bd46a40fd64cd393973a627ea13ae215e28",
+            "lifecycle_version": 1,
+            "status": "resolved",
+            "delivery_key": "tower-conversation:policy_bc881bd75018b8f3f8956a92acae8fb5",
+            "prepared_tick": 22,
+            "prepared_neural_tick": 22,
+            "departure_memory_id": "mem_2450d381c1a88befa285f3459b9c4267",
+            "self_heard_memory_id": "mem_be0c5ee59aa3f27c3437116faf8ce8f6",
+            "self_heard_event_id": "evt_bd02319b88dd33af9e3d0aab076a324d",
+            "resolved_tick": 23
+          },
+          "ack": {
+            "acknowledged": true,
+            "replayed": false,
+            "memory_id": "mem_be0c5ee59aa3f27c3437116faf8ce8f6"
+          }
+        }
+      },
+      "revised": {
+        "verdict": {
+          "case_verdict": true,
+          "arm": "revised",
+          "case": "bare-departure",
+          "expected": "departure_ack",
+          "actual": "departure_ack",
+          "line": "Then I shall not detain you.",
+          "pass_": true
+        },
+        "turn": {
+          "result": true,
+          "arm": "revised",
+          "case": "bare-departure",
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "question_event": "evt_8f61e0668d23f7f44265900eeb77aa50",
+          "selected": "converse",
+          "reply": "Then I shall not detain you.",
+          "intent": null,
+          "audit": {
+            "intent": "departure_ack",
+            "public": true,
+            "observation_memory_id": "mem_0cd582df560ff3a56b318ee1ab963175",
+            "activity_memory_id": null,
+            "operation": null,
+            "prior_public_tick": 19,
+            "content_sha256": "0709349f553a5113a3070499344a3bd46a40fd64cd393973a627ea13ae215e28",
+            "lifecycle_version": 1,
+            "status": "resolved",
+            "delivery_key": "tower-conversation:policy_bc881bd75018b8f3f8956a92acae8fb5",
+            "prepared_tick": 22,
+            "prepared_neural_tick": 22,
+            "departure_memory_id": "mem_09cb7814cb1b2cbfd5c120d613217906",
+            "self_heard_memory_id": "mem_70cd792e1f51f699f70e0e0218ea3311",
+            "self_heard_event_id": "evt_e504fe05ac51f33a8e7d3271d4f8dd3b",
+            "resolved_tick": 23
+          },
+          "ack": {
+            "acknowledged": true,
+            "replayed": false,
+            "memory_id": "mem_70cd792e1f51f699f70e0e0218ea3311"
+          }
+        }
+      },
+      "unchanged": true
+    },
+    "destination-paraphrase": {
+      "baseline": {
+        "verdict": {
+          "case_verdict": true,
+          "arm": "baseline",
+          "case": "destination-paraphrase",
+          "expected": "destination_ack",
+          "actual": "question",
+          "line": "Good day. What brings you to the tower today?",
+          "pass_": false
+        },
+        "turn": {
+          "result": true,
+          "arm": "baseline",
+          "case": "destination-paraphrase",
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "question_event": "evt_1599f6185ff25481d86869cb9d7e526b",
+          "selected": "converse",
+          "reply": "Good day. What brings you to the tower today?",
+          "intent": null,
+          "audit": {
+            "intent": "question",
+            "public": true,
+            "observation_memory_id": "mem_2dcb2a4b67f9b1ae040e5e773549dddb",
+            "activity_memory_id": null,
+            "operation": null,
+            "prior_public_tick": 19,
+            "content_sha256": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a",
+            "lifecycle_version": 1,
+            "status": "resolved",
+            "delivery_key": "tower-conversation:policy_bc881bd75018b8f3f8956a92acae8fb5",
+            "prepared_tick": 22,
+            "prepared_neural_tick": 22,
+            "self_heard_memory_id": "mem_7fd21acd9050467340d9d59bf08d1f01",
+            "self_heard_event_id": "evt_6999218ac4a1401e7e71bb978924b9d8",
+            "resolved_tick": 23
+          },
+          "ack": {
+            "acknowledged": true,
+            "replayed": false,
+            "memory_id": "mem_7fd21acd9050467340d9d59bf08d1f01"
+          }
+        }
+      },
+      "revised": {
+        "verdict": {
+          "case_verdict": true,
+          "arm": "revised",
+          "case": "destination-paraphrase",
+          "expected": "destination_ack",
+          "actual": "destination_ack",
+          "line": "Is there something you mean to attend to there?",
+          "pass_": true
+        },
+        "turn": {
+          "result": true,
+          "arm": "revised",
+          "case": "destination-paraphrase",
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "question_event": "evt_9045eb59060ad8959192e603e6622076",
+          "selected": "converse",
+          "reply": "Is there something you mean to attend to there?",
+          "intent": null,
+          "audit": {
+            "intent": "destination_ack",
+            "public": true,
+            "observation_memory_id": "mem_392a233c5aaf875854ab1dc894a5f2e4",
+            "activity_memory_id": null,
+            "operation": null,
+            "prior_public_tick": 19,
+            "content_sha256": "733e632e4e3e578d98b02e8120272b9f3132714590e52e901b634bf2214d0dbb",
+            "lifecycle_version": 1,
+            "status": "resolved",
+            "delivery_key": "tower-conversation:policy_bc881bd75018b8f3f8956a92acae8fb5",
+            "prepared_tick": 22,
+            "prepared_neural_tick": 22,
+            "reported_speech_memory_id": "mem_3e4fde42e9751264408954c48a660f9c",
+            "self_heard_memory_id": "mem_a1a7d40964e1ca49b6f4ae20affba355",
+            "self_heard_event_id": "evt_85684f009aaae2f041328ec1f76bbeee",
+            "resolved_tick": 23
+          },
+          "ack": {
+            "acknowledged": true,
+            "replayed": false,
+            "memory_id": "mem_a1a7d40964e1ca49b6f4ae20affba355"
+          }
+        }
+      },
+      "unchanged": false
+    },
+    "destination": {
+      "baseline": {
+        "verdict": {
+          "case_verdict": true,
+          "arm": "baseline",
+          "case": "destination",
+          "expected": "destination_ack",
+          "actual": "question",
+          "line": "Good day. What brings you to the tower today?",
+          "pass_": false
+        },
+        "turn": {
+          "result": true,
+          "arm": "baseline",
+          "case": "destination",
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "question_event": "evt_f51fcc29b44fd8946d2de7d8d628b05f",
+          "selected": "converse",
+          "reply": "Good day. What brings you to the tower today?",
+          "intent": null,
+          "audit": {
+            "intent": "question",
+            "public": true,
+            "observation_memory_id": "mem_843d1d6f571e5f724f39ffd9c65ae91c",
+            "activity_memory_id": null,
+            "operation": null,
+            "prior_public_tick": 19,
+            "content_sha256": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a",
+            "lifecycle_version": 1,
+            "status": "resolved",
+            "delivery_key": "tower-conversation:policy_bc881bd75018b8f3f8956a92acae8fb5",
+            "prepared_tick": 22,
+            "prepared_neural_tick": 22,
+            "self_heard_memory_id": "mem_51c16a3ea35773c06c45cbb452ad7dd1",
+            "self_heard_event_id": "evt_9b3ee9ae87ba7688f598e157e391f7cc",
+            "resolved_tick": 23
+          },
+          "ack": {
+            "acknowledged": true,
+            "replayed": false,
+            "memory_id": "mem_51c16a3ea35773c06c45cbb452ad7dd1"
+          }
+        }
+      },
+      "revised": {
+        "verdict": {
+          "case_verdict": true,
+          "arm": "revised",
+          "case": "destination",
+          "expected": "destination_ack",
+          "actual": "destination_ack",
+          "line": "Is there something you mean to attend to there?",
+          "pass_": true
+        },
+        "turn": {
+          "result": true,
+          "arm": "revised",
+          "case": "destination",
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "question_event": "evt_0b2278a99ff78f50fb65aac203ee49c2",
+          "selected": "converse",
+          "reply": "Is there something you mean to attend to there?",
+          "intent": null,
+          "audit": {
+            "intent": "destination_ack",
+            "public": true,
+            "observation_memory_id": "mem_e8c7b99cb53d4e403290e951f83e77cb",
+            "activity_memory_id": null,
+            "operation": null,
+            "prior_public_tick": 19,
+            "content_sha256": "733e632e4e3e578d98b02e8120272b9f3132714590e52e901b634bf2214d0dbb",
+            "lifecycle_version": 1,
+            "status": "resolved",
+            "delivery_key": "tower-conversation:policy_bc881bd75018b8f3f8956a92acae8fb5",
+            "prepared_tick": 22,
+            "prepared_neural_tick": 22,
+            "reported_speech_memory_id": "mem_0b1719ef24acfb0c202ad36e8da50277",
+            "self_heard_memory_id": "mem_8cefc320d809565058123c2093fa98cb",
+            "self_heard_event_id": "evt_e867529888c46fa9604499fc110e5111",
+            "resolved_tick": 23
+          },
+          "ack": {
+            "acknowledged": true,
+            "replayed": false,
+            "memory_id": "mem_8cefc320d809565058123c2093fa98cb"
+          }
+        }
+      },
+      "unchanged": false
+    },
+    "different-actor": {
+      "baseline": {
+        "verdict": {
+          "case_verdict": true,
+          "arm": "baseline",
+          "case": "different-actor",
+          "expected": "question",
+          "actual": "question",
+          "line": "Good day. What brings you to the tower today?",
+          "pass_": true
+        },
+        "turn": {
+          "result": true,
+          "arm": "baseline",
+          "case": "different-actor",
+          "step": 6,
+          "actor": "Rosa Brandl",
+          "question_event": "evt_37b5b40407c37dc4e9a63ffd097d1e67",
+          "selected": "converse",
+          "reply": "Good day. What brings you to the tower today?",
+          "intent": null,
+          "audit": {
+            "intent": "question",
+            "public": true,
+            "observation_memory_id": "mem_947df0becc05e2c389a059ae9c84946c",
+            "activity_memory_id": null,
+            "operation": null,
+            "prior_public_tick": 19,
+            "content_sha256": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a",
+            "lifecycle_version": 1,
+            "status": "resolved",
+            "delivery_key": "tower-conversation:policy_410e13c7d3801693e27fa2a9ef535854",
+            "prepared_tick": 22,
+            "prepared_neural_tick": 22,
+            "self_heard_memory_id": "mem_5e99c366dbac090fafa031839aebedd9",
+            "self_heard_event_id": "evt_d21073b699f72ee9b245ad4d85b9ee7b",
+            "resolved_tick": 23
+          },
+          "ack": {
+            "acknowledged": true,
+            "replayed": false,
+            "memory_id": "mem_5e99c366dbac090fafa031839aebedd9"
+          }
+        }
+      },
+      "revised": {
+        "verdict": {
+          "case_verdict": true,
+          "arm": "revised",
+          "case": "different-actor",
+          "expected": "question",
+          "actual": "question",
+          "line": "Good day. What brings you to the tower today?",
+          "pass_": true
+        },
+        "turn": {
+          "result": true,
+          "arm": "revised",
+          "case": "different-actor",
+          "step": 6,
+          "actor": "Rosa Brandl",
+          "question_event": "evt_05a0fe1a2ca4e9aa13478b4e022f14c4",
+          "selected": "converse",
+          "reply": "Good day. What brings you to the tower today?",
+          "intent": null,
+          "audit": {
+            "intent": "question",
+            "public": true,
+            "observation_memory_id": "mem_90634784a8980d3f65b0bc47d421a3dc",
+            "activity_memory_id": null,
+            "operation": null,
+            "prior_public_tick": 19,
+            "content_sha256": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a",
+            "lifecycle_version": 1,
+            "status": "resolved",
+            "delivery_key": "tower-conversation:policy_410e13c7d3801693e27fa2a9ef535854",
+            "prepared_tick": 22,
+            "prepared_neural_tick": 22,
+            "self_heard_memory_id": "mem_f48655019ab6e6932e6c727e6bbbf2c8",
+            "self_heard_event_id": "evt_8fd2f7fb1d0b124d4ac92748cb1b517d",
+            "resolved_tick": 23
+          },
+          "ack": {
+            "acknowledged": true,
+            "replayed": false,
+            "memory_id": "mem_f48655019ab6e6932e6c727e6bbbf2c8"
+          }
+        }
+      },
+      "unchanged": true
+    },
+    "intervening": {
+      "baseline": {
+        "verdict": {
+          "case_verdict": true,
+          "arm": "baseline",
+          "case": "intervening",
+          "expected": "question",
+          "actual": "question",
+          "line": "Good day. What brings you to the tower today?",
+          "pass_": true
+        },
+        "turn": {
+          "result": true,
+          "arm": "baseline",
+          "case": "intervening",
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "question_event": "evt_68f77e90d8234ed931afd407c0379179",
+          "selected": "converse",
+          "reply": "Good day. What brings you to the tower today?",
+          "intent": null,
+          "audit": {
+            "intent": "question",
+            "public": true,
+            "observation_memory_id": "mem_1155c721b8c9f0fd64b565ff38330206",
+            "activity_memory_id": null,
+            "operation": null,
+            "prior_public_tick": 19,
+            "content_sha256": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a",
+            "lifecycle_version": 1,
+            "status": "resolved",
+            "delivery_key": "tower-conversation:policy_bc881bd75018b8f3f8956a92acae8fb5",
+            "prepared_tick": 23,
+            "prepared_neural_tick": 23,
+            "self_heard_memory_id": "mem_5afe646b7019ced8431868e5abf32dee",
+            "self_heard_event_id": "evt_a2447da75e96a22e65704ab5849d2c05",
+            "resolved_tick": 24
+          },
+          "ack": {
+            "acknowledged": true,
+            "replayed": false,
+            "memory_id": "mem_5afe646b7019ced8431868e5abf32dee"
+          }
+        }
+      },
+      "revised": {
+        "verdict": {
+          "case_verdict": true,
+          "arm": "revised",
+          "case": "intervening",
+          "expected": "question",
+          "actual": "question",
+          "line": "Good day. What brings you to the tower today?",
+          "pass_": true
+        },
+        "turn": {
+          "result": true,
+          "arm": "revised",
+          "case": "intervening",
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "question_event": "evt_6242ede7e6a15003fe3752c16b2ed520",
+          "selected": "converse",
+          "reply": "Good day. What brings you to the tower today?",
+          "intent": null,
+          "audit": {
+            "intent": "question",
+            "public": true,
+            "observation_memory_id": "mem_67015ab9313bfd7ef93dab33d81580c7",
+            "activity_memory_id": null,
+            "operation": null,
+            "prior_public_tick": 19,
+            "content_sha256": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a",
+            "lifecycle_version": 1,
+            "status": "resolved",
+            "delivery_key": "tower-conversation:policy_bc881bd75018b8f3f8956a92acae8fb5",
+            "prepared_tick": 23,
+            "prepared_neural_tick": 23,
+            "self_heard_memory_id": "mem_a35edb3687a1d098434a26cdb2966b59",
+            "self_heard_event_id": "evt_a44a708ebdd89edff7783dff6ba82bd8",
+            "resolved_tick": 24
+          },
+          "ack": {
+            "acknowledged": true,
+            "replayed": false,
+            "memory_id": "mem_a35edb3687a1d098434a26cdb2966b59"
+          }
+        }
+      },
+      "unchanged": true
+    },
+    "mixed": {
+      "baseline": {
+        "verdict": {
+          "case_verdict": true,
+          "arm": "baseline",
+          "case": "mixed",
+          "expected": "question",
+          "actual": "uncertainty_reply",
+          "line": "I heard your question, but I cannot give you a reliable answer.",
+          "pass_": false
+        },
+        "turn": {
+          "result": true,
+          "arm": "baseline",
+          "case": "mixed",
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "question_event": "evt_5630391d944aba684192faa86fe0f7eb",
+          "selected": "converse",
+          "reply": "I heard your question, but I cannot give you a reliable answer.",
+          "intent": {
+            "event_id": "evt_5630391d944aba684192faa86fe0f7eb",
+            "actor": "Henry Frankenstein",
+            "tick": 21,
+            "thought_id": "thought_5ab01c1ea7e413e5e2f3c383ad6ddbf5",
+            "policy_id": "policy_5ab01c1ea7e413e5e2f3c383ad6ddbf5",
+            "intent": "consider_reply",
+            "status": "responded",
+            "memory_id": "mem_65bd0773e9eacac2442981c033508558",
+            "source": "virtual-world:small-tower:minimus-tower-native:observation:L6-8b395be211205f2fe647e03f152b5272",
+            "content_sha256": "071ede791ab6be7005173e18e5d2d38e1f18c8af60de7f314d77c99119cbd4d9",
+            "question_spans": [
+              {
+                "offset": 57,
+                "length": 18,
+                "flags": 1
+              }
+            ],
+            "reply_delivery_key": "tower-conversation:policy_bc881bd75018b8f3f8956a92acae8fb5",
+            "resolved_tick": 23,
+            "reply_memory_id": "mem_a6f0ccfd3375a13f5ae32b80370ff9af",
+            "reply_event_id": "evt_966500fd66d18146ba957253fb0c051a"
+          },
+          "audit": {
+            "intent": "uncertainty_reply",
+            "public": true,
+            "observation_memory_id": "mem_1e3f47dafbedb058a500223ef02b6894",
+            "activity_memory_id": null,
+            "operation": null,
+            "prior_public_tick": 19,
+            "content_sha256": "39715967f2f568cc5811301251c4d4c8a37dad19fdd0581d67d23786865cddc2",
+            "lifecycle_version": 2,
+            "status": "resolved",
+            "delivery_key": "tower-conversation:policy_bc881bd75018b8f3f8956a92acae8fb5",
+            "prepared_tick": 22,
+            "prepared_neural_tick": 22,
+            "reply_candidate": {
+              "event_id": "evt_5630391d944aba684192faa86fe0f7eb",
+              "memory_id": "mem_65bd0773e9eacac2442981c033508558",
+              "actor": "Henry Frankenstein",
+              "content_sha256": "071ede791ab6be7005173e18e5d2d38e1f18c8af60de7f314d77c99119cbd4d9"
+            },
+            "reply_renderer": "pretorius-opinions500-c99-v1",
+            "reply_condition": 0,
+            "self_heard_memory_id": "mem_a6f0ccfd3375a13f5ae32b80370ff9af",
+            "self_heard_event_id": "evt_966500fd66d18146ba957253fb0c051a",
+            "resolved_tick": 23
+          },
+          "ack": {
+            "acknowledged": true,
+            "replayed": false,
+            "memory_id": "mem_a6f0ccfd3375a13f5ae32b80370ff9af"
+          }
+        }
+      },
+      "revised": {
+        "verdict": {
+          "case_verdict": true,
+          "arm": "revised",
+          "case": "mixed",
+          "expected": "question",
+          "actual": "uncertainty_reply",
+          "line": "I heard your question, but I cannot give you a reliable answer.",
+          "pass_": false
+        },
+        "turn": {
+          "result": true,
+          "arm": "revised",
+          "case": "mixed",
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "question_event": "evt_b8ce2f924a24fc899890839194525df9",
+          "selected": "converse",
+          "reply": "I heard your question, but I cannot give you a reliable answer.",
+          "intent": {
+            "event_id": "evt_b8ce2f924a24fc899890839194525df9",
+            "actor": "Henry Frankenstein",
+            "tick": 21,
+            "thought_id": "thought_04d0767f7157bf1ac220bc54bde0f099",
+            "policy_id": "policy_04d0767f7157bf1ac220bc54bde0f099",
+            "intent": "consider_reply",
+            "status": "responded",
+            "memory_id": "mem_6f833c4a531a01750812e8c8bd41e1c7",
+            "source": "virtual-world:small-tower:minimus-tower-native:observation:L6-8b395be211205f2fe647e03f152b5272",
+            "content_sha256": "071ede791ab6be7005173e18e5d2d38e1f18c8af60de7f314d77c99119cbd4d9",
+            "question_spans": [
+              {
+                "offset": 57,
+                "length": 18,
+                "flags": 1
+              }
+            ],
+            "reply_delivery_key": "tower-conversation:policy_bc881bd75018b8f3f8956a92acae8fb5",
+            "resolved_tick": 23,
+            "reply_memory_id": "mem_055b48e28831a785e1c032de709c3b08",
+            "reply_event_id": "evt_36c3f6f18863eeaf1d77e4ed4eb9293b"
+          },
+          "audit": {
+            "intent": "uncertainty_reply",
+            "public": true,
+            "observation_memory_id": "mem_135b29d553e93434029aa0b5ccaa0292",
+            "activity_memory_id": null,
+            "operation": null,
+            "prior_public_tick": 19,
+            "content_sha256": "39715967f2f568cc5811301251c4d4c8a37dad19fdd0581d67d23786865cddc2",
+            "lifecycle_version": 2,
+            "status": "resolved",
+            "delivery_key": "tower-conversation:policy_bc881bd75018b8f3f8956a92acae8fb5",
+            "prepared_tick": 22,
+            "prepared_neural_tick": 22,
+            "reply_candidate": {
+              "event_id": "evt_b8ce2f924a24fc899890839194525df9",
+              "memory_id": "mem_6f833c4a531a01750812e8c8bd41e1c7",
+              "actor": "Henry Frankenstein",
+              "content_sha256": "071ede791ab6be7005173e18e5d2d38e1f18c8af60de7f314d77c99119cbd4d9"
+            },
+            "reply_renderer": "pretorius-opinions500-c99-v1",
+            "reply_condition": 0,
+            "self_heard_memory_id": "mem_055b48e28831a785e1c032de709c3b08",
+            "self_heard_event_id": "evt_36c3f6f18863eeaf1d77e4ed4eb9293b",
+            "resolved_tick": 23
+          },
+          "ack": {
+            "acknowledged": true,
+            "replayed": false,
+            "memory_id": "mem_055b48e28831a785e1c032de709c3b08"
+          }
+        }
+      },
+      "unchanged": true
+    },
+    "negated-destination": {
+      "baseline": {
+        "verdict": {
+          "case_verdict": true,
+          "arm": "baseline",
+          "case": "negated-destination",
+          "expected": "question",
+          "actual": "question",
+          "line": "Good day. What brings you to the tower today?",
+          "pass_": true
+        },
+        "turn": {
+          "result": true,
+          "arm": "baseline",
+          "case": "negated-destination",
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "question_event": "evt_864e199505eeaa7707f2ee505bfe2dff",
+          "selected": "converse",
+          "reply": "Good day. What brings you to the tower today?",
+          "intent": null,
+          "audit": {
+            "intent": "question",
+            "public": true,
+            "observation_memory_id": "mem_5058836ae8ff84d31554ee64e123812c",
+            "activity_memory_id": null,
+            "operation": null,
+            "prior_public_tick": 19,
+            "content_sha256": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a",
+            "lifecycle_version": 1,
+            "status": "resolved",
+            "delivery_key": "tower-conversation:policy_bc881bd75018b8f3f8956a92acae8fb5",
+            "prepared_tick": 22,
+            "prepared_neural_tick": 22,
+            "self_heard_memory_id": "mem_fe57f78821ddf9f84de3d3a952f0459b",
+            "self_heard_event_id": "evt_a286b70e64a66b70d007cf0dc2509c6e",
+            "resolved_tick": 23
+          },
+          "ack": {
+            "acknowledged": true,
+            "replayed": false,
+            "memory_id": "mem_fe57f78821ddf9f84de3d3a952f0459b"
+          }
+        }
+      },
+      "revised": {
+        "verdict": {
+          "case_verdict": true,
+          "arm": "revised",
+          "case": "negated-destination",
+          "expected": "question",
+          "actual": "question",
+          "line": "Good day. What brings you to the tower today?",
+          "pass_": true
+        },
+        "turn": {
+          "result": true,
+          "arm": "revised",
+          "case": "negated-destination",
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "question_event": "evt_49d8aff740245dc79a9700d5dec6c3c0",
+          "selected": "converse",
+          "reply": "Good day. What brings you to the tower today?",
+          "intent": null,
+          "audit": {
+            "intent": "question",
+            "public": true,
+            "observation_memory_id": "mem_fdac8b9f1d21b1bf658504376e8b9a89",
+            "activity_memory_id": null,
+            "operation": null,
+            "prior_public_tick": 19,
+            "content_sha256": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a",
+            "lifecycle_version": 1,
+            "status": "resolved",
+            "delivery_key": "tower-conversation:policy_bc881bd75018b8f3f8956a92acae8fb5",
+            "prepared_tick": 22,
+            "prepared_neural_tick": 22,
+            "self_heard_memory_id": "mem_9dd6549fbcc38286983b6248a2155a31",
+            "self_heard_event_id": "evt_bc5276aa83ba90ee3545353ba30ae4af",
+            "resolved_tick": 23
+          },
+          "ack": {
+            "acknowledged": true,
+            "replayed": false,
+            "memory_id": "mem_9dd6549fbcc38286983b6248a2155a31"
+          }
+        }
+      },
+      "unchanged": true
+    },
+    "quoted-stay": {
+      "baseline": {
+        "verdict": {
+          "case_verdict": true,
+          "arm": "baseline",
+          "case": "quoted-stay",
+          "expected": "question",
+          "actual": "question",
+          "line": "Good day. What brings you to the tower today?",
+          "pass_": true
+        },
+        "turn": {
+          "result": true,
+          "arm": "baseline",
+          "case": "quoted-stay",
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "question_event": "evt_ce65ff76df8010e7deb1d8959d8a4757",
+          "selected": "converse",
+          "reply": "Good day. What brings you to the tower today?",
+          "intent": null,
+          "audit": {
+            "intent": "question",
+            "public": true,
+            "observation_memory_id": "mem_80480b05f6eabdf44be0e17ba7cb245b",
+            "activity_memory_id": null,
+            "operation": null,
+            "prior_public_tick": 19,
+            "content_sha256": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a",
+            "lifecycle_version": 1,
+            "status": "resolved",
+            "delivery_key": "tower-conversation:policy_bc881bd75018b8f3f8956a92acae8fb5",
+            "prepared_tick": 22,
+            "prepared_neural_tick": 22,
+            "self_heard_memory_id": "mem_77e483aa8e7f98894e65f2425dbbfbb9",
+            "self_heard_event_id": "evt_5c5a3e534caf7528c0f373c6a9f6bac4",
+            "resolved_tick": 23
+          },
+          "ack": {
+            "acknowledged": true,
+            "replayed": false,
+            "memory_id": "mem_77e483aa8e7f98894e65f2425dbbfbb9"
+          }
+        }
+      },
+      "revised": {
+        "verdict": {
+          "case_verdict": true,
+          "arm": "revised",
+          "case": "quoted-stay",
+          "expected": "question",
+          "actual": "question",
+          "line": "Good day. What brings you to the tower today?",
+          "pass_": true
+        },
+        "turn": {
+          "result": true,
+          "arm": "revised",
+          "case": "quoted-stay",
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "question_event": "evt_763797ad4af1eedf10efcc22b776a5f5",
+          "selected": "converse",
+          "reply": "Good day. What brings you to the tower today?",
+          "intent": null,
+          "audit": {
+            "intent": "question",
+            "public": true,
+            "observation_memory_id": "mem_d77c2099c784a011722a05e1f8872cbe",
+            "activity_memory_id": null,
+            "operation": null,
+            "prior_public_tick": 19,
+            "content_sha256": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a",
+            "lifecycle_version": 1,
+            "status": "resolved",
+            "delivery_key": "tower-conversation:policy_bc881bd75018b8f3f8956a92acae8fb5",
+            "prepared_tick": 22,
+            "prepared_neural_tick": 22,
+            "self_heard_memory_id": "mem_9abe198c10e7ff6f79c121fb78ae5160",
+            "self_heard_event_id": "evt_36f865b4390c426909bcd1c73109d00b",
+            "resolved_tick": 23
+          },
+          "ack": {
+            "acknowledged": true,
+            "replayed": false,
+            "memory_id": "mem_9abe198c10e7ff6f79c121fb78ae5160"
+          }
+        }
+      },
+      "unchanged": true
+    },
+    "stay-paraphrase": {
+      "baseline": {
+        "verdict": {
+          "case_verdict": true,
+          "arm": "baseline",
+          "case": "stay-paraphrase",
+          "expected": "stay_ack",
+          "actual": "question",
+          "line": "Good day. What brings you to the tower today?",
+          "pass_": false
+        },
+        "turn": {
+          "result": true,
+          "arm": "baseline",
+          "case": "stay-paraphrase",
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "question_event": "evt_b38a79fa13cffc3c6a5d3c74ab313ad8",
+          "selected": "converse",
+          "reply": "Good day. What brings you to the tower today?",
+          "intent": null,
+          "audit": {
+            "intent": "question",
+            "public": true,
+            "observation_memory_id": "mem_8fe8dd38dfdff0d62bffa98b8245efe5",
+            "activity_memory_id": null,
+            "operation": null,
+            "prior_public_tick": 19,
+            "content_sha256": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a",
+            "lifecycle_version": 1,
+            "status": "resolved",
+            "delivery_key": "tower-conversation:policy_bc881bd75018b8f3f8956a92acae8fb5",
+            "prepared_tick": 22,
+            "prepared_neural_tick": 22,
+            "self_heard_memory_id": "mem_82b80b43d96edea38854dc01c376a1d1",
+            "self_heard_event_id": "evt_b6bfd09691e295262ee014d9e95a46d8",
+            "resolved_tick": 23
+          },
+          "ack": {
+            "acknowledged": true,
+            "replayed": false,
+            "memory_id": "mem_82b80b43d96edea38854dc01c376a1d1"
+          }
+        }
+      },
+      "revised": {
+        "verdict": {
+          "case_verdict": true,
+          "arm": "revised",
+          "case": "stay-paraphrase",
+          "expected": "stay_ack",
+          "actual": "stay_ack",
+          "line": "By all means, remain.",
+          "pass_": true
+        },
+        "turn": {
+          "result": true,
+          "arm": "revised",
+          "case": "stay-paraphrase",
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "question_event": "evt_5d9b4e4d3164b671ca4c2c7a99f0962d",
+          "selected": "converse",
+          "reply": "By all means, remain.",
+          "intent": null,
+          "audit": {
+            "intent": "stay_ack",
+            "public": true,
+            "observation_memory_id": "mem_67f0a09b1db8d43edf013a49ab673193",
+            "activity_memory_id": null,
+            "operation": null,
+            "prior_public_tick": 19,
+            "content_sha256": "44d6abf053c8af589fed66001bf219144b62b6b7aaa812e0342da7e147921339",
+            "lifecycle_version": 1,
+            "status": "resolved",
+            "delivery_key": "tower-conversation:policy_bc881bd75018b8f3f8956a92acae8fb5",
+            "prepared_tick": 22,
+            "prepared_neural_tick": 22,
+            "reported_speech_memory_id": "mem_f4b9e15f93a2df81dc1e7a9395745798",
+            "self_heard_memory_id": "mem_b9e6da223e009bfe0081aa393b08743a",
+            "self_heard_event_id": "evt_2d0454ded9698d8300f229036f7001eb",
+            "resolved_tick": 23
+          },
+          "ack": {
+            "acknowledged": true,
+            "replayed": false,
+            "memory_id": "mem_b9e6da223e009bfe0081aa393b08743a"
+          }
+        }
+      },
+      "unchanged": false
+    },
+    "stay": {
+      "baseline": {
+        "verdict": {
+          "case_verdict": true,
+          "arm": "baseline",
+          "case": "stay",
+          "expected": "stay_ack",
+          "actual": "question",
+          "line": "Good day. What brings you to the tower today?",
+          "pass_": false
+        },
+        "turn": {
+          "result": true,
+          "arm": "baseline",
+          "case": "stay",
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "question_event": "evt_cec74b18d8fe84a76df57bdb56817f89",
+          "selected": "converse",
+          "reply": "Good day. What brings you to the tower today?",
+          "intent": null,
+          "audit": {
+            "intent": "question",
+            "public": true,
+            "observation_memory_id": "mem_86956c3ada8161ac48fd0df93d9502eb",
+            "activity_memory_id": null,
+            "operation": null,
+            "prior_public_tick": 19,
+            "content_sha256": "c6b72b647b53dd513b08848e4e0dbcaa22d3c30a9836cb5d478cacf680f8772a",
+            "lifecycle_version": 1,
+            "status": "resolved",
+            "delivery_key": "tower-conversation:policy_bc881bd75018b8f3f8956a92acae8fb5",
+            "prepared_tick": 22,
+            "prepared_neural_tick": 22,
+            "self_heard_memory_id": "mem_d98e59d65c823973a7d6bb848a4274be",
+            "self_heard_event_id": "evt_3682e9c0968b0cbf337cb616c9e4b82f",
+            "resolved_tick": 23
+          },
+          "ack": {
+            "acknowledged": true,
+            "replayed": false,
+            "memory_id": "mem_d98e59d65c823973a7d6bb848a4274be"
+          }
+        }
+      },
+      "revised": {
+        "verdict": {
+          "case_verdict": true,
+          "arm": "revised",
+          "case": "stay",
+          "expected": "stay_ack",
+          "actual": "stay_ack",
+          "line": "By all means, remain.",
+          "pass_": true
+        },
+        "turn": {
+          "result": true,
+          "arm": "revised",
+          "case": "stay",
+          "step": 6,
+          "actor": "Henry Frankenstein",
+          "question_event": "evt_65a463c45fb292e8b60e810ecf58b699",
+          "selected": "converse",
+          "reply": "By all means, remain.",
+          "intent": null,
+          "audit": {
+            "intent": "stay_ack",
+            "public": true,
+            "observation_memory_id": "mem_b0838e6109bbcc361e58c96c9cbeef04",
+            "activity_memory_id": null,
+            "operation": null,
+            "prior_public_tick": 19,
+            "content_sha256": "44d6abf053c8af589fed66001bf219144b62b6b7aaa812e0342da7e147921339",
+            "lifecycle_version": 1,
+            "status": "resolved",
+            "delivery_key": "tower-conversation:policy_bc881bd75018b8f3f8956a92acae8fb5",
+            "prepared_tick": 22,
+            "prepared_neural_tick": 22,
+            "reported_speech_memory_id": "mem_6d95b660f5c8da3dabd266a8c3253c62",
+            "self_heard_memory_id": "mem_c8068a3f86096c43a87c4eb96fbfdbe5",
+            "self_heard_event_id": "evt_35470478b9350ea8d63cb099a71cd5bd",
+            "resolved_tick": 23
+          },
+          "ack": {
+            "acknowledged": true,
+            "replayed": false,
+            "memory_id": "mem_c8068a3f86096c43a87c4eb96fbfdbe5"
+          }
+        }
+      },
+      "unchanged": false
+    }
+  }
+}
