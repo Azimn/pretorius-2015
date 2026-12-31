@@ -1,0 +1,220 @@
+{
+  "summary": {
+    "base": 22,
+    "candidate": 30,
+    "total": 30
+  },
+  "rows": [
+    {
+      "input": "I cannot say.",
+      "expected": 1,
+      "sql_prefilter": 1,
+      "base": 1,
+      "candidate": 1
+    },
+    {
+      "input": "I do not know.",
+      "expected": 1,
+      "sql_prefilter": 1,
+      "base": 1,
+      "candidate": 1
+    },
+    {
+      "input": "I don't know.",
+      "expected": 1,
+      "sql_prefilter": 1,
+      "base": 1,
+      "candidate": 1
+    },
+    {
+      "input": "I am not sure.",
+      "expected": 1,
+      "sql_prefilter": 1,
+      "base": 1,
+      "candidate": 1
+    },
+    {
+      "input": "I could not tell.",
+      "expected": 1,
+      "sql_prefilter": 1,
+      "base": 1,
+      "candidate": 1
+    },
+    {
+      "input": "I'm not certain.",
+      "expected": 1,
+      "sql_prefilter": 1,
+      "base": 1,
+      "candidate": 1
+    },
+    {
+      "input": "I cannot say",
+      "expected": 1,
+      "sql_prefilter": 1,
+      "base": 0,
+      "candidate": 1
+    },
+    {
+      "input": "i do not know.",
+      "expected": 1,
+      "sql_prefilter": 1,
+      "base": 0,
+      "candidate": 1
+    },
+    {
+      "input": "I DON'T KNOW.",
+      "expected": 1,
+      "sql_prefilter": 1,
+      "base": 0,
+      "candidate": 1
+    },
+    {
+      "input": "I am not sure.  ",
+      "expected": 1,
+      "sql_prefilter": 1,
+      "base": 0,
+      "candidate": 1
+    },
+    {
+      "input": "I could not tell",
+      "expected": 1,
+      "sql_prefilter": 1,
+      "base": 0,
+      "candidate": 1
+    },
+    {
+      "input": "I'm not certain",
+      "expected": 1,
+      "sql_prefilter": 1,
+      "base": 0,
+      "candidate": 1
+    },
+    {
+      "input": "i cannot tell",
+      "expected": 1,
+      "sql_prefilter": 1,
+      "base": 0,
+      "candidate": 1
+    },
+    {
+      "input": "I Do Not Know",
+      "expected": 1,
+      "sql_prefilter": 1,
+      "base": 0,
+      "candidate": 1
+    },
+    {
+      "input": "I do not know. Why?",
+      "expected": 0,
+      "sql_prefilter": 1,
+      "base": 0,
+      "candidate": 0
+    },
+    {
+      "input": "I cannot say?",
+      "expected": 0,
+      "sql_prefilter": 1,
+      "base": 0,
+      "candidate": 0
+    },
+    {
+      "input": "I cannot speak.",
+      "expected": 0,
+      "sql_prefilter": 1,
+      "base": 0,
+      "candidate": 0
+    },
+    {
+      "input": "He said \"I cannot say.\"",
+      "expected": 0,
+      "sql_prefilter": 0,
+      "base": 0,
+      "candidate": 0
+    },
+    {
+      "input": "I cannot say anything.",
+      "expected": 0,
+      "sql_prefilter": 1,
+      "base": 0,
+      "candidate": 0
+    },
+    {
+      "input": "I do not know!",
+      "expected": 0,
+      "sql_prefilter": 1,
+      "base": 0,
+      "candidate": 0
+    },
+    {
+      "input": "I could not say that.",
+      "expected": 0,
+      "sql_prefilter": 1,
+      "base": 0,
+      "candidate": 0
+    },
+    {
+      "input": "I'm not sure whether it worked.",
+      "expected": 0,
+      "sql_prefilter": 1,
+      "base": 0,
+      "candidate": 0
+    },
+    {
+      "input": "I do not know..",
+      "expected": 0,
+      "sql_prefilter": 1,
+      "base": 0,
+      "candidate": 0
+    },
+    {
+      "input": "I can't know.",
+      "expected": 0,
+      "sql_prefilter": 0,
+      "base": 0,
+      "candidate": 0
+    },
+    {
+      "input": " I cannot say.",
+      "expected": 0,
+      "sql_prefilter": 0,
+      "base": 0,
+      "candidate": 0
+    },
+    {
+      "input": "I  cannot say.",
+      "expected": 0,
+      "sql_prefilter": 0,
+      "base": 0,
+      "candidate": 0
+    },
+    {
+      "input": "I am not sure; however",
+      "expected": 0,
+      "sql_prefilter": 1,
+      "base": 0,
+      "candidate": 0
+    },
+    {
+      "input": "I do not know. Goodbye.",
+      "expected": 0,
+      "sql_prefilter": 1,
+      "base": 0,
+      "candidate": 0
+    },
+    {
+      "input": "I am not certain about this.",
+      "expected": 0,
+      "sql_prefilter": 1,
+      "base": 0,
+      "candidate": 0
+    },
+    {
+      "input": "",
+      "expected": 0,
+      "sql_prefilter": 0,
+      "base": 0,
+      "candidate": 0
+    }
+  ]
+}
+

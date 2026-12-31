@@ -1,0 +1,15 @@
+# Portable Expression donor: normalize the same uncertainty grammar, not more phrases
+
+2026-12-30 22:10 CT scheduled wake. Parent e740ab2ab3e51b9af70527e0098f4c0b2f30e271 (native account-uncertainty patch blob 57a1d4f3758585dc2db286f04a94b54516a2a90a). Existing native host custody and main untouched.
+
+The exact C predicate in the parent accepts only capitalized, period-terminated utterances; the existing SQL LIKE prefilter accepts unpunctuated and differently capitalized utterances. This means ordinary typed/transcribed text can satisfy one interface but silently fail the next. This candidate normalizes only ASCII capitalization, optional terminal period and trailing whitespace in a bounded 32-byte stack buffer before calling the existing exact predicate; no added semantic phrase families, persistent state, or LLM. Context validation remains the responsibility of the unchanged delivered-request/actor/ACK host guard.
+
+## Actual executed evidence
+
+Compiled extracted exact parent predicate and candidate with GCC 14.2.0: `cc -std=c99 -O2 -Wall -Wextra -Werror -pedantic check.c -o check && python3 run.py > results.json`. Python SQLite 3.55.0 executed the exact six source LIKE patterns, then each arm ran as an actual C process. The fixtures and expected decisions were fixed before compiling. Base 22/30, candidate 30/30; all six canonical positives and 16 negatives unchanged, eight presentation variants recovered. The negative tests include compound utterances, quoted speech, questions, unfamiliar grammar, and malformed punctuation. This is a lexical boundary test, not a dialogue or relevance score. The SQL prefilter assumes default case-insensitive ASCII LIKE; an independent query with case_sensitive_like=on returned false for lowercase input. Leading or repeated internal whitespace is deliberately unsupported; do not count it as a successful natural-language behavior.
+
+## Handoff
+
+Apply normalize.patch after account-uncertainty.patch on the existing isolated native lineage (offsets will differ; exact function context supplied). This is an isolated portable source patch and executable regression, not integrated into full MINIMUS runtime. No full native test, signed dialogue, independent human rating or hardware performance claim in this cycle. Do not activate on main. The next cycle should integrate the patch against the pinned native dependency and rerun same/different actor, delivered vs interrupted request, prefix interposition, repeated answer and unrelated question controls. Include cold processes so the context can be verified rather than inferred from lexical success. Transfer only this seam, not the donor routing engine, to MINIMUS Expression.
+
+The preceding donor atlas and GLOSSATOM findings justify keeping the contextual obligation separate from surface wording. No new cognitive organ is proposed.
