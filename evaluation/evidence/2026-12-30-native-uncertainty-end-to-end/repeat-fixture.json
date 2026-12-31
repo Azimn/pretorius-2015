@@ -1,0 +1,90 @@
+[
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "missing-period",
+    "expected": "personal_account_ack",
+    "sixth": "I cannot say",
+    "target": false
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "lowercase",
+    "expected": "personal_account_ack",
+    "sixth": "i do not know.",
+    "target": false
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "all-caps",
+    "expected": "personal_account_ack",
+    "sixth": "I DON'T KNOW.",
+    "target": false
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "trailing",
+    "expected": "personal_account_ack",
+    "sixth": "I am not sure.  ",
+    "target": false
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "lower-no-period",
+    "expected": "personal_account_ack",
+    "sixth": "i cannot tell",
+    "target": false
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "mixed-case",
+    "expected": "personal_account_ack",
+    "sixth": "I Do Not Know",
+    "target": false
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "contracted-no-period",
+    "expected": "personal_account_ack",
+    "sixth": "I'm not certain",
+    "target": false
+  },
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "canonical",
+    "expected": "personal_account_ack",
+    "sixth": "I cannot say.",
+    "target": false
+  }
+]

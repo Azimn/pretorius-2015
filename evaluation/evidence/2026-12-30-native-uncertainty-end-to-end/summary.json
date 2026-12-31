@@ -1,0 +1,383 @@
+{
+  "pairs": 21,
+  "targets": 7,
+  "baseline": 15,
+  "candidate": 21,
+  "controls_unchanged": 14,
+  "raw": [
+    {
+      "context": "invite",
+      "case": "missing-period",
+      "input": "I cannot say",
+      "target": true,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Then let us leave it undecided.",
+        "personal_account_ack"
+      ],
+      "baseline_correct": false,
+      "candidate_correct": true,
+      "acknowledged": true
+    },
+    {
+      "context": "invite",
+      "case": "lowercase",
+      "input": "i do not know.",
+      "target": true,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Then let us leave it undecided.",
+        "personal_account_ack"
+      ],
+      "baseline_correct": false,
+      "candidate_correct": true,
+      "acknowledged": true
+    },
+    {
+      "context": "invite",
+      "case": "all-caps",
+      "input": "I DON'T KNOW.",
+      "target": true,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Then let us leave it undecided.",
+        "personal_account_ack"
+      ],
+      "baseline_correct": false,
+      "candidate_correct": true,
+      "acknowledged": true
+    },
+    {
+      "context": "invite",
+      "case": "lower-no-period",
+      "input": "i cannot tell",
+      "target": true,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Then let us leave it undecided.",
+        "personal_account_ack"
+      ],
+      "baseline_correct": false,
+      "candidate_correct": true,
+      "acknowledged": true
+    },
+    {
+      "context": "invite",
+      "case": "mixed-case",
+      "input": "I Do Not Know",
+      "target": true,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Then let us leave it undecided.",
+        "personal_account_ack"
+      ],
+      "baseline_correct": false,
+      "candidate_correct": true,
+      "acknowledged": true
+    },
+    {
+      "context": "invite",
+      "case": "contracted-no-period",
+      "input": "I'm not certain",
+      "target": true,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Then let us leave it undecided.",
+        "personal_account_ack"
+      ],
+      "baseline_correct": false,
+      "candidate_correct": true,
+      "acknowledged": true
+    },
+    {
+      "context": "invite",
+      "case": "canonical",
+      "input": "I cannot say.",
+      "target": true,
+      "baseline": [
+        "Then let us leave it undecided.",
+        "personal_account_ack"
+      ],
+      "candidate": [
+        "Then let us leave it undecided.",
+        "personal_account_ack"
+      ],
+      "baseline_correct": true,
+      "candidate_correct": true,
+      "acknowledged": true
+    },
+    {
+      "context": "invite",
+      "case": "wrong-actor",
+      "input": "i do not know",
+      "target": false,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "baseline_correct": true,
+      "candidate_correct": true,
+      "acknowledged": true
+    },
+    {
+      "context": "invite",
+      "case": "intervened",
+      "input": "I cannot say",
+      "target": false,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "baseline_correct": true,
+      "candidate_correct": true,
+      "acknowledged": true
+    },
+    {
+      "context": "invite",
+      "case": "quoted",
+      "input": "He said \"I cannot say.\"",
+      "target": false,
+      "baseline": [
+        "And what did you make of it?",
+        "reported_speech_ack"
+      ],
+      "candidate": [
+        "And what did you make of it?",
+        "reported_speech_ack"
+      ],
+      "baseline_correct": true,
+      "candidate_correct": true,
+      "acknowledged": true
+    },
+    {
+      "context": "invite",
+      "case": "compound",
+      "input": "I cannot say. Why?",
+      "target": false,
+      "baseline": [
+        "I heard your question, but I cannot give you a reliable answer.",
+        "uncertainty_reply"
+      ],
+      "candidate": [
+        "I heard your question, but I cannot give you a reliable answer.",
+        "uncertainty_reply"
+      ],
+      "baseline_correct": true,
+      "candidate_correct": true,
+      "acknowledged": true
+    },
+    {
+      "context": "invite",
+      "case": "question",
+      "input": "I cannot say?",
+      "target": false,
+      "baseline": [
+        "I heard your question, but I cannot give you a reliable answer.",
+        "uncertainty_reply"
+      ],
+      "candidate": [
+        "I heard your question, but I cannot give you a reliable answer.",
+        "uncertainty_reply"
+      ],
+      "baseline_correct": true,
+      "candidate_correct": true,
+      "acknowledged": true
+    },
+    {
+      "context": "invite",
+      "case": "unrelated",
+      "input": "I cannot attend.",
+      "target": false,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "baseline_correct": true,
+      "candidate_correct": true,
+      "acknowledged": true
+    },
+    {
+      "context": "invite",
+      "case": "literal",
+      "input": "I cannot say anything.",
+      "target": false,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "baseline_correct": true,
+      "candidate_correct": true,
+      "acknowledged": true
+    },
+    {
+      "context": "repeat",
+      "case": "missing-period",
+      "input": "I cannot say",
+      "target": false,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "baseline_correct": true,
+      "candidate_correct": true,
+      "acknowledged": true
+    },
+    {
+      "context": "repeat",
+      "case": "lowercase",
+      "input": "i do not know.",
+      "target": false,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "baseline_correct": true,
+      "candidate_correct": true,
+      "acknowledged": true
+    },
+    {
+      "context": "repeat",
+      "case": "all-caps",
+      "input": "I DON'T KNOW.",
+      "target": false,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "baseline_correct": true,
+      "candidate_correct": true,
+      "acknowledged": true
+    },
+    {
+      "context": "repeat",
+      "case": "lower-no-period",
+      "input": "i cannot tell",
+      "target": false,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "baseline_correct": true,
+      "candidate_correct": true,
+      "acknowledged": true
+    },
+    {
+      "context": "repeat",
+      "case": "mixed-case",
+      "input": "I Do Not Know",
+      "target": false,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "baseline_correct": true,
+      "candidate_correct": true,
+      "acknowledged": true
+    },
+    {
+      "context": "repeat",
+      "case": "contracted-no-period",
+      "input": "I'm not certain",
+      "target": false,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "baseline_correct": true,
+      "candidate_correct": true,
+      "acknowledged": true
+    },
+    {
+      "context": "repeat",
+      "case": "canonical",
+      "input": "I cannot say.",
+      "target": false,
+      "baseline": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "candidate": [
+        "Good day. What brings you to the tower today?",
+        "question"
+      ],
+      "baseline_correct": true,
+      "candidate_correct": true,
+      "acknowledged": true
+    }
+  ],
+  "follow_on": [
+    {
+      "case": "departure",
+      "reply": "Then I shall not detain you.",
+      "intent": "departure_ack"
+    },
+    {
+      "case": "repeat",
+      "reply": "Good day. What brings you to the tower today?",
+      "intent": "question"
+    },
+    {
+      "case": "new-opinion",
+      "reply": "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+      "intent": "grounded_opinion_reply"
+    }
+  ]
+}

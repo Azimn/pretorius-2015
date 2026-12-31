@@ -1,0 +1,13 @@
+[
+  {
+    "actor": "Henry Frankenstein",
+    "topic": "a polished instrument",
+    "question": "He said \"Why?\"",
+    "third": "She said \"The lens is cracked.\"",
+    "fourth": "They said \"It was repaired.\"",
+    "id": "trailing",
+    "expected": "personal_account_ack",
+    "sixth": "I am not sure.  ",
+    "target": true
+  }
+]
