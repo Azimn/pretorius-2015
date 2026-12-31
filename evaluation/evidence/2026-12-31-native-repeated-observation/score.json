@@ -1,0 +1,137 @@
+{
+  "matched": [
+    {
+      "mode": "ordinary",
+      "case": "uncertain",
+      "baseline": [
+        "personal_account_ack",
+        "Then let us leave it undecided."
+      ],
+      "candidate": [
+        "personal_account_ack",
+        "Then let us leave it undecided."
+      ],
+      "changed": false
+    },
+    {
+      "mode": "before",
+      "case": "uncertain",
+      "baseline": [
+        "question",
+        "Good day. What brings you to the tower today?"
+      ],
+      "candidate": [
+        "personal_account_ack",
+        "Then let us leave it undecided."
+      ],
+      "changed": true
+    },
+    {
+      "mode": "after",
+      "case": "uncertain",
+      "baseline": [
+        "question",
+        "Good day. What brings you to the tower today?"
+      ],
+      "candidate": [
+        "personal_account_ack",
+        "Then let us leave it undecided."
+      ],
+      "changed": true
+    },
+    {
+      "mode": "before-changed",
+      "case": "uncertain",
+      "baseline": [
+        "question",
+        "Good day. What brings you to the tower today?"
+      ],
+      "candidate": [
+        "question",
+        "Good day. What brings you to the tower today?"
+      ],
+      "changed": false
+    },
+    {
+      "mode": "after-changed",
+      "case": "uncertain",
+      "baseline": [
+        "question",
+        "Good day. What brings you to the tower today?"
+      ],
+      "candidate": [
+        "question",
+        "Good day. What brings you to the tower today?"
+      ],
+      "changed": false
+    },
+    {
+      "mode": "other-social",
+      "case": "uncertain",
+      "baseline": [
+        "question",
+        "Good day. What brings you to the tower today?"
+      ],
+      "candidate": [
+        "question",
+        "Good day. What brings you to the tower today?"
+      ],
+      "changed": false
+    },
+    {
+      "mode": "neg-before",
+      "case": "literal",
+      "baseline": [
+        "question",
+        "Good day. What brings you to the tower today?"
+      ],
+      "candidate": [
+        "question",
+        "Good day. What brings you to the tower today?"
+      ],
+      "changed": false
+    },
+    {
+      "mode": "neg-before",
+      "case": "other-actor",
+      "baseline": [
+        "question",
+        "Good day. What brings you to the tower today?"
+      ],
+      "candidate": [
+        "question",
+        "Good day. What brings you to the tower today?"
+      ],
+      "changed": false
+    },
+    {
+      "mode": "neg-after",
+      "case": "literal",
+      "baseline": [
+        "question",
+        "Good day. What brings you to the tower today?"
+      ],
+      "candidate": [
+        "question",
+        "Good day. What brings you to the tower today?"
+      ],
+      "changed": false
+    },
+    {
+      "mode": "neg-after",
+      "case": "other-actor",
+      "baseline": [
+        "question",
+        "Good day. What brings you to the tower today?"
+      ],
+      "candidate": [
+        "question",
+        "Good day. What brings you to the tower today?"
+      ],
+      "changed": false
+    }
+  ],
+  "candidate_pass": 10,
+  "baseline_pass": 8,
+  "healthy_unchanged": 4
+}
