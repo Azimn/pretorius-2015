@@ -1,0 +1,38 @@
+--- a/research/minimus/runtime/tower_provider/tower_lifecycle.js
++++ b/research/minimus/runtime/tower_provider/tower_lifecycle.js
+@@ -119,15 +119,15 @@
+    throw e;
+   }finally{if(fd!==undefined)fs.closeSync(fd);}
+  };
+- const deliverExpression=pending=>{
++ const deliverExpression=(pending,recoveryOnly=false)=>{
+   const policy=pending.policy,r=expressionPreview(policy);
+   guardFreshExpression(pending,r);
+   const dir=db+'.written-transcript',file=path.join(dir,policy+'.txt');
+-  fs.mkdirSync(dir,{recursive:true,mode:0o700});
++  if(!recoveryOnly)fs.mkdirSync(dir,{recursive:true,mode:0o700});
+   const data=Buffer.from(r.content,'utf8');
+   // Never recreate an acknowledged delivery. Recovery verifies its existing sink.
+   // Write a complete durable temporary file and publish atomically without replacing.
+-  if(r.state==='prepared'){
++  if(r.state==='prepared'&&!recoveryOnly){
+   const tmp=path.join(dir,'.'+policy+'.'+crypto.randomBytes(12).toString('hex'));
+   const fd=fs.openSync(tmp,'wx',0o600);
+   try{fs.writeFileSync(fd,data);fs.fsyncSync(fd);}finally{fs.closeSync(fd);}
+@@ -176,8 +176,14 @@
+  }
+  const outcome=()=>{const a=admitted.find(x=>x.intention_closed);if(!a||!['kept','broken'].includes(a.intention_status))throw Error('Missing terminal outcome');return {completed:a.intention_status==='kept',failed:a.intention_status==='broken',terminal:true};};
+  const recovered=status().pending;
+- if(!options.observeOnly&&!options.reserveOnly&&recovered?.choice==='converse')
+-  guardFreshExpression(recovered,expressionPreview(recovered.policy));
++ if(!options.observeOnly&&!options.reserveOnly&&recovered?.choice==='converse'){
++  const r=expressionPreview(recovered.policy);
++  guardFreshExpression(recovered,r);
++  // Reconcile prior durable transport before new source ingress changes
++  // the original prepared clocks. Never create a sink at this boundary.
++  if(r.state==='prepared'&&fs.existsSync(path.join(db+'.written-transcript',recovered.policy+'.txt')))
++   deliverExpression(recovered,true);
++ }
+  reconcileCadence(); // Recover physical pulses committed before a host crash.
+  if(options.observeOnly&&recovered)throw Error('Observation-only boundary requires no pending intention');
+  let snap=reconcile(),pending=status().pending;

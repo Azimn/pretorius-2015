@@ -1,0 +1,5 @@
+0 {'policy': 'policy_67bccabe707d7bcfcb68a23054cde13b', 'choice': 'move_library', 'revision': 'd6ffdb3a9a34e4355b169450cb4da6b4bed516bf1fea037bc3b86d15d5160e74', 'commitment_id': 'telos_tower_policy_67bccabe707d7bcfcb68a23054cde13b', 'dispatch_steps': 100}
+completed move_library
+1 {'policy': 'policy_0a85fb09a2934c351f4aa404e20c4417', 'choice': 'read', 'revision': '01d352b442ce36e6a308793722102d7e506bc502cb447cd734a505912c16faa6', 'commitment_id': 'telos_tower_policy_0a85fb09a2934c351f4aa404e20c4417', 'dispatch_steps': 100}
+completed read
+2 {'policy': 'policy_45c62bfe93f07059593e4c1bba693b79', 'choice': 'converse', 'revision': '21336a2d459ebcde112ad2abe41f2edf31d13edc0138ecbddbe28e1605850d8e', 'commitment_id': 'telos_tower_policy_45c62bfe93f07059593e4c1bba693b79', 'dispatch_steps': 100}

@@ -1,0 +1,14 @@
+{"case": "greeting", "arm": "baseline", "passed": false, "self_heard": 0, "cursor": 10, "event_id": "L11-7bb571ef2535aa17f49e606afd5b31b5", "rc": 1, "pending": true}
+{"case": "greeting", "arm": "candidate", "passed": true, "self_heard": 1, "cursor": 11, "event_id": "L11-7bb571ef2535aa17f49e606afd5b31b5", "rc": 1, "pending": true}
+{"case": "friction", "arm": "baseline", "passed": false, "self_heard": 0, "cursor": 10, "event_id": "L11-1c5e80a2c9417263a33f7ad932cffe58", "rc": 1, "pending": true}
+{"case": "friction", "arm": "candidate", "passed": true, "self_heard": 1, "cursor": 11, "event_id": "L11-1c5e80a2c9417263a33f7ad932cffe58", "rc": 1, "pending": true}
+{"case": "current", "arm": "baseline", "passed": true, "self_heard": 1, "cursor": 14, "event_id": null, "rc": 0, "pending": false}
+{"case": "current", "arm": "candidate", "passed": true, "self_heard": 1, "cursor": 14, "event_id": null, "rc": 0, "pending": false}
+{"case": "unwritten", "arm": "baseline", "passed": true, "self_heard": 0, "cursor": 10, "event_id": "L11-7bb571ef2535aa17f49e606afd5b31b5", "rc": 1, "pending": true}
+{"case": "unwritten", "arm": "candidate", "passed": true, "self_heard": 0, "cursor": 10, "event_id": "L11-7bb571ef2535aa17f49e606afd5b31b5", "rc": 1, "pending": true}
+{"case": "acknowledged", "arm": "baseline", "passed": true, "self_heard": 1, "cursor": 11, "event_id": "L11-7bb571ef2535aa17f49e606afd5b31b5", "rc": 1, "pending": true}
+{"case": "acknowledged", "arm": "candidate", "passed": true, "self_heard": 1, "cursor": 11, "event_id": "L11-7bb571ef2535aa17f49e606afd5b31b5", "rc": 1, "pending": true}
+{"case": "conflict", "arm": "baseline", "passed": true, "self_heard": 0, "cursor": 10, "event_id": null, "rc": 1, "pending": true}
+{"case": "conflict", "arm": "candidate", "passed": true, "self_heard": 0, "cursor": 10, "event_id": null, "rc": 1, "pending": true}
+{"case": "boundary", "arm": "baseline", "passed": true, "self_heard": 1, "cursor": 14, "event_id": null, "rc": 0, "pending": false}
+{"case": "boundary", "arm": "candidate", "passed": true, "self_heard": 1, "cursor": 14, "event_id": null, "rc": 0, "pending": false}
