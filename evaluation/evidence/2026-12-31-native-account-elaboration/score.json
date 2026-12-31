@@ -1,0 +1,975 @@
+{
+  "matched_visits": 14,
+  "actual_turns": 168,
+  "identical_pairs": 80,
+  "baseline_pass": 10,
+  "candidate_pass": 14,
+  "cases": [
+    {
+      "id": "view-to-observation",
+      "baseline": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "At least that is your own opinion.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "That is a more useful account.",
+          "personal_account_ack"
+        ]
+      ],
+      "candidate": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "At least that is your own opinion.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "That is a more useful account.",
+          "personal_account_ack"
+        ]
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "id": "observation-to-view",
+      "baseline": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "That is a more useful account.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "At least that is your own opinion.",
+          "personal_account_ack"
+        ]
+      ],
+      "candidate": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "That is a more useful account.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "At least that is your own opinion.",
+          "personal_account_ack"
+        ]
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "id": "view-to-uncertainty",
+      "baseline": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "At least that is your own opinion.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "Then let us leave it undecided.",
+          "personal_account_ack"
+        ]
+      ],
+      "candidate": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "At least that is your own opinion.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "Then let us leave it undecided.",
+          "personal_account_ack"
+        ]
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "id": "same-kind",
+      "baseline": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "At least that is your own opinion.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "Good day. What brings you to the tower today?",
+          "question"
+        ]
+      ],
+      "candidate": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "At least that is your own opinion.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "What leads you to that conclusion?",
+          "personal_account_ack"
+        ]
+      ],
+      "baseline_pass": false,
+      "candidate_pass": true
+    },
+    {
+      "id": "other-actor",
+      "baseline": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "At least that is your own opinion.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "Good day. What brings you to the tower today?",
+          "question"
+        ]
+      ],
+      "candidate": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "At least that is your own opinion.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "Good day. What brings you to the tower today?",
+          "question"
+        ]
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "id": "intervening",
+      "baseline": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "At least that is your own opinion.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "Good day. What brings you to the tower today?",
+          "question"
+        ]
+      ],
+      "candidate": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "At least that is your own opinion.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "Good day. What brings you to the tower today?",
+          "question"
+        ]
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "id": "quoted",
+      "baseline": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "At least that is your own opinion.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "Good day. What brings you to the tower today?",
+          "question"
+        ]
+      ],
+      "candidate": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "At least that is your own opinion.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "Good day. What brings you to the tower today?",
+          "question"
+        ]
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "id": "departure",
+      "baseline": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "At least that is your own opinion.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "Then I shall not detain you.",
+          "departure_ack"
+        ]
+      ],
+      "candidate": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "At least that is your own opinion.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "Then I shall not detain you.",
+          "departure_ack"
+        ]
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "id": "view-repeat",
+      "baseline": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "At least that is your own opinion.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "Good day. What brings you to the tower today?",
+          "question"
+        ]
+      ],
+      "candidate": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "At least that is your own opinion.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "You have made that quite clear.",
+          "personal_account_ack"
+        ]
+      ],
+      "baseline_pass": false,
+      "candidate_pass": true
+    },
+    {
+      "id": "observation-new",
+      "baseline": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "That is a more useful account.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "Good day. What brings you to the tower today?",
+          "question"
+        ]
+      ],
+      "candidate": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "That is a more useful account.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "What else did you observe?",
+          "personal_account_ack"
+        ]
+      ],
+      "baseline_pass": false,
+      "candidate_pass": true
+    },
+    {
+      "id": "observation-repeat",
+      "baseline": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "That is a more useful account.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "Good day. What brings you to the tower today?",
+          "question"
+        ]
+      ],
+      "candidate": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "That is a more useful account.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "You have made that quite clear.",
+          "personal_account_ack"
+        ]
+      ],
+      "baseline_pass": false,
+      "candidate_pass": true
+    },
+    {
+      "id": "uncertain-repeat",
+      "baseline": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "Then let us leave it undecided.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "Good day. What brings you to the tower today?",
+          "question"
+        ]
+      ],
+      "candidate": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "Then let us leave it undecided.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "Good day. What brings you to the tower today?",
+          "question"
+        ]
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "id": "same-kind-other-actor",
+      "baseline": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "At least that is your own opinion.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "Good day. What brings you to the tower today?",
+          "question"
+        ]
+      ],
+      "candidate": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "At least that is your own opinion.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "Good day. What brings you to the tower today?",
+          "question"
+        ]
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    },
+    {
+      "id": "same-kind-quoted",
+      "baseline": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "At least that is your own opinion.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "Good day. What brings you to the tower today?",
+          "question"
+        ]
+      ],
+      "candidate": [
+        [
+          1,
+          "I admire a handsome instrument. I will admire it considerably more when it tells me the truth.",
+          "grounded_opinion_reply"
+        ],
+        [
+          2,
+          "Hm. I wonder what prompted that.",
+          "reported_speech_ack"
+        ],
+        [
+          3,
+          "And what did you make of it?",
+          "reported_speech_ack"
+        ],
+        [
+          4,
+          "I should prefer your own account of the matter.",
+          "reported_speech_ack"
+        ],
+        [
+          5,
+          "At least that is your own opinion.",
+          "personal_account_ack"
+        ],
+        [
+          6,
+          "Good day. What brings you to the tower today?",
+          "question"
+        ]
+      ],
+      "baseline_pass": true,
+      "candidate_pass": true
+    }
+  ]
+}

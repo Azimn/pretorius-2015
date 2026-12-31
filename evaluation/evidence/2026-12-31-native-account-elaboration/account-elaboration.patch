@@ -1,0 +1,35 @@
+--- a/research/minimus/runtime/certified_situated.h
++++ b/research/minimus/runtime/certified_situated.h
+@@ -266,7 +266,15 @@
+  return co_uncertain_account_exact(canonical);
+ }
+ #endif
++#ifdef MINIMUS_PRETORIUS_ACCOUNT_ELABORATION
++static const char co_account_repeat[]="You have made that quite clear.";
++static const char co_account_more_view[]="What leads you to that conclusion?";
++static const char co_account_more_observation[]="What else did you observe?";
++#endif
+ static int co_is_account(const char *line){return line==co_account_view||line==co_account_observation
++#ifdef MINIMUS_PRETORIUS_ACCOUNT_ELABORATION
++ ||line==co_account_repeat||line==co_account_more_view||line==co_account_more_observation
++#endif
+ #ifdef MINIMUS_PRETORIUS_ACCOUNT_UNCERTAINTY
+  ||line==co_account_uncertain
+ #endif
+@@ -453,6 +461,16 @@
+   if(moves[0].flags==0){
+    const char *prior_account=co_account_line(previous);
+    hex_digest((const unsigned char*)prior_line,strlen(prior_line),hash);
++#ifdef MINIMUS_PRETORIUS_ACCOUNT_ELABORATION
++   /* One anchored rejoinder; exact text equality is not semantic similarity. */
++   if(account&&account==prior_account&&
++      (account==co_account_view||account==co_account_observation)&&
++      !strcmp(prior_line,prior_account)&&!strcmp(hash,prior_hash)){
++    *line=!strcmp(previous,body)?co_account_repeat:
++     account==co_account_view?co_account_more_view:co_account_more_observation;
++    goto bind_report;
++   }
++#endif
+ #ifdef MINIMUS_PRETORIUS_ACCOUNT_TRANSITION
+    /* A different type of solicited account can elaborate the same exchange.
+     * Require the exact prior delivered acknowledgment, not merely its text
